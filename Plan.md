@@ -48,7 +48,7 @@ Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-rout
 - **Filament v5** pour l'espace parent et l'administration du contenu
 - **Tailwind CSS v4** sans thème custom
 - **Pest 5** pour les tests, **Pint** pour le formatage, **Laravel Boost** en dev
-- **Base de données** : MySQL/MariaDB (compatible o2switch), SQLite possible en local
+- **Base de données** : MySQL/MariaDB (compatible o2switch), MySQL 8 aussi en local depuis le 03/12/2026 (base `cm_database`) ; les tests restent en SQLite mémoire
 - **Queue** : driver `database` (compatible hébergement mutualisé, lancé via cron `schedule:run` + `queue:work --stop-when-empty`)
 - **IA (développement uniquement)** : SDK officiel [laravel/ai](https://github.com/laravel/ai) (MIT, Laravel 12/13), installé en `require-dev`, avec l'API Anthropic (clé déjà disponible). Sorties structurées JSON, plusieurs fournisseurs derrière la même API, fakes pour les tests. Prism PHP a été écarté au profit du SDK first-party. **Rien en production** : `composer install --no-dev` ne l'installe pas.
 - **Librairies JS ciblées** :
@@ -445,7 +445,7 @@ resources/svg/schemas/         (schémas à légender)
 - [x] Pest + Pint — Pest 5.3 (version livrée par l'installeur), Pint 1.32
 - [x] Laravel Boost (MCP + guidelines + skills)
 - [x] laravel/ai (client IA, en `require-dev` : rien en prod)
-- [x] Base SQLite en local
+- [x] Base SQLite en local — remplacée par MySQL 8 en local (`cm_database`) le 03/12/2026
 - [x] Config MySQL prête pour la prod (`.env.production.example`)
 - [x] Queue driver `database`
 - [x] Dépôt git initialisé (GitHub privé `waner1er/cm`)

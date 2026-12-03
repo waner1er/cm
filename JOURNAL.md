@@ -20,6 +20,8 @@
 - `pdftotext` sans `-layout` aplatit les tableaux sur deux colonnes (HG, sciences) : relire l'ordre des puces.
 - `sqlite3` n'est pas installé : passer par tinker pour inspecter une base.
 
+**Après coup** — Erwan est passé sur MySQL 8 en local (`cm_database`) et a lancé migrations + seed : 7 matières / 168 notions importées sans erreur sur MySQL. `.env.example` mis à jour. Les tests restent en SQLite mémoire (`phpunit.xml`). Attention : `php artisan db:show` liste toutes les bases du serveur MySQL local, pas seulement celle du projet.
+
 **Prochaine étape** — Erwan relit les 7 YAML (en particulier : notion « puberté » en sciences, découpage de l'anglais et des arts), puis `php artisan migrate:fresh --seed` (qui lance l'import). Ensuite Phase 2.
 
 ---
