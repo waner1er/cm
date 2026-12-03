@@ -25,14 +25,14 @@ class Notion extends Model
     public const PERIODES = ['P1', 'P2', 'P3', 'P4', 'P5'];
 
     /**
-     * Types d'exercices prévus au §5.2 du plan.
+     * Types d'exercices prévus aux §5.2 et §6.2 du plan.
      *
      * @var list<string>
      */
     public const TYPES_EXERCICES = [
         'qcm', 'vrai_faux', 'saisie_courte', 'texte_a_trous', 'classement', 'appariement',
         'droite_graduee', 'calcul_pose', 'conjugaison_tableau', 'carte_zones', 'geometrie_guidee',
-        'dessin_libre', 'ecoute', 'lecture_comprehension',
+        'schema_a_legender', 'dessin_libre', 'ecoute', 'lecture_comprehension',
     ];
 
     /**

@@ -16,6 +16,7 @@ Pour chaque notion :
   - `classement` (trier, ordonner), `appariement` (relier)
   - `droite_graduee` (fractions, décimaux, frises), `calcul_pose`, `conjugaison_tableau`
   - `carte_zones` (géographie sur carte), `geometrie_guidee` (tracer, construire, mesurer)
+  - `schema_a_legender` (placer des étiquettes sur un schéma : plante, squelette, circuit, château fort)
   - `dessin_libre` (schéma, croquis, arts ; corrigé par un adulte)
   - `ecoute` (anglais, dictée, musique), `lecture_comprehension` (texte + questions)
 - `reference_bo` : la section ou la page du texte d'où vient la notion.

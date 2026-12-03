@@ -1,0 +1,401 @@
+# Brouillon rédigé le 03/12/2026 à partir de francais.pdf (BO n° 16 du 17 avril 2025, CM1) — À RELIRE avant import.
+# Objectifs repris du texte officiel (CM1). Le texte ne donne pas de périodes : progression proposée.
+# Laissé de côté car non travaillable à l'écran : écriture manuscrite, lecture à voix haute, production orale.
+matiere:
+  slug: francais
+  nom: Français
+  couleur: rouge
+  icone: 📖
+  ordre: 1
+  reference_bo: BO n° 16 du 17 avril 2025
+
+domaines:
+  - slug: lecture
+    nom: Lecture et compréhension
+    notions:
+      - slug: fr-lire-avec-fluidite
+        titre: Lire vite et bien
+        objectifs:
+          - Lire sans effort un texte d'une page silencieusement ou à voix haute
+          - Mémoriser de plus en plus de mots fréquents et irréguliers
+          - Lire correctement en ciblant 110 mots par minute en moyenne
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, lecture_comprehension]
+        reference_bo: Lecture — Lire avec fluidité
+
+      - slug: fr-comprendre-un-texte
+        titre: Comprendre un texte
+        objectifs:
+          - Développer des stratégies de compréhension
+          - Repérer, dans un texte, les informations explicites et pointer des informations implicites
+        periode_conseillee: P1
+        types_exercices_adaptes: [lecture_comprehension, qcm, vrai_faux]
+        reference_bo: Lecture — Lire et comprendre seul des textes, des documents et des images
+
+      - slug: fr-reconnaitre-les-genres
+        titre: Récit, poème ou théâtre ?
+        objectifs:
+          - Distinguer, par la mise en page et les caractéristiques d'écriture spécifiques, un extrait de théâtre, un poème, un texte narratif
+          - Identifier les différents genres représentés et repérer leurs caractéristiques majeures
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, classement, appariement]
+        reference_bo: Lecture — Lire et comprendre seul des textes ; Lire pour apprendre dans toutes les disciplines
+
+      - slug: fr-lire-des-documents
+        titre: Lire des documents pour s'informer
+        objectifs:
+          - Donner la nature et la source d'un document
+          - Trouver dans des documents simples les réponses à des questions
+          - Découvrir des documents composites et y repérer des informations grâce à un questionnement
+        periode_conseillee: P3
+        types_exercices_adaptes: [lecture_comprehension, qcm]
+        reference_bo: Lecture — Lire et comprendre des textes, des documents et des images pour apprendre dans toutes les disciplines
+
+      - slug: fr-ecouter-pour-comprendre
+        titre: Écouter pour comprendre
+        objectifs:
+          - Comprendre un message oral provenant d'un tiers ou d'un média (interview, reportage)
+          - Manifester sa compréhension des textes entendus
+          - Identifier les caractéristiques des différents genres de discours
+        periode_conseillee: P2
+        types_exercices_adaptes: [ecoute, qcm]
+        reference_bo: Oral — Écouter pour comprendre
+
+  - slug: culture-litteraire
+    nom: Culture littéraire et artistique
+    notions:
+      - slug: fr-heroines-heros
+        titre: Héroïnes et héros
+        objectifs:
+          - Comprendre les motivations des personnages héroïques et percevoir leurs éventuelles fragilités
+          - S'interroger sur les valeurs morales et culturelles portées par une héroïne ou un héros (épopée, roman, fable, conte, théâtre)
+          - Mettre en relation le texte lu avec une œuvre lue en classe afin de garder la mémoire des livres lus
+        periode_conseillee: P1
+        types_exercices_adaptes: [lecture_comprehension, qcm]
+        reference_bo: Culture littéraire et artistique — Découvrir des héroïnes, des héros
+
+      - slug: fr-merveilleux-etrange
+        titre: Le merveilleux et l'étrange
+        objectifs:
+          - Découvrir des mondes imaginaires dans des textes variés (contes, récits fantastiques)
+          - Reconnaître les éléments merveilleux ou étranges d'un récit et les émotions qu'ils suscitent
+        periode_conseillee: P2
+        types_exercices_adaptes: [lecture_comprehension, qcm, vrai_faux]
+        reference_bo: Culture littéraire et artistique — Se confronter au merveilleux, à l'étrange
+
+      - slug: fr-imaginer-autres-vies
+        titre: Imaginer et vivre d'autres vies
+        objectifs:
+          - S'identifier aux personnages ou s'en démarquer en lisant des récits de vie
+          - Créer des liens entre le texte lu et ses expériences personnelles, ses connaissances
+        periode_conseillee: P3
+        types_exercices_adaptes: [lecture_comprehension, qcm]
+        reference_bo: Culture littéraire et artistique — Imaginer et vivre d'autres vies
+
+      - slug: fr-morale-fables
+        titre: La morale des histoires
+        objectifs:
+          - Comprendre les valeurs morales portées par les personnages (justice, tolérance, liberté, respect des différences)
+          - S'interroger sur les conséquences des actions des personnages
+        periode_conseillee: P3
+        types_exercices_adaptes: [lecture_comprehension, qcm, appariement]
+        reference_bo: Culture littéraire et artistique — Comprendre et interroger la morale
+
+      - slug: fr-poesie
+        titre: La poésie
+        objectifs:
+          - Lire et écouter des poèmes de siècles différents
+          - Repérer les jeux avec la langue et les écarts à la norme dans un poème
+        periode_conseillee: P4
+        types_exercices_adaptes: [lecture_comprehension, qcm, ecoute]
+        reference_bo: Culture littéraire et artistique — Savourer le goût des mots, imaginer et créer en poésie
+
+      - slug: fr-se-decouvrir
+        titre: Grandir avec les personnages
+        objectifs:
+          - Suivre le cheminement d'un personnage au gré de ses rencontres (récit, roman, bande dessinée, théâtre)
+          - Varier les expériences de lecture (genres, formats, thèmes) afin de développer le plaisir de lire
+        periode_conseillee: P5
+        types_exercices_adaptes: [lecture_comprehension, qcm]
+        reference_bo: Culture littéraire et artistique — Se découvrir, s'affirmer dans le rapport aux autres
+
+  - slug: ecriture
+    nom: Écriture
+    notions:
+      - slug: fr-relire-ameliorer-texte
+        titre: Relire et améliorer un texte
+        objectifs:
+          - Exercer sa vigilance quant au respect des codes de l'écrit
+          - Prendre conscience des composantes de la cohérence textuelle
+          - Améliorer tout ou partie de son texte à partir des pistes données par l'enseignant et/ou ses pairs
+        periode_conseillee: P2
+        types_exercices_adaptes: [texte_a_trous, qcm, classement]
+        reference_bo: Écriture — Produire des écrits variés
+
+      - slug: fr-ecrits-courts
+        titre: Écrire pour appliquer une règle
+        objectifs:
+          - Produire des écrits courts pour appliquer une règle de grammaire ou employer et mémoriser le lexique appris
+          - Écrire pour repérer et trier les informations pertinentes
+        periode_conseillee: P3
+        types_exercices_adaptes: [saisie_courte, texte_a_trous]
+        reference_bo: Écriture — Écrire pour réfléchir, apprendre et mémoriser
+
+  - slug: vocabulaire
+    nom: Vocabulaire
+    notions:
+      - slug: fr-sens-des-mots-en-contexte
+        titre: Trouver le sens d'un mot inconnu
+        objectifs:
+          - Approfondir, en contexte, le vocabulaire appris au cycle 2
+          - Identifier les mots inconnus, lors de ses différentes lectures, et rechercher leur signification en s'appuyant sur la morphologie et sur le contexte
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, appariement]
+        reference_bo: Vocabulaire — Enrichir son vocabulaire dans toutes les disciplines
+
+      - slug: fr-familles-de-mots
+        titre: Familles de mots, préfixes et suffixes
+        objectifs:
+          - Établir des relations morphologiques entre les mots
+          - S'appuyer sur la dimension morphologique des mots rencontrés lors de ses différentes lectures pour les orthographier
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, appariement, saisie_courte]
+        reference_bo: Vocabulaire — Établir des relations entre les mots
+
+      - slug: fr-synonymes-antonymes
+        titre: Synonymes et contraires
+        objectifs:
+          - Comprendre et utiliser les notions de synonymie et antonymie
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, appariement, texte_a_trous]
+        reference_bo: Vocabulaire — Établir des relations entre les mots
+
+      - slug: fr-mots-generiques
+        titre: Mots génériques et mots particuliers
+        objectifs:
+          - Établir des relations sémantiques entre les mots (siège est le mot générique de tabouret, banc, chaise)
+          - Mémoriser des mots et expressions en s'appuyant sur des corpus variés issus de toutes les disciplines
+        periode_conseillee: P3
+        types_exercices_adaptes: [classement, qcm]
+        reference_bo: Vocabulaire — Établir des relations entre les mots ; Repères
+
+      - slug: fr-polysemie
+        titre: Les mots à plusieurs sens
+        objectifs:
+          - À l'oral et à l'écrit, utiliser à bon escient les mots polysémiques dans différents contextes disciplinaires
+          - À l'oral et à l'écrit, utiliser à bon escient les mots appris et se les approprier durablement
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, appariement]
+        reference_bo: Vocabulaire — Réemployer le vocabulaire étudié
+
+      - slug: fr-expressions
+        titre: Les expressions
+        objectifs:
+          - Comprendre et employer des expressions et unités polylexicales (poule mouillée, donner son feu vert à)
+        periode_conseillee: P5
+        types_exercices_adaptes: [appariement, qcm]
+        reference_bo: Vocabulaire — Points de vigilance
+
+      - slug: fr-orthographe-des-mots
+        titre: L'orthographe des mots fréquents
+        objectifs:
+          - Écrire correctement les mots les plus fréquents de la langue en s'appuyant sur les régularités et la formation
+        periode_conseillee: P1
+        types_exercices_adaptes: [ecoute, saisie_courte, texte_a_trous]
+        reference_bo: Vocabulaire — Mémoriser l'orthographe des mots
+
+  - slug: grammaire
+    nom: Grammaire
+    notions:
+      - slug: fr-types-de-phrases
+        titre: Les types de phrases
+        objectifs:
+          - Identifier les trois types de phrases (déclaratif, interrogatif, impératif ou injonctif) et comprendre leurs effets dans un texte simple
+          - Distinguer et produire différentes réalisations du type interrogatif (inversion du sujet, est-ce que, intonation)
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, classement]
+        reference_bo: Grammaire — Connaître les trois types de phrases et leurs formes
+
+      - slug: fr-formes-de-phrases
+        titre: Phrases négatives et exclamatives
+        objectifs:
+          - Identifier les principales formes de phrases (négative, exclamative) et comprendre leurs effets dans un texte simple
+          - Transformer à l'oral puis à l'écrit des phrases d'un type à un autre, d'une forme à une autre
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, saisie_courte, classement]
+        reference_bo: Grammaire — Connaître les trois types de phrases et leurs formes
+
+      - slug: fr-verbe-et-sujet
+        titre: Le verbe conjugué et son sujet
+        objectifs:
+          - Consolider l'identification du verbe conjugué
+          - Consolider l'identification du groupe sujet
+          - Identifier les différents types de sujets (pronoms personnels, groupes nominaux, plusieurs noms)
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, classement]
+        reference_bo: Grammaire — Analyser une phrase simple
+
+      - slug: fr-nature-et-fonction
+        titre: Nature et fonction des mots
+        objectifs:
+          - Se familiariser avec les notions de nature et fonction
+          - Identifier les mots, un groupe de mots selon leur nature
+          - Comprendre et utiliser les manipulations syntaxiques — déplacement, suppression, substitution, addition, encadrement
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, qcm]
+        reference_bo: Grammaire — Distinguer les notions de nature et de fonction ; Analyser une phrase simple
+
+      - slug: fr-determinants
+        titre: Les déterminants
+        objectifs:
+          - Identifier et nommer les déterminants suivants — articles définis, indéfinis, déterminants possessifs et démonstratifs
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, qcm, texte_a_trous]
+        reference_bo: Grammaire — Identifier les mots selon leur nature
+
+      - slug: fr-groupe-nominal
+        titre: Le groupe nominal
+        objectifs:
+          - Repérer des groupes nominaux dans une phrase simple et nommer les différents éléments qui les constituent — Dét. + Nom ; Dét. + Nom + Adj. ; Dét. + Adj. + Nom
+          - Repérer et nommer le nom noyau dans le groupe nominal
+          - Aborder la notion d'épithète
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, classement]
+        reference_bo: Grammaire — Analyser le groupe nominal
+
+      - slug: fr-pronoms-personnels
+        titre: Les pronoms personnels
+        objectifs:
+          - Distinguer les pronoms personnels sujets des pronoms personnels compléments
+          - Remplacer un groupe nominal sujet par un pronom personnel sujet
+          - Remplacer un groupe nominal objet par un pronom personnel objet
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, texte_a_trous, classement]
+        reference_bo: Grammaire — Identifier les mots selon leur nature
+
+      - slug: fr-complements-objet
+        titre: Complément d'objet direct et indirect
+        objectifs:
+          - Distinguer le complément d'objet du complément circonstanciel
+          - Différencier complément d'objet direct et complément d'objet indirect dans des phrases prototypiques sans ambigüité
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, classement]
+        reference_bo: Grammaire — Analyser une phrase simple
+
+      - slug: fr-complements-circonstanciels
+        titre: Les compléments circonstanciels
+        objectifs:
+          - Identifier les groupes circonstanciels (sans les distinguer)
+          - Utiliser le déplacement et la suppression pour repérer un complément circonstanciel
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, vrai_faux]
+        reference_bo: Grammaire — Analyser une phrase simple
+
+      - slug: fr-conjonctions-adverbes
+        titre: Conjonctions de coordination et adverbes
+        objectifs:
+          - Identifier et nommer les conjonctions de coordination
+          - Identifier et nommer les adverbes les plus fréquents, invariables
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, classement, texte_a_trous]
+        reference_bo: Grammaire — Identifier les mots selon leur nature
+
+  - slug: orthographe-grammaticale
+    nom: Orthographe grammaticale
+    notions:
+      - slug: fr-ce-qui-varie
+        titre: Genre, nombre, personne, temps
+        objectifs:
+          - Identifier, classer et repérer les critères de variations (genre, nombre, personne, temps) au sein des différentes classes grammaticales — déterminant, nom, adjectif, pronom personnel, verbe
+          - Retenir et restituer les variations des déterminants — articles, déterminants possessifs et démonstratifs
+        periode_conseillee: P1
+        types_exercices_adaptes: [classement, qcm]
+        reference_bo: Orthographe grammaticale — Identifier les classes de mots subissant des variations
+
+      - slug: fr-accords-groupe-nominal
+        titre: Les accords dans le groupe nominal
+        objectifs:
+          - Consolider la connaissance et la maîtrise des variations les plus régulières en genre et nombre des noms, des adjectifs, des déterminants
+          - Repérer le donneur d'accord du groupe nominal — le nom noyau
+          - Transformer le genre et le nombre de groupes nominaux simples isolés puis inscrits dans des phrases simples, en effectuant toutes les variations nécessaires
+          - Systématiser la chaîne d'accords dans le groupe nominal
+        periode_conseillee: P2
+        types_exercices_adaptes: [texte_a_trous, saisie_courte, qcm]
+        reference_bo: Orthographe grammaticale — Réaliser la chaîne d'accords au sein du groupe nominal
+
+      - slug: fr-accord-sujet-verbe
+        titre: L'accord du sujet et du verbe
+        objectifs:
+          - Repérer le sujet du verbe, notamment le nom noyau dans le cas d'un groupe nominal
+          - Transformer à l'écrit et à l'oral des phrases en faisant varier le temps ou le sujet ; respecter toutes les chaînes d'accord
+          - Distinguer les variations morphologiques du verbe de celles du nom (il élève / tu élèves / elles élèvent vs une élève / des élèves)
+        periode_conseillee: P2
+        types_exercices_adaptes: [texte_a_trous, qcm, saisie_courte]
+        reference_bo: Orthographe grammaticale — Accorder le sujet et le verbe
+
+      - slug: fr-accord-participe-passe-etre
+        titre: L'accord du participe passé avec être
+        objectifs:
+          - Accorder le participe passé avec le sujet dans le cas de l'emploi avec l'auxiliaire être
+        periode_conseillee: P4
+        types_exercices_adaptes: [texte_a_trous, qcm]
+        reference_bo: Orthographe grammaticale — Accorder le sujet et le verbe
+
+  - slug: conjugaison
+    nom: Conjugaison
+    notions:
+      - slug: fr-marques-temps-personne
+        titre: Radical, marque de temps, marque de personne
+        objectifs:
+          - Identifier par une première approche la composition de la terminaison des verbes conjugués — la marque de temps et la marque de personne
+          - Connaître les marques de personne pour le présent de l'indicatif, l'imparfait et le futur
+          - Savoir isoler et connaître les marques de temps de l'imparfait (-ai-, -i-) ; du futur (-r-)
+          - Mémoriser les marques de personne des verbes les plus fréquents aux temps de conjugaison étudiés
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, qcm, texte_a_trous]
+        reference_bo: Conjugaison — Approfondir sa maîtrise de la conjugaison
+
+      - slug: fr-present
+        titre: Le présent de l'indicatif
+        objectifs:
+          - Conjuguer au présent être, avoir, les verbes du 1er et du 2e groupe
+          - Conjuguer au présent les verbes faire, aller, dire, venir, pouvoir, voir, vouloir, prendre
+        periode_conseillee: P1
+        types_exercices_adaptes: [conjugaison_tableau, texte_a_trous, qcm]
+        reference_bo: Conjugaison — Conjugaisons à mémoriser et à maîtriser
+
+      - slug: fr-imparfait
+        titre: L'imparfait
+        objectifs:
+          - Conjuguer à l'imparfait être, avoir, les verbes du 1er et du 2e groupe
+          - Conjuguer à l'imparfait les verbes faire, aller, dire, venir, pouvoir, voir, vouloir, prendre
+        periode_conseillee: P2
+        types_exercices_adaptes: [conjugaison_tableau, texte_a_trous, qcm]
+        reference_bo: Conjugaison — Conjugaisons à mémoriser et à maîtriser
+
+      - slug: fr-futur
+        titre: Le futur
+        objectifs:
+          - Conjuguer au futur être, avoir, les verbes du 1er et du 2e groupe
+          - Conjuguer au futur les verbes faire, aller, dire, venir, pouvoir, voir, vouloir, prendre
+        periode_conseillee: P3
+        types_exercices_adaptes: [conjugaison_tableau, texte_a_trous, qcm]
+        reference_bo: Conjugaison — Conjugaisons à mémoriser et à maîtriser
+
+      - slug: fr-verbes-1er-groupe-particuliers
+        titre: Les verbes du 1er groupe qui changent de radical
+        objectifs:
+          - Mettre en évidence les variations du radical pour certains verbes du premier groupe (e muet ou é dans l'avant-dernière syllabe, verbes en -yer, en -eler et -eter, en -cer, -ger)
+        periode_conseillee: P3
+        types_exercices_adaptes: [conjugaison_tableau, texte_a_trous]
+        reference_bo: Conjugaison — Approfondir sa maîtrise de la conjugaison
+
+      - slug: fr-passe-compose
+        titre: Le passé composé
+        objectifs:
+          - Connaître la composition du passé composé en deux parties (auxiliaire + participe passé) ; retrouver la forme infinitive du verbe
+          - Effectuer la transformation à la forme négative d'un verbe au passé composé en insérant les adverbes de négation à leur juste place
+          - Conjuguer au passé composé être, avoir, les verbes du 1er et du 2e groupe et les verbes faire, aller, dire, venir, pouvoir, voir, vouloir, prendre
+        periode_conseillee: P4
+        types_exercices_adaptes: [conjugaison_tableau, texte_a_trous, qcm]
+        reference_bo: Conjugaison — Approfondir sa maîtrise de la conjugaison

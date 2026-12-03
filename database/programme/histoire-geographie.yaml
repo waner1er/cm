@@ -1,0 +1,169 @@
+# Brouillon rédigé le 03/12/2026 à partir de histoire-geographie.pdf (BO n° 22 du 28 mai 2026, annexe 4, CM1) — À RELIRE avant import.
+# Histoire : périodes fixées par le texte. Géographie : thèmes 1 et 2 « 1 ou 2 périodes au choix », répartition proposée.
+# Les frises chronologiques utilisent le type droite_graduee, les cartes le type carte_zones.
+matiere:
+  slug: histoire-geographie
+  nom: Histoire-géographie
+  couleur: orange
+  icone: 🗺️
+  ordre: 3
+  reference_bo: BO n° 22 du 28 mai 2026
+
+domaines:
+  - slug: histoire
+    nom: Histoire
+    notions:
+      - slug: hg-chateau-seigneurie
+        titre: Le château et la seigneurie au Moyen Âge
+        objectifs:
+          - Situer le Moyen Âge sur une frise chronologique (476-1492) et identifier la période du XIe au XIIIe siècle
+          - Décrire les fonctions d'un château (lieu de protection, lieu de vie du seigneur, symbole de la puissance du seigneur)
+          - Décrire le fonctionnement d'une seigneurie
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, droite_graduee, appariement, schema_a_legender]
+        reference_bo: Histoire CM1 — Thème 1 La vie quotidienne au Moyen Âge (XIe-XIIIe siècles)
+
+      - slug: hg-vivre-au-moyen-age
+        titre: Paysans et habitants des villes au Moyen Âge
+        objectifs:
+          - Raconter la vie quotidienne des paysannes et des paysans (calendrier annuel des travaux, obligations envers le seigneur, l'Église)
+          - Décrire les activités des villes au Moyen Âge (marché et foire, artisanat)
+          - Connaître les mots-clés — corvée, dîme, seigneur, paysanne et paysan
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, vrai_faux, appariement, classement]
+        reference_bo: Histoire CM1 — Thème 1 La vie quotidienne au Moyen Âge
+
+      - slug: hg-eglise-moyen-age
+        titre: L'Église, les abbayes et les cathédrales
+        objectifs:
+          - Décrire le rôle social de l'Église (assistance aux pauvres et malades, enseignement) et l'encadrement de la vie par la paroisse
+          - Différencier l'art roman de l'art gothique
+          - Connaître une abbaye (Cluny) et une cathédrale (Notre-Dame de Paris)
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, classement, appariement]
+        reference_bo: Histoire CM1 — Thème 1 La vie quotidienne au Moyen Âge
+
+      - slug: hg-francois-1er-henri-4
+        titre: François Ier et Henri IV
+        objectifs:
+          - Situer sur une frise chronologique les règnes de François Ier, Henri IV et Louis XIV
+          - Expliquer avec l'exemple de François Ier et de Léonard de Vinci le rôle d'un roi dans la diffusion de la Renaissance (1515-1519)
+          - Expliquer comment Henri IV pacifie le royaume de France dans le contexte des guerres de religion (1598, édit de Nantes)
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, droite_graduee, appariement, vrai_faux]
+        reference_bo: Histoire CM1 — Thème 2 La monarchie en France (XVIe-XVIIe siècles)
+
+      - slug: hg-louis-14-versailles
+        titre: Louis XIV et Versailles
+        objectifs:
+          - Expliquer comment le château de Versailles exprime le pouvoir absolu du roi (règne de 1643 à 1715)
+          - Décrire le rôle des femmes à la Cour de Versailles
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, vrai_faux, lecture_comprehension]
+        reference_bo: Histoire CM1 — Thème 2 La monarchie en France
+
+      - slug: hg-societe-trois-ordres
+        titre: La société des trois ordres
+        objectifs:
+          - Décrire l'organisation de la société d'ordres (clergé, noblesse, tiers état) majoritairement composée de paysans
+        periode_conseillee: P3
+        types_exercices_adaptes: [classement, qcm, schema_a_legender]
+        reference_bo: Histoire CM1 — Thème 2 La monarchie en France
+
+      - slug: hg-grandes-explorations
+        titre: Les grandes explorations
+        objectifs:
+          - Mémoriser le nom de plusieurs inventions permettant la navigation au grand large (boussole, caravelle, carte)
+          - Connaître les repères 1492 (Christophe Colomb débarque en Amérique) et 1519-1522 (tour du monde de l'expédition de Magellan)
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, droite_graduee, appariement]
+        reference_bo: Histoire CM1 — Thème 3 Explorations et conquêtes par les Européens (XVe-XVIIe siècles)
+
+      - slug: hg-empires-coloniaux-traite
+        titre: Les empires coloniaux et la traite des esclaves
+        objectifs:
+          - Localiser les grands empires coloniaux sur une carte
+          - Citer des conséquences de ces conquêtes sur les populations amérindiennes
+          - Décrire les conditions de vie des esclaves dans une plantation (1685, « Code noir »)
+          - Nommer quelques denrées issues de ces colonies (tomate, chocolat, haricot, pomme de terre, sucre de canne)
+        periode_conseillee: P4
+        types_exercices_adaptes: [carte_zones, qcm, appariement]
+        reference_bo: Histoire CM1 — Thème 3 Explorations et conquêtes par les Européens
+
+      - slug: hg-1789-contexte-lumieres
+        titre: La France avant la Révolution et les Lumières
+        objectifs:
+          - Décrire le contexte social, économique et intellectuel du royaume en 1789
+          - Citer des idées des Lumières et connaître un ou une philosophe des Lumières
+        periode_conseillee: P5
+        types_exercices_adaptes: [qcm, vrai_faux, appariement]
+        reference_bo: Histoire CM1 — Thème 4 1789, une année révolutionnaire en France
+
+      - slug: hg-1789-annee-revolutionnaire
+        titre: 1789, l'année de la Révolution
+        objectifs:
+          - Compléter une frise chronologique avec les évènements marquants de l'année 1789 (cahiers de doléances et États généraux, 14 juillet, nuit du 4 août, 26 août, 5-6 octobre)
+          - Raconter la vie et l'action d'une femme ou de femmes au cours de l'année 1789
+          - Citer les principaux droits énoncés dans la Déclaration des Droits de l'Homme et du Citoyen
+        periode_conseillee: P5
+        types_exercices_adaptes: [droite_graduee, classement, qcm, texte_a_trous]
+        reference_bo: Histoire CM1 — Thème 4 1789, une année révolutionnaire en France
+
+  - slug: geographie
+    nom: Géographie
+    notions:
+      - slug: hg-se-nourrir-dans-le-monde
+        titre: Se nourrir dans le monde
+        objectifs:
+          - Décrire les différences des pratiques alimentaires entre un pays riche et un pays en développement
+          - Connaître deux pays à ration alimentaire très riche et deux pays à ration alimentaire insuffisante, sur des continents différents
+          - Comprendre les mots malnutrition et sous-nutrition
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, carte_zones, vrai_faux]
+        reference_bo: Géographie CM1 — Thème 1 Se nourrir
+
+      - slug: hg-d-ou-viennent-nos-aliments
+        titre: D'où viennent nos aliments ?
+        objectifs:
+          - Connaître la provenance des principaux aliments consommés
+          - Décrire la différence entre produits agricoles et produits transformés
+          - Décrire la chaîne de production d'un aliment consommé (yaourt, biscuit, fruit)
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, qcm, appariement]
+        reference_bo: Géographie CM1 — Thème 1 Se nourrir
+
+      - slug: hg-aires-regionales-planisphere
+        titre: Les grandes régions du monde
+        objectifs:
+          - Localiser et nommer sur un planisphère les aires régionales — Afrique subsaharienne, Maghreb, Amérique du Nord, Amérique du Sud, Asie du Sud-Est, Asie de l'Est, Europe, Océanie
+        periode_conseillee: P3
+        types_exercices_adaptes: [carte_zones, qcm, appariement]
+        reference_bo: Géographie CM1 — Thème 2 Les inégalités dans le monde (repères)
+
+      - slug: hg-inegalites-dans-le-monde
+        titre: Les inégalités dans le monde
+        objectifs:
+          - Identifier les manifestations des inégalités de niveau de vie dans le monde
+          - Comprendre l'inégal accès à l'eau, à la santé ou à l'éducation
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, vrai_faux, carte_zones]
+        reference_bo: Géographie CM1 — Thème 2 Les inégalités dans le monde
+
+      - slug: hg-se-deplacer
+        titre: Se déplacer
+        objectifs:
+          - Identifier la diversité des modalités de déplacement au cours de différentes périodes de temps, en les associant à la distance à parcourir
+          - Mesurer un déplacement en distance kilométrique et en distance-temps
+          - Associer les principaux modes de transport à leurs infrastructures (avion/aéroport, bateau/port, train/gare, voiture/route, métro/station, vélo/voie cyclable)
+        periode_conseillee: P4
+        types_exercices_adaptes: [appariement, qcm, classement]
+        reference_bo: Géographie CM1 — Thème 3 Se déplacer
+
+      - slug: hg-internet-dans-le-monde
+        titre: Communiquer avec Internet
+        objectifs:
+          - Expliquer qu'Internet repose sur un réseau de câbles continentaux et sous-marins reliant les aires régionales, ainsi que sur des satellites
+          - Décrire les inégalités d'accès à Internet à l'échelle mondiale et à l'échelle de la France
+        periode_conseillee: P5
+        types_exercices_adaptes: [qcm, vrai_faux, carte_zones]
+        reference_bo: Géographie CM1 — Thème 4 Communiquer dans le monde avec Internet

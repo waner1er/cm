@@ -1,0 +1,148 @@
+# Brouillon rédigé le 03/12/2026 à partir de arts.pdf (programme cycle 3, BO n° 31 du 30 juillet 2020, pages arts) — À RELIRE avant import.
+# Le texte vaut pour tout le cycle 3, sans attendus propres au CM1 : notions tirées des « questionnements » et
+# « connaissances et compétences associées », périodes proposées. La pratique (dessiner, peindre, chanter) relève du
+# dessin libre corrigé par le parent ; le reste se travaille par l'observation et l'écoute.
+matiere:
+  slug: arts
+  nom: Arts
+  couleur: rose
+  icone: 🎨
+  ordre: 7
+  reference_bo: BO n° 31 du 30 juillet 2020 (programme du cycle 3)
+
+domaines:
+  - slug: arts-plastiques
+    nom: Arts plastiques
+    notions:
+      - slug: arts-decrire-une-oeuvre
+        titre: Décrire une œuvre d'art
+        objectifs:
+          - Décrire et interroger à l'aide d'un vocabulaire spécifique ses productions plastiques et des œuvres d'art
+          - Formuler une expression juste de ses émotions en prenant appui sur des œuvres d'art
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, appariement]
+        reference_bo: Arts plastiques — Compétences « S'exprimer, analyser sa pratique… »
+
+      - slug: arts-couleurs-matieres
+        titre: Couleurs et matières
+        objectifs:
+          - Percevoir la relation entre sensation colorée et qualités physiques de la matière colorée
+          - Identifier et nommer les qualités physiques des matériaux et les effets du geste et des outils
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, classement, dessin_libre]
+        reference_bo: Arts plastiques — La matérialité de la production plastique et la sensibilité aux constituants de l'œuvre
+
+      - slug: arts-ressemblance-ecart
+        titre: Ressembler au réel ou s'en éloigner
+        objectifs:
+          - Découvrir et s'approprier la valeur expressive de l'écart dans la représentation (imitation, accentuation, interprétation)
+          - Comprendre les notions d'original, de copie, de multiple et de série
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, vrai_faux, dessin_libre]
+        reference_bo: Arts plastiques — La représentation plastique — La ressemblance ; l'autonomie du geste
+
+      - slug: arts-categories-images
+        titre: Les différentes sortes d'images
+        objectifs:
+          - Distinguer images à caractère artistique et images scientifiques ou documentaires
+          - Reconnaître l'image dessinée, peinte, photographiée, filmée et la transformation d'images existantes
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, qcm]
+        reference_bo: Arts plastiques — La représentation plastique — Les différentes catégories d'images
+
+      - slug: arts-raconter-en-images
+        titre: Raconter en images
+        objectifs:
+          - Organiser des images fixes et animées pour raconter ou témoigner (narration visuelle)
+          - Exprimer l'espace et le temps dans une production plastique (séquençage, ralenti, accélération)
+        periode_conseillee: P3
+        types_exercices_adaptes: [classement, dessin_libre]
+        reference_bo: Arts plastiques — La représentation plastique — La narration visuelle
+
+      - slug: arts-volume-materiaux
+        titre: Modeler, assembler, construire
+        objectifs:
+          - Connaître les pratiques en trois dimensions — modelage, sculpture, assemblage, installation
+          - Comprendre les changements de statut des matériaux et des objets (réemploi, matériaux transformés, dégradables ou non)
+        periode_conseillee: P4
+        types_exercices_adaptes: [classement, qcm, appariement]
+        reference_bo: Arts plastiques — Les fabrications et la relation entre l'objet et l'espace
+
+      - slug: arts-presenter-une-oeuvre
+        titre: Présenter une œuvre au public
+        objectifs:
+          - Connaître les modalités de présentation d'une œuvre (cadre, socle, piédestal, vitrine, musée, in situ)
+          - Prendre en compte le spectateur et l'effet recherché (accrochage, mise en espace, parcours)
+        periode_conseillee: P5
+        types_exercices_adaptes: [qcm, appariement]
+        reference_bo: Arts plastiques — La représentation plastique — La mise en regard et en espace ; la prise en compte du spectateur
+
+  - slug: education-musicale
+    nom: Éducation musicale
+    notions:
+      - slug: arts-parametres-du-son
+        titre: Les paramètres du son
+        objectifs:
+          - Connaître les paramètres du son — timbre, intensité, durée (tempo), hauteur
+          - Utiliser le vocabulaire de l'expression — quelques nuances simples, tempo, caractère
+        periode_conseillee: P1
+        types_exercices_adaptes: [ecoute, qcm]
+        reference_bo: Éducation musicale — Chanter et interpréter (connaissances associées)
+
+      - slug: arts-formes-musicales
+        titre: Couplet, refrain et répétitions
+        objectifs:
+          - Repérer et nommer une organisation simple dans un extrait musical — répétition d'une mélodie, d'un motif rythmique, d'un thème
+          - En déduire une forme simple (couplet/refrain, ABA)
+        periode_conseillee: P2
+        types_exercices_adaptes: [ecoute, qcm, classement]
+        reference_bo: Éducation musicale — Écouter, comparer et commenter
+
+      - slug: arts-instruments-orchestre
+        titre: Les instruments et l'orchestre
+        objectifs:
+          - Connaître les principales caractéristiques de l'orchestre symphonique
+          - Reconnaître des formes de production variées — vocales, instrumentales, solistes
+        periode_conseillee: P3
+        types_exercices_adaptes: [ecoute, classement, appariement]
+        reference_bo: Éducation musicale — Écouter, comparer et commenter (connaissances associées)
+
+      - slug: arts-comparer-musiques
+        titre: Comparer deux musiques
+        objectifs:
+          - Identifier et nommer ressemblances et différences dans deux extraits musicaux
+          - Décrire et comparer des éléments sonores issus de contextes musicaux, d'aires géographiques ou culturelles différents
+        periode_conseillee: P4
+        types_exercices_adaptes: [ecoute, qcm]
+        reference_bo: Éducation musicale — Écouter, comparer et commenter
+
+      - slug: arts-oeuvres-musicales
+        titre: Quelques grandes œuvres musicales
+        objectifs:
+          - Découvrir au moins six œuvres ou extraits d'œuvres de styles et d'époques divers
+          - Se donner des repères simples dans le temps et dans l'espace
+        periode_conseillee: P5
+        types_exercices_adaptes: [ecoute, appariement, qcm]
+        reference_bo: Éducation musicale — Repères de progressivité ; quelques grandes œuvres du patrimoine
+
+  - slug: histoire-des-arts
+    nom: Histoire des arts
+    notions:
+      - slug: arts-situer-une-oeuvre
+        titre: Situer une œuvre dans le temps et l'espace
+        objectifs:
+          - Identifier quelques caractéristiques qui inscrivent une œuvre d'art dans une aire géographique ou culturelle et dans un temps historique
+          - Relier les œuvres aux périodes étudiées en histoire (art roman et gothique, Renaissance, Versailles)
+        periode_conseillee: P3
+        types_exercices_adaptes: [droite_graduee, appariement, qcm]
+        reference_bo: Histoire des arts — Compétences travaillées
+
+      - slug: arts-musee-patrimoine
+        titre: Le musée et le patrimoine
+        objectifs:
+          - Se repérer dans un musée, un lieu d'art, un site patrimonial et adapter son comportement au lieu
+          - Identifier la marque des arts du passé et du présent dans son environnement
+          - Être sensibilisé à la vulnérabilité du patrimoine
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, vrai_faux]
+        reference_bo: Histoire des arts — Se repérer dans un musée, un lieu d'art, un site patrimonial

@@ -1,0 +1,206 @@
+# Brouillon rédigé le 03/12/2026 à partir de sciences-technologie.pdf (BO n° 24 du 11 juin 2026, annexe 2, CM1) — À RELIRE avant import.
+# Objectifs repris du texte officiel (CM1). Le texte ne donne pas de périodes : progression proposée.
+# Les manipulations (mesurer, tamiser, filtrer) deviennent des exercices sur des situations décrites ou schématisées.
+# À trancher à la relecture : la notion « puberté » figure au programme de sciences CM1 ; la retirer si tu préfères l'aborder en famille.
+matiere:
+  slug: sciences-technologie
+  nom: Sciences et technologie
+  couleur: vert
+  icone: 🔬
+  ordre: 4
+  reference_bo: BO n° 24 du 11 juin 2026
+
+domaines:
+  - slug: matiere-mouvements-signaux
+    nom: La matière, les mouvements et les signaux
+    notions:
+      - slug: sciences-masse
+        titre: Mesurer et comparer des masses
+        objectifs:
+          - Comparer les masses de différents objets à l'aide d'un dispositif simple (balance à plateaux, à fléau, romaine)
+          - Mesurer la masse d'un solide ou d'un liquide à l'aide d'une balance en tarant la balance le cas échéant
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, saisie_courte, classement]
+        reference_bo: La matière — États et constitution de la matière, masse et volume
+
+      - slug: sciences-melanges
+        titre: Les mélanges et comment les séparer
+        objectifs:
+          - Distinguer des mélanges homogènes et des mélanges hétérogènes
+          - Séparer les constituants d'un mélange de solides ou d'un mélange solide-liquide par tamisage, décantation, filtration
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, qcm, schema_a_legender]
+        reference_bo: La matière — Mélanges
+
+      - slug: sciences-dissolution
+        titre: La dissolution
+        objectifs:
+          - Constater que certains solides peuvent se dissoudre dans l'eau (sel, sucre) et d'autres non (sable, café moulu)
+          - Observer le phénomène de saturation lors du mélange d'un solide dans l'eau et en rendre compte quantitativement
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, vrai_faux, qcm]
+        reference_bo: La matière — Mélanges
+
+      - slug: sciences-mouvement-distance-duree
+        titre: Distance et durée d'un déplacement
+        objectifs:
+          - Mesurer une distance lors du déplacement d'un objet
+          - Mesurer une durée, comme intervalle entre deux instants, lors du déplacement d'un objet
+        periode_conseillee: P3
+        types_exercices_adaptes: [saisie_courte, qcm]
+        reference_bo: Différents types de mouvement
+
+      - slug: sciences-transparent-opaque
+        titre: Transparent, translucide ou opaque
+        objectifs:
+          - Observer et classer des matériaux selon qu'ils sont transparents, opaques à la lumière ou translucides
+        periode_conseillee: P3
+        types_exercices_adaptes: [classement, qcm]
+        reference_bo: Signaux — Lumière
+
+      - slug: sciences-ombres
+        titre: Les ombres
+        objectifs:
+          - Produire une ombre à l'aide d'un objet opaque et distinguer ombre propre et ombre portée
+          - Associer les positions et les tailles des ombres à celles de la source lumineuse et de l'objet opaque
+          - Relier la position de l'ombre d'un bâton au cours d'une journée au déplacement apparent du Soleil
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, schema_a_legender, vrai_faux]
+        reference_bo: Signaux — Lumière
+
+      - slug: sciences-phases-lune
+        titre: Les phases de la Lune
+        objectifs:
+          - Observer, schématiser et nommer les phases de la Lune
+          - Constater l'existence d'un cycle (lunaison)
+        periode_conseillee: P4
+        types_exercices_adaptes: [classement, appariement, qcm]
+        reference_bo: Signaux — Lumière
+
+  - slug: etres-vivants-environnement
+    nom: Les êtres vivants dans leur environnement
+    notions:
+      - slug: sciences-classification-vivant
+        titre: Classer les êtres vivants
+        objectifs:
+          - Définir une espèce comme un ensemble d'individus interféconds
+          - Réaliser une classification en groupes emboîtés à partir d'un petit nombre d'espèces possédant des attributs identifiés, puis en déduire les liens de parenté
+        periode_conseillee: P1
+        types_exercices_adaptes: [classement, qcm]
+        reference_bo: Unité et diversité du vivant — Classification du vivant
+
+      - slug: sciences-cle-de-determination
+        titre: Identifier une espèce avec une clé de détermination
+        objectifs:
+          - Identifier des espèces en utilisant une clé de détermination
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, appariement]
+        reference_bo: Unité et diversité du vivant — Biodiversité actuelle et passée
+
+      - slug: sciences-reproduction-animaux
+        titre: Naître et grandir chez les animaux
+        objectifs:
+          - Décrire les étapes du développement des animaux de la fécondation à la naissance (fécondation, embryon, éclosion ou naissance)
+          - Mettre en relation le type de fécondation (interne ou externe) avec le mode de reproduction ovipare et vivipare des animaux
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, qcm, appariement]
+        reference_bo: Reproduction, croissance et développement — Cycle de vie
+
+      - slug: sciences-ecosysteme
+        titre: Qu'est-ce qu'un écosystème ?
+        objectifs:
+          - Définir un écosystème comme un ensemble d'êtres vivants, leur milieu de vie et leurs relations
+          - Mettre en relation la présence d'êtres vivants avec les caractéristiques physiques du milieu (altitude, humidité, luminosité, température)
+          - Caractériser des relations entre individus d'espèces distinctes — coopération et prédation
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, vrai_faux, appariement]
+        reference_bo: Les écosystèmes — Écosystème
+
+      - slug: sciences-besoins-des-vegetaux
+        titre: Les besoins des végétaux
+        objectifs:
+          - Identifier les besoins des végétaux et les relier à leur capacité à produire de la matière organique
+          - Formuler une hypothèse et lire le résultat d'une expérience
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, vrai_faux, schema_a_legender]
+        reference_bo: Les écosystèmes — Place des êtres vivants dans les réseaux alimentaires
+
+      - slug: sciences-reseaux-alimentaires
+        titre: Qui mange qui ? Les réseaux alimentaires
+        objectifs:
+          - Relier la production de matière par les animaux à leur consommation de nourriture provenant d'autres êtres vivants
+          - Représenter par un réseau les liens alimentaires entre les êtres vivants (flèche du mangé vers le mangeur)
+          - Envisager les conséquences d'une action humaine sur un réseau alimentaire (surpêche, espèces invasives)
+        periode_conseillee: P4
+        types_exercices_adaptes: [appariement, classement, qcm]
+        reference_bo: Les écosystèmes — Place des êtres vivants dans les réseaux alimentaires
+
+      - slug: sciences-meteorologie
+        titre: La météo
+        objectifs:
+          - Réaliser et exploiter des mesures météorologiques en utilisant des capteurs (thermomètre, pluviomètre, anémomètre)
+          - Caractériser à partir de données physiques les variations météorologiques de son espace de vie au cours du temps (journée, semaine, mois, saison)
+        periode_conseillee: P5
+        types_exercices_adaptes: [qcm, appariement, saisie_courte]
+        reference_bo: La Terre, une planète active — La météorologie
+
+  - slug: corps-humain-sante
+    nom: Le corps humain et la santé
+    notions:
+      - slug: sciences-cerveau
+        titre: Le cerveau et ses fonctions
+        objectifs:
+          - Localiser le cerveau et l'identifier comme un organe impliqué dans différentes fonctions — perception sensorielle, commande motrice, langage, apprentissage et mémorisation, émotions, rêves
+          - Comprendre quelques mécanismes perceptifs et comment notre perception du monde peut être différente de sa réalité physique (illusions)
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, appariement, schema_a_legender]
+        reference_bo: Le cerveau — introduction à quelques grandes fonctions
+
+      - slug: sciences-attention-memoire
+        titre: Bien apprendre et mémoriser
+        objectifs:
+          - Déterminer des stratégies pour focaliser son attention sur une tâche identifiée et/ou mémoriser une information (mémoire à court terme et mémoire à long terme)
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, vrai_faux]
+        reference_bo: Le cerveau — introduction à quelques grandes fonctions
+
+      - slug: sciences-puberte
+        titre: Les changements du corps à la puberté
+        objectifs:
+          - Décrire et identifier les changements morphologiques du corps au moment de la puberté
+          - Comprendre que la puberté se produit à des âges différents selon les individus, qu'elle n'a pas les mêmes effets et que ces changements sont normaux
+        periode_conseillee: P5
+        types_exercices_adaptes: [qcm, vrai_faux]
+        reference_bo: Puberté et reproduction humaine
+
+  - slug: objets-techniques
+    nom: Les objets techniques au cœur de la société
+    notions:
+      - slug: sciences-evolution-objets
+        titre: Les objets évoluent avec le temps
+        objectifs:
+          - Repérer les évolutions d'un objet dans différents contextes (historique, géographique, économique, culturel, technologique, développement durable)
+          - Comparer des réponses à des besoins dans différents contextes
+        periode_conseillee: P3
+        types_exercices_adaptes: [classement, qcm, appariement]
+        reference_bo: Les objets techniques en réponse aux besoins des individus et de la société
+
+      - slug: sciences-fonctionnement-objet
+        titre: Comment fonctionne un objet ?
+        objectifs:
+          - Identifier les fonctions assurées par les différents composants ou formes ou matériaux d'un objet technique
+          - Associer les solutions technologiques aux fonctions techniques
+          - Identifier les sous-ensembles constituant un objet technique
+          - Représenter graphiquement à l'aide de croquis à main levée les éléments d'un objet technique
+        periode_conseillee: P4
+        types_exercices_adaptes: [appariement, schema_a_legender, dessin_libre]
+        reference_bo: Description du fonctionnement et de la constitution d'objets techniques
+
+      - slug: sciences-programmation
+        titre: Programmer un robot
+        objectifs:
+          - Traduire un programme simple en langage naturel
+          - Utiliser un programme pour agir sur le comportement d'un objet technique
+        periode_conseillee: P5
+        types_exercices_adaptes: [qcm, classement, appariement]
+        reference_bo: Programmation d'objets techniques — Algorithmes et programmation

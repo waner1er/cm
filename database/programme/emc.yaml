@@ -1,0 +1,114 @@
+# Brouillon rédigé le 03/12/2026 à partir de emc.pdf (BO n° 24 du 13 juin 2024, partie « CM1 : Faire société ») — À RELIRE avant import.
+# Objectifs repris des « contenus d'enseignement » CM1 et des démarches proposées. Le texte ne donne pas de périodes :
+# progression proposée (démocratie placée en P5 pour suivre « 1789 » en histoire).
+# Exercices : surtout des situations à juger (vrai/faux, QCM, classement), sans évaluer les opinions de l'enfant.
+matiere:
+  slug: emc
+  nom: EMC
+  couleur: jaune
+  icone: 🤝
+  ordre: 6
+  reference_bo: BO n° 24 du 13 juin 2024
+
+domaines:
+  - slug: civisme-citoyennete
+    nom: Civisme et citoyenneté
+    notions:
+      - slug: emc-civisme
+        titre: Le civisme, c'est quoi ?
+        objectifs:
+          - Définir le civisme comme l'action d'un individu en fonction du bien public et dans le respect des règles
+          - Aborder des exemples de comportement civique dans la classe, l'école, la vie quotidienne, en ligne, et en faveur de l'environnement
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, vrai_faux, classement]
+        reference_bo: CM1 Civisme et citoyenneté — Civisme
+
+      - slug: emc-danger-alerter
+        titre: Reconnaître un danger et alerter
+        objectifs:
+          - Reconnaître des situations de danger, alerter et se mettre en sécurité (APS)
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, appariement, classement]
+        reference_bo: CM1 Civisme et citoyenneté — Civisme (APS, APER)
+
+      - slug: emc-politesse-incivilites
+        titre: Politesse et incivilités
+        objectifs:
+          - Connaître et appliquer les règles de civilité en société
+          - Identifier les incivilités et comprendre pourquoi elles nuisent à la vie en commun
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, vrai_faux, qcm]
+        reference_bo: CM1 Civisme et citoyenneté — Incivilités
+
+      - slug: emc-ecogestes
+        titre: Prendre soin de l'environnement
+        objectifs:
+          - Prendre en charge des aspects de la vie collective et de l'environnement en développant une conscience civique et écologique
+          - Partager harmonieusement les lieux de vie et respecter l'environnement
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, qcm, vrai_faux]
+        reference_bo: CM1 Civisme et citoyenneté — Civisme [EDD]
+
+      - slug: emc-civisme-numerique
+        titre: Bien se comporter en ligne
+        objectifs:
+          - Appliquer en ligne les règles demandées hors ligne (charte pour l'éducation à la culture et à la citoyenneté numériques)
+          - Appréhender le lien entre image et texte, distinguer émetteur et récepteur, aborder la notion de « source » et d'information
+          - Comprendre la sobriété numérique (consommation énergétique des serveurs et des applications) et le droit à la déconnexion
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, vrai_faux, classement]
+        reference_bo: CM1 Civisme et citoyenneté — Civisme [EMI], sobriété numérique
+
+      - slug: emc-democratie-vote
+        titre: La démocratie et le vote
+        objectifs:
+          - Apprendre la signification du terme « démocratie » et le fonctionnement du suffrage direct
+          - Connaître les notions de citoyenneté, de vote et de participation aux décisions
+          - Relier les articles 3, 6 et 16 de la Déclaration des droits de l'homme et du citoyen à la démocratie scolaire (souveraineté populaire, égalité devant la loi, séparation des pouvoirs)
+        periode_conseillee: P5
+        types_exercices_adaptes: [qcm, vrai_faux, appariement]
+        reference_bo: CM1 Civisme et citoyenneté — Démocratie
+
+  - slug: egalite-dignite
+    nom: L'égalité dans la dignité
+    notions:
+      - slug: emc-egalite-discriminations
+        titre: L'égalité et les discriminations
+        objectifs:
+          - Comprendre la notion d'égalité en droit
+          - Comprendre ce qu'implique le principe de dignité de la personne humaine
+          - Identifier des situations dans lesquelles l'égalité n'est pas respectée et des situations de discrimination (dont l'égalité filles-garçons)
+        periode_conseillee: P2
+        types_exercices_adaptes: [vrai_faux, qcm, classement]
+        reference_bo: CM1 L'égalité dans la dignité — Égalité, dignité, discriminations
+
+      - slug: emc-tolerance-cyberviolences
+        titre: Tolérance, harcèlement et cyberviolences
+        objectifs:
+          - Respecter l'intégrité des autres dans leur diversité (croyances, convictions)
+          - Reconnaître les cyberviolences et comprendre qu'elles peuvent entraîner du harcèlement en ligne ; connaître la règle et le droit
+        periode_conseillee: P3
+        types_exercices_adaptes: [vrai_faux, qcm]
+        reference_bo: CM1 L'égalité dans la dignité — Tolérance [EMI]
+
+  - slug: faire-societe
+    nom: Comment faire société
+    notions:
+      - slug: emc-fraternite
+        titre: La fraternité
+        objectifs:
+          - Comprendre la notion de fraternité, valeur et principe de la République
+          - Distinguer égoïsme et altruisme
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, classement, appariement]
+        reference_bo: CM1 Comment faire société — Fraternité et empathie
+
+      - slug: emc-empathie-debat
+        titre: L'empathie et le débat
+        objectifs:
+          - Comprendre ce qu'implique et permet l'empathie
+          - Exprimer ses opinions personnelles tout en tenant compte de la sensibilité des autres (règles du débat)
+          - Faire de l'empathie un moteur pour lutter contre les discriminations, la violence physique ou verbale, le harcèlement
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, vrai_faux]
+        reference_bo: CM1 Comment faire société — Fraternité et empathie

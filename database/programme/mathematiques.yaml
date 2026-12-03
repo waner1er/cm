@@ -1,0 +1,472 @@
+# Brouillon rédigé le 03/12/2026 à partir de mathematiques.pdf (BO n° 16 du 17 avril 2025, CM1) — À RELIRE avant import.
+# Objectifs repris du texte officiel. Périodes : repères du texte quand il en donne (entiers à 5-6 chiffres dès P3,
+# fractions dès P1, fractions décimales dès P2), sinon progression proposée.
+matiere:
+  slug: mathematiques
+  nom: Mathématiques
+  couleur: bleu
+  icone: 📐
+  ordre: 2
+  reference_bo: BO n° 16 du 17 avril 2025
+
+domaines:
+  - slug: nombres-calcul-problemes
+    nom: Nombres, calcul et résolution de problèmes
+    notions:
+      - slug: maths-nombres-jusqua-9999
+        titre: Les nombres jusqu'à 9 999
+        objectifs:
+          - Connaître et utiliser les relations entre les unités de numération
+          - Connaître la valeur des chiffres en fonction de leur position dans un nombre
+          - Connaître et utiliser diverses représentations d'un nombre et passer de l'une à l'autre
+          - Comparer et dénombrer des collections en les organisant
+        periode_conseillee: P1
+        types_exercices_adaptes: [saisie_courte, qcm, appariement]
+        reference_bo: Nombres — Les nombres entiers (limités à 4 chiffres en P1-P2)
+
+      - slug: maths-grands-nombres
+        titre: Les grands nombres jusqu'à 999 999
+        objectifs:
+          - Connaître la suite écrite et la suite orale des nombres jusqu'à 999 999
+          - Connaître la valeur des chiffres en fonction de leur position dans un nombre
+          - Connaître et utiliser diverses représentations d'un nombre et passer de l'une à l'autre
+        periode_conseillee: P3
+        types_exercices_adaptes: [saisie_courte, qcm, ecoute, appariement]
+        reference_bo: Nombres — Les nombres entiers (5 et 6 chiffres à partir de P3)
+
+      - slug: maths-comparer-entiers
+        titre: Comparer, encadrer et ranger les nombres entiers
+        objectifs:
+          - Comprendre et savoir utiliser les expressions « égal à », « supérieur à », « inférieur à », « compris entre … et … »
+          - Comparer, encadrer, intercaler des nombres entiers en utilisant les symboles =, < et >
+          - Ordonner des nombres dans l'ordre croissant ou décroissant
+          - Savoir placer des nombres et repérer des points sur une demi-droite graduée
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, classement, droite_graduee, saisie_courte]
+        reference_bo: Nombres — Les nombres entiers
+
+      - slug: maths-multiples-diviseurs
+        titre: Multiples et diviseurs
+        objectifs:
+          - Savoir reconnaître les multiples de 2, de 5 et de 10 à partir de leur écriture chiffrée
+          - Savoir déterminer si un nombre entier donné est un multiple d'un nombre entier inférieur ou égal à 10
+          - Savoir déterminer si un nombre entier inférieur ou égal à 10 est un diviseur d'un nombre entier donné
+        periode_conseillee: P4
+        types_exercices_adaptes: [vrai_faux, qcm, classement]
+        reference_bo: Nombres — Les nombres entiers
+
+      - slug: maths-fractions-lire-ecrire
+        titre: Lire, écrire et représenter des fractions
+        objectifs:
+          - Savoir interpréter, représenter, écrire et lire des fractions
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, saisie_courte, appariement]
+        reference_bo: Nombres — Les fractions (dénominateurs ≤ 20)
+
+      - slug: maths-fractions-plus-grandes-que-1
+        titre: Les fractions plus grandes que 1
+        objectifs:
+          - Savoir écrire une fraction supérieure à 1 comme la somme d'un entier et d'une fraction inférieure à 1
+          - Savoir écrire la somme d'un entier et d'une fraction inférieure à 1 comme une unique fraction
+          - Savoir encadrer une fraction par deux nombres entiers consécutifs
+        periode_conseillee: P2
+        types_exercices_adaptes: [saisie_courte, texte_a_trous, qcm]
+        reference_bo: Nombres — Les fractions
+
+      - slug: maths-fractions-droite-graduee
+        titre: Les fractions sur une demi-droite graduée
+        objectifs:
+          - Savoir placer une fraction ou la somme d'un nombre entier et d'une fraction inférieure à un sur une demi-droite graduée
+          - Savoir repérer un point d'une demi-droite graduée par une fraction ou par la somme d'un nombre entier et d'une fraction
+        periode_conseillee: P2
+        types_exercices_adaptes: [droite_graduee, qcm]
+        reference_bo: Nombres — Les fractions
+
+      - slug: maths-comparer-fractions
+        titre: Comparer des fractions
+        objectifs:
+          - Comparer des fractions
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, classement, vrai_faux]
+        reference_bo: Nombres — Les fractions
+
+      - slug: maths-additionner-fractions
+        titre: Additionner et soustraire des fractions
+        objectifs:
+          - Additionner et soustraire des fractions
+        periode_conseillee: P3
+        types_exercices_adaptes: [saisie_courte, qcm]
+        reference_bo: Nombres — Les fractions
+
+      - slug: maths-fraction-dune-quantite
+        titre: Calculer une fraction d'une quantité
+        objectifs:
+          - Déterminer une fraction d'une quantité ou d'une grandeur (un tiers de 12 billes, un quart de 100 mètres)
+        periode_conseillee: P3
+        types_exercices_adaptes: [saisie_courte, qcm]
+        reference_bo: Nombres — Les fractions (fractions unitaires comme opérateurs)
+
+      - slug: maths-fractions-decimales
+        titre: Les fractions décimales
+        objectifs:
+          - Interpréter, représenter, écrire et lire des fractions décimales
+          - Connaître et utiliser les relations entre unités simples, dixièmes et centièmes
+          - Placer une fraction décimale sur une demi-droite graduée et repérer un point d'une demi-droite graduée par une fraction décimale
+          - Écrire une fraction décimale supérieure à 1 comme la somme d'un nombre entier et d'une fraction décimale inférieure à 1
+          - Écrire une fraction décimale supérieure à 1 comme la somme d'un nombre entier et de fractions décimales ayant un numérateur inférieur à 10
+        periode_conseillee: P2
+        types_exercices_adaptes: [saisie_courte, qcm, droite_graduee, texte_a_trous]
+        reference_bo: Nombres — Les nombres décimaux (étude générale dès P2)
+
+      - slug: maths-comparer-fractions-decimales
+        titre: Comparer et ranger des fractions décimales
+        objectifs:
+          - Comparer, encadrer, intercaler des fractions décimales en utilisant les symboles =, < et >
+          - Ordonner des fractions décimales dans l'ordre croissant ou décroissant
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, classement, saisie_courte]
+        reference_bo: Nombres — Les nombres décimaux
+
+      - slug: maths-ecriture-a-virgule
+        titre: Les nombres décimaux et l'écriture à virgule
+        objectifs:
+          - Passer d'une écriture sous forme d'une fraction décimale ou d'une somme de fractions décimales à une écriture à virgule et réciproquement
+          - Interpréter, représenter, écrire et lire des nombres décimaux (écriture à virgule)
+        periode_conseillee: P3
+        types_exercices_adaptes: [saisie_courte, appariement, qcm]
+        reference_bo: Nombres — Les nombres décimaux (au plus deux chiffres après la virgule)
+
+      - slug: maths-comparer-decimaux
+        titre: Comparer, ranger et arrondir les nombres décimaux
+        objectifs:
+          - Placer un nombre décimal en écriture à virgule sur une demi-droite graduée et repérer un point d'une demi-droite graduée par un nombre décimal
+          - Savoir donner la partie entière et l'arrondi à l'entier d'un nombre décimal
+          - Comparer, encadrer, intercaler, ordonner, par ordre croissant ou décroissant, des nombres décimaux donnés par leur écriture à virgule en utilisant les symboles =, < et >
+        periode_conseillee: P4
+        types_exercices_adaptes: [droite_graduee, classement, qcm, saisie_courte]
+        reference_bo: Nombres — Les nombres décimaux
+
+      - slug: maths-faits-numeriques
+        titre: Tables et faits numériques
+        objectifs:
+          - Connaître des faits numériques usuels relatifs aux nombres entiers
+          - Connaître quelques relations entre des fractions usuelles
+          - Connaître l'écriture décimale de fractions usuelles
+        periode_conseillee: P1
+        types_exercices_adaptes: [saisie_courte, qcm, appariement]
+        reference_bo: Calcul mental — Mémoriser des faits numériques
+
+      - slug: maths-calcul-mental-numeration
+        titre: Calculer mentalement avec la numération
+        objectifs:
+          - Ajouter ou soustraire un nombre entier inférieur à 10, d'unités, de dizaines, de centaines, de dixièmes ou de centièmes à un nombre décimal, lorsqu'il n'y a pas de retenue
+          - Multiplier un nombre entier par 10, 100 ou 1 000
+          - Multiplier un nombre décimal par 10
+          - Diviser un nombre décimal par 10
+        periode_conseillee: P3
+        types_exercices_adaptes: [saisie_courte, qcm]
+        reference_bo: Calcul mental — Utiliser ses connaissances en numération
+
+      - slug: maths-astuces-calcul-mental
+        titre: Les procédures de calcul mental
+        objectifs:
+          - Ajouter ou soustraire 8, 9, 18, 19, 28, 29, 38 ou 39 à un nombre
+          - Multiplier un nombre entier inférieur à 10 par un nombre entier de dizaines ou de centaines
+          - Multiplier un nombre entier par 4 ou par 8
+          - Multiplier un nombre entier par 5
+          - Utiliser la distributivité de la multiplication par rapport à l'addition dans des cas simples
+        periode_conseillee: P2
+        types_exercices_adaptes: [saisie_courte, qcm]
+        reference_bo: Calcul mental — Apprendre des procédures de calcul mental
+
+      - slug: maths-estimer-parentheses
+        titre: Estimer un résultat et calculer avec des parenthèses
+        objectifs:
+          - Estimer le résultat d'une opération
+          - Savoir effectuer un calcul contenant des parenthèses
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, saisie_courte]
+        reference_bo: Les quatre opérations
+
+      - slug: maths-addition-soustraction-posees
+        titre: Additions et soustractions posées
+        objectifs:
+          - Poser en colonnes et effectuer des additions et des soustractions de nombres décimaux
+        periode_conseillee: P3
+        types_exercices_adaptes: [calcul_pose, saisie_courte]
+        reference_bo: Les quatre opérations
+
+      - slug: maths-multiplication-posee
+        titre: La multiplication posée
+        objectifs:
+          - Poser et effectuer des multiplications de deux nombres entiers
+          - Poser et effectuer des multiplications d'un nombre décimal par un nombre entier inférieur à 10
+        periode_conseillee: P2
+        types_exercices_adaptes: [calcul_pose, saisie_courte]
+        reference_bo: Les quatre opérations
+
+      - slug: maths-division-euclidienne
+        titre: La division posée
+        objectifs:
+          - Poser et effectuer des divisions euclidiennes avec un diviseur à un chiffre
+        periode_conseillee: P4
+        types_exercices_adaptes: [calcul_pose, saisie_courte]
+        reference_bo: Les quatre opérations
+
+      - slug: maths-problemes-additifs
+        titre: Problèmes additifs
+        objectifs:
+          - Résoudre des problèmes additifs en une étape des types « parties-tout » et « comparaison »
+          - Résoudre des problèmes additifs en deux ou trois étapes
+        periode_conseillee: P1
+        types_exercices_adaptes: [saisie_courte, qcm]
+        reference_bo: La résolution de problèmes
+
+      - slug: maths-problemes-multiplicatifs
+        titre: Problèmes multiplicatifs et mixtes
+        objectifs:
+          - Résoudre des problèmes multiplicatifs de type « parties-tout » en une étape
+          - Résoudre des problèmes de comparaison multiplicative
+          - Résoudre des problèmes mixtes en deux ou trois étapes
+        periode_conseillee: P2
+        types_exercices_adaptes: [saisie_courte, qcm]
+        reference_bo: La résolution de problèmes
+
+      - slug: maths-problemes-denombrement-optimisation
+        titre: Problèmes de dénombrement et d'optimisation
+        objectifs:
+          - Résoudre des problèmes de dénombrement
+          - Résoudre des problèmes d'optimisation
+        periode_conseillee: P4
+        types_exercices_adaptes: [saisie_courte, qcm]
+        reference_bo: La résolution de problèmes
+
+      - slug: maths-egalites-a-trous
+        titre: Égalités à trous et nombres inconnus
+        objectifs:
+          - Trouver le nombre manquant dans une égalité à trous
+          - Déterminer la valeur d'un nombre inconnu en utilisant un symbole ou une lettre pour le représenter
+          - Résoudre des problèmes algébriques
+        periode_conseillee: P3
+        types_exercices_adaptes: [saisie_courte, texte_a_trous, qcm]
+        reference_bo: Algèbre
+
+      - slug: maths-suites-programmes-de-calcul
+        titre: Suites et programmes de calcul
+        objectifs:
+          - Exécuter un programme de calcul
+          - Identifier et formuler une règle de calcul pour poursuivre une suite de nombres
+          - Identifier des régularités et poursuivre une suite de motifs évolutive
+        periode_conseillee: P4
+        types_exercices_adaptes: [saisie_courte, qcm]
+        reference_bo: Algèbre ; Initiation à la pensée informatique
+
+  - slug: grandeurs-mesures
+    nom: Grandeurs et mesures
+    notions:
+      - slug: maths-longueurs
+        titre: Les longueurs
+        objectifs:
+          - Connaître et utiliser les unités de longueur du millimètre au kilomètre et les symboles associés
+          - Connaître les relations entre les unités de longueur
+          - Choisir une unité adaptée pour exprimer une longueur
+          - Comparer des longueurs
+          - Disposer de quelques longueurs de référence
+          - Estimer la longueur d'un objet ou d'une distance
+        periode_conseillee: P1
+        types_exercices_adaptes: [saisie_courte, qcm, appariement, classement]
+        reference_bo: Grandeurs et mesures — Les longueurs (conversions sans tableau)
+
+      - slug: maths-perimetre
+        titre: Le périmètre
+        objectifs:
+          - Savoir ce qu'est le périmètre d'une figure plane
+          - Déterminer le périmètre d'un polygone en utilisant une règle graduée
+          - Résoudre des problèmes mettant en jeu les longueurs des côtés d'un polygone et son périmètre
+        periode_conseillee: P2
+        types_exercices_adaptes: [saisie_courte, qcm, geometrie_guidee]
+        reference_bo: Grandeurs et mesures — Les longueurs
+
+      - slug: maths-masses
+        titre: Les masses
+        objectifs:
+          - Connaître et utiliser les unités de masse du milligramme au kilogramme et la tonne, et les symboles associés
+          - Connaître les relations entre les unités de masse
+          - Choisir une unité adaptée pour exprimer une masse
+          - Comparer des masses
+          - Disposer de quelques masses de référence
+          - Estimer la masse d'un objet
+        periode_conseillee: P2
+        types_exercices_adaptes: [saisie_courte, qcm, appariement, classement]
+        reference_bo: Grandeurs et mesures — Les masses
+
+      - slug: maths-contenances
+        titre: Les contenances
+        objectifs:
+          - Connaître et utiliser les unités de contenance du millilitre à l'hectolitre et les symboles associés
+          - Connaître les relations entre les unités de contenance
+          - Choisir une unité adaptée pour exprimer une contenance
+          - Comparer des contenances
+        periode_conseillee: P3
+        types_exercices_adaptes: [saisie_courte, qcm, appariement, classement]
+        reference_bo: Grandeurs et mesures — Les contenances
+
+      - slug: maths-aires
+        titre: Les aires
+        objectifs:
+          - Comparer les aires de différentes figures planes
+          - Déterminer des aires
+          - Connaître et utiliser les centimètres carrés pour exprimer des aires
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, saisie_courte, geometrie_guidee]
+        reference_bo: Grandeurs et mesures — Les aires (introduites au CM1, sans formule)
+
+      - slug: maths-angles
+        titre: Les angles
+        objectifs:
+          - Utiliser le lexique spécifique associé aux angles
+          - Comprendre et utiliser les notations des angles
+          - Comparer des angles
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, classement, geometrie_guidee]
+        reference_bo: Grandeurs et mesures — Les angles (angles saillants)
+
+      - slug: maths-heures-durees
+        titre: L'heure et les durées
+        objectifs:
+          - Lire l'heure sur une horloge à aiguilles
+          - Positionner les aiguilles d'une horloge correspondant à une heure donnée en heure et minute
+          - Comparer et mesurer des durées écoulées entre deux instants affichés sur une horloge (instants et durées sont exprimés en heure et minute)
+          - Résoudre des problèmes à une ou deux étapes impliquant des durées
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, saisie_courte, appariement]
+        reference_bo: Grandeurs et mesures — Le repérage dans le temps et les durées
+
+  - slug: espace-geometrie
+    nom: Espace et géométrie
+    notions:
+      - slug: maths-vocabulaire-outils-geometrie
+        titre: Vocabulaire, outils et codes de la géométrie
+        objectifs:
+          - Utiliser le vocabulaire géométrique approprié dans le contexte d'apprentissage des notions correspondantes
+          - Utiliser les outils géométriques usuels — règle, règle graduée, équerre et compas
+          - Connaître les codes usuels utilisés en géométrie
+        periode_conseillee: P1
+        types_exercices_adaptes: [qcm, appariement, vrai_faux]
+        reference_bo: Espace et géométrie — La géométrie plane
+
+      - slug: maths-perpendiculaires-paralleles
+        titre: Droites perpendiculaires et parallèles
+        objectifs:
+          - Reconnaître et utiliser la notion de perpendicularité
+          - Reconnaître et utiliser la notion de parallélisme
+        periode_conseillee: P1
+        types_exercices_adaptes: [geometrie_guidee, qcm, vrai_faux]
+        reference_bo: Espace et géométrie — La géométrie plane
+
+      - slug: maths-cercle
+        titre: Le cercle et le disque
+        objectifs:
+          - Décrire et reconnaître un cercle et un disque comme un ensemble de points caractérisés par leur distance à un point donné
+        periode_conseillee: P2
+        types_exercices_adaptes: [geometrie_guidee, qcm, vrai_faux]
+        reference_bo: Espace et géométrie — La géométrie plane
+
+      - slug: maths-triangles-quadrilateres
+        titre: Triangles et quadrilatères
+        objectifs:
+          - Reconnaître et nommer les figures suivantes en faisant référence à leur définition — triangle, triangle rectangle, triangle isocèle, triangle équilatéral, quadrilatère, carré, rectangle et losange
+          - Connaître les propriétés de parallélisme des côtés opposés, des égalités de longueurs et d'angles pour les figures usuelles — triangle rectangle, triangle isocèle, triangle équilatéral, carré, rectangle et losange
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, classement, appariement, vrai_faux]
+        reference_bo: Espace et géométrie — La géométrie plane
+
+      - slug: maths-construire-figures
+        titre: Reproduire et construire des figures
+        objectifs:
+          - Reproduire ou construire un carré, un rectangle, un triangle, un triangle rectangle ou un cercle ou des assemblages de ces figures sur tout support (papier quadrillé, pointé ou uni), avec une règle graduée, une équerre ou un compas
+          - Construire une figure géométrique composée de segments, de droites, de polygones usuels et de cercles
+          - Suivre un programme de construction
+        periode_conseillee: P3
+        types_exercices_adaptes: [geometrie_guidee]
+        reference_bo: Espace et géométrie — La géométrie plane ; Initiation à la pensée informatique
+
+      - slug: maths-symetrie-axiale
+        titre: La symétrie axiale
+        objectifs:
+          - Reconnaître si une figure possède un ou plusieurs axes de symétrie
+          - Compléter une figure pour la rendre symétrique par rapport à une droite donnée, horizontale ou verticale
+          - Construire, sur papier quadrillé, la figure symétrique d'une figure donnée par rapport à une droite horizontale ou verticale
+        periode_conseillee: P4
+        types_exercices_adaptes: [geometrie_guidee, qcm, vrai_faux]
+        reference_bo: Espace et géométrie — La géométrie plane
+
+      - slug: maths-solides
+        titre: Les solides
+        objectifs:
+          - Nommer un cube, une boule, un pavé, un cône, une pyramide, un cylindre et un prisme droit
+          - Décrire un cube, un pavé, une pyramide et un prisme droit en faisant référence à des propriétés et en utilisant le vocabulaire approprié
+          - Connaître le nombre et la nature des faces d'un cube ou d'un pavé
+          - Connaître la nature des faces d'une pyramide
+          - Connaître la nature des faces d'un prisme droit
+          - Construire un cube, un pavé, une pyramide ou un prisme droit
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, appariement, classement]
+        reference_bo: Espace et géométrie — Les solides (introduction du prisme droit)
+
+      - slug: maths-patrons-du-cube
+        titre: Les patrons du cube
+        objectifs:
+          - Reconnaître un patron d'un cube
+          - Construire un patron d'un cube
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, vrai_faux]
+        reference_bo: Espace et géométrie — Les solides
+
+      - slug: maths-reperage-deplacements
+        titre: Se repérer et coder des déplacements
+        objectifs:
+          - Connaître et utiliser le vocabulaire lié aux déplacements
+          - Comprendre, utiliser et produire une suite d'instructions qui décrivent un déplacement en utilisant un vocabulaire spatial précis
+          - Résoudre des problèmes portant sur des assemblages de cubes
+        periode_conseillee: P5
+        types_exercices_adaptes: [qcm, saisie_courte, classement]
+        reference_bo: Espace et géométrie — Le repérage dans l'espace ; Initiation à la pensée informatique
+
+  - slug: donnees-probabilites
+    nom: Organisation et gestion de données et probabilités
+    notions:
+      - slug: maths-tableaux-diagrammes
+        titre: Tableaux, diagrammes et courbes
+        objectifs:
+          - Recueillir des données et produire un tableau, un diagramme en barres ou un ensemble de points dans un repère pour les présenter
+          - Lire et interpréter les données d'un tableau à simple ou double entrée, d'un diagramme en barres ou d'une courbe
+          - Résoudre des problèmes en une ou plusieurs étapes en utilisant les données d'un tableau à simple ou double entrée, d'un diagramme en barres ou d'une courbe
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, saisie_courte]
+        reference_bo: Organisation et gestion de données
+
+      - slug: maths-probabilites
+        titre: Le hasard et les probabilités
+        objectifs:
+          - Identifier des expériences aléatoires
+          - Identifier toutes les issues possibles lors d'une expérience aléatoire simple
+          - Comprendre et utiliser le vocabulaire approprié — « impossible », « possible », « certain », « probable », « peu probable », « une chance sur deux »
+          - Comparer des issues d'expériences aléatoires ou des évènements selon leur probabilité de réalisation
+          - Comprendre que ce n'est pas parce qu'il y a deux issues possibles que chacune a une chance sur deux de se réaliser
+          - Reconnaître des situations d'équiprobabilité
+        periode_conseillee: P5
+        types_exercices_adaptes: [qcm, vrai_faux, classement]
+        reference_bo: Les probabilités (première familiarisation au CM1)
+
+  - slug: proportionnalite
+    nom: La proportionnalité
+    notions:
+      - slug: maths-proportionnalite
+        titre: Les situations de proportionnalité
+        objectifs:
+          - Identifier une situation de proportionnalité
+          - Savoir résoudre un problème de proportionnalité (raisonnement en langage naturel, sans tableau)
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, vrai_faux, saisie_courte]
+        reference_bo: La proportionnalité

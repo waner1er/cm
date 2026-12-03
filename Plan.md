@@ -11,7 +11,7 @@
 | Phase | Statut |
 |---|---|
 | 0 — Socle | ✅ terminée |
-| 1 — Référentiel | 🟡 code fait, contenu à produire (PDF + YAML relus) |
+| 1 — Référentiel | 🟡 code et brouillons faits, relecture des 7 YAML à faire |
 | 2 — Moteur d'exercices simple | ⬜ |
 | 3 — Génération IA | ⬜ |
 | 4 — Progression | ⬜ |
@@ -69,12 +69,12 @@ Tout le contenu découle d'un référentiel structuré, versionné dans le dép�
 |---|---|
 | Français | BO n° 16 du 17 avril 2025 (en vigueur au CM1 depuis 2025) |
 | Mathématiques | BO n° 16 du 17 avril 2025 (en vigueur au CM1 depuis 2025) |
-| EMC | BO du 13 juin 2024 (en vigueur au CM1 depuis 2024) |
+| EMC | BO n° 24 du 13 juin 2024 (en vigueur au CM1 depuis 2024) |
 | Langues vivantes | BO n° 12 du 19 mars 2026 — **nouveau** |
 | Histoire-géographie | BO n° 22 du 28 mai 2026 — **nouveau** |
 | EPS | BO n° 22 du 28 mai 2026 — *hors périmètre (pas d'exercices écran)* |
 | Sciences et technologie | BO n° 24 du 11 juin 2026 — **nouveau** |
-| Arts plastiques, éducation musicale | Programme cycle 3 de 2020 (à confirmer) |
+| Arts plastiques, éducation musicale | Programme cycle 3 de 2020 (BO n° 31 du 30 juillet 2020), confirmé par Eduscol pour 2026-2027 ; un projet de juillet 2025 n'est pas encore publié |
 | EVAR | *Hors périmètre volontairement* : sujet à aborder en classe et en famille, pas en exercices |
 
 ### 3.2 Structure
@@ -127,7 +127,9 @@ domaines:
 2. `php artisan programme:extraire {matiere}` : l'IA lit le PDF et propose le YAML de la matière pour le **CM1 uniquement**.
 3. **Relecture humaine** du YAML (c'est la seule étape vraiment manuelle et elle est critique).
 4. `php artisan programme:importer [matiere…] [--supprimer]` : synchronise le YAML avec la base (idempotent, par `slug`). Les domaines et notions retirés du YAML sont seulement signalés ; `--supprimer` les efface (avec leurs exercices, par cascade). Un YAML invalide annule tout l'import.
-5. `programme:extraire` refuse d'écraser un YAML existant (déjà relu) sans `--force`. Les ajustements faits dans l'admin Filament sont écrasés au prochain import : les reporter dans le YAML.
+5. `programme:extraire` refuse d'écraser un YAML existant (déjà relu) sans `--force`.
+
+**Décision du 03/12/2026 : pas de consommation d'API Anthropic.** Les brouillons YAML ont été rédigés directement dans une session Claude Code (lecture des PDF avec `pdftotext`), puis validés par `programme:importer`. `programme:extraire` reste dans le code (dev uniquement) mais n'est pas utilisée. La même question se pose pour la Phase 3 (voir §15). Les ajustements faits dans l'admin Filament sont écrasés au prochain import : les reporter dans le YAML.
 
 ---
 
@@ -190,6 +192,7 @@ interface ExerciseType
 | `conjugaison_tableau` | Conjugaison à plusieurs personnes | Auto, case par case |
 | `carte_zones` | Géographie (cliquer ou placer sur une carte SVG) | Auto |
 | `geometrie_guidee` | Tracer, construire, mesurer | Auto (contraintes géométriques) |
+| `schema_a_legender` | Sciences, histoire (schéma SVG fixe, étiquettes à placer) | Auto |
 | `dessin_libre` | Schémas en sciences, arts plastiques, croquis | Parent (grille de critères) |
 | `ecoute` | Anglais, dictée de mots, musique | Auto (réponse liée) |
 | `lecture_comprehension` | Texte court + questions | Auto (sous-questions QCM/saisie) |
@@ -463,17 +466,24 @@ resources/svg/schemas/         (schémas à légender)
 ### Phase 1 — Référentiel (2 à 3 jours)
 
 - [x] Migrations et modèles `subjects`, `domains`, `notions`
-- [ ] PDF officiels déposés dans `storage/app/programmes/` (`{matiere}.pdf` ou `{matiere}-*.pdf`)
+- [x] PDF officiels déposés dans `storage/app/programmes/` (`{matiere}.pdf` ou `{matiere}-*.pdf`, non versionnés) :
+  - `francais.pdf`, `mathematiques.pdf` : annexes du BO n° 16 du 17 avril 2025
+  - `emc.pdf` : annexe du BO n° 24 du 13 juin 2024 (CP → terminale, le CM1 est à extraire)
+  - `anglais.pdf` : annexe 2 du BO n° 12 du 19 mars 2026 (langues vivantes, cours moyen)
+  - `histoire-geographie.pdf` : annexe 4 du BO n° 22 du 28 mai 2026
+  - `sciences-technologie.pdf` : annexe 2 du BO n° 24 du 11 juin 2026
+  - `arts.pdf` : pages 42 à 55 (arts plastiques, éducation musicale, histoire des arts) du programme cycle 3 consolidé d'Eduscol (BO n° 31 du 30 juillet 2020 + BO n° 25 du 22 juin 2023), toujours en vigueur au CM1 en 2026-2027
 - [x] Commande `programme:extraire {matiere}` (PDF → YAML via IA) — testée avec fake, pas encore lancée sur un vrai PDF
 - [x] Commande `programme:importer` (YAML → base, idempotente par `slug`)
+- [x] Brouillons YAML rédigés à partir des PDF, dans la session Claude Code (sans API), validés par l'import : 7 matières, 28 domaines, 168 notions
 - [ ] YAML relus :
-  - [ ] Français
-  - [ ] Mathématiques
-  - [ ] Histoire-géographie
-  - [ ] Sciences et technologie
-  - [ ] Anglais
-  - [ ] EMC
-  - [ ] Arts
+  - [ ] Français (40 notions)
+  - [ ] Mathématiques (45 notions)
+  - [ ] Histoire-géographie (16 notions)
+  - [ ] Sciences et technologie (20 notions) — trancher la notion « puberté »
+  - [ ] Anglais (23 notions) — programme générique des langues traduit en notions d'anglais
+  - [ ] EMC (10 notions)
+  - [ ] Arts (14 notions) — programme cycle 3 sans attendus CM1, notions déduites
 - [x] Espace enfant : onglets matières → domaines → notions (navigation sans exercices) — `/matieres/{slug}`
 - [x] Admin Filament : lecture + ajustement du référentiel — matières et notions (domaines en lecture via les notions)
 - [x] Tests : import idempotent, navigation (16 tests, 41 au total)
@@ -600,6 +610,8 @@ resources/svg/schemas/         (schémas à légender)
 ---
 
 ## 15. Questions encore ouvertes
+
+- **Phase 3 sans API payante** : Erwan ne veut pas de coût API Anthropic. La génération des exercices (`exercices:generer`, API Batch, relecture par un second modèle) est à repenser : rédaction des lots JSON dans des sessions Claude Code, puis `exercices:importer` + contrôles automatiques PHP.
 
 - **Appareil principal** de ta fille : ordinateur, tablette ou les deux ? Ça change la priorité sur le tactile pour le dessin et le glisser-déposer.
 - **Hébergement** : o2switch comme tes autres projets, ou uniquement en local à la maison ?

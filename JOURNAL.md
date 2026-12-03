@@ -4,6 +4,26 @@
 
 ---
 
+## 2026-12-03 (nuit) — Phase 1 : PDF officiels et brouillons du référentiel
+
+**Fait**
+- 7 PDF officiels téléchargés dans `storage/app/programmes/` (liens directs education.gouv.fr ; les pages HTML du BO sont derrière Cloudflare, les PDF non). Arts : pages 42-55 du programme cycle 3 consolidé d'Eduscol, extraites avec `pdfseparate`/`pdfunite`.
+- 7 brouillons `database/programme/*.yaml` rédigés à partir des PDF : 28 domaines, 168 notions (fr 40, maths 45, hg 16, sciences 20, anglais 23, EMC 10, arts 14). Import vérifié dans une base SQLite temporaire (second passage : 203 inchangés).
+- Type `schema_a_legender` ajouté à `Notion::TYPES_EXERCICES` (prévu au §6.2, absent de la liste).
+- Historique git réécrit pour retirer les lignes `Co-Authored-By` (force-push, accord d'Erwan).
+
+**Décisions**
+- **Pas d'API Anthropic payante** (Erwan) : les brouillons sont écrits dans la session Claude Code, `programme:extraire` n'est pas lancée. Impact Phase 3 noté au §15 du plan.
+- Histoire-géo : périodes du BO ; ailleurs, progression proposée. Anglais : programme de langues générique traduit en notions concrètes. Arts : programme cycle 3 sans attendus CM1.
+
+**Pièges**
+- `pdftotext` sans `-layout` aplatit les tableaux sur deux colonnes (HG, sciences) : relire l'ordre des puces.
+- `sqlite3` n'est pas installé : passer par tinker pour inspecter une base.
+
+**Prochaine étape** — Erwan relit les 7 YAML (en particulier : notion « puberté » en sciences, découpage de l'anglais et des arts), puis `php artisan migrate:fresh --seed` (qui lance l'import). Ensuite Phase 2.
+
+---
+
 ## 2026-12-03 (soir) — Phase 1 : code du référentiel
 
 **Fait**

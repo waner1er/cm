@@ -1,0 +1,241 @@
+# Brouillon rédigé le 03/12/2026 à partir de anglais.pdf (BO n° 12 du 19 mars 2026, annexe 2, CM1) — À RELIRE avant import.
+# Le programme de langues vivantes est commun à toutes les langues et organisé par activités langagières (niveau A1 visé en fin de CM1).
+# Il a été traduit ici en notions concrètes d'anglais (vocabulaire, structures, culture) ; chaque objectif reprend un objectif CM1 du texte.
+# Le texte ne donne pas de périodes : progression proposée. Production orale non corrigeable à l'écran : travaillée par l'écoute.
+matiere:
+  slug: anglais
+  nom: Anglais
+  couleur: violet
+  icone: 🇬🇧
+  ordre: 5
+  reference_bo: BO n° 12 du 19 mars 2026
+
+domaines:
+  - slug: communiquer
+    nom: Communiquer
+    notions:
+      - slug: en-saluer-politesse
+        titre: Hello! Saluer et être poli
+        objectifs:
+          - Repérer quelques mots du champ lexical de la prise de contact ou des salutations
+          - Utiliser des formules d'adresse élémentaires pour ouvrir un échange et des termes élémentaires pour le clore
+          - Utiliser quelques formules de politesse élémentaires (merci, s'il vous plaît, pardon)
+        periode_conseillee: P1
+        types_exercices_adaptes: [ecoute, appariement, qcm]
+        reference_bo: Comprendre l'oral (CO-CM1) ; Établir un contact (EOI-CM1)
+
+      - slug: en-se-presenter
+        titre: Se présenter et présenter quelqu'un
+        objectifs:
+          - Exprimer simplement des informations sur soi et sur les autres (nom, âge, lieu de vie)
+          - Se présenter brièvement à l'écrit à l'aide d'expressions lexicalisées en juxtaposant quelques phrases simples
+        periode_conseillee: P1
+        types_exercices_adaptes: [texte_a_trous, qcm, ecoute]
+        reference_bo: Se présenter oralement (EOC-CM1) ; Raconter (EE-CM1)
+
+      - slug: en-consignes-de-classe
+        titre: Les consignes de la classe
+        objectifs:
+          - Comprendre l'ensemble des consignes utilisées en classe
+          - Reconnaître quelques formes courantes de l'impératif à travers des consignes de classe ou des instructions de jeu
+          - Mobiliser des formules toutes faites pour demander le sens d'un mot et indiquer qu'on a compris ou pas
+        periode_conseillee: P1
+        types_exercices_adaptes: [ecoute, appariement, qcm]
+        reference_bo: Comprendre et agir (CO-CM1) ; Clarifier ou faire clarifier un point (EOI-CM1)
+
+      - slug: en-emotions
+        titre: How are you? Les émotions
+        objectifs:
+          - Identifier l'humeur des interlocuteurs (tristesse, joie, colère) en s'aidant de l'émotion portée par la voix et les gestes
+          - Mobiliser l'expression de sentiments ou d'émotions dans le cadre de situations ritualisées
+          - Connaître et mobiliser quelques onomatopées typiques
+        periode_conseillee: P2
+        types_exercices_adaptes: [ecoute, appariement, qcm]
+        reference_bo: Comprendre un message oral (CO-CM1) ; Exprimer ses émotions (EOI-CM1)
+
+      - slug: en-gouts
+        titre: I like / I don't like
+        objectifs:
+          - Identifier les verbes et les adjectifs de goût et de dégoût pour réaliser une tâche qui les prend en compte
+          - Exprimer ses goûts de façon simple
+          - Faire part simplement de son accord ou de son désaccord
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, texte_a_trous, ecoute]
+        reference_bo: Comprendre un message oral (CO-CM1) ; Décrire et exprimer ses goûts (EOC-CM1) ; Écrire (EE-CM1)
+
+      - slug: en-poser-des-questions
+        titre: Poser des questions et répondre
+        objectifs:
+          - Reconnaître les pronoms interrogatifs usuels dans des questions simples
+          - Poser quelques questions simples à l'aide d'une gamme réduite de pronoms interrogatifs
+          - Utiliser les réponses courtes (Yes, I do. / No, I can't.)
+        periode_conseillee: P3
+        types_exercices_adaptes: [appariement, qcm, ecoute]
+        reference_bo: Comprendre un message oral (CO-CM1) ; Échanger des informations (EOI-CM1)
+
+  - slug: vocabulaire
+    nom: Vocabulaire
+    notions:
+      - slug: en-alphabet
+        titre: L'alphabet et épeler
+        objectifs:
+          - Maîtriser la prononciation des lettres de l'alphabet
+          - Repérer les lettres de l'alphabet pour réaliser une tâche
+          - Retranscrire quelques mots entendus
+        periode_conseillee: P1
+        types_exercices_adaptes: [ecoute, saisie_courte]
+        reference_bo: Clarifier ou faire clarifier un point (EOI-CM1) ; Épeler, copier ou écrire sous la dictée (EE-CM1)
+
+      - slug: en-nombres
+        titre: Les nombres
+        objectifs:
+          - Repérer les chiffres et les nombres pour réaliser une tâche
+          - Repérer les nombres en prenant appui sur les suffixes et la composition (-teen, -ty)
+        periode_conseillee: P1
+        types_exercices_adaptes: [ecoute, saisie_courte, appariement]
+        reference_bo: Suivre le fil d'une histoire simple (CO-CM1) ; Comprendre des textes courts (CE-CM1)
+
+      - slug: en-ecole
+        titre: L'école et les fournitures
+        objectifs:
+          - Comprendre le lexique simple des fournitures scolaires
+          - Nommer, caractériser, dénombrer très simplement des objets en lien avec l'école
+        periode_conseillee: P1
+        types_exercices_adaptes: [appariement, ecoute, qcm]
+        reference_bo: Traiter les informations et agir (CE-CM1) ; Raconter (EE-CM1)
+
+      - slug: en-date-jours-mois
+        titre: Jours, mois et date
+        objectifs:
+          - Situer dans le temps — exprimer une date ou des repères temporels simples
+          - Exprimer la date du jour
+        periode_conseillee: P2
+        types_exercices_adaptes: [classement, ecoute, qcm]
+        reference_bo: Raconter (EOC-CM1 et EE-CM1)
+
+      - slug: en-famille
+        titre: La famille
+        objectifs:
+          - Reconnaître quelques mots du champ lexical de la famille et des traits de caractère simples
+          - Déterminer de qui on parle en s'appuyant sur les pronoms personnels et les adjectifs possessifs
+        periode_conseillee: P2
+        types_exercices_adaptes: [appariement, qcm, ecoute]
+        reference_bo: Identifier la trame narrative d'un récit (CE-CM1) ; Comprendre un message oral (CO-CM1)
+
+      - slug: en-quotidien-loisirs
+        titre: Les activités du quotidien et les loisirs
+        objectifs:
+          - Reconnaître quelques verbes du champ lexical des activités quotidiennes
+          - Donner des informations simples sur des activités quotidiennes, des habitudes
+          - Reconnaître quelques mots simples du champ lexical des activités de loisirs
+        periode_conseillee: P3
+        types_exercices_adaptes: [appariement, qcm, ecoute]
+        reference_bo: Comprendre des textes courts (CE-CM1) ; Se présenter (EOC-CM1) ; Comprendre et agir (CO-CM1)
+
+      - slug: en-ou-est-ce
+        titre: Where is it? Se situer dans l'espace
+        objectifs:
+          - Relever quelques prépositions permettant des repérages dans l'espace et les verbes d'action associés
+          - Situer dans l'espace les personnes, les objets et les lieux, à l'aide de mots et d'expressions lexicalisées
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, ecoute, appariement]
+        reference_bo: Comprendre et agir (CO-CM1) ; Raconter (EOC-CM1)
+
+      - slug: en-meteo
+        titre: The weather
+        objectifs:
+          - Reconnaître quelques mots simples du champ lexical de la météo
+        periode_conseillee: P4
+        types_exercices_adaptes: [appariement, ecoute, qcm]
+        reference_bo: Comprendre et agir (CO-CM1)
+
+      - slug: en-cuisine-recette
+        titre: Une recette en anglais
+        objectifs:
+          - Comprendre le lexique simple des ustensiles de cuisine
+          - Comprendre les étapes d'une recette ou les ingrédients à sélectionner pour la réaliser en s'appuyant sur l'image
+          - Reconnaître l'impératif à la forme affirmative et adapter son geste
+        periode_conseillee: P4
+        types_exercices_adaptes: [appariement, classement, lecture_comprehension]
+        reference_bo: Traiter les informations et agir (CE-CM1)
+
+  - slug: langue-prononciation
+    nom: Grammaire et prononciation
+    notions:
+      - slug: en-prononciation-intonation
+        titre: Prononciation et intonation
+        objectifs:
+          - Prononcer correctement des mots isolés et mémorisés dans des champs lexicaux connus
+          - Identifier une question, une affirmation, une exclamation en reconnaissant des intonations de phrases propres à la langue
+        periode_conseillee: P2
+        types_exercices_adaptes: [ecoute, qcm]
+        reference_bo: Repères phonologiques (EOC-CM1) ; Suivre le fil d'une histoire simple (CO-CM1)
+
+      - slug: en-pronoms-possessifs
+        titre: I, you, he, she… my, your, his, her
+        objectifs:
+          - Déterminer de qui on parle en s'appuyant sur les pronoms personnels sujets, compléments et les adjectifs possessifs
+          - Exprimer simplement des informations sur soi et sur les autres
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, texte_a_trous]
+        reference_bo: Comprendre un message oral (CO-CM1) ; Se présenter (EOC-CM1)
+
+      - slug: en-articles-pluriel
+        titre: A, the, this, that et le pluriel
+        objectifs:
+          - Utiliser des articles et des adjectifs démonstratifs
+          - Repérer les marques du pluriel
+          - Nommer, caractériser, dénombrer simplement des personnes, des objets, des lieux en appliquant les règles d'accord élémentaires
+        periode_conseillee: P3
+        types_exercices_adaptes: [qcm, texte_a_trous]
+        reference_bo: Décrire son environnement (EOC-CM1) ; Raconter (EE-CM1)
+
+      - slug: en-can-cant
+        titre: Can / can't
+        objectifs:
+          - Identifier les auxiliaires modaux pour exprimer au présent l'autorisation, la capacité ou l'incapacité
+          - Mobiliser l'expression simple de l'autorisation sous forme lexicalisée
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, texte_a_trous, ecoute]
+        reference_bo: Comprendre et agir (CO-CM1) ; Échanger des informations (EOI-CM1)
+
+      - slug: en-phrase-negative-connecteurs
+        titre: La phrase négative, and et or
+        objectifs:
+          - Repérer quelques exemples d'organisation de la phrase simple (la phrase affirmative ou la phrase négative avec la marque de la négation)
+          - Utiliser « et » ou « ou » pour juxtaposer des énoncés simples
+          - Repérer quelques connecteurs simples dans des énoncés simples
+        periode_conseillee: P4
+        types_exercices_adaptes: [qcm, texte_a_trous, classement]
+        reference_bo: Identifier la trame narrative (CE-CM1) ; Décrire son environnement (EOC-CM1)
+
+  - slug: textes-culture
+    nom: Histoires, textes et culture
+    notions:
+      - slug: en-suivre-une-histoire
+        titre: Suivre une histoire
+        objectifs:
+          - Reconnaître des informations simples et familières en s'appuyant sur les indices visuels et sur le titre
+          - Comprendre les informations d'un texte en s'appuyant sur les mots familiers
+          - Suivre la trame d'une histoire répétitive (histoire en randonnée)
+        periode_conseillee: P3
+        types_exercices_adaptes: [lecture_comprehension, ecoute, classement]
+        reference_bo: Suivre le fil d'une histoire simple (CO-CM1) ; Comprendre des textes courts (CE-CM1) ; Raconter (EOC-CM1)
+
+      - slug: en-types-de-textes
+        titre: Carte postale, BD, chanson…
+        objectifs:
+          - Identifier la nature de différents textes en prenant appui sur leur mise en forme (bande dessinée, carte postale, publicité, poème, chanson)
+          - Utiliser quelques blocs lexicaux très simples pour écrire un courrier à un proche
+        periode_conseillee: P5
+        types_exercices_adaptes: [qcm, appariement, texte_a_trous]
+        reference_bo: Comprendre des textes courts (CE-CM1) ; Mobiliser des structures simples pour écrire (EE-CM1)
+
+      - slug: en-fetes-traditions
+        titre: Fêtes et traditions des pays anglophones
+        objectifs:
+          - Identifier des repères culturels et des différences culturelles avec des formules élémentaires
+          - Reconnaître quelques mots des thématiques culturelles travaillées en classe
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, appariement, vrai_faux]
+        reference_bo: Identifier les repères culturels (M-CM1)
