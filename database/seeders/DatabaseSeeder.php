@@ -12,7 +12,7 @@ class DatabaseSeeder extends Seeder
 
     /**
      * Données de développement : un parent admin (test@example.com / password)
-     * et un profil enfant (PIN 1234).
+     * et un profil enfant (PIN 1234), puis le référentiel relu (database/programme/*.yaml).
      */
     public function run(): void
     {
@@ -27,5 +27,7 @@ class DatabaseSeeder extends Seeder
             'pin_hash' => '1234',
             'niveau' => 'CM1',
         ]);
+
+        $this->command->call('programme:importer');
     }
 }

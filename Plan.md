@@ -11,7 +11,7 @@
 | Phase | Statut |
 |---|---|
 | 0 — Socle | ✅ terminée |
-| 1 — Référentiel | 🟡 à démarrer |
+| 1 — Référentiel | 🟡 code fait, contenu à produire (PDF + YAML relus) |
 | 2 — Moteur d'exercices simple | ⬜ |
 | 3 — Génération IA | ⬜ |
 | 4 — Progression | ⬜ |
@@ -100,12 +100,34 @@ database/programme/
 
 Chaque notion contient : `slug`, `titre`, `domaine`, `objectifs[]`, `periode_conseillee` (P1 à P5), `types_exercices_adaptes[]`, `reference_bo`.
 
+Format d'un fichier (validé par `App\Support\ImporteurProgramme`) :
+
+```yaml
+matiere: { slug: mathematiques, nom: Mathématiques, couleur: bleu, icone: 📐, ordre: 2, reference_bo: "BO n° 16 du 17 avril 2025" }
+domaines:
+  - slug: nombres-et-calcul          # unique dans la matière
+    nom: Nombres et calcul
+    notions:
+      - slug: maths-fractions-simples # unique sur tout le référentiel, préfixé par la matière
+        titre: Fractions simples
+        objectifs: [Comparer deux fractions de même dénominateur]
+        periode_conseillee: P2
+        types_exercices_adaptes: [qcm, droite_graduee]
+        reference_bo: "Nombres, § fractions"  # facultatif, sinon celui de la matière
+```
+
+- L'ordre des domaines et des notions est celui du fichier.
+- Préfixes de slug : `fr-`, `maths-`, `hg-`, `sciences-`, `en-`, `emc-`, `arts-`. Couleur, icône et ordre des matières sont fixés dans `ExtraireProgrammeCommand::MATIERES`.
+- Dossiers configurables dans `config/cm.php` (`cm.programme.yaml`, `cm.programme.pdf`).
+- `symfony/yaml` est une dépendance de production : `programme:importer` tourne aussi sur o2switch.
+
 ### 3.3 Construction
 
 1. Télécharger les PDF officiels dans `storage/app/programmes/` (manuel).
 2. `php artisan programme:extraire {matiere}` : l'IA lit le PDF et propose le YAML de la matière pour le **CM1 uniquement**.
 3. **Relecture humaine** du YAML (c'est la seule étape vraiment manuelle et elle est critique).
-4. `php artisan programme:importer` : synchronise le YAML avec la base (idempotent, par `slug`).
+4. `php artisan programme:importer [matiere…] [--supprimer]` : synchronise le YAML avec la base (idempotent, par `slug`). Les domaines et notions retirés du YAML sont seulement signalés ; `--supprimer` les efface (avec leurs exercices, par cascade). Un YAML invalide annule tout l'import.
+5. `programme:extraire` refuse d'écraser un YAML existant (déjà relu) sans `--force`. Les ajustements faits dans l'admin Filament sont écrasés au prochain import : les reporter dans le YAML.
 
 ---
 
@@ -440,10 +462,10 @@ resources/svg/schemas/         (schémas à légender)
 
 ### Phase 1 — Référentiel (2 à 3 jours)
 
-- [ ] Migrations et modèles `subjects`, `domains`, `notions`
-- [ ] PDF officiels déposés dans `storage/app/programmes/`
-- [ ] Commande `programme:extraire {matiere}` (PDF → YAML via IA)
-- [ ] Commande `programme:importer` (YAML → base, idempotente par `slug`)
+- [x] Migrations et modèles `subjects`, `domains`, `notions`
+- [ ] PDF officiels déposés dans `storage/app/programmes/` (`{matiere}.pdf` ou `{matiere}-*.pdf`)
+- [x] Commande `programme:extraire {matiere}` (PDF → YAML via IA) — testée avec fake, pas encore lancée sur un vrai PDF
+- [x] Commande `programme:importer` (YAML → base, idempotente par `slug`)
 - [ ] YAML relus :
   - [ ] Français
   - [ ] Mathématiques
@@ -452,9 +474,9 @@ resources/svg/schemas/         (schémas à légender)
   - [ ] Anglais
   - [ ] EMC
   - [ ] Arts
-- [ ] Espace enfant : onglets matières → domaines → notions (navigation sans exercices)
-- [ ] Admin Filament : lecture + ajustement du référentiel
-- [ ] Tests : import idempotent, navigation
+- [x] Espace enfant : onglets matières → domaines → notions (navigation sans exercices) — `/matieres/{slug}`
+- [x] Admin Filament : lecture + ajustement du référentiel — matières et notions (domaines en lecture via les notions)
+- [x] Tests : import idempotent, navigation (16 tests, 41 au total)
 
 ### Phase 2 — Moteur d'exercices simple (3 à 4 jours)
 

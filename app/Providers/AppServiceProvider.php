@@ -2,7 +2,9 @@
 
 namespace App\Providers;
 
+use App\Ai\Commands\ExtraireProgrammeCommand;
 use Illuminate\Support\ServiceProvider;
+use Laravel\Ai\Contracts\Agent;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -11,7 +13,22 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        //
+        $this->enregistrerCommandesIa();
+    }
+
+    /**
+     * Les commandes IA (app/Ai) ne sont chargées que si laravel/ai est installé,
+     * c'est-à-dire jamais en production (`composer install --no-dev`).
+     */
+    private function enregistrerCommandesIa(): void
+    {
+        if (! $this->app->runningInConsole() || ! interface_exists(Agent::class)) {
+            return;
+        }
+
+        $this->commands([
+            ExtraireProgrammeCommand::class,
+        ]);
     }
 
     /**

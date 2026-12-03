@@ -14,4 +14,19 @@ return [
 
     'inscriptions_ouvertes' => (bool) env('INSCRIPTIONS_OUVERTES', false),
 
+    /*
+    |--------------------------------------------------------------------------
+    | Référentiel du programme
+    |--------------------------------------------------------------------------
+    |
+    | yaml : fichiers relus à la main, lus par programme:importer.
+    | pdf  : textes officiels (BO) lus par programme:extraire, en local seulement.
+    |
+    */
+
+    'programme' => [
+        'yaml' => database_path('programme'),
+        'pdf' => storage_path('app/programmes'),
+    ],
+
 ];

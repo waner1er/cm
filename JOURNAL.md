@@ -4,6 +4,32 @@
 
 ---
 
+## 2026-12-03 (soir) — Phase 1 : code du référentiel
+
+**Fait**
+- Tables et modèles `subjects`, `domains`, `notions` (+ factories). Slug de matière et de notion = clé de route.
+- `programme:importer` (`App\Support\ImporteurProgramme`) : validation complète du YAML, synchronisation en transaction, bilan créés/modifiés/inchangés, orphelins signalés (`--supprimer` pour effacer), slugs de notion uniques toutes matières confondues.
+- `programme:extraire` : agent `App\Ai\Agents\ExtracteurProgramme` (Anthropic, modèle le plus puissant, sortie structurée), prompt dans `resources/prompts/programme-extraire.md`. Commande dans `app/Ai/Commands/`, enregistrée par `AppServiceProvider` seulement si `Laravel\Ai\Contracts\Agent` existe. Écrit un YAML « À RELIRE » puis le passe au validateur de l'import.
+- Espace enfant : cartes des matières sur l'accueil, page `/matieres/{slug}` avec onglets, domaines, notions dépliables (objectifs, période).
+- Admin `/admin` : groupe « Référentiel » (matières, notions avec filtres matière/période, édition des objectifs en repeater simple). Pas de création : les YAML sont la source.
+- Seeder : appelle `programme:importer`.
+- 41 tests verts.
+
+**Décisions**
+- `symfony/yaml` ajouté en `require` (accord d'Erwan) : l'import doit tourner en prod.
+- Dossiers YAML/PDF dans `config/cm.php` (permet aux tests de ne pas toucher `database/programme/`).
+- Couleur/icône/ordre des matières fixés dans le code (`ExtraireProgrammeCommand::MATIERES`), pas par l'IA.
+- Commits sans aucune trace de l'IA (pas de `Co-Authored-By`), demande d'Erwan.
+
+**Pièges**
+- `Repeater::simple()` en test Filament : `Repeater::fake()` puis remplir avec `[['objectif' => '…'], …]` (le state interne garde le nom du champ).
+- `interface_exists()` et non `class_exists()` pour détecter le SDK (le trait `Promptable` n'est pas une classe).
+- `migrate:fresh` est bloqué par le mode auto : seeder non relancé.
+
+**Prochaine étape** — déposer les PDF du BO dans `storage/app/programmes/`, lancer `programme:extraire` matière par matière (clé `ANTHROPIC_API_KEY` dans `.env`), relire chaque YAML, puis `programme:importer`.
+
+---
+
 ## 2026-12-03 (suite) — Phase 0 terminée
 
 **Fait**
