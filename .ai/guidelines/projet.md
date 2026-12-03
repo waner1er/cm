@@ -10,16 +10,15 @@ Site d'entraînement scolaire CM1 (Laravel 13, Livewire 4, Filament 5, Tailwind 
 - Ne jamais cocher une case non vérifiée. Si une tâche est partielle, la découper en sous-cases.
 - Une décision qui modifie le plan s'écrit dans `Plan.md` (section concernée), pas seulement dans le journal.
 
-## Règle absolue : zéro IA en production
+## Règle absolue : aucune IA dans le logiciel
 
-- Le site en production ne fait **aucun appel IA**. L'IA (`laravel/ai`, en `require-dev`) sert uniquement en local à produire le contenu (référentiel, exercices, répliques), qui est relu puis exporté.
-- Aucun code chargé en production ne doit dépendre de `Laravel\Ai\` : ce code vit dans `app/Ai/` et dans des commandes enregistrées seulement si le SDK est installé.
-- Le dessin libre est corrigé par le parent, jamais par une IA.
+- Le logiciel ne fait **aucun appel à une IA**, ni en production ni en local : pas de SDK IA, pas de clé d'API, pas de commande qui appelle un modèle.
+- Le contenu (référentiel, exercices, répliques des personnages) est **rédigé pendant les sessions de développement** avec Claude Code, écrit dans des fichiers versionnés (`database/programme/*.yaml`, `database/exercices/*.json`…), relu par Erwan, puis chargé par des commandes d'import et contrôlé par du PHP.
+- Le dessin libre est corrigé par le parent.
 
 ## Conventions
 
 - Noms métier en français (commandes `programme:*`, `exercices:*`, colonnes `prenom`, `statut`…), code technique Laravel standard.
 - Hébergement cible : o2switch (mutualisé) — pas de Laravel Cloud, pas de Redis ; queue `database` lancée par cron.
-- Aucun appel IA réel dans les tests : fakes `laravel/ai` avec fixtures JSON.
 - Filament : une ressource = la classe Resource + `Schemas/{Modele}Form.php` + `Tables/{Modeles}Table.php` (méthodes statiques `configure()`). Générer avec `make:filament-resource … --not-embedded` (y compris avec `--simple`), jamais de formulaire ou de table embarqués dans la Resource.
-- Pint sans git : `vendor/bin/pint <fichiers>` (l'option `--dirty` ne marche pas tant que le dépôt git n'existe pas).
+- Pint : `vendor/bin/pint --dirty --format agent`.

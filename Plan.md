@@ -13,7 +13,7 @@
 | 0 — Socle | ✅ terminée |
 | 1 — Référentiel | ✅ terminée |
 | 2 — Moteur d'exercices simple | ✅ terminée |
-| 3 — Génération IA | ⬜ |
+| 3 — Banques d'exercices | 🟡 en cours |
 | 4 — Progression | ⬜ |
 | 5 — Types interactifs | ⬜ |
 | 6 — Dessin | ⬜ |
@@ -29,8 +29,8 @@ Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-rout
 | Sujet | Décision |
 |---|---|
 | Base | Nouveau projet Laravel (on reprend seulement les idées utiles de Chiffronautes, notamment les générateurs de maths) |
-| Contenu | **Tout est généré par IA** à partir des programmes officiels CM1 2026-2027 |
-| Moment de génération | **En amont**, via des commandes Artisan. Les exercices sont stockés en base et relus avant publication. **Le site en production ne consomme aucune IA** : l'IA ne sert qu'en développement, pour produire le contenu |
+| Contenu | Rédigé à partir des programmes officiels CM1 2026-2027 **pendant les sessions de développement** (Claude Code), écrit dans des fichiers versionnés, relu par Erwan |
+| Moment de rédaction | **En amont** : fichiers YAML/JSON chargés par des commandes d'import, relus avant publication. **Le logiciel n'appelle aucune IA**, ni en production ni en local (décision du 03/12/2026 : pas de SDK IA, pas de clé d'API) |
 | Dessin | **Outils guidés** corrigés automatiquement (géométrie, cartes, frises) **+ dessin libre** sur canvas |
 | Correction du dessin libre | **Le parent corrige** depuis son espace, à l'aide de la grille de critères (pas d'IA) |
 | Comptes | **Parent + profils enfants** (un second enfant pourra être ajouté) |
@@ -50,7 +50,7 @@ Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-rout
 - **Pest 5** pour les tests, **Pint** pour le formatage, **Laravel Boost** en dev
 - **Base de données** : MySQL/MariaDB (compatible o2switch), MySQL 8 aussi en local depuis le 03/12/2026 (base `cm_database`) ; les tests restent en SQLite mémoire
 - **Queue** : driver `database` (compatible hébergement mutualisé, lancé via cron `schedule:run` + `queue:work --stop-when-empty`)
-- **IA (développement uniquement)** : SDK officiel [laravel/ai](https://github.com/laravel/ai) (MIT, Laravel 12/13), installé en `require-dev`, avec l'API Anthropic (clé déjà disponible). Sorties structurées JSON, plusieurs fournisseurs derrière la même API, fakes pour les tests. Prism PHP a été écarté au profit du SDK first-party. **Rien en production** : `composer install --no-dev` ne l'installe pas.
+- **Pas d'IA dans le logiciel** : `laravel/ai` a été installé puis retiré le 03/12/2026. Le contenu est rédigé pendant les sessions Claude Code (« vibe coding ») et versionné dans le dépôt.
 - **Librairies JS ciblées** :
   - **JSXGraph** : géométrie interactive (points, segments, cercles, angles) sur grille
   - **perfect-freehand** (ou canvas natif) : dessin libre au doigt/stylet/souris
@@ -117,19 +117,18 @@ domaines:
 ```
 
 - L'ordre des domaines et des notions est celui du fichier.
-- Préfixes de slug : `fr-`, `maths-`, `hg-`, `sciences-`, `en-`, `emc-`, `arts-`. Couleur, icône et ordre des matières sont fixés dans `ExtraireProgrammeCommand::MATIERES`.
-- Dossiers configurables dans `config/cm.php` (`cm.programme.yaml`, `cm.programme.pdf`).
+- Préfixes de slug : `fr-`, `maths-`, `hg-`, `sciences-`, `en-`, `emc-`, `arts-`. Couleur, icône et ordre des matières sont dans l'en-tête `matiere:` de chaque YAML.
+- Dossier configurable dans `config/cm.php` (`cm.programme.yaml`). Les PDF officiels restent dans `storage/app/programmes/` (non versionnés), comme source de lecture.
 - `symfony/yaml` est une dépendance de production : `programme:importer` tourne aussi sur o2switch.
 
 ### 3.3 Construction
 
 1. Télécharger les PDF officiels dans `storage/app/programmes/` (manuel).
-2. `php artisan programme:extraire {matiere}` : l'IA lit le PDF et propose le YAML de la matière pour le **CM1 uniquement**.
-3. **Relecture humaine** du YAML (c'est la seule étape vraiment manuelle et elle est critique).
+2. Rédaction du YAML de chaque matière, pour le **CM1 uniquement**, pendant une session Claude Code (lecture des PDF avec `pdftotext`).
+3. **Relecture humaine** du YAML (étape critique).
 4. `php artisan programme:importer [matiere…] [--supprimer]` : synchronise le YAML avec la base (idempotent, par `slug`). Les domaines et notions retirés du YAML sont seulement signalés ; `--supprimer` les efface (avec leurs exercices, par cascade). Un YAML invalide annule tout l'import.
-5. `programme:extraire` refuse d'écraser un YAML existant (déjà relu) sans `--force`.
 
-**Décision du 03/12/2026 : pas de consommation d'API Anthropic.** Les brouillons YAML ont été rédigés directement dans une session Claude Code (lecture des PDF avec `pdftotext`), puis validés par `programme:importer`. `programme:extraire` reste dans le code (dev uniquement) mais n'est pas utilisée. La même question se pose pour la Phase 3 (voir §15). Les ajustements faits dans l'admin Filament sont écrasés au prochain import : les reporter dans le YAML.
+Les ajustements faits dans l'admin Filament sont écrasés au prochain import : les reporter dans le YAML.
 
 ---
 
@@ -204,7 +203,7 @@ interface ExerciseType
 | `ecoute` | Anglais, dictée de mots, musique | Auto (réponse liée) |
 | `lecture_comprehension` | Texte court + questions | Auto (sous-questions QCM/saisie) |
 
-Les maths de calcul gardent aussi des **générateurs procéduraux** (comme Chiffronautes) en complément de la banque IA : volume infini et réponses calculées, donc toujours justes.
+Les maths de calcul gardent aussi des **générateurs procéduraux** (comme Chiffronautes) en complément des banques rédigées : volume infini et réponses calculées, donc toujours justes.
 
 ---
 
@@ -246,42 +245,55 @@ Les maths de calcul gardent aussi des **générateurs procéduraux** (comme Chif
 
 ---
 
-## 7. Génération des exercices par IA
+## 7. Rédaction des exercices
 
-### 7.1 Pipeline
+Aucune IA dans le logiciel : les exercices sont rédigés pendant les sessions de développement, dans des fichiers JSON versionnés, puis importés, contrôlés en PHP et relus par Erwan.
+
+### 7.1 Circuit
 
 ```
-programme YAML ──► exercices:generer ──► validation schéma ──► contrôles auto ──► relecture IA ──► file "brouillon" ──► validation parent ──► publié
+notions (YAML) ──► rédaction en session ──► database/exercices/{matiere}/{notion}.json ──► exercices:importer
+   ──► contrôles PHP ──► file de relecture Filament ──► exercices:exporter ──► commit ──► exercices:importer en prod
 ```
 
-1. **`php artisan exercices:generer {matiere} {--notion=} {--type=} {--nombre=20} {--difficulte=1,2,3}`**
-   - Prompt construit depuis la notion (titre, objectifs, période) + le schéma JSON du type + des exemples.
-   - Sortie structurée JSON (une notion, un type, un lot).
-   - Utiliser l'**API Batch** d'Anthropic pour les gros volumes (moins cher, asynchrone).
-2. **Validation de schéma** : tout exercice mal formé est rejeté et régénéré.
-3. **Contrôles automatiques** :
-   - Maths : la solution est **recalculée en PHP** quand c'est possible. Rejet si désaccord.
-   - Doublons : empreinte du payload normalisé.
-   - Vocabulaire adapté : longueur des consignes, pas de mots hors niveau (liste simple).
-4. **Relecture IA** (second appel, modèle plus puissant) : exactitude factuelle (histoire, sciences), conformité au programme CM1, ambiguïtés de consigne. Produit un indice de confiance.
-5. **File de relecture** dans Filament : tri par confiance, validation en un clic, édition possible, rejet avec motif.
-6. Option `--auto-valider-au-dessus=0.9` pour les types fiables (calcul, conjugaison) afin de ne pas tout relire à la main.
+1. **Rédaction** : un lot par notion, à partir de ses objectifs et de ses types d'exercices adaptés. Chaque exercice a une référence stable `ref` (`{notion}-{nn}`) et arrive en `brouillon`.
+2. **Import** (`exercices:importer [chemin…]`) : chaque exercice est validé par le schéma de son type (`RegistreTypes::valider`). Un lot qui contient une erreur est refusé en entier, avec la référence fautive. Idempotent par `ref` : bilan créés / modifiés / inchangés.
+3. **Contrôles automatiques** : doublons (empreinte du contenu normalisé), longueur des consignes, recalcul en PHP des calculs simples quand c'est possible.
+4. **Relecture** dans Filament : brouillons par matière et notion, aperçu tel que l'enfant le voit, valider, corriger ou rejeter avec un motif.
+5. **Export** (`exercices:exporter`) : réécrit les fichiers JSON depuis la base (statut, motif, corrections faites dans l'admin). Les fichiers restent la source à committer.
+6. **Production** : `exercices:importer` sur o2switch. Seuls les exercices `valide` sont proposés aux enfants.
 
-### 7.2 Volume cible V1
+Un exercice modifié dans l'admin depuis le dernier import ou export n'est pas écrasé par un import : la commande le signale et demande d'exporter d'abord (ou `--forcer`).
 
-Environ **30 exercices validés par notion et par difficulté**, de quoi tourner plusieurs semaines sans répétition visible, puis compléter au fil du temps avec la même commande.
+### 7.2 Format d'un lot
 
-### 7.3 Déploiement du contenu
+```json
+{
+  "exercices": [
+    {
+      "ref": "maths-faits-numeriques-01",
+      "type": "qcm",
+      "difficulte": 1,
+      "statut": "brouillon",
+      "payload": { "question": "Combien font 7 × 8 ?", "choix": ["54", "56", "63"] },
+      "solution": { "index": 1 },
+      "explication": "7 × 8 = 56.",
+      "indice": "7 × 8, c'est 7 × 4 doublé."
+    }
+  ]
+}
+```
 
-La génération se fait **en local**. Pour la prod : `exercices:exporter` (JSON) puis `exercices:importer` sur le serveur. Aucune clé API ni dépendance IA en prod.
+Le nom du fichier donne la notion (`database/exercices/mathematiques/maths-faits-numeriques.json`). `motif_rejet` est présent quand `statut` vaut `rejete`.
 
-Le code qui dépend de `laravel/ai` (`app/Ai/`, commandes `programme:extraire` et `exercices:generer`) ne doit jamais être chargé hors local : ces commandes ne sont enregistrées que si le SDK est installé.
+### 7.3 Volume cible V1
+
+Environ **30 exercices validés par notion et par difficulté** à terme. On commence par 10 à 15 exercices par notion, matière par matière, et on complète au fil des sessions.
 
 ### 7.4 Points de vigilance
 
-- Les erreurs factuelles de l'IA en histoire et en sciences : c'est la raison d'être de la double relecture.
-- Le coût : suivi par commande (tokens consommés affichés en fin de commande, journal en base).
-- Les prompts sont versionnés dans `resources/prompts/` pour être ajustés sans toucher au code.
+- Les erreurs factuelles (histoire, sciences) : rien n'est validé sans relecture d'Erwan, sauf les exercices des générateurs procéduraux (réponses calculées).
+- Toujours exporter après une séance de relecture, avant de rédiger ou d'importer un nouveau lot.
 
 ---
 
@@ -333,7 +345,7 @@ Chaque thème définit :
 - le **vocabulaire** : une séance = « expédition » / « enquête » / « mission » ; une notion = « île » / « affaire » / « module » ;
 - les **récompenses** à débloquer (zones de carte, badges, éléments d'avatar).
 
-Les répliques des personnages (encouragements, réactions aux erreurs, félicitations) sont aussi générées par IA, par thème, puis relues.
+Les répliques des personnages (encouragements, réactions aux erreurs, félicitations) sont rédigées en session, par thème, puis relues.
 
 ### 9.2 Ton : pas bébé
 
@@ -378,9 +390,8 @@ En attendant le design : avatars en placeholder (initiales + couleur du personna
 ### 10.3 Administration du contenu (Filament, panel `/admin`)
 
 - Référentiel : matières, domaines, notions (lecture + ajustements).
-- **File de relecture des exercices** générés, avec filtres (matière, type, confiance).
+- **File de relecture des exercices** rédigés, avec filtres (matière, notion, type).
 - Prévisualisation d'un exercice tel que l'enfant le verra.
-- Journal des générations (date, modèle, nombre, coût en tokens).
 
 Les deux panels peuvent être réunis si un seul adulte gère tout.
 
@@ -391,7 +402,7 @@ Les deux panels peuvent être réunis si un seul adulte gère tout.
 - Données de l'enfant minimales : prénom, avatar, progression. Pas d'email, pas de nom de famille.
 - PIN hashé, limitation des tentatives (throttle), session enfant liée à l'appareil du parent connecté au moins une fois (cookie « appareil de confiance »).
 - Les dessins sont stockés hors du dossier public et servis via une route authentifiée.
-- Aucune donnée de l'enfant (dessins compris) n'est envoyée à un service d'IA.
+- Aucune donnée de l'enfant (dessins compris) ne sort du serveur : le logiciel n'appelle aucun service d'IA.
 
 ---
 
@@ -400,9 +411,7 @@ Les deux panels peuvent être réunis si un seul adulte gère tout.
 ```
 app/
 ├── Console/Commands/
-│   ├── Programme/ExtraireCommand.php
 │   ├── Programme/ImporterCommand.php
-│   ├── Exercices/GenererCommand.php
 │   ├── Exercices/ExporterCommand.php
 │   └── Exercices/ImporterCommand.php
 ├── Exercises/
@@ -410,9 +419,6 @@ app/
 │   ├── GradeResult.php
 │   ├── Types/            (une classe par type)
 │   └── Generators/       (générateurs procéduraux maths/conjugaison)
-├── Ai/                   (développement uniquement, dépend de laravel/ai)
-│   ├── ExerciseGenerator.php
-│   └── ExerciseReviewer.php
 ├── Progress/
 │   ├── MasteryCalculator.php
 │   ├── LeitnerScheduler.php
@@ -423,11 +429,9 @@ app/
 └── Models/...
 config/themes/
 database/programme/*.yaml
-resources/prompts/
-resources/views/components/   (composants Livewire .wire.php)
-├── child/
-├── session/
-└── exercises/                 (un composant par type)
+database/exercices/{matiere}/{notion}.json
+resources/views/pages/         (pages Livewire ⚡*.blade.php)
+resources/views/components/exercices/   (un composant Blade par type)
 resources/js/
 ├── geometry.js                (JSXGraph)
 ├── drawing-canvas.js          (dessin libre)
@@ -451,7 +455,7 @@ resources/svg/schemas/         (schémas à légender)
 - [x] Tailwind CSS v4 (via Vite)
 - [x] Pest + Pint — Pest 5.3 (version livrée par l'installeur), Pint 1.32
 - [x] Laravel Boost (MCP + guidelines + skills)
-- [x] laravel/ai (client IA, en `require-dev` : rien en prod)
+- [x] ~~laravel/ai (client IA, en `require-dev`)~~ — retiré le 03/12/2026 : aucune IA dans le logiciel
 - [x] Base SQLite en local — remplacée par MySQL 8 en local (`cm_database`) le 03/12/2026
 - [x] Config MySQL prête pour la prod (`.env.production.example`)
 - [x] Queue driver `database`
@@ -480,7 +484,7 @@ resources/svg/schemas/         (schémas à légender)
   - `histoire-geographie.pdf` : annexe 4 du BO n° 22 du 28 mai 2026
   - `sciences-technologie.pdf` : annexe 2 du BO n° 24 du 11 juin 2026
   - `arts.pdf` : pages 42 à 55 (arts plastiques, éducation musicale, histoire des arts) du programme cycle 3 consolidé d'Eduscol (BO n° 31 du 30 juillet 2020 + BO n° 25 du 22 juin 2023), toujours en vigueur au CM1 en 2026-2027
-- [x] Commande `programme:extraire {matiere}` (PDF → YAML via IA) — testée avec fake, pas encore lancée sur un vrai PDF
+- [x] ~~Commande `programme:extraire {matiere}` (PDF → YAML via IA)~~ — retirée le 03/12/2026, jamais utilisée
 - [x] Commande `programme:importer` (YAML → base, idempotente par `slug`)
 - [x] Brouillons YAML rédigés à partir des PDF, dans la session Claude Code (sans API), validés par l'import : 7 matières, 28 domaines, 168 notions
 - [x] YAML relus et validés par Erwan le 03/12/2026 :
@@ -511,25 +515,20 @@ resources/svg/schemas/         (schémas à légender)
 - [x] Prévisualisation d'un exercice dans l'admin — action « Aperçu » de la ressource Exercices (thème Filament admin compilé par Vite)
 - [x] Test Livewire : déroulé d'une séance complète (77 tests au total)
 
-### Phase 3 — Génération IA (3 à 4 jours)
+### Phase 3 — Banques d'exercices (3 à 4 jours)
 
-- [ ] Agents laravel/ai à sortie structurée (Anthropic), code isolé dans `app/Ai/`
-- [ ] Fakes laravel/ai + fixtures JSON pour les tests
-- [ ] Prompts versionnés dans `resources/prompts/`
-- [ ] Commande `exercices:generer` (sortie structurée JSON)
-- [ ] Support de l'API Batch pour les gros volumes
-- [ ] Validation de schéma + régénération des exercices mal formés
-- [ ] Contrôles auto : recalcul maths en PHP
+- [x] Retrait de `laravel/ai` et du code IA (`app/Ai/`, `programme:extraire`, prompts, fixtures)
+- [ ] Colonnes `ref` (unique) et `synchronise_le` sur `exercises`
+- [ ] Commande `exercices:importer` (schéma, lot invalide refusé, idempotente par `ref`, protège les modifications admin non exportées)
+- [ ] Commande `exercices:exporter` (base → JSON)
+- [ ] Exercices de démo convertis en lots JSON (`DatabaseSeeder` lance l'import)
 - [ ] Contrôles auto : doublons (empreinte)
-- [ ] Contrôles auto : vocabulaire / longueur des consignes
-- [ ] Relecture IA (second modèle, indice de confiance)
-- [ ] Option `--auto-valider-au-dessus=`
-- [ ] Journal des générations (modèle, nombre, tokens, coût)
-- [ ] File de relecture Filament (tri par confiance, valider / éditer / rejeter avec motif)
-- [ ] Commandes `exercices:exporter` et `exercices:importer`
+- [ ] Contrôles auto : longueur des consignes
+- [ ] Contrôles auto : recalcul des calculs simples en PHP
+- [ ] File de relecture Filament (brouillons, aperçu, valider / rejeter avec motif)
 - [ ] Générateurs procéduraux maths (calcul)
-- [ ] Première banque validée : français
-- [ ] Première banque validée : maths
+- [ ] Première banque rédigée et relue : français
+- [ ] Première banque rédigée et relue : maths
 - [ ] Test de contenu : tous les exercices validés respectent leur schéma
 
 ### Phase 4 — Progression (2 à 3 jours)
@@ -584,7 +583,7 @@ resources/svg/schemas/         (schémas à légender)
 - [ ] Choix de l'univers par l'enfant (premier lancement + changement)
 - [ ] Vocabulaire du thème appliqué partout (séance, notion…)
 - [ ] Personnage par matière dans les onglets
-- [ ] Génération + relecture des répliques des personnages
+- [ ] Rédaction + relecture des répliques des personnages
 - [ ] XP et niveaux
 - [ ] Badges (`rewards`)
 - [ ] Carte de l'univers (zones débloquées)
@@ -594,7 +593,7 @@ resources/svg/schemas/         (schémas à légender)
 
 ### Phase 8 — Mise en ligne (1 à 2 jours)
 
-- [ ] Déploiement o2switch avec `composer install --no-dev` (vérifier qu'aucune classe IA n'est chargée)
+- [ ] Déploiement o2switch avec `composer install --no-dev`
 - [ ] Cron `schedule:run` + `queue:work --stop-when-empty`
 - [ ] Sauvegardes base + dessins
 - [ ] Import du contenu en prod
@@ -612,13 +611,11 @@ resources/svg/schemas/         (schémas à légender)
 - **Unitaires** : chaque `ExerciseType::grade()` (cas justes, faux, partiels, normalisation), calcul de maîtrise, Leitner, contraintes géométriques.
 - **Validation de contenu** : un test qui vérifie que **tous** les exercices validés en base respectent le schéma de leur type et que les solutions maths recalculées concordent.
 - **Livewire** : déroulé d'une séance complète, connexion PIN, envoi d'un dessin.
-- **IA** : fakes laravel/ai en test (fixtures JSON), aucun appel réel dans la CI.
+- **Contenu** : import des lots JSON (schéma, refus d'un lot invalide, idempotence).
 
 ---
 
 ## 15. Questions encore ouvertes
-
-- **Phase 3 sans API payante** : Erwan ne veut pas de coût API Anthropic. La génération des exercices (`exercices:generer`, API Batch, relecture par un second modèle) est à repenser : rédaction des lots JSON dans des sessions Claude Code, puis `exercices:importer` + contrôles automatiques PHP.
 
 - **Appareil principal** de ta fille : ordinateur, tablette ou les deux ? Ça change la priorité sur le tactile pour le dessin et le glisser-déposer.
 - **Hébergement** : o2switch comme tes autres projets, ou uniquement en local à la maison ?
