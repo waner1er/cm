@@ -3,15 +3,13 @@
 namespace App\Filament\Resources\Subjects;
 
 use App\Filament\Resources\Subjects\Pages\ManageSubjects;
+use App\Filament\Resources\Subjects\Schemas\SubjectForm;
+use App\Filament\Resources\Subjects\Tables\SubjectsTable;
 use App\Models\Subject;
 use BackedEnum;
-use Filament\Actions\EditAction;
-use Filament\Forms\Components\Select;
-use Filament\Forms\Components\TextInput;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
-use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
 use UnitEnum;
 
@@ -36,54 +34,12 @@ class SubjectResource extends Resource
 
     public static function form(Schema $schema): Schema
     {
-        return $schema
-            ->components([
-                TextInput::make('nom')
-                    ->required()
-                    ->maxLength(255),
-                TextInput::make('icone')
-                    ->label('Icône (emoji)')
-                    ->maxLength(20),
-                Select::make('couleur')
-                    ->options(array_combine(Subject::COULEURS, array_map('ucfirst', Subject::COULEURS)))
-                    ->required(),
-                TextInput::make('ordre')
-                    ->integer()
-                    ->minValue(0)
-                    ->required(),
-                TextInput::make('reference_bo')
-                    ->label('Référence BO')
-                    ->maxLength(255)
-                    ->columnSpanFull()
-                    ->helperText('Les YAML de database/programme/ restent la source : reporter la modification dans le YAML, sinon le prochain import l’écrasera.'),
-            ]);
+        return SubjectForm::configure($schema);
     }
 
     public static function table(Table $table): Table
     {
-        return $table
-            ->recordTitleAttribute('nom')
-            ->defaultSort('ordre')
-            ->columns([
-                TextColumn::make('ordre')
-                    ->sortable(),
-                TextColumn::make('nom')
-                    ->formatStateUsing(fn (string $state, Subject $record): string => trim("{$record->icone} {$state}"))
-                    ->searchable(),
-                TextColumn::make('slug'),
-                TextColumn::make('domains_count')
-                    ->label('Domaines')
-                    ->counts('domains'),
-                TextColumn::make('notions_count')
-                    ->label('Notions')
-                    ->counts('notions'),
-                TextColumn::make('reference_bo')
-                    ->label('Référence BO')
-                    ->toggleable(),
-            ])
-            ->recordActions([
-                EditAction::make(),
-            ]);
+        return SubjectsTable::configure($table);
     }
 
     public static function getPages(): array

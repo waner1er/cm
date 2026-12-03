@@ -21,4 +21,5 @@ Site d'entraînement scolaire CM1 (Laravel 13, Livewire 4, Filament 5, Tailwind 
 - Noms métier en français (commandes `programme:*`, `exercices:*`, colonnes `prenom`, `statut`…), code technique Laravel standard.
 - Hébergement cible : o2switch (mutualisé) — pas de Laravel Cloud, pas de Redis ; queue `database` lancée par cron.
 - Aucun appel IA réel dans les tests : fakes `laravel/ai` avec fixtures JSON.
+- Filament : une ressource = la classe Resource + `Schemas/{Modele}Form.php` + `Tables/{Modeles}Table.php` (méthodes statiques `configure()`). Générer avec `make:filament-resource … --not-embedded` (y compris avec `--simple`), jamais de formulaire ou de table embarqués dans la Resource.
 - Pint sans git : `vendor/bin/pint <fichiers>` (l'option `--dirty` ne marche pas tant que le dépôt git n'existe pas).
