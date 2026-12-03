@@ -23,10 +23,17 @@ class ParentPanelProvider extends PanelProvider
 {
     public function panel(Panel $panel): Panel
     {
+        if (config('cm.inscriptions_ouvertes')) {
+            $panel->registration();
+        }
+
         return $panel
             ->id('parent')
             ->path('parent')
+            ->brandName('Espace parent')
             ->login()
+            ->passwordReset()
+            ->profile()
             ->colors([
                 'primary' => Color::Amber,
             ])

@@ -11,15 +11,21 @@ class DatabaseSeeder extends Seeder
     use WithoutModelEvents;
 
     /**
-     * Seed the application's database.
+     * Données de développement : un parent admin (test@example.com / password)
+     * et un profil enfant (PIN 1234).
      */
     public function run(): void
     {
-        // User::factory(10)->create();
-
-        User::factory()->create([
-            'name' => 'Test User',
+        $parent = User::factory()->admin()->create([
+            'name' => 'Parent test',
             'email' => 'test@example.com',
+        ]);
+
+        $parent->children()->create([
+            'prenom' => 'Camille',
+            'avatar' => 'violet',
+            'pin_hash' => '1234',
+            'niveau' => 'CM1',
         ]);
     }
 }

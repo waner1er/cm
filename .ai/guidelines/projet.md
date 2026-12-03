@@ -10,9 +10,15 @@ Site d'entraînement scolaire CM1 (Laravel 13, Livewire 4, Filament 5, Tailwind 
 - Ne jamais cocher une case non vérifiée. Si une tâche est partielle, la découper en sous-cases.
 - Une décision qui modifie le plan s'écrit dans `Plan.md` (section concernée), pas seulement dans le journal.
 
+## Règle absolue : zéro IA en production
+
+- Le site en production ne fait **aucun appel IA**. L'IA (`laravel/ai`, en `require-dev`) sert uniquement en local à produire le contenu (référentiel, exercices, répliques), qui est relu puis exporté.
+- Aucun code chargé en production ne doit dépendre de `Laravel\Ai\` : ce code vit dans `app/Ai/` et dans des commandes enregistrées seulement si le SDK est installé.
+- Le dessin libre est corrigé par le parent, jamais par une IA.
+
 ## Conventions
 
 - Noms métier en français (commandes `programme:*`, `exercices:*`, colonnes `prenom`, `statut`…), code technique Laravel standard.
 - Hébergement cible : o2switch (mutualisé) — pas de Laravel Cloud, pas de Redis ; queue `database` lancée par cron.
-- Aucun appel IA réel dans les tests : client IA mocké avec fixtures JSON.
+- Aucun appel IA réel dans les tests : fakes `laravel/ai` avec fixtures JSON.
 - Pint sans git : `vendor/bin/pint <fichiers>` (l'option `--dirty` ne marche pas tant que le dépôt git n'existe pas).

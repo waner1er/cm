@@ -10,8 +10,8 @@
 
 | Phase | Statut |
 |---|---|
-| 0 — Socle | 🟡 en cours |
-| 1 — Référentiel | ⬜ |
+| 0 — Socle | ✅ terminée |
+| 1 — Référentiel | 🟡 à démarrer |
 | 2 — Moteur d'exercices simple | ⬜ |
 | 3 — Génération IA | ⬜ |
 | 4 — Progression | ⬜ |
@@ -30,9 +30,9 @@ Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-rout
 |---|---|
 | Base | Nouveau projet Laravel (on reprend seulement les idées utiles de Chiffronautes, notamment les générateurs de maths) |
 | Contenu | **Tout est généré par IA** à partir des programmes officiels CM1 2026-2027 |
-| Moment de génération | **En amont**, via des commandes Artisan. Les exercices sont stockés en base et relus avant publication. Aucun appel IA pendant que l'enfant joue (sauf correction des dessins libres) |
+| Moment de génération | **En amont**, via des commandes Artisan. Les exercices sont stockés en base et relus avant publication. **Le site en production ne consomme aucune IA** : l'IA ne sert qu'en développement, pour produire le contenu |
 | Dessin | **Outils guidés** corrigés automatiquement (géométrie, cartes, frises) **+ dessin libre** sur canvas |
-| Correction du dessin libre | **IA (vision) propose**, le parent **valide** depuis son espace |
+| Correction du dessin libre | **Le parent corrige** depuis son espace, à l'aide de la grille de critères (pas d'IA) |
 | Comptes | **Parent + profils enfants** (un second enfant pourra être ajouté) |
 | Univers / personnages | **Choisi par l'enfant** : système de thèmes interchangeables |
 | Matières V1 | Toutes : français, maths, histoire-géo, sciences et technologie, anglais, EMC, arts |
@@ -50,7 +50,7 @@ Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-rout
 - **Pest 5** pour les tests, **Pint** pour le formatage, **Laravel Boost** en dev
 - **Base de données** : MySQL/MariaDB (compatible o2switch), SQLite possible en local
 - **Queue** : driver `database` (compatible hébergement mutualisé, lancé via cron `schedule:run` + `queue:work --stop-when-empty`)
-- **IA** : API Anthropic (clé déjà disponible) via [Prism PHP](https://prismphp.com) pour les sorties structurées JSON. Alternative possible : OpenAI. Le fournisseur est isolé derrière une interface pour pouvoir changer.
+- **IA (développement uniquement)** : SDK officiel [laravel/ai](https://github.com/laravel/ai) (MIT, Laravel 12/13), installé en `require-dev`, avec l'API Anthropic (clé déjà disponible). Sorties structurées JSON, plusieurs fournisseurs derrière la même API, fakes pour les tests. Prism PHP a été écarté au profit du SDK first-party. **Rien en production** : `composer install --no-dev` ne l'installe pas.
 - **Librairies JS ciblées** :
   - **JSXGraph** : géométrie interactive (points, segments, cercles, angles) sur grille
   - **perfect-freehand** (ou canvas natif) : dessin libre au doigt/stylet/souris
@@ -124,7 +124,7 @@ sessions               id, child_id, subject_id, notion_id?, debut, fin, score
 attempts               id, session_id, exercise_id, reponse (json), correct (bool|null),
                        score (0-1), duree_ms, indice_utilise
 drawings               id, attempt_id, chemin_png, statut (en_attente|corrige|valide),
-                       note_ia, commentaire_ia, note_parent, commentaire_parent
+                       note_parent, commentaire_parent
 notion_mastery         child_id, notion_id, score (0-100), boite_leitner (1-5),
                        prochaine_revision, derniere_activite
 rewards                child_id, type (badge|zone|tenue), slug, obtenu_le
@@ -168,7 +168,7 @@ interface ExerciseType
 | `conjugaison_tableau` | Conjugaison à plusieurs personnes | Auto, case par case |
 | `carte_zones` | Géographie (cliquer ou placer sur une carte SVG) | Auto |
 | `geometrie_guidee` | Tracer, construire, mesurer | Auto (contraintes géométriques) |
-| `dessin_libre` | Schémas en sciences, arts plastiques, croquis | IA puis parent |
+| `dessin_libre` | Schémas en sciences, arts plastiques, croquis | Parent (grille de critères) |
 | `ecoute` | Anglais, dictée de mots, musique | Auto (réponse liée) |
 | `lecture_comprehension` | Texte court + questions | Auto (sous-questions QCM/saisie) |
 
@@ -203,14 +203,14 @@ Les maths de calcul gardent aussi des **générateurs procéduraux** (comme Chif
 - **Frise chronologique** : variante de `droite_graduee` avec périodes et événements à placer.
 - **Schéma à légender** : image SVG fixe (circuit électrique, plante, squelette) avec étiquettes à glisser au bon endroit. Couvre la majorité des « schémas » de sciences sans dessin libre.
 
-### 6.3 Dessin libre (correction IA + validation parent)
+### 6.3 Dessin libre (correction par le parent)
 
 - Composant canvas (perfect-freehand), utilisable à la souris, au doigt ou au stylet sur tablette. Outils : crayon (3 épaisseurs), 8 couleurs, gomme, annuler, tout effacer.
 - Export PNG, stocké dans `storage/app/drawings/{child}/`.
 - Chaque exercice de dessin libre est généré **avec sa grille de critères** (ex. « la plante a des racines, une tige, des feuilles, et les légendes sont présentes »).
-- Job en queue : l'IA (vision) évalue le dessin selon la grille, propose une note et un commentaire bienveillant.
+- Pas de correction automatique : aucune IA ne regarde le dessin.
 - L'enfant voit tout de suite « Dessin envoyé ! », puis le retour une fois validé.
-- Le parent valide, ajuste ou réécrit le commentaire dans Filament. Le résultat ne compte dans la progression **qu'après validation**.
+- Le parent coche les critères de la grille, met une note et un commentaire dans Filament. Le résultat ne compte dans la progression **qu'après validation**.
 
 ---
 
@@ -241,7 +241,9 @@ Environ **30 exercices validés par notion et par difficulté**, de quoi tourner
 
 ### 7.3 Déploiement du contenu
 
-La génération se fait **en local**. Pour la prod : `exercices:exporter` (JSON) puis `exercices:importer` sur le serveur. Pas de clé API nécessaire en prod, sauf pour la correction des dessins libres.
+La génération se fait **en local**. Pour la prod : `exercices:exporter` (JSON) puis `exercices:importer` sur le serveur. Aucune clé API ni dépendance IA en prod.
+
+Le code qui dépend de `laravel/ai` (`app/Ai/`, commandes `programme:extraire` et `exercices:generer`) ne doit jamais être chargé hors local : ces commandes ne sont enregistrées que si le SDK est installé.
 
 ### 7.4 Points de vigilance
 
@@ -338,7 +340,7 @@ En attendant le design : avatars en placeholder (initiales + couleur du personna
 
 - Tableau de bord : temps passé, séances, matières travaillées, notions en difficulté.
 - Fiche par enfant : maîtrise par matière et par notion, historique des tentatives.
-- **Dessins à valider** : image, critères, proposition de l'IA, validation/ajustement.
+- **Dessins à corriger** : image, grille de critères à cocher, note et commentaire.
 - Réglages par enfant : matières actives, durée de séance, PIN, thème.
 
 ### 10.3 Administration du contenu (Filament, panel `/admin`)
@@ -357,7 +359,7 @@ Les deux panels peuvent être réunis si un seul adulte gère tout.
 - Données de l'enfant minimales : prénom, avatar, progression. Pas d'email, pas de nom de famille.
 - PIN hashé, limitation des tentatives (throttle), session enfant liée à l'appareil du parent connecté au moins une fois (cookie « appareil de confiance »).
 - Les dessins sont stockés hors du dossier public et servis via une route authentifiée.
-- Quand un dessin est envoyé à l'API d'IA : uniquement l'image et la grille, sans prénom.
+- Aucune donnée de l'enfant (dessins compris) n'est envoyée à un service d'IA.
 
 ---
 
@@ -376,12 +378,9 @@ app/
 │   ├── GradeResult.php
 │   ├── Types/            (une classe par type)
 │   └── Generators/       (générateurs procéduraux maths/conjugaison)
-├── Ai/
-│   ├── Contracts/AiClient.php
-│   ├── AnthropicClient.php
+├── Ai/                   (développement uniquement, dépend de laravel/ai)
 │   ├── ExerciseGenerator.php
-│   ├── ExerciseReviewer.php
-│   └── DrawingGrader.php
+│   └── ExerciseReviewer.php
 ├── Progress/
 │   ├── MasteryCalculator.php
 │   ├── LeitnerScheduler.php
@@ -389,7 +388,6 @@ app/
 ├── Themes/ThemeManager.php
 ├── Filament/Parent/...
 ├── Filament/Admin/...
-├── Jobs/GradeDrawingJob.php
 └── Models/...
 config/themes/
 database/programme/*.yaml
@@ -421,24 +419,24 @@ resources/svg/schemas/         (schémas à légender)
 - [x] Tailwind CSS v4 (via Vite)
 - [x] Pest + Pint — Pest 5.3 (version livrée par l'installeur), Pint 1.32
 - [x] Laravel Boost (MCP + guidelines + skills)
-- [ ] Prism PHP (client IA)
+- [x] laravel/ai (client IA, en `require-dev` : rien en prod)
 - [x] Base SQLite en local
-- [ ] Config MySQL prête pour la prod
+- [x] Config MySQL prête pour la prod (`.env.production.example`)
 - [x] Queue driver `database`
-- [ ] Dépôt git initialisé
+- [x] Dépôt git initialisé (GitHub privé `waner1er/cm`)
 
 **Comptes**
-- [ ] Auth parent (inscription, connexion, mot de passe oublié)
-- [ ] Modèle et migration `children` (prénom, avatar, thème, PIN hashé, niveau)
-- [ ] Création / édition des profils enfants par le parent
-- [ ] Écran de choix du profil enfant
-- [ ] Connexion enfant par PIN (pavé numérique, throttle)
-- [ ] Cookie « appareil de confiance »
+- [x] Auth parent (inscription, connexion, mot de passe oublié) — panel `/parent`, inscription fermable via `INSCRIPTIONS_OUVERTES`
+- [x] Modèle et migration `children` (prénom, avatar, thème, PIN hashé, niveau)
+- [x] Création / édition des profils enfants par le parent
+- [x] Écran de choix du profil enfant
+- [x] Connexion enfant par PIN (pavé numérique, throttle 5 essais / 60 s)
+- [x] Cookie « appareil de confiance »
 
 **Panels**
 - [x] Panel Filament `/parent` (vide, avec page de connexion)
 - [x] Panel Filament `/admin` (vide)
-- [ ] Tests Pest : connexion parent, connexion PIN, throttle
+- [x] Tests Pest : connexion parent, connexion PIN, throttle (25 tests)
 
 ### Phase 1 — Référentiel (2 à 3 jours)
 
@@ -476,8 +474,8 @@ resources/svg/schemas/         (schémas à légender)
 
 ### Phase 3 — Génération IA (3 à 4 jours)
 
-- [ ] Interface `AiClient` + implémentation Anthropic (Prism)
-- [ ] Client mocké + fixtures JSON pour les tests
+- [ ] Agents laravel/ai à sortie structurée (Anthropic), code isolé dans `app/Ai/`
+- [ ] Fakes laravel/ai + fixtures JSON pour les tests
 - [ ] Prompts versionnés dans `resources/prompts/`
 - [ ] Commande `exercices:generer` (sortie structurée JSON)
 - [ ] Support de l'API Batch pour les gros volumes
@@ -534,8 +532,7 @@ resources/svg/schemas/         (schémas à légender)
 - [ ] Canvas de dessin libre (perfect-freehand, couleurs, épaisseurs, gomme, annuler)
 - [ ] Migration `drawings` + stockage privé + route authentifiée
 - [ ] Type `dessin_libre` avec grille de critères
-- [ ] `GradeDrawingJob` (IA vision, sans prénom)
-- [ ] Écran parent « Dessins à valider »
+- [ ] Écran parent « Dessins à corriger » (grille, note, commentaire)
 - [ ] Écran enfant « Mes dessins »
 - [ ] Banque validée : géométrie
 - [ ] Banque validée : arts plastiques
@@ -558,7 +555,7 @@ resources/svg/schemas/         (schémas à légender)
 
 ### Phase 8 — Mise en ligne (1 à 2 jours)
 
-- [ ] Déploiement o2switch
+- [ ] Déploiement o2switch avec `composer install --no-dev` (vérifier qu'aucune classe IA n'est chargée)
 - [ ] Cron `schedule:run` + `queue:work --stop-when-empty`
 - [ ] Sauvegardes base + dessins
 - [ ] Import du contenu en prod
@@ -576,7 +573,7 @@ resources/svg/schemas/         (schémas à légender)
 - **Unitaires** : chaque `ExerciseType::grade()` (cas justes, faux, partiels, normalisation), calcul de maîtrise, Leitner, contraintes géométriques.
 - **Validation de contenu** : un test qui vérifie que **tous** les exercices validés en base respectent le schéma de leur type et que les solutions maths recalculées concordent.
 - **Livewire** : déroulé d'une séance complète, connexion PIN, envoi d'un dessin.
-- **IA** : client mocké en test (fixtures JSON), aucun appel réel dans la CI.
+- **IA** : fakes laravel/ai en test (fixtures JSON), aucun appel réel dans la CI.
 
 ---
 

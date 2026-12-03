@@ -2,6 +2,9 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
+// Espace enfant : choix du profil puis PIN.
+Route::livewire('/', 'pages::profils')->name('enfant.profils');
+
+Route::middleware('enfant')->group(function () {
+    Route::livewire('/accueil', 'pages::accueil')->name('enfant.accueil');
 });
