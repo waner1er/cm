@@ -518,18 +518,18 @@ resources/svg/schemas/         (schémas à légender)
 ### Phase 3 — Banques d'exercices (3 à 4 jours)
 
 - [x] Retrait de `laravel/ai` et du code IA (`app/Ai/`, `programme:extraire`, prompts, fixtures)
-- [ ] Colonnes `ref` (unique) et `synchronise_le` sur `exercises`
-- [ ] Commande `exercices:importer` (schéma, lot invalide refusé, idempotente par `ref`, protège les modifications admin non exportées)
-- [ ] Commande `exercices:exporter` (base → JSON)
-- [ ] Exercices de démo convertis en lots JSON (`DatabaseSeeder` lance l'import)
-- [ ] Contrôles auto : doublons (empreinte)
-- [ ] Contrôles auto : longueur des consignes
-- [ ] Contrôles auto : recalcul des calculs simples en PHP
-- [ ] File de relecture Filament (brouillons, aperçu, valider / rejeter avec motif)
+- [x] Colonnes `ref` (unique) et `synchronise_le` sur `exercises` (et retrait de `modele_ia`, `genere_le` ; source `ia` → `lot`)
+- [x] Commande `exercices:importer` (schéma, lot invalide refusé, idempotente par `ref`, protège les modifications admin non exportées)
+- [x] Commande `exercices:exporter` (base → JSON, clés dans un ordre lisible, supprime le lot d'une notion vidée)
+- [x] Exercices de démo convertis en lots JSON (`DatabaseSeeder` lance l'import) — 4 lots, 24 exercices, `ExercicesDemoSeeder` supprimé
+- [x] Contrôles auto : doublons (empreinte, insensible à la casse et aux espaces) — bloquant
+- [x] Contrôles auto : longueur des consignes (énoncé > 200 caractères) — avertissement
+- [x] Contrôles auto : recalcul des calculs simples en PHP (`VerificateurCalcul`, « a op b » en QCM et saisie courte) — bloquant, aussi dans le formulaire admin
+- [x] File de relecture Filament (brouillons par défaut, aperçu, valider / rejeter avec motif, validation groupée)
 - [ ] Générateurs procéduraux maths (calcul)
 - [ ] Première banque rédigée et relue : français
 - [ ] Première banque rédigée et relue : maths
-- [ ] Test de contenu : tous les exercices validés respectent leur schéma
+- [x] Test de contenu : toutes les banques du dépôt s'importent sans erreur (schéma, cohérence, calculs, doublons) — 94 tests au total
 
 ### Phase 4 — Progression (2 à 3 jours)
 

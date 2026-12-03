@@ -4,6 +4,28 @@
 
 ---
 
+## 2026-12-03 (aube) — Plus d'IA dans le logiciel ; phase 3 : banques d'exercices
+
+**Fait**
+- Décision d'Erwan : aucune IA dans le logiciel (« vibe coder, pas appeler une IA tout le temps »). Retirés : `laravel/ai`, `app/Ai/`, `programme:extraire`, prompts, fixtures, skill Boost `ai-sdk-development`. Règle projet, plan (§1, §2, §3.3, §7 réécrite, §12, §13, §14, §15) et mémoire mis à jour.
+- Lots JSON `database/exercices/{matiere}/{notion}.json` : colonnes `ref` / `synchronise_le`, `exercices:importer` (lot invalide refusé en entier, idempotent par `ref`, ne réécrit pas un exercice modifié dans l'admin depuis le dernier export sauf `--forcer`, signale les orphelins), `exercices:exporter`.
+- Contrôles : doublons (empreinte), énoncé trop long (avertissement), recalcul des calculs simples (`VerificateurCalcul`, branché dans `RegistreTypes::valider`, donc aussi dans l'admin).
+- File de relecture : la table des exercices s'ouvre sur les brouillons ; actions Valider, Rejeter (motif obligatoire), validation groupée ; filtre par notion ; référence affichée.
+- Les 24 exercices de démo sont devenus 4 lots (exportés depuis la base locale, statut `valide` conservé) ; `DatabaseSeeder` lance `exercices:importer`.
+- Test instable corrigé (`cherche et trie les notions par matière` : la table est groupée par domaine, les noms aléatoires faussaient l'ordre).
+
+**Décisions**
+- Les fichiers JSON sont la source versionnée ; l'admin sert à relire. Circuit : rédiger en session → importer → relire dans l'admin → exporter → committer.
+- Clé de lot = nom du fichier (slug de notion) ; `ref` = `{notion}-{nn}`, attribuée aussi aux exercices saisis dans l'admin.
+
+**Pièges**
+- MySQL réordonne les clés des colonnes JSON : Eloquent voit alors le payload « modifié » (comparaison stricte des tableaux). L'import compare une forme canonique (clés triées) ; l'export remet les clés dans un ordre lisible (`ExporteurExercices::ORDRE_CLES`).
+- `bulletList()` de la console retire le point final des messages : en tenir compte dans `expectsOutputToContain`.
+
+**Prochaine étape** — Rédiger la première banque de français puis de maths (10 à 15 exercices par notion, en brouillon), qu'Erwan relit dans l'admin avant export. Générateurs procéduraux de calcul en parallèle.
+
+---
+
 ## 2026-12-03 (fin de nuit) — Phase 2 : moteur d'exercices simple
 
 **Fait**

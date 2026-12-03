@@ -1,0 +1,125 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-chateau-seigneurie-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "Le Moyen Âge commence en 476. En quelle année se termine-t-il ?",
+                "choix": [
+                    "1789",
+                    "1492",
+                    "1000"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On fait finir le Moyen Âge en 1492, l’année où Christophe Colomb arrive en Amérique."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "À quoi servait d’abord un château fort ?",
+                "choix": [
+                    "À protéger le seigneur et les habitants",
+                    "À accueillir des touristes",
+                    "À fabriquer le pain du village"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le château protège, mais il montre aussi la puissance du seigneur et c’est là qu’il vit."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "affirmation": "Les terres d’un seigneur forment une seigneurie."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "La seigneurie, ce sont les terres et les villages qui dépendent d’un seigneur."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-04",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "consigne": "Complète avec : donjon, douves, pont-levis.",
+                "texte": "Le ___ est la plus haute tour du château. Les ___ sont un fossé rempli d’eau. On les traverse par le ___.",
+                "choix": [
+                    [
+                        "donjon",
+                        "douves",
+                        "pont-levis"
+                    ],
+                    [
+                        "donjon",
+                        "douves",
+                        "pont-levis"
+                    ],
+                    [
+                        "donjon",
+                        "douves",
+                        "pont-levis"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "donjon"
+                    ],
+                    [
+                        "douves"
+                    ],
+                    [
+                        "pont-levis"
+                    ]
+                ]
+            },
+            "explication": "Le donjon est le dernier refuge ; les douves et le pont-levis empêchent d’approcher."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "affirmation": "Les paysans habitaient tous à l’intérieur du château."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Ils vivaient dans les villages de la seigneurie et se réfugiaient au château en cas de danger."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-06",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "Comment appelle-t-on le travail gratuit que les paysans devaient faire pour le seigneur ?",
+                "choix": [
+                    "la corvée",
+                    "la dîme",
+                    "le salaire"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La corvée est due au seigneur ; la dîme est une part des récoltes donnée à l’Église."
+        }
+    ]
+}

@@ -1,0 +1,110 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-faits-numeriques-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "Combien font 7 × 8 ?",
+                "choix": [
+                    "54",
+                    "56",
+                    "63",
+                    "48"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "7 × 8 = 56. Astuce : 5, 6, 7, 8 → 56 = 7 × 8.",
+            "indice": "7 × 8, c’est 7 × 4 doublé."
+        },
+        {
+            "ref": "maths-faits-numeriques-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "9 × 6 = …"
+            },
+            "solution": {
+                "reponses": [
+                    "54"
+                ]
+            },
+            "explication": "9 × 6 = 10 × 6 − 6 = 60 − 6 = 54.",
+            "indice": "9 × 6, c’est 10 × 6 moins 6."
+        },
+        {
+            "ref": "maths-faits-numeriques-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "Combien font 8 × 8 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "64"
+                ]
+            },
+            "explication": "8 × 8 = 64.",
+            "indice": "8 × 8, c’est 8 × 4 doublé : 32 + 32."
+        },
+        {
+            "ref": "maths-faits-numeriques-04",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "affirmation": "6 × 9 = 56."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "6 × 9 = 54. C’est 7 × 8 qui fait 56."
+        },
+        {
+            "ref": "maths-faits-numeriques-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "Lequel de ces nombres n’est pas dans la table de 4 ?",
+                "choix": [
+                    "24",
+                    "32",
+                    "30",
+                    "36"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "4 × 7 = 28 et 4 × 8 = 32 : 30 n’est pas dans la table de 4.",
+            "indice": "Les nombres de la table de 4 sont tous pairs… mais pas tous les nombres pairs sont dans la table de 4."
+        },
+        {
+            "ref": "maths-faits-numeriques-06",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "consigne": "Complète les égalités.",
+                "texte": "7 × ___ = 63 et ___ × 5 = 40"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "9"
+                    ],
+                    [
+                        "8"
+                    ]
+                ]
+            },
+            "explication": "7 × 9 = 63 et 8 × 5 = 40."
+        }
+    ]
+}

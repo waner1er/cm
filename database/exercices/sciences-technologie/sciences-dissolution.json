@@ -1,0 +1,98 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-dissolution-01",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "affirmation": "Le sel se dissout dans l’eau."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "On ne voit plus le sel, mais il est toujours là : l’eau est salée."
+        },
+        {
+            "ref": "sciences-dissolution-02",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "affirmation": "Le sable se dissout dans l’eau."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Le sable reste visible et finit par tomber au fond : il ne se dissout pas."
+        },
+        {
+            "ref": "sciences-dissolution-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "Lequel de ces solides ne se dissout pas dans l’eau ?",
+                "choix": [
+                    "le sucre",
+                    "le sel",
+                    "le café moulu"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les grains de café moulu restent dans l’eau : c’est pour ça qu’on utilise un filtre."
+        },
+        {
+            "ref": "sciences-dissolution-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "On ajoute du sel dans un verre d’eau, cuillère après cuillère. Que finit-il par se passer ?",
+                "choix": [
+                    "Le sel ne se dissout plus et reste au fond.",
+                    "L’eau devient solide.",
+                    "Le sel continue de disparaître pour toujours."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "L’eau ne peut dissoudre qu’une quantité limitée de sel : elle est saturée.",
+            "indice": "Une quantité d’eau ne peut pas dissoudre une quantité infinie de sel."
+        },
+        {
+            "ref": "sciences-dissolution-05",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "Comment dit-on d’une eau qui ne peut plus dissoudre de sel ? Elle est…"
+            },
+            "solution": {
+                "reponses": [
+                    "saturée",
+                    "saturee"
+                ],
+                "ignorer_accents": true
+            },
+            "explication": "Une eau saturée ne peut plus dissoudre de sel : le sel en trop reste au fond.",
+            "indice": "Le mot commence par « sat… »."
+        },
+        {
+            "ref": "sciences-dissolution-06",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "affirmation": "Quand le sucre est dissous dans l’eau, il a disparu."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Il est toujours là : l’eau a un goût sucré et la masse totale ne change pas."
+        }
+    ]
+}

@@ -18,7 +18,7 @@ beforeEach(function () {
 });
 
 it('montre l’aperçu d’un exercice tel que l’enfant le voit, avec la bonne réponse', function () {
-    $exercice = Exercise::factory()->texteATrous()->create([
+    $exercice = Exercise::factory()->texteATrous()->brouillon()->create([
         'indice' => 'Avec « nous », -ons.',
         'explication' => 'Nous allons : verbe aller.',
     ]);
@@ -49,7 +49,7 @@ it('crée un exercice dont le contenu respecte le schéma de son type', function
 });
 
 it('refuse une solution incohérente avec le contenu', function () {
-    $exercice = Exercise::factory()->create();
+    $exercice = Exercise::factory()->brouillon()->create();
 
     livewire(ManageExercises::class)
         ->callAction(TestAction::make(EditAction::class)->table($exercice), [
@@ -58,4 +58,51 @@ it('refuse une solution incohérente avec le contenu', function () {
         ->assertHasFormErrors(['solution']);
 
     expect($exercice->refresh()->solution)->toBe(['index' => 0]);
+});
+
+it('ouvre la file de relecture sur les brouillons', function () {
+    $brouillon = Exercise::factory()->brouillon()->create();
+    $valide = Exercise::factory()->create();
+
+    livewire(ManageExercises::class)
+        ->assertCanSeeTableRecords([$brouillon])
+        ->assertCanNotSeeTableRecords([$valide]);
+});
+
+it('valide un brouillon relu', function () {
+    $exercice = Exercise::factory()->brouillon()->create();
+
+    livewire(ManageExercises::class)
+        ->callAction(TestAction::make('valider')->table($exercice))
+        ->assertNotified('Exercice validé');
+
+    expect($exercice->refresh()->statut)->toBe(StatutExercice::Valide);
+});
+
+it('rejette un exercice avec un motif obligatoire', function () {
+    $exercice = Exercise::factory()->brouillon()->create();
+
+    livewire(ManageExercises::class)
+        ->callAction(TestAction::make('rejeter')->table($exercice), ['motif_rejet' => ''])
+        ->assertHasFormErrors(['motif_rejet' => 'required']);
+
+    expect($exercice->refresh()->statut)->toBe(StatutExercice::Brouillon);
+
+    livewire(ManageExercises::class)
+        ->callAction(TestAction::make('rejeter')->table($exercice), ['motif_rejet' => 'Deux bonnes réponses possibles'])
+        ->assertHasNoFormErrors();
+
+    expect($exercice->refresh())
+        ->statut->toBe(StatutExercice::Rejete)
+        ->motif_rejet->toBe('Deux bonnes réponses possibles');
+});
+
+it('valide plusieurs brouillons d’un coup', function () {
+    $brouillons = Exercise::factory()->brouillon()->count(2)->create();
+
+    livewire(ManageExercises::class)
+        ->selectTableRecords($brouillons)
+        ->callAction(TestAction::make('valider')->table()->bulk());
+
+    expect(Exercise::query()->valides()->count())->toBe(2);
 });

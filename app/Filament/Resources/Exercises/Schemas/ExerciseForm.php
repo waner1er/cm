@@ -9,6 +9,7 @@ use Filament\Forms\Components\CodeEditor;
 use Filament\Forms\Components\CodeEditor\Enums\Language;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
+use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Schema;
 
@@ -25,6 +26,12 @@ class ExerciseForm
     {
         return $schema
             ->components([
+                TextInput::make('ref')
+                    ->label('Référence')
+                    ->disabled()
+                    ->dehydrated(false)
+                    ->visibleOn('edit')
+                    ->columnSpanFull(),
                 Select::make('notion_id')
                     ->label('Notion')
                     ->relationship('notion', 'titre')

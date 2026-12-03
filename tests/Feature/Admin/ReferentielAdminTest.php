@@ -60,8 +60,9 @@ it('ajuste le titre, les objectifs et la période d’une notion', function () {
 });
 
 it('cherche et trie les notions par matière', function () {
-    $maths = Notion::factory()->for(Domain::factory()->for(Subject::factory()->create(['nom' => 'Mathématiques'])))->create();
-    $anglais = Notion::factory()->for(Domain::factory()->for(Subject::factory()->create(['nom' => 'Anglais'])))->create();
+    // Même nom de domaine : la table est groupée par domaine, seul le tri par matière doit jouer.
+    $maths = Notion::factory()->for(Domain::factory()->for(Subject::factory()->create(['nom' => 'Mathématiques']))->state(['nom' => 'Vocabulaire']))->create();
+    $anglais = Notion::factory()->for(Domain::factory()->for(Subject::factory()->create(['nom' => 'Anglais']))->state(['nom' => 'Vocabulaire']))->create();
 
     livewire(ManageNotions::class)
         ->sortTable('domain.subject.nom')

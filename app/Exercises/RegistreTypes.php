@@ -75,6 +75,9 @@ class RegistreTypes
             return $validateur->errors()->all();
         }
 
-        return $type->coherence($payload, $solution);
+        return [
+            ...$type->coherence($payload, $solution),
+            ...VerificateurCalcul::erreurs($slug, $payload, $solution),
+        ];
     }
 }

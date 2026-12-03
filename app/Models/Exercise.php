@@ -16,7 +16,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 /**
  * Exercice d'une notion. `payload` (ce que voit l'enfant) et `solution` suivent le schéma de son type.
  */
-#[Fillable(['notion_id', 'type', 'difficulte', 'payload', 'solution', 'explication', 'indice', 'statut', 'motif_rejet', 'source', 'modele_ia', 'genere_le'])]
+#[Fillable(['ref', 'notion_id', 'type', 'difficulte', 'payload', 'solution', 'explication', 'indice', 'statut', 'motif_rejet', 'source', 'synchronise_le'])]
 class Exercise extends Model
 {
     /** @use HasFactory<ExerciseFactory> */
@@ -33,8 +33,44 @@ class Exercise extends Model
             'difficulte' => 'integer',
             'statut' => StatutExercice::class,
             'source' => SourceExercice::class,
-            'genere_le' => 'datetime',
+            'synchronise_le' => 'datetime',
         ];
+    }
+
+    /**
+     * Un exercice créé sans référence (saisie dans l'admin) reçoit la suivante de sa notion.
+     */
+    protected static function booted(): void
+    {
+        static::creating(function (Exercise $exercice): void {
+            if (blank($exercice->ref)) {
+                $exercice->ref = self::prochaineRef($exercice->notion()->firstOrFail());
+            }
+        });
+    }
+
+    /**
+     * Référence suivante d'une notion : `{slug}-{nn}`, après le plus grand numéro existant.
+     */
+    public static function prochaineRef(Notion $notion): string
+    {
+        $prefixe = $notion->slug.'-';
+
+        $dernier = $notion->exercises()
+            ->pluck('ref')
+            ->filter(fn (?string $ref): bool => $ref !== null && preg_match('/^'.preg_quote($prefixe, '/').'\d+$/', $ref) === 1)
+            ->map(fn (string $ref): int => (int) substr($ref, strlen($prefixe)))
+            ->max() ?? 0;
+
+        return $prefixe.str_pad((string) ($dernier + 1), 2, '0', STR_PAD_LEFT);
+    }
+
+    /**
+     * Modifié (dans l'admin) depuis le dernier import ou export : un import ne doit pas l'écraser.
+     */
+    public function modifieDepuisSynchronisation(): bool
+    {
+        return $this->synchronise_le === null || $this->updated_at?->gt($this->synchronise_le);
     }
 
     /**

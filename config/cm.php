@@ -27,4 +27,16 @@ return [
         'yaml' => database_path('programme'),
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | Banques d'exercices
+    |--------------------------------------------------------------------------
+    |
+    | Lots JSON rédigés en session puis relus : {matiere}/{notion}.json.
+    | Lus par exercices:importer, réécrits par exercices:exporter.
+    |
+    */
+
+    'exercices' => database_path('exercices'),
+
 ];

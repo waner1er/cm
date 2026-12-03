@@ -24,3 +24,14 @@ it('rejette un exercice mal formé', function (string $type, array $payload, arr
     'trous : nombre incohérent' => ['texte_a_trous', ['texte' => 'Il ___ et ___.'], ['trous' => [['fait']]], '2 trou(s)'],
     'trous : solution absente des choix' => ['texte_a_trous', ['texte' => 'Il ___.', 'choix' => [['fais', 'fait']]], ['trous' => [['faisait']]], 'faisait'],
 ]);
+
+it('recalcule les énoncés qui sont un calcul simple', function (string $type, array $payload, array $solution, array $erreurs) {
+    expect($this->registre->valider($type, $payload, $solution))->toBe($erreurs);
+})->with([
+    'qcm juste' => ['qcm', ['question' => 'Combien font 7 × 8 ?', 'choix' => ['54', '56']], ['index' => 1], []],
+    'qcm faux' => ['qcm', ['question' => 'Combien font 7 × 8 ?', 'choix' => ['54', '56']], ['index' => 0], ['Calcul : le résultat est 56, pas 54.']],
+    'saisie décimale juste' => ['saisie_courte', ['question' => '12,5 + 3 = …'], ['reponses' => ['15,5']], []],
+    'saisie fausse' => ['saisie_courte', ['question' => 'Calcule : 100 − 37'], ['reponses' => ['73']], ['Calcul : le résultat est 63, pas 73.']],
+    'division' => ['saisie_courte', ['question' => '100 ÷ 8 = …'], ['reponses' => ['12,5']], []],
+    'énoncé qui n’est pas un calcul' => ['saisie_courte', ['question' => 'Léa a 3 billes et en gagne 4. Combien en a-t-elle ?'], ['reponses' => ['8']], []],
+]);

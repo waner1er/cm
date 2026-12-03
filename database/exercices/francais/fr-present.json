@@ -1,0 +1,118 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-present-01",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "consigne": "Choisis la bonne forme du verbe finir au présent.",
+                "texte": "Nous ___ nos devoirs avant le dîner.",
+                "choix": [
+                    [
+                        "finissons",
+                        "finissez",
+                        "finissent"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "finissons"
+                    ]
+                ]
+            },
+            "explication": "Avec « nous », les verbes en -ir comme finir prennent -issons."
+        },
+        {
+            "ref": "fr-present-02",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Les enfants ___ dans la cour. (jouer)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "jouent"
+                    ]
+                ]
+            },
+            "explication": "« Les enfants » = ils : ils jouent, avec -ent à la fin.",
+            "indice": "Le sujet est au pluriel : remplace-le par « ils »."
+        },
+        {
+            "ref": "fr-present-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "Conjugue le verbe aller au présent avec « ils »."
+            },
+            "solution": {
+                "reponses": [
+                    "ils vont",
+                    "vont"
+                ]
+            },
+            "explication": "Aller est irrégulier : je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "indice": "Ça rime avec « ils font »."
+        },
+        {
+            "ref": "fr-present-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "question": "Quelle phrase est au présent ?",
+                "choix": [
+                    "Je mangerai une pomme.",
+                    "Je mange une pomme.",
+                    "Je mangeais une pomme."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Je mangerai » est au futur, « je mangeais » à l’imparfait."
+        },
+        {
+            "ref": "fr-present-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "affirmation": "« Vous faites » est le verbe faire conjugué au présent."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+        },
+        {
+            "ref": "fr-present-06",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "valide",
+            "payload": {
+                "consigne": "Conjugue lire puis écrire au présent.",
+                "texte": "Tu ___ un livre et elle ___ une lettre."
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "lis"
+                    ],
+                    [
+                        "écrit"
+                    ]
+                ]
+            },
+            "explication": "Tu lis (avec un s), elle écrit (avec un t).",
+            "indice": "Avec « tu », le verbe finit presque toujours par -s."
+        }
+    ]
+}
