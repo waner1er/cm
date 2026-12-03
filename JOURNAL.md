@@ -4,6 +4,30 @@
 
 ---
 
+## 2026-12-03 (fin de nuit) — Phase 2 : moteur d'exercices simple
+
+**Fait**
+- Tables `exercises`, `practice_sessions`, `attempts` + modèles, factories (états `brouillon`, `vraiFaux`, `saisieCourte`, `texteATrous`).
+- Moteur : `ExerciseType`, `GradeResult`, `Normaliseur` (casse, espaces, apostrophes, accents en option, nombres au format français), `RegistreTypes` (singleton, `valider()`), 4 types : QCM, vrai/faux, saisie courte, texte à trous (score partiel).
+- Composants Blade `x-exercices.*`, page `pages::seance` (`/seances/{id}` : progression, indice, correction immédiate, explication), page `pages::bilan` (réponses justes, points, rejouer), bouton « S'entraîner » sur la page matière pour les notions qui ont des exercices validés.
+- Admin : ressource Exercices (formulaire JSON validé par le registre, filtres, action « Aperçu »). Thème Filament `resources/css/filament/admin/theme.css` créé pour que les classes Tailwind des composants d'exercice soient compilées dans le panel.
+- `ExercicesDemoSeeder` (24 exercices saisis à la main, appelé par `DatabaseSeeder`) ; lancé sur la base MySQL locale.
+- Tests : 77 au vert (séance complète, score partiel, réponse manquante, séance d'un autre enfant → 404, aperçu et validation admin).
+
+**Décisions**
+- Composants d'exercice en Blade, pas en Livewire (§5.1) : un seul composant Livewire par séance, solution jamais envoyée au navigateur avant la correction.
+- Indice : −3 points sur 10 (§8.3). Points = base de l'XP de la phase 7.
+- Séance d'un autre enfant : 404 plutôt que 403 (ne pas confirmer l'existence).
+- Une séance reprise reprend à la première question sans tentative.
+
+**Pièges**
+- `Subject` a `slug` comme clé de route : `route('enfant.matiere', $seance->subject)`, pas l'id.
+- Les vues personnalisées dans Filament n'ont pas les classes Tailwind de l'app sans thème de panel : `make:filament-theme admin --skip-install` puis `@source` vers `components/exercices`, et `npm run build`.
+
+**Prochaine étape** — Phase 3, repensée sans API payante (§15) : format d'export/import des lots JSON (`exercices:importer`), contrôles automatiques PHP, file de relecture Filament, puis rédaction des premières banques dans la session Claude Code.
+
+---
+
 ## 2026-12-03 (nuit) — Phase 1 : PDF officiels et brouillons du référentiel
 
 **Fait**

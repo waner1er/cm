@@ -22,7 +22,9 @@ class NotionsTable
                     ->searchable()
                     ->description(fn (Notion $record): string => $record->slug),
                 TextColumn::make('domain.subject.nom')
-                    ->label('Matière'),
+                    ->label('Matière')
+                    ->searchable()
+                    ->sortable(),
                 TextColumn::make('periode')
                     ->label('Période')
                     ->badge()

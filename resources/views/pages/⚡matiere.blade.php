@@ -1,6 +1,9 @@
 <?php
 
+use App\Models\Notion;
+use App\Models\PracticeSession;
 use App\Models\Subject;
+use App\Support\SessionEnfant;
 use Illuminate\Database\Eloquent\Collection;
 use Livewire\Attributes\Computed;
 use Livewire\Component;
@@ -11,7 +14,24 @@ new class extends Component
 
     public function mount(Subject $subject): void
     {
-        $this->subject = $subject->load('domains.notions');
+        $this->subject = $subject->load([
+            'domains.notions' => fn ($query) => $query->withCount(['exercises as exercices_valides_count' => fn ($exercices) => $exercices->valides()]),
+        ]);
+    }
+
+    /**
+     * Lance une séance d'entraînement libre sur une notion de cette matière.
+     */
+    public function entrainer(int $notionId): void
+    {
+        $enfant = SessionEnfant::enfant(request()) ?? abort(403);
+        $notion = Notion::query()
+            ->whereRelation('domain', 'subject_id', $this->subject->id)
+            ->findOrFail($notionId);
+
+        $seance = PracticeSession::demarrer($enfant, $notion) ?? abort(404);
+
+        $this->redirectRoute('enfant.seance', $seance, navigate: true);
     }
 
     /**
@@ -65,9 +85,14 @@ new class extends Component
                         <details class="group rounded-xl border border-slate-200 bg-white p-4">
                             <summary class="flex cursor-pointer list-none items-center justify-between gap-3">
                                 <span class="font-medium">{{ $notion->titre }}</span>
-                                @if ($notion->periode)
-                                    <span class="shrink-0 rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-600">{{ $notion->periode }}</span>
-                                @endif
+                                <span class="flex shrink-0 items-center gap-2">
+                                    @if ($notion->exercices_valides_count > 0)
+                                        <span class="rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-800">{{ $notion->exercices_valides_count }} exercice{{ $notion->exercices_valides_count > 1 ? 's' : '' }}</span>
+                                    @endif
+                                    @if ($notion->periode)
+                                        <span class="rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-600">{{ $notion->periode }}</span>
+                                    @endif
+                                </span>
                             </summary>
 
                             <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-600">
@@ -75,6 +100,16 @@ new class extends Component
                                     <li>{{ $objectif }}</li>
                                 @endforeach
                             </ul>
+
+                            @if ($notion->exercices_valides_count > 0)
+                                <button
+                                    type="button"
+                                    wire:click="entrainer({{ $notion->id }})"
+                                    class="mt-4 rounded-xl px-5 py-2 font-semibold text-white {{ $subject->classeCouleur() }}"
+                                >
+                                    S'entraîner
+                                </button>
+                            @endif
                         </details>
                     </li>
                 @endforeach

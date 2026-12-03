@@ -12,7 +12,8 @@ class DatabaseSeeder extends Seeder
 
     /**
      * Données de développement : un parent admin (admin@admin.com / password)
-     * et un profil enfant (PIN 1234), puis le référentiel relu (database/programme/*.yaml).
+     * et un profil enfant (PIN 1234), puis le référentiel relu (database/programme/*.yaml)
+     * et quelques exercices de démonstration.
      */
     public function run(): void
     {
@@ -29,5 +30,7 @@ class DatabaseSeeder extends Seeder
         ]);
 
         $this->command->call('programme:importer');
+
+        $this->call(ExercicesDemoSeeder::class);
     }
 }

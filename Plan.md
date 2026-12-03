@@ -12,7 +12,7 @@
 |---|---|
 | 0 — Socle | ✅ terminée |
 | 1 — Référentiel | ✅ terminée |
-| 2 — Moteur d'exercices simple | 🟡 en cours |
+| 2 — Moteur d'exercices simple | ✅ terminée |
 | 3 — Génération IA | ⬜ |
 | 4 — Progression | ⬜ |
 | 5 — Types interactifs | ⬜ |
@@ -142,11 +142,12 @@ subjects               id, slug, nom, couleur, icone, ordre
 domains                id, subject_id, slug, nom, ordre
 notions                id, domain_id, slug, titre, objectifs (json), periode, ordre
 exercises              id, notion_id, type, difficulte (1-3), payload (json),
-                       solution (json), explication, statut (brouillon|valide|rejete),
-                       source (ia|manuel), modele_ia, genere_le
-sessions               id, child_id, subject_id, notion_id?, debut, fin, score
-attempts               id, session_id, exercise_id, reponse (json), correct (bool|null),
-                       score (0-1), duree_ms, indice_utilise
+                       solution (json), explication, indice, statut (brouillon|valide|rejete),
+                       motif_rejet, source (ia|manuel|generateur), modele_ia, genere_le
+practice_sessions      id, child_id, subject_id, notion_id?, mode (libre|mission),
+                       exercices (json : ids dans l'ordre), debut, fin, score
+attempts               id, practice_session_id, exercise_id, reponse (json), correct (bool|null),
+                       score (0-1), duree_ms, indice_utilise — unique (séance, exercice)
 drawings               id, attempt_id, chemin_png, statut (en_attente|corrige|valide),
                        note_parent, commentaire_parent
 notion_mastery         child_id, notion_id, score (0-100), boite_leitner (1-5),
@@ -154,6 +155,8 @@ notion_mastery         child_id, notion_id, score (0-100), boite_leitner (1-5),
 rewards                child_id, type (badge|zone|tenue), slug, obtenu_le
 daily_streaks          child_id, date, exercices_faits
 ```
+
+Les séances s'appellent `practice_sessions` (modèle `PracticeSession`) : la table `sessions` est celle des sessions HTTP de Laravel.
 
 Les `payload` et `solution` sont validés par un schéma propre à chaque type d'exercice (classe PHP dédiée, voir §5).
 
@@ -163,7 +166,11 @@ Les `payload` et `solution` sont validés par un schéma propre à chaque type d
 
 ### 5.1 Principe
 
-Un **type d'exercice** = une classe PHP + un composant Livewire.
+Un **type d'exercice** = une classe PHP (`app/Exercises/Types/`) + un composant Blade anonyme (`resources/views/components/exercices/{type}.blade.php`).
+
+Décision phase 2 : les composants d'exercice sont des composants **Blade**, pas Livewire. La page de séance (`pages::seance`) est le seul composant Livewire ; elle lie la réponse via `wire:model="reponse.…"` (prop `modele`) et garde la solution côté serveur jusqu'à la correction. Le même composant sert à l'aperçu admin (sans `modele`, avec la solution affichée). Les types de la phase 5 qui ont besoin de JS (glisser-déposer, JSXGraph) utiliseront Alpine dans leur composant Blade.
+
+Le registre `App\Exercises\RegistreTypes` (singleton) liste les types, fournit les libellés et `valider($type, $payload, $solution)` (règles Laravel + `coherence()` qui croise contenu et solution). En plus de l'interface ci-dessous, chaque type a `libelle()`, `coherence()` et `estRepondu()`.
 
 ```php
 interface ExerciseType
@@ -295,7 +302,7 @@ Système **Leitner** simple (5 boîtes) par notion : une notion maîtrisée revi
 
 - 10 exercices, environ 10 minutes. Court volontairement.
 - Retour immédiat après chaque réponse, avec **explication** générée avec l'exercice.
-- **Indice** disponible (coûte un peu de points, jamais bloquant).
+- **Indice** disponible (coûte un peu de points, jamais bloquant). Barème phase 2 : 10 points × score de l'exercice, moins 3 si l'indice a été affiché, jamais négatif (`Attempt::points()`). Les points serviront de base à l'XP (phase 7).
 - Mode « Entraînement libre » (je choisis ma notion) et mode « Mission du jour » (mélange révisions + notion en cours, proposé par le système).
 
 ### 8.4 Ce que l'enfant voit de son évolution
@@ -490,19 +497,19 @@ resources/svg/schemas/         (schémas à légender)
 
 ### Phase 2 — Moteur d'exercices simple (3 à 4 jours)
 
-- [ ] Migrations et modèles `exercises`, `sessions`, `attempts`
-- [ ] Interface `ExerciseType` + `GradeResult` + registre des types
-- [ ] Type `qcm` (classe + composant + tests)
-- [ ] Type `vrai_faux` (classe + composant + tests)
-- [ ] Type `saisie_courte` avec normalisation (classe + composant + tests)
-- [ ] Type `texte_a_trous` (classe + composant + tests)
-- [ ] Séance de 10 exercices (barre de progression, retour immédiat, explication)
-- [ ] Indice (coût en points, non bloquant)
-- [ ] Enregistrement des tentatives (réponse, score, durée, indice)
-- [ ] Écran de fin de séance (bilan)
-- [ ] Exercices saisis à la main pour tester (seeder)
-- [ ] Prévisualisation d'un exercice dans l'admin
-- [ ] Test Livewire : déroulé d'une séance complète
+- [x] Migrations et modèles `exercises`, `sessions`, `attempts` — table `practice_sessions` (voir §4)
+- [x] Interface `ExerciseType` + `GradeResult` + registre des types
+- [x] Type `qcm` (classe + composant + tests)
+- [x] Type `vrai_faux` (classe + composant + tests)
+- [x] Type `saisie_courte` avec normalisation (classe + composant + tests)
+- [x] Type `texte_a_trous` (classe + composant + tests)
+- [x] Séance de 10 exercices (barre de progression, retour immédiat, explication)
+- [x] Indice (coût en points, non bloquant)
+- [x] Enregistrement des tentatives (réponse, score, durée, indice)
+- [x] Écran de fin de séance (bilan)
+- [x] Exercices saisis à la main pour tester (seeder) — `ExercicesDemoSeeder` : 24 exercices sur 4 notions (tables, présent, dissolution, château fort)
+- [x] Prévisualisation d'un exercice dans l'admin — action « Aperçu » de la ressource Exercices (thème Filament admin compilé par Vite)
+- [x] Test Livewire : déroulé d'une séance complète (77 tests au total)
 
 ### Phase 3 — Génération IA (3 à 4 jours)
 

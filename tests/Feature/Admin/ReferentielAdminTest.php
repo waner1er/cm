@@ -58,3 +58,15 @@ it('ajuste le titre, les objectifs et la période d’une notion', function () {
         ->periode->toBe('P3')
         ->types_exercices->toBe(['qcm', 'droite_graduee']);
 });
+
+it('cherche et trie les notions par matière', function () {
+    $maths = Notion::factory()->for(Domain::factory()->for(Subject::factory()->create(['nom' => 'Mathématiques'])))->create();
+    $anglais = Notion::factory()->for(Domain::factory()->for(Subject::factory()->create(['nom' => 'Anglais'])))->create();
+
+    livewire(ManageNotions::class)
+        ->sortTable('domain.subject.nom')
+        ->assertCanSeeTableRecords([$anglais, $maths], inOrder: true)
+        ->searchTable('Mathé')
+        ->assertCanSeeTableRecords([$maths])
+        ->assertCanNotSeeTableRecords([$anglais]);
+});

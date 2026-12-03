@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use App\Ai\Commands\ExtraireProgrammeCommand;
+use App\Exercises\RegistreTypes;
 use Illuminate\Support\ServiceProvider;
 use Laravel\Ai\Contracts\Agent;
 
@@ -13,6 +14,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
+        $this->app->singleton(RegistreTypes::class);
+
         $this->enregistrerCommandesIa();
     }
 

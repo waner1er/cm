@@ -8,4 +8,6 @@ Route::livewire('/', 'pages::profils')->name('enfant.profils');
 Route::middleware('enfant')->group(function () {
     Route::livewire('/accueil', 'pages::accueil')->name('enfant.accueil');
     Route::livewire('/matieres/{subject}', 'pages::matiere')->name('enfant.matiere');
+    Route::livewire('/seances/{practiceSession}', 'pages::seance')->name('enfant.seance');
+    Route::livewire('/seances/{practiceSession}/bilan', 'pages::bilan')->name('enfant.bilan');
 });
