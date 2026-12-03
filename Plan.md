@@ -11,8 +11,8 @@
 | Phase | Statut |
 |---|---|
 | 0 — Socle | ✅ terminée |
-| 1 — Référentiel | 🟡 code et brouillons faits, relecture des 7 YAML à faire |
-| 2 — Moteur d'exercices simple | ⬜ |
+| 1 — Référentiel | ✅ terminée |
+| 2 — Moteur d'exercices simple | 🟡 en cours |
 | 3 — Génération IA | ⬜ |
 | 4 — Progression | ⬜ |
 | 5 — Types interactifs | ⬜ |
@@ -476,14 +476,14 @@ resources/svg/schemas/         (schémas à légender)
 - [x] Commande `programme:extraire {matiere}` (PDF → YAML via IA) — testée avec fake, pas encore lancée sur un vrai PDF
 - [x] Commande `programme:importer` (YAML → base, idempotente par `slug`)
 - [x] Brouillons YAML rédigés à partir des PDF, dans la session Claude Code (sans API), validés par l'import : 7 matières, 28 domaines, 168 notions
-- [ ] YAML relus :
-  - [ ] Français (40 notions)
-  - [ ] Mathématiques (45 notions)
-  - [ ] Histoire-géographie (16 notions)
-  - [ ] Sciences et technologie (20 notions) — trancher la notion « puberté »
-  - [ ] Anglais (23 notions) — programme générique des langues traduit en notions d'anglais
-  - [ ] EMC (10 notions)
-  - [ ] Arts (14 notions) — programme cycle 3 sans attendus CM1, notions déduites
+- [x] YAML relus et validés par Erwan le 03/12/2026 :
+  - [x] Français (40 notions)
+  - [x] Mathématiques (45 notions)
+  - [x] Histoire-géographie (16 notions)
+  - [x] Sciences et technologie (20 notions) — notion « puberté » conservée
+  - [x] Anglais (23 notions) — programme générique des langues traduit en notions d'anglais
+  - [x] EMC (10 notions)
+  - [x] Arts (14 notions) — programme cycle 3 sans attendus CM1, notions déduites
 - [x] Espace enfant : onglets matières → domaines → notions (navigation sans exercices) — `/matieres/{slug}`
 - [x] Admin Filament : lecture + ajustement du référentiel — matières et notions (domaines en lecture via les notions)
 - [x] Tests : import idempotent, navigation (16 tests, 41 au total)
