@@ -3,12 +3,14 @@
 namespace App\Models;
 
 use App\Exercises\RegistreGenerateurs;
+use App\Progression\SuiviProgression;
 use Database\Factories\PracticeSessionFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Support\Collection;
 
 /**
  * Séance d'entraînement d'un enfant : une liste ordonnée d'exercices tirée au lancement.
@@ -71,25 +73,12 @@ class PracticeSession extends Model
     }
 
     /**
-     * Ouvre une séance d'entraînement libre sur une notion : jusqu'à TAILLE exercices validés, tirés au hasard.
-     * Une notion qui a un générateur procédural prend au plus la moitié de ses exercices rédigés,
-     * et le générateur complète la séance. Renvoie null s'il n'y a aucun exercice à proposer.
+     * Ouvre une séance d'entraînement libre sur une notion, à la difficulté du palier de l'enfant.
+     * Renvoie null s'il n'y a aucun exercice à proposer.
      */
     public static function demarrer(Child $enfant, Notion $notion): ?self
     {
-        $generateurs = app(RegistreGenerateurs::class);
-        $avecGenerateur = $generateurs->pour($notion->slug) !== null;
-
-        $exercices = $notion->exercises()->valides()->rediges()
-            ->inRandomOrder()
-            ->limit($avecGenerateur ? intdiv(self::TAILLE, 2) : self::TAILLE)
-            ->pluck('id');
-
-        if ($avecGenerateur) {
-            $exercices = $exercices
-                ->merge($generateurs->generer($notion, self::TAILLE - $exercices->count())->modelKeys())
-                ->shuffle();
-        }
+        $exercices = self::tirerExercices($notion, self::TAILLE, $enfant->palier($notion)->difficulte());
 
         if ($exercices->isEmpty()) {
             return null;
@@ -105,14 +94,47 @@ class PracticeSession extends Model
     }
 
     /**
-     * Clôt la séance : score moyen des tentatives.
+     * Ids d'exercices validés d'une notion, au hasard, en commençant par ceux de la difficulté visée.
+     * Une notion qui a un générateur procédural prend au plus la moitié de ses exercices rédigés,
+     * et le générateur complète à la difficulté visée.
+     *
+     * @return Collection<int, int>
+     */
+    public static function tirerExercices(Notion $notion, int $nombre, int $difficulte): Collection
+    {
+        $generateurs = app(RegistreGenerateurs::class);
+        $avecGenerateur = $generateurs->pour($notion->slug) !== null;
+
+        $exercices = $notion->exercises()->valides()->rediges()
+            ->orderByRaw('abs(difficulte - ?)', [$difficulte])
+            ->inRandomOrder()
+            ->limit($avecGenerateur ? intdiv($nombre, 2) : $nombre)
+            ->pluck('id');
+
+        if ($avecGenerateur) {
+            $exercices = $exercices->merge(
+                $generateurs->generer($notion, $nombre - $exercices->count(), difficulte: $difficulte)->modelKeys(),
+            );
+        }
+
+        return $exercices->shuffle()->values();
+    }
+
+    /**
+     * Clôt la séance (score moyen des tentatives) et met à jour la maîtrise des notions travaillées.
      */
     public function terminer(): void
     {
+        if ($this->estTerminee()) {
+            return;
+        }
+
         $this->update([
             'fin' => now(),
             'score' => round((float) $this->attempts()->avg('score'), 3),
         ]);
+
+        app(SuiviProgression::class)->enregistrerSeance($this);
     }
 
     public function points(): int

@@ -101,9 +101,9 @@ class RegistreGenerateurs
      *
      * @return Collection<int, Exercise>
      */
-    public function generer(Notion $notion, int $nombre, ?Randomizer $hasard = null): Collection
+    public function generer(Notion $notion, int $nombre, ?Randomizer $hasard = null, ?int $difficulte = null): Collection
     {
-        return Collection::make($this->tirer($notion->slug, $nombre, $hasard))
+        return Collection::make($this->tirer($notion->slug, $nombre, $hasard, $difficulte))
             ->map(fn (ExerciceGenere $genere): Exercise => Exercise::query()->firstOrCreate(
                 ['ref' => $genere->ref($notion->slug)],
                 [

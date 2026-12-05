@@ -156,7 +156,7 @@ new class extends Component
 
 <div class="space-y-6">
     <div class="flex items-center justify-between gap-4">
-        <a href="{{ route('enfant.matiere', $seance->subject) }}" wire:navigate class="text-sm text-slate-600 underline">← Arrêter</a>
+        <a href="{{ $seance->subject ? route('enfant.matiere', $seance->subject) : route('enfant.accueil') }}" wire:navigate class="text-sm text-slate-600 underline">← Arrêter</a>
         <span class="text-sm font-medium text-slate-600">Exercice {{ $position + 1 }} sur {{ $this->total() }}</span>
     </div>
 

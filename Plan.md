@@ -14,7 +14,7 @@
 | 1 — Référentiel               | ✅ terminée |
 | 2 — Moteur d'exercices simple | ✅ terminée |
 | 3 — Banques d'exercices       | 🟡 rédigée, relectures en attente |
-| 4 — Progression               | ⬜          |
+| 4 — Progression               | ✅ terminée |
 | 5 — Types interactifs         | ⬜          |
 | 6 — Dessin                    | ⬜          |
 | 7 — Ludification              | ⬜          |
@@ -157,7 +157,7 @@ notions                id, domain_id, slug, titre, objectifs (json), periode, or
 exercises              id, notion_id, type, difficulte (1-3), payload (json),
                        solution (json), explication, indice, statut (brouillon|valide|rejete),
                        motif_rejet, source (ia|manuel|generateur), modele_ia, genere_le
-practice_sessions      id, child_id, subject_id, notion_id?, mode (libre|mission),
+practice_sessions      id, child_id, subject_id? (null pour une mission), notion_id?, mode (libre|mission),
                        exercices (json : ids dans l'ordre), debut, fin, score
 attempts               id, practice_session_id, exercise_id, reponse (json), correct (bool|null),
                        score (0-1), duree_ms, indice_utilise — unique (séance, exercice)
@@ -340,6 +340,14 @@ Système **Leitner** simple (5 boîtes) par notion : une notion maîtrisée revi
 - Retour immédiat après chaque réponse, avec **explication** générée avec l'exercice.
 - **Indice** disponible (coûte un peu de points, jamais bloquant). Barème phase 2 : 10 points × score de l'exercice, moins 3 si l'indice a été affiché, jamais négatif (`Attempt::points()`). Les points serviront de base à l'XP (phase 7).
 - Mode « Entraînement libre » (je choisis ma notion) et mode « Mission du jour » (mélange révisions + notion en cours, proposé par le système).
+
+Décisions phase 4 (code dans `app/Progression/`) :
+- **Score de maîtrise** (`MasteryCalculator`) : les 20 dernières tentatives de la notion, poids 20 pour la plus récente jusqu'à 1 ; une place vide compte zéro, donc une séance de 10 sans faute donne 74 (« Acquis ») et il en faut deux pour « Maîtrisé ». Une réponse avec indice compte pour 70 %. Le score est recalculé à chaque fin de séance (`SuiviProgression`) : rien d'autre n'est stocké, et le score à une date passée se recalcule (« ça progresse »).
+- **Paliers** : Découverte 0-39, En cours 40-69, Acquis 70-89, Maîtrisé 90-100. Difficulté visée : 1, 2, 3, 3. Les exercices rédigés sont pris en commençant par la difficulté visée ; les générateurs tirent à cette difficulté.
+- **Leitner** (`LeitnerScheduler`) : boîte 1 = en apprentissage, sans révision. Une séance est réussie à 80 % sur la notion. Réussie et notion acquise : boîte suivante, révision à J+3 / 7 / 15 / 30. Ratée : boîte précédente (retour en boîte 1 = plus de révision prévue). Réussir avant la date de révision ne fait pas monter.
+- **Mission du jour** (`MissionDuJour`) : jusqu'à 3 révisions échues (2 exercices chacune), puis la notion en cours (dernière travaillée non acquise, sinon première notion non commencée de la période scolaire ou d'une période passée, dans l'ordre du programme) qui complète à 10. Sans notion en cours, les révisions se partagent la séance. Une seule mission par jour (reprise si elle n'est pas finie). Séance sans matière (`subject_id` null).
+- **Pourcentage d'une matière** : moyenne des scores de toutes ses notions, une notion jamais travaillée compte zéro (le pourcentage monte au fil de l'année).
+- **Notion en difficulté** (espace parent) : moins de 60 % de réussite sur au moins 5 réponses des 30 derniers jours.
 
 ### 8.4 Ce que l'enfant voit de son évolution
 
@@ -565,15 +573,15 @@ resources/svg/schemas/         (schémas à légender)
 
 ### Phase 4 — Progression (2 à 3 jours)
 
-- [ ] Migration `notion_mastery`
-- [ ] `MasteryCalculator` (moyenne glissante pondérée, 4 paliers) + tests
-- [ ] Difficulté adaptée au palier
-- [ ] `LeitnerScheduler` (5 boîtes, J+3/7/15/30) + tests
-- [ ] Mode « Entraînement libre »
-- [ ] Mode « Mission du jour » (révisions + notion en cours)
-- [ ] Écran « Ma progression » (carte des notions, % par matière, historique de la semaine)
-- [ ] Tableau de bord parent (temps, séances, matières, notions en difficulté)
-- [ ] Fiche enfant parent (maîtrise par notion, historique des tentatives)
+- [x] Migration `notion_mastery` (+ `practice_sessions.subject_id` facultatif pour les missions)
+- [x] `MasteryCalculator` (moyenne glissante pondérée, 4 paliers) + tests
+- [x] Difficulté adaptée au palier
+- [x] `LeitnerScheduler` (5 boîtes, J+3/7/15/30) + tests
+- [x] Mode « Entraînement libre » — page matière : palier de chaque notion, séance à la difficulté du palier
+- [x] Mode « Mission du jour » (révisions + notion en cours) — carte sur l'accueil, une mission par jour, bilan sans matière
+- [x] Écran « Ma progression » (carte des notions, % par matière, historique de la semaine) — `/progression`, + palier des notions dans le bilan
+- [x] Tableau de bord parent (temps, séances, matières, notions en difficulté) — widget `ActiviteEnfants`
+- [x] Fiche enfant parent (maîtrise par notion, historique des tentatives) — page « Suivi » : activité, % par matière, maîtrise par notion (filtres matière / palier), réponses en clair (197 tests au total)
 
 ### Phase 5 — Types interactifs (4 à 5 jours)
 

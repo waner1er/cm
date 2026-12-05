@@ -2,8 +2,12 @@
 
 namespace App\Models;
 
+use App\Exercises\RegistreGenerateurs;
+use Carbon\CarbonInterface;
 use Database\Factories\NotionFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
+use Illuminate\Database\Eloquent\Attributes\Scope;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -47,6 +51,33 @@ class Notion extends Model
         ];
     }
 
+    /**
+     * Période scolaire d'une date (juillet et août comptent comme la fin d'année).
+     */
+    public static function periodeDe(CarbonInterface $date): string
+    {
+        return match (true) {
+            $date->month >= 9 && $date->month <= 10 => 'P1',
+            $date->month >= 11 => 'P2',
+            $date->month <= 2 => 'P3',
+            $date->month <= 4 => 'P4',
+            default => 'P5',
+        };
+    }
+
+    /**
+     * Notions sur lesquelles on peut s'entraîner : exercices rédigés validés ou générateur procédural.
+     *
+     * @param  Builder<Notion>  $query
+     */
+    #[Scope]
+    protected function entrainables(Builder $query): void
+    {
+        $query->where(fn (Builder $notions) => $notions
+            ->whereHas('exercises', fn (Builder $exercices) => $exercices->valides()->rediges())
+            ->orWhereIn('slug', app(RegistreGenerateurs::class)->notions()));
+    }
+
     public function getRouteKeyName(): string
     {
         return 'slug';
@@ -66,5 +97,13 @@ class Notion extends Model
     public function exercises(): HasMany
     {
         return $this->hasMany(Exercise::class);
+    }
+
+    /**
+     * @return HasMany<NotionMastery, $this>
+     */
+    public function masteries(): HasMany
+    {
+        return $this->hasMany(NotionMastery::class);
     }
 }

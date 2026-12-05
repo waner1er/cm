@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Progression\Palier;
 use Database\Factories\ChildFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Hidden;
@@ -9,6 +10,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\HasManyThrough;
 use Illuminate\Support\Facades\Hash;
 
 /**
@@ -61,6 +63,30 @@ class Child extends Model
     public function practiceSessions(): HasMany
     {
         return $this->hasMany(PracticeSession::class);
+    }
+
+    /**
+     * @return HasManyThrough<Attempt, PracticeSession, $this>
+     */
+    public function attempts(): HasManyThrough
+    {
+        return $this->hasManyThrough(Attempt::class, PracticeSession::class);
+    }
+
+    /**
+     * @return HasMany<NotionMastery, $this>
+     */
+    public function notionMasteries(): HasMany
+    {
+        return $this->hasMany(NotionMastery::class);
+    }
+
+    /**
+     * Palier atteint sur une notion (Découverte si elle n'a jamais été travaillée).
+     */
+    public function palier(Notion $notion): Palier
+    {
+        return $this->notionMasteries()->where('notion_id', $notion->id)->first()?->palier() ?? Palier::Decouverte;
     }
 
     public function verifierPin(string $pin): bool

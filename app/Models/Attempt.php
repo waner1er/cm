@@ -58,6 +58,22 @@ class Attempt extends Model
     }
 
     /**
+     * Réponse de l'enfant en clair (choix du QCM, Vrai/Faux, texte saisi, trous remplis).
+     */
+    public function reponseLisible(): string
+    {
+        $reponse = $this->reponse ?? [];
+
+        return match (true) {
+            isset($reponse['index']) => (string) ($this->exercise->payload['choix'][$reponse['index']] ?? '—'),
+            array_key_exists('valeur', $reponse) => filter_var($reponse['valeur'], FILTER_VALIDATE_BOOLEAN) ? 'Vrai' : 'Faux',
+            isset($reponse['texte']) => (string) $reponse['texte'],
+            isset($reponse['trous']) => implode(' · ', array_map(strval(...), $reponse['trous'])),
+            default => '—',
+        };
+    }
+
+    /**
      * Points gagnés : proportionnels au score, moins le coût de l'indice.
      */
     public function points(): int

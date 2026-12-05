@@ -1,9 +1,13 @@
 <?php
 
 use App\Models\Child;
+use App\Models\Notion;
+use App\Models\PracticeSession;
 use App\Models\Subject;
-use Illuminate\Database\Eloquent\Collection;
+use App\Progression\MissionDuJour;
 use App\Support\SessionEnfant;
+use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Support\Collection as SupportCollection;
 use Livewire\Attributes\Computed;
 use Livewire\Attributes\Title;
 use Livewire\Component;
@@ -23,6 +27,34 @@ new #[Title('Accueil')] class extends Component
     public function matieres(): Collection
     {
         return Subject::query()->orderBy('ordre')->withCount('notions')->get();
+    }
+
+    /**
+     * La mission déjà lancée aujourd'hui (terminée ou non).
+     */
+    #[Computed]
+    public function mission(): ?PracticeSession
+    {
+        return $this->enfant ? app(MissionDuJour::class)->duJour($this->enfant) : null;
+    }
+
+    /**
+     * Ce que contiendrait la mission si elle était lancée maintenant.
+     *
+     * @return array{revisions: SupportCollection<int, Notion>, en_cours: ?Notion}
+     */
+    #[Computed]
+    public function programmeMission(): array
+    {
+        return app(MissionDuJour::class)->composer($this->enfant);
+    }
+
+    public function lancerMission(): void
+    {
+        $enfant = SessionEnfant::enfant(request()) ?? abort(403);
+        $mission = app(MissionDuJour::class)->demarrer($enfant) ?? abort(404);
+
+        $this->redirectRoute($mission->estTerminee() ? 'enfant.bilan' : 'enfant.seance', $mission, navigate: true);
     }
 
     public function changerDeProfil(): void
@@ -46,6 +78,39 @@ new #[Title('Accueil')] class extends Component
         <button type="button" wire:click="changerDeProfil" class="text-sm text-slate-600 underline">
             Changer de profil
         </button>
+    </div>
+
+    <section class="space-y-3 rounded-2xl border border-sky-200 bg-sky-50 p-6" aria-labelledby="mission">
+        <h2 id="mission" class="text-xl font-bold">Mission du jour</h2>
+
+        @if ($this->mission?->estTerminee())
+            <p class="text-slate-700">Mission accomplie ! La prochaine t’attend demain.</p>
+            <a href="{{ route('enfant.bilan', $this->mission) }}" wire:navigate class="inline-block text-sm text-sky-800 underline">Revoir le bilan</a>
+        @elseif ($this->mission)
+            <p class="text-slate-700">Ta mission est commencée.</p>
+            <button type="button" wire:click="lancerMission" class="rounded-xl bg-sky-600 px-5 py-2 font-semibold text-white hover:bg-sky-700">
+                Reprendre la mission
+            </button>
+        @elseif ($this->programmeMission['revisions']->isNotEmpty() || $this->programmeMission['en_cours'])
+            <ul class="space-y-1 text-slate-700">
+                @foreach ($this->programmeMission['revisions'] as $revision)
+                    <li wire:key="revision-{{ $revision->id }}">🔁 À réviser : {{ $revision->titre }}</li>
+                @endforeach
+                @if ($this->programmeMission['en_cours'])
+                    <li>🎯 Notion du jour : {{ $this->programmeMission['en_cours']->titre }}</li>
+                @endif
+            </ul>
+            <button type="button" wire:click="lancerMission" class="rounded-xl bg-sky-600 px-5 py-2 font-semibold text-white hover:bg-sky-700">
+                Commencer la mission
+            </button>
+        @else
+            <p class="text-slate-700">Pas de mission aujourd’hui : choisis une matière ci-dessous.</p>
+        @endif
+    </section>
+
+    <div class="flex items-center justify-between gap-4">
+        <h2 class="text-xl font-bold">Entraînement libre</h2>
+        <a href="{{ route('enfant.progression') }}" wire:navigate class="text-sm font-medium text-sky-800 underline">Ma progression</a>
     </div>
 
     @if ($this->matieres->isEmpty())

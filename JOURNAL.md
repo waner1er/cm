@@ -4,6 +4,27 @@
 
 ---
 
+## 2026-12-05 — Phase 4 : progression
+
+**Fait**
+- Table `notion_mastery` (score 0-100, boîte Leitner, prochaine révision, dernière activité) ; `practice_sessions.subject_id` devient facultatif (missions).
+- `app/Progression/` : `Palier` (4 paliers, bornes, difficulté, couleurs), `MasteryCalculator` (moyenne pondérée des 20 dernières tentatives), `LeitnerScheduler`, `SuiviProgression` (mise à jour à la fin de chaque séance, score à une date passée, % par matière), `MissionDuJour`, `Activite` (résumé et notions en difficulté pour le parent).
+- `PracticeSession::tirerExercices()` : difficulté du palier, partagé entre entraînement libre et mission. `terminer()` ne compte qu'une fois.
+- Enfant : palier des notions sur la page matière, carte « Mission du jour » sur l'accueil, écran `/progression` (semaine, « ça progresse », % et carte des notions par matière), bilan avec le palier de chaque notion travaillée (et bilan de mission sans matière).
+- Parent : widget `ActiviteEnfants` sur le tableau de bord, page « Suivi » de l'enfant (infolist + maîtrise par notion + historique des réponses en clair, `Attempt::reponseLisible()`).
+- Tests : unitaires (score, paliers, Leitner), maîtrise, mission, écrans enfant, espace parent. 197 tests au vert. Base locale migrée, assets recompilés.
+
+**Décisions** — voir §8 du plan (« Décisions phase 4 »).
+
+**Pièges**
+- SQLite compare `avg(score) < ?` avec la valeur liée en chaîne : toujours vrai. Seuil écrit dans la requête (constante de classe).
+- `once()` dans une méthode statique met en cache par emplacement d'appel, pas par argument : à éviter pour un calcul par enfant.
+- Filament renvoie `null` (pas `[]`) comme état d'une colonne liste vide.
+
+**Prochaine étape** — Phase 5 : SortableJS, puis types `classement`, `appariement`, `droite_graduee`…
+
+---
+
 ## 2026-12-04 (suite) — Phase 3 : premières banques de français et de maths
 
 **Fait**

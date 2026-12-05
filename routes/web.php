@@ -10,4 +10,5 @@ Route::middleware('enfant')->group(function () {
     Route::livewire('/matieres/{subject}', 'pages::matiere')->name('enfant.matiere');
     Route::livewire('/seances/{practiceSession}', 'pages::seance')->name('enfant.seance');
     Route::livewire('/seances/{practiceSession}/bilan', 'pages::bilan')->name('enfant.bilan');
+    Route::livewire('/progression', 'pages::progression')->name('enfant.progression');
 });

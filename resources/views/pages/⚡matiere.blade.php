@@ -2,10 +2,12 @@
 
 use App\Exercises\RegistreGenerateurs;
 use App\Models\Notion;
+use App\Models\NotionMastery;
 use App\Models\PracticeSession;
 use App\Models\Subject;
 use App\Support\SessionEnfant;
 use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Support\Collection as SupportCollection;
 use Livewire\Attributes\Computed;
 use Livewire\Component;
 
@@ -33,6 +35,17 @@ new class extends Component
         $seance = PracticeSession::demarrer($enfant, $notion) ?? abort(404);
 
         $this->redirectRoute('enfant.seance', $seance, navigate: true);
+    }
+
+    /**
+     * Maîtrise de l'enfant sur les notions déjà travaillées, par id de notion.
+     *
+     * @return SupportCollection<int, NotionMastery>
+     */
+    #[Computed]
+    public function maitrises(): SupportCollection
+    {
+        return SessionEnfant::enfant(request())?->notionMasteries()->get()->keyBy('notion_id') ?? collect();
     }
 
     /**
@@ -99,6 +112,9 @@ new class extends Component
                             <summary class="flex cursor-pointer list-none items-center justify-between gap-3">
                                 <span class="font-medium">{{ $notion->titre }}</span>
                                 <span class="flex shrink-0 items-center gap-2">
+                                    @if ($palier = $this->maitrises->get($notion->id)?->palier())
+                                        <span class="rounded-full px-2 py-0.5 text-xs font-medium {{ $palier->classeCouleur() }}">{{ $palier->libelle() }}</span>
+                                    @endif
                                     @if (in_array($notion->slug, $this->notionsAVolonte, true))
                                         <span class="rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-800">Calculs à volonté</span>
                                     @elseif ($notion->exercices_valides_count > 0)
