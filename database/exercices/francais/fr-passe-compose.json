@@ -1,0 +1,238 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-passe-compose-01",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au passé composé.",
+                "texte": "Hier, j'___ un gâteau. (manger)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "ai mangé"
+                    ]
+                ]
+            },
+            "explication": "Passé composé = auxiliaire avoir (ai) + participe passé (mangé).",
+            "indice": "Deux mots : l'auxiliaire puis le participe."
+        },
+        {
+            "ref": "fr-passe-compose-02",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au passé composé.",
+                "texte": "Tu ___ ton travail. (finir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "as fini"
+                    ]
+                ]
+            },
+            "explication": "Tu as fini : auxiliaire avoir + participe passé en -i."
+        },
+        {
+            "ref": "fr-passe-compose-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est l'auxiliaire dans « elle est venue » ?",
+                "choix": [
+                    "avoir",
+                    "être",
+                    "venir"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Est » est le verbe être employé comme auxiliaire."
+        },
+        {
+            "ref": "fr-passe-compose-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase est au passé composé ?",
+                "choix": [
+                    "Il jouera.",
+                    "Il jouait.",
+                    "Il a joué."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Auxiliaire « a » + participe passé « joué »."
+        },
+        {
+            "ref": "fr-passe-compose-05",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au passé composé.",
+                "texte": "Nous ___ au cinéma. (aller)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "sommes allés",
+                        "sommes allées"
+                    ]
+                ]
+            },
+            "explication": "Aller se conjugue avec être : nous sommes allés (allées pour des filles)."
+        },
+        {
+            "ref": "fr-passe-compose-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au passé composé.",
+                "texte": "Ils ___ la vérité. (dire)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "ont dit"
+                    ]
+                ]
+            },
+            "explication": "Ils ont dit : participe passé de dire = dit (pense à « dite »)."
+        },
+        {
+            "ref": "fr-passe-compose-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est l'infinitif de « nous avons pris » ?",
+                "choix": [
+                    "avoir",
+                    "pris",
+                    "prendre"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Avons » est l'auxiliaire ; « pris » est le participe passé de prendre."
+        },
+        {
+            "ref": "fr-passe-compose-08",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets à la forme négative : « J'ai fini. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Je n'ai pas fini."
+                ]
+            },
+            "explication": "La négation entoure l'auxiliaire : je n'ai pas fini.",
+            "indice": "Où places-tu « ne » et « pas » ?"
+        },
+        {
+            "ref": "fr-passe-compose-09",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au passé composé.",
+                "texte": "Vous ___ ce film ? (voir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "avez vu"
+                    ]
+                ]
+            },
+            "explication": "Vous avez vu : participe passé de voir = vu."
+        },
+        {
+            "ref": "fr-passe-compose-10",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle forme négative est bien construite ?",
+                "choix": [
+                    "Il n'a pas mangé.",
+                    "Il a pas mangé.",
+                    "Il n'a mangé pas."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« Ne… pas » entoure l'auxiliaire, pas le participe."
+        },
+        {
+            "ref": "fr-passe-compose-11",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets à la forme négative : « Elle est partie. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Elle n'est pas partie."
+                ]
+            },
+            "explication": "Elle n'est pas partie : la négation entoure l'auxiliaire être."
+        },
+        {
+            "ref": "fr-passe-compose-12",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au passé composé.",
+                "texte": "Elles ___ en retard. (venir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "sont venues"
+                    ]
+                ]
+            },
+            "explication": "Venir se conjugue avec être ; on accorde avec « elles » : venues."
+        },
+        {
+            "ref": "fr-passe-compose-13",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au passé composé.",
+                "texte": "J'___ (faire) mes devoirs et j'___ (pouvoir) jouer."
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "ai fait"
+                    ],
+                    [
+                        "ai pu"
+                    ]
+                ]
+            },
+            "explication": "J'ai fait (participe de faire : fait) ; j'ai pu (participe de pouvoir : pu)."
+        }
+    ]
+}

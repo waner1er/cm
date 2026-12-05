@@ -31,7 +31,7 @@ class ExporteurExercices
 
         $subjects = Subject::query()
             ->when($matieres !== [], fn ($query) => $query->whereIn('slug', $matieres))
-            ->with(['domains.notions.exercises'])
+            ->with(['domains.notions.exercises' => fn ($query) => $query->rediges()])
             ->get();
 
         foreach ($subjects as $subject) {

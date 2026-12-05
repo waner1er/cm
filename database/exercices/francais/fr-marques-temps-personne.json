@@ -1,0 +1,247 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-marques-temps-personne-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le radical de « nous jouons » ?",
+                "choix": [
+                    "-ons",
+                    "jou-",
+                    "nous"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le radical vient de l'infinitif jouer : jou-. -ons est la terminaison."
+        },
+        {
+            "ref": "fr-marques-temps-personne-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la terminaison de « ils mangeaient » ?",
+                "choix": [
+                    "ils",
+                    "mange-",
+                    "-aient"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "-ai- (marque de l'imparfait) + -ent (marque de personne) = -aient."
+        },
+        {
+            "ref": "fr-marques-temps-personne-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle marque de personne va avec « nous » ?",
+                "choix": [
+                    "-ez",
+                    "-ons",
+                    "-ent"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Nous chantons, nous chantions, nous chanterons : toujours -ons."
+        },
+        {
+            "ref": "fr-marques-temps-personne-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle marque de personne va avec « vous » ?",
+                "choix": [
+                    "-ons",
+                    "-s",
+                    "-ez"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Vous chantez, vous chantiez, vous chanterez : -ez (sauf vous êtes, vous faites, vous dites)."
+        },
+        {
+            "ref": "fr-marques-temps-personne-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Avec « tu », le verbe se termine presque toujours par…",
+                "choix": [
+                    "-nt",
+                    "-t",
+                    "-s"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Tu chantes, tu finis, tu chantais, tu chanteras : -s (sauf tu peux, tu veux)."
+        },
+        {
+            "ref": "fr-marques-temps-personne-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « nous chantions », quelle est la marque de l'imparfait ?",
+                "choix": [
+                    "-i-",
+                    "chant-",
+                    "-ons"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Avec nous et vous, la marque de l'imparfait est -i- : chant-i-ons."
+        },
+        {
+            "ref": "fr-marques-temps-personne-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « tu chanteras », quelle est la marque du futur ?",
+                "choix": [
+                    "chant-",
+                    "-r-",
+                    "-as"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le futur a toujours un -r- : chante-r-as."
+        },
+        {
+            "ref": "fr-marques-temps-personne-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel verbe est au futur ?",
+                "choix": [
+                    "ils partaient",
+                    "ils partent",
+                    "ils partiront"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "On entend la marque -r- du futur : parti-r-ont."
+        },
+        {
+            "ref": "fr-marques-temps-personne-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel verbe est à l'imparfait ?",
+                "choix": [
+                    "vous rêverez",
+                    "vous rêviez",
+                    "vous rêvez"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Rêv-i-ez : la marque -i- de l'imparfait."
+        },
+        {
+            "ref": "fr-marques-temps-personne-10",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec la bonne terminaison de l'imparfait.",
+                "texte": "Hier, nous jou___ dans le parc.",
+                "choix": [
+                    [
+                        "ions",
+                        "ons",
+                        "rons"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "ions"
+                    ]
+                ]
+            },
+            "explication": "Imparfait avec nous : -i- + -ons = -ions."
+        },
+        {
+            "ref": "fr-marques-temps-personne-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « je finissais », quelle est la marque de temps ?",
+                "choix": [
+                    "-iss-",
+                    "-ai-",
+                    "-s"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "-ai- est la marque de l'imparfait ; -s est la marque de personne (je)."
+        },
+        {
+            "ref": "fr-marques-temps-personne-12",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « elles dormiront », « -r- » est la marque du futur et « -ont » la marque de personne."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Dormi-r-ont : -r- pour le futur, -ont pour elles."
+        },
+        {
+            "ref": "fr-marques-temps-personne-13",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec la bonne terminaison du futur.",
+                "texte": "Demain, tu chante___ avec nous.",
+                "choix": [
+                    [
+                        "ras",
+                        "rais",
+                        "s"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "ras"
+                    ]
+                ]
+            },
+            "explication": "Futur : -r- + -as pour tu → tu chanteras."
+        }
+    ]
+}

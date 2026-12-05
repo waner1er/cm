@@ -1,0 +1,165 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-cercle-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s'appelle le point au milieu d'un cercle ?",
+                "choix": [
+                    "le rayon",
+                    "le diamètre",
+                    "le centre"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Tous les points du cercle sont à la même distance du centre."
+        },
+        {
+            "ref": "maths-cercle-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pour tracer un cercle au compas, où pique-t-on la pointe ?",
+                "choix": [
+                    "n'importe où sur la feuille",
+                    "au centre",
+                    "sur le cercle"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La pointe reste au centre, la mine trace le cercle."
+        },
+        {
+            "ref": "maths-cercle-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Tous les points d'un cercle sont à la même distance du centre."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Cette distance s'appelle le rayon."
+        },
+        {
+            "ref": "maths-cercle-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s'appelle un segment qui va du centre à un point du cercle ?",
+                "choix": [
+                    "un diamètre",
+                    "un rayon",
+                    "une corde"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le rayon relie le centre au cercle."
+        },
+        {
+            "ref": "maths-cercle-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un cercle a un rayon de 4 cm. Quelle est la longueur de son diamètre ?",
+                "unite": "cm"
+            },
+            "solution": {
+                "reponses": [
+                    "8"
+                ]
+            },
+            "explication": "Le diamètre vaut 2 rayons : 8 cm."
+        },
+        {
+            "ref": "maths-cercle-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un cercle a un diamètre de 10 cm. Quel est son rayon ?",
+                "unite": "cm"
+            },
+            "solution": {
+                "reponses": [
+                    "5"
+                ]
+            },
+            "explication": "Le rayon est la moitié du diamètre : 5 cm."
+        },
+        {
+            "ref": "maths-cercle-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la différence entre un cercle et un disque ?",
+                "choix": [
+                    "Il n'y en a pas",
+                    "Le disque est plus petit",
+                    "Le cercle est la ligne, le disque est toute la surface à l'intérieur"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le cercle est le bord ; le disque est le bord et l'intérieur."
+        },
+        {
+            "ref": "maths-cercle-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un diamètre passe toujours par le centre du cercle."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "C'est un segment qui relie deux points du cercle en passant par le centre."
+        },
+        {
+            "ref": "maths-cercle-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pour tracer un cercle de 3 cm de rayon, on écarte le compas de…",
+                "choix": [
+                    "6 cm",
+                    "1,5 cm",
+                    "3 cm"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "L'écartement du compas est le rayon."
+        },
+        {
+            "ref": "maths-cercle-10",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un point situé à 2 cm du centre d'un cercle de rayon 5 cm est sur le cercle."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Il est à l'intérieur : seuls les points à 5 cm du centre sont sur le cercle."
+        }
+    ]
+}

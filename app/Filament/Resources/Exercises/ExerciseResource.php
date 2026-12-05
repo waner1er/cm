@@ -28,11 +28,13 @@ class ExerciseResource extends Resource
     protected static ?string $modelLabel = 'exercice';
 
     /**
+     * Les exercices des générateurs ne se relisent pas : ils restent hors de l'admin.
+     *
      * @return Builder<Exercise>
      */
     public static function getEloquentQuery(): Builder
     {
-        return parent::getEloquentQuery()->with('notion.domain.subject');
+        return parent::getEloquentQuery()->rediges()->with('notion.domain.subject');
     }
 
     public static function form(Schema $schema): Schema

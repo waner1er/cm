@@ -1,0 +1,175 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-comparer-fractions-decimales-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel signe faut-il entre 7/10 et 4/10 ?",
+                "choix": [
+                    "<",
+                    "=",
+                    ">"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Même dénominateur : 7 > 4."
+        },
+        {
+            "ref": "maths-comparer-fractions-decimales-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle fraction est la plus petite ?",
+                "choix": [
+                    "15/100",
+                    "50/100",
+                    "51/100"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "15 centièmes est le plus petit."
+        },
+        {
+            "ref": "maths-comparer-fractions-decimales-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel signe faut-il entre 3/10 et 30/100 ?",
+                "choix": [
+                    "<",
+                    ">",
+                    "="
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "3 dixièmes = 30 centièmes."
+        },
+        {
+            "ref": "maths-comparer-fractions-decimales-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel signe faut-il entre 5/10 et 45/100 ?",
+                "choix": [
+                    "<",
+                    "=",
+                    ">"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "5/10 = 50/100, et 50 > 45."
+        },
+        {
+            "ref": "maths-comparer-fractions-decimales-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "9/100 > 1/10."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "1/10 = 10/100, et 9/100 < 10/100."
+        },
+        {
+            "ref": "maths-comparer-fractions-decimales-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelles fractions sont rangées dans l'ordre croissant ?",
+                "choix": [
+                    "2/10 ; 8/100 ; 25/100",
+                    "8/100 ; 2/10 ; 25/100",
+                    "25/100 ; 2/10 ; 8/100"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "2/10 = 20/100 : on compare 8, 20 et 25 centièmes."
+        },
+        {
+            "ref": "maths-comparer-fractions-decimales-07",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris une fraction décimale comprise entre 3/10 et 4/10, avec 100 comme dénominateur. (Une seule réponse.)"
+            },
+            "solution": {
+                "reponses": [
+                    "31/100",
+                    "32/100",
+                    "33/100",
+                    "34/100",
+                    "35/100",
+                    "36/100",
+                    "37/100",
+                    "38/100",
+                    "39/100",
+                    "31 / 100",
+                    "32 / 100",
+                    "33 / 100",
+                    "34 / 100",
+                    "35 / 100",
+                    "36 / 100",
+                    "37 / 100",
+                    "38 / 100",
+                    "39 / 100"
+                ]
+            },
+            "explication": "3/10 = 30/100 et 4/10 = 40/100 : toutes les fractions de 31/100 à 39/100 conviennent."
+        },
+        {
+            "ref": "maths-comparer-fractions-decimales-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel signe faut-il entre 12/10 et 1 ?",
+                "choix": [
+                    ">",
+                    "=",
+                    "<"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "12/10 = 1 + 2/10 > 1."
+        },
+        {
+            "ref": "maths-comparer-fractions-decimales-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle fraction est la plus grande ?",
+                "choix": [
+                    "120/100",
+                    "9/10",
+                    "99/100"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "120/100 > 1 ; les autres sont plus petites que 1."
+        }
+    ]
+}

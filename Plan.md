@@ -8,35 +8,41 @@
 
 ## Avancement
 
-| Phase | Statut |
-|---|---|
-| 0 — Socle | ✅ terminée |
-| 1 — Référentiel | ✅ terminée |
+| Phase                         | Statut      |
+| ----------------------------- | ----------- |
+| 0 — Socle                     | ✅ terminée |
+| 1 — Référentiel               | ✅ terminée |
 | 2 — Moteur d'exercices simple | ✅ terminée |
-| 3 — Banques d'exercices | 🟡 en cours |
-| 4 — Progression | ⬜ |
-| 5 — Types interactifs | ⬜ |
-| 6 — Dessin | ⬜ |
-| 7 — Ludification | ⬜ |
-| 8 — Mise en ligne | ⬜ |
+| 3 — Banques d'exercices       | 🟡 rédigée, relectures en attente |
+| 4 — Progression               | ⬜          |
+| 5 — Types interactifs         | ⬜          |
+| 6 — Dessin                    | ⬜          |
+| 7 — Ludification              | ⬜          |
+| 8 — Mise en ligne             | ⬜          |
 
 Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-route).
+
+**Relectures en attente (Erwan les fait à la fin du projet)**
+
+- Exemples des générateurs de calcul : `php artisan exercices:generer {notion}` (niveau, vocabulaire, méthodes de la classe)
+- Banque de français : 365 brouillons dans la file de relecture de l'admin, puis `exercices:exporter`
+- Banque de maths : 301 brouillons dans la file de relecture de l'admin, puis `exercices:exporter`
 
 ---
 
 ## 1. Décisions déjà prises
 
-| Sujet | Décision |
-|---|---|
-| Base | Nouveau projet Laravel (on reprend seulement les idées utiles de Chiffronautes, notamment les générateurs de maths) |
-| Contenu | Rédigé à partir des programmes officiels CM1 2026-2027 **pendant les sessions de développement** (Claude Code), écrit dans des fichiers versionnés, relu par Erwan |
-| Moment de rédaction | **En amont** : fichiers YAML/JSON chargés par des commandes d'import, relus avant publication. **Le logiciel n'appelle aucune IA**, ni en production ni en local (décision du 03/12/2026 : pas de SDK IA, pas de clé d'API) |
-| Dessin | **Outils guidés** corrigés automatiquement (géométrie, cartes, frises) **+ dessin libre** sur canvas |
-| Correction du dessin libre | **Le parent corrige** depuis son espace, à l'aide de la grille de critères (pas d'IA) |
-| Comptes | **Parent + profils enfants** (un second enfant pourra être ajouté) |
-| Univers / personnages | **Choisi par l'enfant** : système de thèmes interchangeables |
-| Matières V1 | Toutes : français, maths, histoire-géo, sciences et technologie, anglais, EMC, arts |
-| Design | Tailwind v4 brut pour l'instant |
+| Sujet                      | Décision                                                                                                                                                                                                                    |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Base                       | Nouveau projet Laravel (on reprend seulement les idées utiles de Chiffronautes, notamment les générateurs de maths)                                                                                                         |
+| Contenu                    | Rédigé à partir des programmes officiels CM1 2026-2027 **pendant les sessions de développement** (Claude Code), écrit dans des fichiers versionnés, relu par Erwan                                                          |
+| Moment de rédaction        | **En amont** : fichiers YAML/JSON chargés par des commandes d'import, relus avant publication. **Le logiciel n'appelle aucune IA**, ni en production ni en local (décision du 03/12/2026 : pas de SDK IA, pas de clé d'API) |
+| Dessin                     | **Outils guidés** corrigés automatiquement (géométrie, cartes, frises) **+ dessin libre** sur canvas                                                                                                                        |
+| Correction du dessin libre | **Le parent corrige** depuis son espace, à l'aide de la grille de critères (pas d'IA)                                                                                                                                       |
+| Comptes                    | **Parent + profils enfants** (un second enfant pourra être ajouté)                                                                                                                                                          |
+| Univers / personnages      | **Choisi par l'enfant** : système de thèmes interchangeables                                                                                                                                                                |
+| Matières V1                | Toutes : français, maths, histoire-géo, sciences et technologie, anglais, EMC, arts                                                                                                                                         |
+| Design                     | Tailwind v4 brut pour l'instant                                                                                                                                                                                             |
 
 ---
 
@@ -52,10 +58,10 @@ Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-rout
 - **Queue** : driver `database` (compatible hébergement mutualisé, lancé via cron `schedule:run` + `queue:work --stop-when-empty`)
 - **Pas d'IA dans le logiciel** : `laravel/ai` a été installé puis retiré le 03/12/2026. Le contenu est rédigé pendant les sessions Claude Code (« vibe coding ») et versionné dans le dépôt.
 - **Librairies JS ciblées** :
-  - **JSXGraph** : géométrie interactive (points, segments, cercles, angles) sur grille
-  - **perfect-freehand** (ou canvas natif) : dessin libre au doigt/stylet/souris
-  - **SortableJS** : glisser-déposer pour classements et appariements
-  - **Web Speech API** du navigateur : lecture audio (anglais, dictées) sans coût
+    - **JSXGraph** : géométrie interactive (points, segments, cercles, angles) sur grille
+    - **perfect-freehand** (ou canvas natif) : dessin libre au doigt/stylet/souris
+    - **SortableJS** : glisser-déposer pour classements et appariements
+    - **Web Speech API** du navigateur : lecture audio (anglais, dictées) sans coût
 
 ---
 
@@ -65,17 +71,17 @@ Tout le contenu découle d'un référentiel structuré, versionné dans le dép�
 
 ### 3.1 Textes sources (CM1, année 2026-2027)
 
-| Matière | Texte en vigueur |
-|---|---|
-| Français | BO n° 16 du 17 avril 2025 (en vigueur au CM1 depuis 2025) |
-| Mathématiques | BO n° 16 du 17 avril 2025 (en vigueur au CM1 depuis 2025) |
-| EMC | BO n° 24 du 13 juin 2024 (en vigueur au CM1 depuis 2024) |
-| Langues vivantes | BO n° 12 du 19 mars 2026 — **nouveau** |
-| Histoire-géographie | BO n° 22 du 28 mai 2026 — **nouveau** |
-| EPS | BO n° 22 du 28 mai 2026 — *hors périmètre (pas d'exercices écran)* |
-| Sciences et technologie | BO n° 24 du 11 juin 2026 — **nouveau** |
+| Matière                             | Texte en vigueur                                                                                                                                 |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Français                            | BO n° 16 du 17 avril 2025 (en vigueur au CM1 depuis 2025)                                                                                        |
+| Mathématiques                       | BO n° 16 du 17 avril 2025 (en vigueur au CM1 depuis 2025)                                                                                        |
+| EMC                                 | BO n° 24 du 13 juin 2024 (en vigueur au CM1 depuis 2024)                                                                                         |
+| Langues vivantes                    | BO n° 12 du 19 mars 2026 — **nouveau**                                                                                                           |
+| Histoire-géographie                 | BO n° 22 du 28 mai 2026 — **nouveau**                                                                                                            |
+| EPS                                 | BO n° 22 du 28 mai 2026 — _hors périmètre (pas d'exercices écran)_                                                                               |
+| Sciences et technologie             | BO n° 24 du 11 juin 2026 — **nouveau**                                                                                                           |
 | Arts plastiques, éducation musicale | Programme cycle 3 de 2020 (BO n° 31 du 30 juillet 2020), confirmé par Eduscol pour 2026-2027 ; un projet de juillet 2025 n'est pas encore publié |
-| EVAR | *Hors périmètre volontairement* : sujet à aborder en classe et en famille, pas en exercices |
+| EVAR                                | _Hors périmètre volontairement_ : sujet à aborder en classe et en famille, pas en exercices                                                      |
 
 ### 3.2 Structure
 
@@ -83,7 +89,7 @@ Tout le contenu découle d'un référentiel structuré, versionné dans le dép�
 Matière → Domaine → Notion → Objectifs d'apprentissage
 ```
 
-Exemple : *Mathématiques → Nombres et calcul → Fractions simples → « Comparer deux fractions de même dénominateur »*.
+Exemple : _Mathématiques → Nombres et calcul → Fractions simples → « Comparer deux fractions de même dénominateur »_.
 
 Le référentiel vit dans des fichiers YAML relus à la main :
 
@@ -103,17 +109,25 @@ Chaque notion contient : `slug`, `titre`, `domaine`, `objectifs[]`, `periode_con
 Format d'un fichier (validé par `App\Support\ImporteurProgramme`) :
 
 ```yaml
-matiere: { slug: mathematiques, nom: Mathématiques, couleur: bleu, icone: 📐, ordre: 2, reference_bo: "BO n° 16 du 17 avril 2025" }
+matiere:
+    {
+        slug: mathematiques,
+        nom: Mathématiques,
+        couleur: bleu,
+        icone: 📐,
+        ordre: 2,
+        reference_bo: "BO n° 16 du 17 avril 2025",
+    }
 domaines:
-  - slug: nombres-et-calcul          # unique dans la matière
-    nom: Nombres et calcul
-    notions:
-      - slug: maths-fractions-simples # unique sur tout le référentiel, préfixé par la matière
-        titre: Fractions simples
-        objectifs: [Comparer deux fractions de même dénominateur]
-        periode_conseillee: P2
-        types_exercices_adaptes: [qcm, droite_graduee]
-        reference_bo: "Nombres, § fractions"  # facultatif, sinon celui de la matière
+    - slug: nombres-et-calcul # unique dans la matière
+      nom: Nombres et calcul
+      notions:
+          - slug: maths-fractions-simples # unique sur tout le référentiel, préfixé par la matière
+            titre: Fractions simples
+            objectifs: [Comparer deux fractions de même dénominateur]
+            periode_conseillee: P2
+            types_exercices_adaptes: [qcm, droite_graduee]
+            reference_bo: "Nombres, § fractions" # facultatif, sinon celui de la matière
 ```
 
 - L'ordre des domaines et des notions est celui du fichier.
@@ -185,25 +199,32 @@ interface ExerciseType
 
 ### 5.2 Types prévus
 
-| Type | Usage typique | Correction |
-|---|---|---|
-| `qcm` | Toutes matières | Auto |
-| `vrai_faux` | Sciences, EMC, histoire | Auto |
-| `saisie_courte` | Calcul, orthographe, vocabulaire | Auto (normalisation : casse, espaces, accents selon règle) |
-| `texte_a_trous` | Grammaire, conjugaison, anglais | Auto |
-| `classement` | Natures de mots, ordre chronologique, tri d'aliments | Auto (glisser-déposer) |
-| `appariement` | Mot ↔ définition, anglais ↔ image, instrument ↔ famille | Auto |
-| `droite_graduee` | Fractions, décimaux, frise chronologique | Auto avec tolérance |
-| `calcul_pose` | Additions, soustractions, multiplications posées | Auto, case par case |
-| `conjugaison_tableau` | Conjugaison à plusieurs personnes | Auto, case par case |
-| `carte_zones` | Géographie (cliquer ou placer sur une carte SVG) | Auto |
-| `geometrie_guidee` | Tracer, construire, mesurer | Auto (contraintes géométriques) |
-| `schema_a_legender` | Sciences, histoire (schéma SVG fixe, étiquettes à placer) | Auto |
-| `dessin_libre` | Schémas en sciences, arts plastiques, croquis | Parent (grille de critères) |
-| `ecoute` | Anglais, dictée de mots, musique | Auto (réponse liée) |
-| `lecture_comprehension` | Texte court + questions | Auto (sous-questions QCM/saisie) |
+| Type                    | Usage typique                                             | Correction                                                 |
+| ----------------------- | --------------------------------------------------------- | ---------------------------------------------------------- |
+| `qcm`                   | Toutes matières                                           | Auto                                                       |
+| `vrai_faux`             | Sciences, EMC, histoire                                   | Auto                                                       |
+| `saisie_courte`         | Calcul, orthographe, vocabulaire                          | Auto (normalisation : casse, espaces, accents selon règle) |
+| `texte_a_trous`         | Grammaire, conjugaison, anglais                           | Auto                                                       |
+| `classement`            | Natures de mots, ordre chronologique, tri d'aliments      | Auto (glisser-déposer)                                     |
+| `appariement`           | Mot ↔ définition, anglais ↔ image, instrument ↔ famille   | Auto                                                       |
+| `droite_graduee`        | Fractions, décimaux, frise chronologique                  | Auto avec tolérance                                        |
+| `calcul_pose`           | Additions, soustractions, multiplications posées          | Auto, case par case                                        |
+| `conjugaison_tableau`   | Conjugaison à plusieurs personnes                         | Auto, case par case                                        |
+| `carte_zones`           | Géographie (cliquer ou placer sur une carte SVG)          | Auto                                                       |
+| `geometrie_guidee`      | Tracer, construire, mesurer                               | Auto (contraintes géométriques)                            |
+| `schema_a_legender`     | Sciences, histoire (schéma SVG fixe, étiquettes à placer) | Auto                                                       |
+| `dessin_libre`          | Schémas en sciences, arts plastiques, croquis             | Parent (grille de critères)                                |
+| `ecoute`                | Anglais, dictée de mots, musique                          | Auto (réponse liée)                                        |
+| `lecture_comprehension` | Texte court + questions                                   | Auto (sous-questions QCM/saisie)                           |
 
 Les maths de calcul gardent aussi des **générateurs procéduraux** (comme Chiffronautes) en complément des banques rédigées : volume infini et réponses calculées, donc toujours justes.
+
+Décision phase 3 (générateurs) :
+- Un générateur = une classe de `app/Exercises/Generators/` liée à **une notion** (slug), qui produit un exercice d'un type existant (`saisie_courte`, `qcm`, `texte_a_trous`) pour une difficulté 1 à 3. Décimaux manipulés en entiers (centièmes, millièmes) pour des calculs exacts ; nombres écrits à la française (`Nombre::ecrire`, espace fine insécable).
+- Les exercices tirés sont **enregistrés** dans `exercises` (`source = generateur`, `statut = valide`, `ref = {notion}-gen-{empreinte}`), réutilisés s'ils existent déjà : séance, tentatives, bilan et progression fonctionnent sans cas particulier. Ils restent hors de l'admin, des lots JSON et des orphelins de l'import (scope `rediges()`).
+- Séance sur une notion qui a un générateur : au plus la moitié d'exercices rédigés validés, le générateur complète jusqu'à 10, difficulté croissante (la phase 4 l'adaptera au palier).
+- `exercices:generer {notion} [--nombre] [--difficulte]` affiche des exemples pour relire la formulation, sans rien écrire.
+- 8 notions couvertes : faits numériques, calcul mental (numération, procédures), parenthèses et estimation, additions/soustractions, multiplication, division euclidienne (quotient + reste), égalités à trous. Les opérations posées passeront au type `calcul_pose` en phase 5.
 
 ---
 
@@ -214,17 +235,17 @@ Les maths de calcul gardent aussi des **générateurs procéduraux** (comme Chif
 - Composant `geometrie_guidee` basé sur **JSXGraph**, sur grille (quadrillage ou papier pointé).
 - Barre d'outils limitée à ce qu'utilise un élève de CM1 : **point, segment, droite, cercle (compas), règle graduée, équerre (angle droit), gomme, annuler**.
 - La consigne définit des **contraintes attendues** plutôt qu'un dessin exact :
-  ```json
-  {
-    "consigne": "Trace un carré ABCD de 4 carreaux de côté.",
-    "contraintes": [
-      {"type": "polygone", "sommets": 4},
-      {"type": "cotes_egaux", "tolerance": 0.2},
-      {"type": "angles_droits", "tolerance_deg": 5},
-      {"type": "longueur_cote", "valeur": 4, "tolerance": 0.2}
-    ]
-  }
-  ```
+    ```json
+    {
+        "consigne": "Trace un carré ABCD de 4 carreaux de côté.",
+        "contraintes": [
+            { "type": "polygone", "sommets": 4 },
+            { "type": "cotes_egaux", "tolerance": 0.2 },
+            { "type": "angles_droits", "tolerance_deg": 5 },
+            { "type": "longueur_cote", "valeur": 4, "tolerance": 0.2 }
+        ]
+    }
+    ```
 - La correction compare les objets tracés aux contraintes, côté PHP, avec des tolérances. Le retour est précis : « Ton angle en C n'est pas droit ».
 - Notions couvertes : perpendiculaires et parallèles, carré, rectangle, triangle, cercle, symétrie axiale sur quadrillage, reproduction de figure, programme de construction.
 
@@ -269,18 +290,21 @@ Un exercice modifié dans l'admin depuis le dernier import ou export n'est pas �
 
 ```json
 {
-  "exercices": [
-    {
-      "ref": "maths-faits-numeriques-01",
-      "type": "qcm",
-      "difficulte": 1,
-      "statut": "brouillon",
-      "payload": { "question": "Combien font 7 × 8 ?", "choix": ["54", "56", "63"] },
-      "solution": { "index": 1 },
-      "explication": "7 × 8 = 56.",
-      "indice": "7 × 8, c'est 7 × 4 doublé."
-    }
-  ]
+    "exercices": [
+        {
+            "ref": "maths-faits-numeriques-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien font 7 × 8 ?",
+                "choix": ["54", "56", "63"]
+            },
+            "solution": { "index": 1 },
+            "explication": "7 × 8 = 56.",
+            "indice": "7 × 8, c'est 7 × 4 doublé."
+        }
+    ]
 }
 ```
 
@@ -340,6 +364,7 @@ config/themes/
 ```
 
 Chaque thème définit :
+
 - le **nom de l'univers** et sa phrase d'accroche ;
 - **un personnage par matière** (nom, rôle, couleur, avatar, répliques) ;
 - le **vocabulaire** : une séance = « expédition » / « enquête » / « mission » ; une notion = « île » / « affaire » / « module » ;
@@ -369,16 +394,16 @@ En attendant le design : avatars en placeholder (initiales + couleur du personna
 
 ### 10.1 Espace enfant (Livewire, `/`)
 
-| Écran | Contenu |
-|---|---|
-| Connexion | Choix du profil (avatar + prénom), puis **code PIN à 4 chiffres** sur un pavé numérique. Pas d'email pour l'enfant |
-| Accueil | Personnage d'accueil, mission du jour, série, XP, accès aux matières |
-| **Onglets matières** | Un onglet par matière, avec le personnage associé |
-| Matière | Domaines et notions, palier de chaque notion, bouton « S'entraîner » |
-| Séance | Exercices un par un, barre de progression, indice, retour immédiat |
-| Fin de séance | Bilan, XP gagnée, notions qui ont progressé, récompense éventuelle |
-| Ma progression | Carte de l'univers, paliers par matière, badges |
-| Mes dessins | Dessins envoyés et leurs retours |
+| Écran                | Contenu                                                                                                            |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Connexion            | Choix du profil (avatar + prénom), puis **code PIN à 4 chiffres** sur un pavé numérique. Pas d'email pour l'enfant |
+| Accueil              | Personnage d'accueil, mission du jour, série, XP, accès aux matières                                               |
+| **Onglets matières** | Un onglet par matière, avec le personnage associé                                                                  |
+| Matière              | Domaines et notions, palier de chaque notion, bouton « S'entraîner »                                               |
+| Séance               | Exercices un par un, barre de progression, indice, retour immédiat                                                 |
+| Fin de séance        | Bilan, XP gagnée, notions qui ont progressé, récompense éventuelle                                                 |
+| Ma progression       | Carte de l'univers, paliers par matière, badges                                                                    |
+| Mes dessins          | Dessins envoyés et leurs retours                                                                                   |
 
 ### 10.2 Espace parent (Filament, panel `/parent`)
 
@@ -449,6 +474,7 @@ resources/svg/schemas/         (schémas à légender)
 ### Phase 0 — Socle (1 à 2 jours)
 
 **Installation**
+
 - [x] Projet Laravel 13 (PHP 8.4) — v13.45
 - [x] Livewire v4 — v4.4
 - [x] Filament v5 — v5.12
@@ -462,6 +488,7 @@ resources/svg/schemas/         (schémas à légender)
 - [x] Dépôt git initialisé (GitHub privé `waner1er/cm`)
 
 **Comptes**
+
 - [x] Auth parent (inscription, connexion, mot de passe oublié) — panel `/parent`, inscription fermable via `INSCRIPTIONS_OUVERTES`
 - [x] Modèle et migration `children` (prénom, avatar, thème, PIN hashé, niveau)
 - [x] Création / édition des profils enfants par le parent
@@ -470,6 +497,7 @@ resources/svg/schemas/         (schémas à légender)
 - [x] Cookie « appareil de confiance »
 
 **Panels**
+
 - [x] Panel Filament `/parent` (vide, avec page de connexion)
 - [x] Panel Filament `/admin` (vide)
 - [x] Tests Pest : connexion parent, connexion PIN, throttle (25 tests)
@@ -478,23 +506,23 @@ resources/svg/schemas/         (schémas à légender)
 
 - [x] Migrations et modèles `subjects`, `domains`, `notions`
 - [x] PDF officiels déposés dans `storage/app/programmes/` (`{matiere}.pdf` ou `{matiere}-*.pdf`, non versionnés) :
-  - `francais.pdf`, `mathematiques.pdf` : annexes du BO n° 16 du 17 avril 2025
-  - `emc.pdf` : annexe du BO n° 24 du 13 juin 2024 (CP → terminale, le CM1 est à extraire)
-  - `anglais.pdf` : annexe 2 du BO n° 12 du 19 mars 2026 (langues vivantes, cours moyen)
-  - `histoire-geographie.pdf` : annexe 4 du BO n° 22 du 28 mai 2026
-  - `sciences-technologie.pdf` : annexe 2 du BO n° 24 du 11 juin 2026
-  - `arts.pdf` : pages 42 à 55 (arts plastiques, éducation musicale, histoire des arts) du programme cycle 3 consolidé d'Eduscol (BO n° 31 du 30 juillet 2020 + BO n° 25 du 22 juin 2023), toujours en vigueur au CM1 en 2026-2027
+    - `francais.pdf`, `mathematiques.pdf` : annexes du BO n° 16 du 17 avril 2025
+    - `emc.pdf` : annexe du BO n° 24 du 13 juin 2024 (CP → terminale, le CM1 est à extraire)
+    - `anglais.pdf` : annexe 2 du BO n° 12 du 19 mars 2026 (langues vivantes, cours moyen)
+    - `histoire-geographie.pdf` : annexe 4 du BO n° 22 du 28 mai 2026
+    - `sciences-technologie.pdf` : annexe 2 du BO n° 24 du 11 juin 2026
+    - `arts.pdf` : pages 42 à 55 (arts plastiques, éducation musicale, histoire des arts) du programme cycle 3 consolidé d'Eduscol (BO n° 31 du 30 juillet 2020 + BO n° 25 du 22 juin 2023), toujours en vigueur au CM1 en 2026-2027
 - [x] ~~Commande `programme:extraire {matiere}` (PDF → YAML via IA)~~ — retirée le 03/12/2026, jamais utilisée
 - [x] Commande `programme:importer` (YAML → base, idempotente par `slug`)
 - [x] Brouillons YAML rédigés à partir des PDF, dans la session Claude Code (sans API), validés par l'import : 7 matières, 28 domaines, 168 notions
 - [x] YAML relus et validés par Erwan le 03/12/2026 :
-  - [x] Français (40 notions)
-  - [x] Mathématiques (45 notions)
-  - [x] Histoire-géographie (16 notions)
-  - [x] Sciences et technologie (20 notions) — notion « puberté » conservée
-  - [x] Anglais (23 notions) — programme générique des langues traduit en notions d'anglais
-  - [x] EMC (10 notions)
-  - [x] Arts (14 notions) — programme cycle 3 sans attendus CM1, notions déduites
+    - [x] Français (40 notions)
+    - [x] Mathématiques (45 notions)
+    - [x] Histoire-géographie (16 notions)
+    - [x] Sciences et technologie (20 notions) — notion « puberté » conservée
+    - [x] Anglais (23 notions) — programme générique des langues traduit en notions d'anglais
+    - [x] EMC (10 notions)
+    - [x] Arts (14 notions) — programme cycle 3 sans attendus CM1, notions déduites
 - [x] Espace enfant : onglets matières → domaines → notions (navigation sans exercices) — `/matieres/{slug}`
 - [x] Admin Filament : lecture + ajustement du référentiel — matières et notions (domaines en lecture via les notions)
 - [x] Tests : import idempotent, navigation (16 tests, 41 au total)
@@ -526,9 +554,13 @@ resources/svg/schemas/         (schémas à légender)
 - [x] Contrôles auto : longueur des consignes (énoncé > 200 caractères) — avertissement
 - [x] Contrôles auto : recalcul des calculs simples en PHP (`VerificateurCalcul`, « a op b » en QCM et saisie courte) — bloquant, aussi dans le formulaire admin
 - [x] File de relecture Filament (brouillons par défaut, aperçu, valider / rejeter avec motif, validation groupée)
-- [ ] Générateurs procéduraux maths (calcul)
+- [x] Générateurs procéduraux maths (calcul) — 8 notions, `exercices:generer`, séances mixtes rédigés + générés, réponses recalculées par un test indépendant (135 tests au total)
 - [ ] Première banque rédigée et relue : français
+  - [x] Rédigée (brouillons) : 29 notions de vocabulaire, grammaire, orthographe, conjugaison et écriture, 371 exercices (dont les 6 de démo). Les 11 notions de lecture attendent le type `lecture_comprehension` (phase 5)
+  - [ ] Relue par Erwan dans l'admin, puis `exercices:exporter` (relecture reportée à la fin du projet)
 - [ ] Première banque rédigée et relue : maths
+  - [x] Rédigée (brouillons) : 30 notions, 301 exercices ; réponses des problèmes calculées par le script de rédaction, calculs simples revérifiés par `VerificateurCalcul`. Les 8 notions de calcul ont leurs générateurs. Attendent un type visuel (phases 5-6) : aires, construire des figures, symétrie axiale, patrons du cube, repérage, tableaux et diagrammes, fractions sur la droite graduée
+  - [ ] Relue par Erwan dans l'admin, puis `exercices:exporter` (relecture reportée à la fin du projet)
 - [x] Test de contenu : toutes les banques du dépôt s'importent sans erreur (schéma, cohérence, calculs, doublons) — 94 tests au total
 
 ### Phase 4 — Progression (2 à 3 jours)
@@ -600,6 +632,7 @@ resources/svg/schemas/         (schémas à légender)
 - [ ] Test complet sur tablette
 
 ### Plus tard
+
 - [ ] Design et illustrations des personnages
 - [ ] Voix des personnages (synthèse vocale)
 - [ ] Passage au CM2 (le référentiel est prévu par niveau)
@@ -617,7 +650,7 @@ resources/svg/schemas/         (schémas à légender)
 
 ## 15. Questions encore ouvertes
 
-- **Appareil principal** de ta fille : ordinateur, tablette ou les deux ? Ça change la priorité sur le tactile pour le dessin et le glisser-déposer.
+- **Appareil principal** : ordinateur, tablette ou les deux ? Ça change la priorité sur le tactile pour le dessin et le glisser-déposer.
 - **Hébergement** : o2switch comme tes autres projets, ou uniquement en local à la maison ?
 - **Lecture audio** : la voix du navigateur suffit-elle pour l'anglais, ou faut-il prévoir de vraies voix plus tard ?
 - **Temps d'écran** : veux-tu une limite par jour réglable depuis l'espace parent ?

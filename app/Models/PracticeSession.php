@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Exercises\RegistreGenerateurs;
 use Database\Factories\PracticeSessionFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -71,11 +72,24 @@ class PracticeSession extends Model
 
     /**
      * Ouvre une séance d'entraînement libre sur une notion : jusqu'à TAILLE exercices validés, tirés au hasard.
-     * Renvoie null si la notion n'a aucun exercice validé.
+     * Une notion qui a un générateur procédural prend au plus la moitié de ses exercices rédigés,
+     * et le générateur complète la séance. Renvoie null s'il n'y a aucun exercice à proposer.
      */
     public static function demarrer(Child $enfant, Notion $notion): ?self
     {
-        $exercices = $notion->exercises()->valides()->inRandomOrder()->limit(self::TAILLE)->pluck('id');
+        $generateurs = app(RegistreGenerateurs::class);
+        $avecGenerateur = $generateurs->pour($notion->slug) !== null;
+
+        $exercices = $notion->exercises()->valides()->rediges()
+            ->inRandomOrder()
+            ->limit($avecGenerateur ? intdiv(self::TAILLE, 2) : self::TAILLE)
+            ->pluck('id');
+
+        if ($avecGenerateur) {
+            $exercices = $exercices
+                ->merge($generateurs->generer($notion, self::TAILLE - $exercices->count())->modelKeys())
+                ->shuffle();
+        }
 
         if ($exercices->isEmpty()) {
             return null;

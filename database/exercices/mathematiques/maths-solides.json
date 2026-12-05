@@ -1,0 +1,173 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-solides-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s'appelle un solide qui a 6 faces carrées ?",
+                "choix": [
+                    "une pyramide",
+                    "un cube",
+                    "un pavé"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Un dé à jouer est un cube."
+        },
+        {
+            "ref": "maths-solides-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel solide a la forme d'un ballon ?",
+                "choix": [
+                    "une boule",
+                    "un cône",
+                    "un cylindre"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Une boule est toute ronde."
+        },
+        {
+            "ref": "maths-solides-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel solide a la forme d'une boîte de conserve ?",
+                "choix": [
+                    "un cylindre",
+                    "un cube",
+                    "une pyramide"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Deux disques reliés par une surface courbe."
+        },
+        {
+            "ref": "maths-solides-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de faces a un cube ?",
+                "unite": "faces"
+            },
+            "solution": {
+                "reponses": [
+                    "6"
+                ]
+            },
+            "explication": "Un cube a 6 faces carrées."
+        },
+        {
+            "ref": "maths-solides-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien d'arêtes a un cube ?",
+                "unite": "arêtes"
+            },
+            "solution": {
+                "reponses": [
+                    "12"
+                ]
+            },
+            "explication": "4 en haut, 4 en bas, 4 verticales : 12 arêtes."
+        },
+        {
+            "ref": "maths-solides-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de sommets a un cube ?",
+                "unite": "sommets"
+            },
+            "solution": {
+                "reponses": [
+                    "8"
+                ]
+            },
+            "explication": "4 en haut et 4 en bas."
+        },
+        {
+            "ref": "maths-solides-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la forme des faces d'un pavé droit ?",
+                "choix": [
+                    "des cercles",
+                    "des triangles",
+                    "des rectangles"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Un pavé (comme une boîte à chaussures) a 6 faces rectangulaires."
+        },
+        {
+            "ref": "maths-solides-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la forme des faces latérales d'une pyramide ?",
+                "choix": [
+                    "des triangles",
+                    "des disques",
+                    "des carrés"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les faces latérales se rejoignent en un sommet : ce sont des triangles."
+        },
+        {
+            "ref": "maths-solides-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelles sont les faces latérales d'un prisme droit ?",
+                "choix": [
+                    "des triangles",
+                    "des disques",
+                    "des rectangles"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Un prisme droit a deux bases identiques reliées par des rectangles."
+        },
+        {
+            "ref": "maths-solides-10",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un cône a un sommet et une base en forme de disque."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Comme un cornet de glace à l'envers."
+        }
+    ]
+}

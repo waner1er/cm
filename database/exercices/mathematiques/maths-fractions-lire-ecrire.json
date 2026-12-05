@@ -1,0 +1,176 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-fractions-lire-ecrire-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment lit-on la fraction 3/4 ?",
+                "choix": [
+                    "trois quatrièmes",
+                    "quatre tiers",
+                    "trois quarts"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le dénominateur 4 se lit « quart » : trois quarts."
+        },
+        {
+            "ref": "maths-fractions-lire-ecrire-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment écrit-on « deux cinquièmes » ?",
+                "choix": [
+                    "5/2",
+                    "2,5",
+                    "2/5"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le numérateur (2) en haut, le dénominateur (5) en bas."
+        },
+        {
+            "ref": "maths-fractions-lire-ecrire-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une pizza est coupée en 8 parts égales. Tom en mange 3. Quelle fraction a-t-il mangée ?",
+                "choix": [
+                    "3/5",
+                    "8/3",
+                    "3/8"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "3 parts sur 8 parts égales : 3/8."
+        },
+        {
+            "ref": "maths-fractions-lire-ecrire-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans la fraction 5/6, comment s'appelle le 6 ?",
+                "choix": [
+                    "le numérateur",
+                    "le dénominateur",
+                    "le quotient"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le dénominateur dit en combien de parts égales on partage l'unité."
+        },
+        {
+            "ref": "maths-fractions-lire-ecrire-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une tablette de chocolat a 12 carreaux. Léa en mange 5. Quelle fraction de la tablette reste-t-il ?"
+            },
+            "solution": {
+                "reponses": [
+                    "7/12",
+                    "7 / 12"
+                ]
+            },
+            "explication": "12 − 5 = 7 carreaux restent sur 12 : 7/12.",
+            "indice": "Combien de carreaux restent ?"
+        },
+        {
+            "ref": "maths-fractions-lire-ecrire-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment lit-on 7/10 ?",
+                "choix": [
+                    "dix septièmes",
+                    "sept dix",
+                    "sept dixièmes"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Dénominateur 10 : dixièmes."
+        },
+        {
+            "ref": "maths-fractions-lire-ecrire-07",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Pour la fraction 1/3, l'unité est partagée en 3 parts égales."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Le dénominateur 3 donne 3 parts égales."
+        },
+        {
+            "ref": "maths-fractions-lire-ecrire-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle fraction représente la moitié ?",
+                "choix": [
+                    "1/4",
+                    "2/1",
+                    "1/2"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Une moitié = une part sur deux : 1/2."
+        },
+        {
+            "ref": "maths-fractions-lire-ecrire-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un ruban est coupé en 4 morceaux égaux. Combien de morceaux faut-il pour avoir 4/4 du ruban ?",
+                "choix": [
+                    "2 morceaux",
+                    "1 morceau",
+                    "4 morceaux, soit le ruban entier"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "4/4 = 1 : c'est l'unité entière."
+        },
+        {
+            "ref": "maths-fractions-lire-ecrire-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris la fraction : « neuf centièmes »."
+            },
+            "solution": {
+                "reponses": [
+                    "9/100",
+                    "9 / 100"
+                ]
+            },
+            "explication": "Centièmes : dénominateur 100."
+        }
+    ]
+}

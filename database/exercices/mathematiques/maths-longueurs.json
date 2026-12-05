@@ -1,0 +1,207 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-longueurs-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 m = … cm",
+                "unite": "cm"
+            },
+            "solution": {
+                "reponses": [
+                    "100"
+                ]
+            },
+            "explication": "1 mètre = 100 centimètres."
+        },
+        {
+            "ref": "maths-longueurs-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 km = … m",
+                "unite": "m"
+            },
+            "solution": {
+                "reponses": [
+                    "1 000",
+                    "1000"
+                ]
+            },
+            "explication": "1 kilomètre = 1 000 mètres."
+        },
+        {
+            "ref": "maths-longueurs-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 cm = … mm",
+                "unite": "mm"
+            },
+            "solution": {
+                "reponses": [
+                    "10"
+                ]
+            },
+            "explication": "1 centimètre = 10 millimètres."
+        },
+        {
+            "ref": "maths-longueurs-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle unité choisir pour mesurer la longueur d'un crayon ?",
+                "choix": [
+                    "le kilomètre",
+                    "le mètre",
+                    "le centimètre"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Un crayon mesure environ 15 cm."
+        },
+        {
+            "ref": "maths-longueurs-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle unité choisir pour la distance entre deux villes ?",
+                "choix": [
+                    "le kilomètre",
+                    "le centimètre",
+                    "le millimètre"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les grandes distances se mesurent en kilomètres."
+        },
+        {
+            "ref": "maths-longueurs-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "3 m 25 cm = … cm",
+                "unite": "cm"
+            },
+            "solution": {
+                "reponses": [
+                    "325"
+                ]
+            },
+            "explication": "3 m = 300 cm ; 300 + 25 = 325 cm."
+        },
+        {
+            "ref": "maths-longueurs-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "4 km = … m",
+                "unite": "m"
+            },
+            "solution": {
+                "reponses": [
+                    "4 000",
+                    "4000"
+                ]
+            },
+            "explication": "4 × 1 000 = 4 000 m."
+        },
+        {
+            "ref": "maths-longueurs-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la longueur la plus grande ?",
+                "choix": [
+                    "1 800 mm",
+                    "2 m",
+                    "150 cm"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "2 m = 200 cm ; 1 800 mm = 180 cm."
+        },
+        {
+            "ref": "maths-longueurs-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la hauteur d'une porte, environ ?",
+                "choix": [
+                    "2 m",
+                    "2 cm",
+                    "2 km"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Une porte mesure environ 2 mètres."
+        },
+        {
+            "ref": "maths-longueurs-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "2 500 m = … km … m. Combien de kilomètres entiers ?",
+                "unite": "km"
+            },
+            "solution": {
+                "reponses": [
+                    "2"
+                ]
+            },
+            "explication": "2 500 m = 2 km 500 m."
+        },
+        {
+            "ref": "maths-longueurs-11",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 dm = … cm",
+                "unite": "cm"
+            },
+            "solution": {
+                "reponses": [
+                    "10"
+                ]
+            },
+            "explication": "1 décimètre = 10 centimètres."
+        },
+        {
+            "ref": "maths-longueurs-12",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de millimètres dans 1 m ?",
+                "unite": "mm"
+            },
+            "solution": {
+                "reponses": [
+                    "1 000",
+                    "1000"
+                ]
+            },
+            "explication": "1 m = 100 cm = 1 000 mm."
+        }
+    ]
+}

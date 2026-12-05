@@ -1,5 +1,6 @@
 <?php
 
+use App\Exercises\SourceExercice;
 use App\Exercises\StatutExercice;
 use App\Filament\Resources\Exercises\Pages\ManageExercises;
 use App\Models\Exercise;
@@ -67,6 +68,16 @@ it('ouvre la file de relecture sur les brouillons', function () {
     livewire(ManageExercises::class)
         ->assertCanSeeTableRecords([$brouillon])
         ->assertCanNotSeeTableRecords([$valide]);
+});
+
+it('n’affiche pas les exercices des générateurs, qui ne se relisent pas', function () {
+    $redige = Exercise::factory()->create();
+    $genere = Exercise::factory()->create(['source' => SourceExercice::Generateur]);
+
+    livewire(ManageExercises::class)
+        ->filterTable('statut', StatutExercice::Valide->value)
+        ->assertCanSeeTableRecords([$redige])
+        ->assertCanNotSeeTableRecords([$genere]);
 });
 
 it('valide un brouillon relu', function () {

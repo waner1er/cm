@@ -155,6 +155,20 @@ it('supprime à l’export le lot d’une notion qui n’a plus d’exercice', f
     expect(File::exists($fichier))->toBeFalse();
 });
 
+it('laisse les exercices des générateurs hors des lots, à l’import comme à l’export', function () {
+    $fichier = ecrireLot($this->dossier, 'maths-tables', [exerciceDeLot('maths-tables-01')]);
+    $this->notion->domain->subject->update(['slug' => 'mathematiques']);
+    $genere = Exercise::factory()->for($this->notion)->create(['ref' => 'maths-tables-gen-abc', 'source' => SourceExercice::Generateur]);
+
+    $this->artisan('exercices:importer', ['chemin' => [$this->dossier]])
+        ->doesntExpectOutputToContain($genere->ref)
+        ->assertSuccessful();
+
+    $this->artisan('exercices:exporter', ['--dossier' => $this->dossier])->assertSuccessful();
+
+    expect(array_column(json_decode(File::get($fichier), true)['exercices'], 'ref'))->toBe(['maths-tables-01']);
+});
+
 it('donne la référence suivante de sa notion à un exercice saisi dans l’admin', function () {
     Exercise::factory()->for($this->notion)->create(['ref' => 'maths-tables-07']);
 

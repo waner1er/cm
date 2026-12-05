@@ -1,0 +1,236 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-nature-et-fonction-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la nature du mot « maison » ?",
+                "choix": [
+                    "verbe",
+                    "adjectif",
+                    "nom"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "On peut dire « une maison » : c'est un nom."
+        },
+        {
+            "ref": "fr-nature-et-fonction-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la nature de « rapide » dans « un train rapide » ?",
+                "choix": [
+                    "nom",
+                    "adjectif",
+                    "verbe"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Rapide » dit comment est le train : c'est un adjectif."
+        },
+        {
+            "ref": "fr-nature-et-fonction-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la nature de « courir » ?",
+                "choix": [
+                    "déterminant",
+                    "verbe",
+                    "nom"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On peut le conjuguer : je cours, tu cours. C'est un verbe à l'infinitif."
+        },
+        {
+            "ref": "fr-nature-et-fonction-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Par quel pronom remplacer « Le petit garçon » dans « Le petit garçon rit » ?",
+                "choix": [
+                    "Ils",
+                    "Elle",
+                    "Il"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le petit garçon est masculin singulier : il rit."
+        },
+        {
+            "ref": "fr-nature-et-fonction-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la nature de « les » dans « les fleurs » ?",
+                "choix": [
+                    "nom",
+                    "pronom",
+                    "déterminant"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Les » est devant le nom « fleurs » : c'est un déterminant (article défini)."
+        },
+        {
+            "ref": "fr-nature-et-fonction-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la fonction de « Le boulanger » dans « Le boulanger prépare le pain » ?",
+                "choix": [
+                    "complément d'objet direct",
+                    "sujet",
+                    "complément circonstanciel"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "C'est le boulanger qui prépare : il est sujet du verbe."
+        },
+        {
+            "ref": "fr-nature-et-fonction-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Sujet » est-il une nature ou une fonction ?",
+                "choix": [
+                    "une nature",
+                    "une fonction"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La nature dit ce qu'est le mot (nom, verbe…). La fonction dit son rôle dans la phrase (sujet, complément…)."
+        },
+        {
+            "ref": "fr-nature-et-fonction-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Adjectif » est-il une nature ou une fonction ?",
+                "choix": [
+                    "une fonction",
+                    "une nature"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Adjectif, nom, verbe, déterminant sont des natures : ce qu'est le mot, même seul."
+        },
+        {
+            "ref": "fr-nature-et-fonction-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel groupe peut-on supprimer dans « Ce matin, Lina prend le bus » ?",
+                "choix": [
+                    "Ce matin",
+                    "prend",
+                    "Lina"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« Lina prend le bus » a encore du sens. Sans « Lina » ou sans « prend », la phrase ne veut plus rien dire."
+        },
+        {
+            "ref": "fr-nature-et-fonction-10",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel groupe peut-on déplacer dans « Les hirondelles partent en automne » ?",
+                "choix": [
+                    "en automne",
+                    "partent",
+                    "Les hirondelles"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« En automne, les hirondelles partent. » Le groupe se déplace : c'est un complément circonstanciel."
+        },
+        {
+            "ref": "fr-nature-et-fonction-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Je les regarde », quelle est la nature de « les » ?",
+                "choix": [
+                    "nom",
+                    "déterminant",
+                    "pronom personnel"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Ici « les » remplace un nom et se place avant le verbe : c'est un pronom. Devant un nom, ce serait un déterminant."
+        },
+        {
+            "ref": "fr-nature-et-fonction-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Les élèves écoutent la maîtresse », quelle est la fonction de « la maîtresse » ?",
+                "choix": [
+                    "sujet",
+                    "complément circonstanciel",
+                    "complément d'objet direct"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les élèves écoutent qui ? la maîtresse : c'est le complément d'objet direct."
+        },
+        {
+            "ref": "fr-nature-et-fonction-13",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Il nage vite », quelle est la nature de « vite » ?",
+                "choix": [
+                    "verbe",
+                    "adverbe",
+                    "adjectif"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Vite » dit comment il nage et ne change jamais : c'est un adverbe."
+        }
+    ]
+}

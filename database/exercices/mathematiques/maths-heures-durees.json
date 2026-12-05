@@ -1,0 +1,171 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-heures-durees-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 h = … min",
+                "unite": "min"
+            },
+            "solution": {
+                "reponses": [
+                    "60"
+                ]
+            },
+            "explication": "1 heure = 60 minutes."
+        },
+        {
+            "ref": "maths-heures-durees-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le film commence à 14 h et dure 2 h. À quelle heure finit-il ? (Écris seulement le nombre d'heures.)",
+                "unite": "h"
+            },
+            "solution": {
+                "reponses": [
+                    "16"
+                ]
+            },
+            "explication": "14 h + 2 h = 16 h."
+        },
+        {
+            "ref": "maths-heures-durees-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle durée est la plus longue ?",
+                "choix": [
+                    "45 min",
+                    "1 h",
+                    "50 min"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "1 h = 60 min."
+        },
+        {
+            "ref": "maths-heures-durees-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 h 30 min = … min",
+                "unite": "min"
+            },
+            "solution": {
+                "reponses": [
+                    "90"
+                ]
+            },
+            "explication": "60 + 30 = 90 min."
+        },
+        {
+            "ref": "maths-heures-durees-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le cours de piscine commence à 10 h 15 et finit à 11 h. Combien de minutes dure-t-il ?",
+                "unite": "min"
+            },
+            "solution": {
+                "reponses": [
+                    "45"
+                ]
+            },
+            "explication": "De 10 h 15 à 11 h : 45 minutes.",
+            "indice": "Combien de minutes pour aller jusqu'à l'heure suivante ?"
+        },
+        {
+            "ref": "maths-heures-durees-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un train part à 9 h 40 et roule 30 minutes. À quelle heure arrive-t-il ?"
+            },
+            "solution": {
+                "reponses": [
+                    "10 h 10",
+                    "10h10",
+                    "10 h 10 min",
+                    "10:10"
+                ]
+            },
+            "explication": "9 h 40 + 20 min = 10 h ; + 10 min = 10 h 10."
+        },
+        {
+            "ref": "maths-heures-durees-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de minutes dans un quart d'heure ?",
+                "unite": "min"
+            },
+            "solution": {
+                "reponses": [
+                    "15"
+                ]
+            },
+            "explication": "60 : 4 = 15 min."
+        },
+        {
+            "ref": "maths-heures-durees-08",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Léo part à 8 h 50 et arrive à 10 h 20. Combien de temps a duré son trajet, en minutes ?",
+                "unite": "min"
+            },
+            "solution": {
+                "reponses": [
+                    "90"
+                ]
+            },
+            "explication": "8 h 50 → 9 h : 10 min ; 9 h → 10 h : 60 min ; 10 h → 10 h 20 : 20 min. Total : 90 min."
+        },
+        {
+            "ref": "maths-heures-durees-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un gâteau cuit 45 minutes. Il est mis au four à 16 h 30. À quelle heure est-il cuit ?"
+            },
+            "solution": {
+                "reponses": [
+                    "17 h 15",
+                    "17h15",
+                    "17 h 15 min",
+                    "17:15"
+                ]
+            },
+            "explication": "16 h 30 + 30 min = 17 h ; + 15 min = 17 h 15."
+        },
+        {
+            "ref": "maths-heures-durees-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "2 h 15 min = … min",
+                "unite": "min"
+            },
+            "solution": {
+                "reponses": [
+                    "135"
+                ]
+            },
+            "explication": "2 × 60 = 120 ; 120 + 15 = 135 min."
+        }
+    ]
+}

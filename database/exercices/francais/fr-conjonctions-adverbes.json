@@ -1,0 +1,276 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-conjonctions-adverbes-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot est une conjonction de coordination ?",
+                "choix": [
+                    "pomme",
+                    "mais",
+                    "très"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les conjonctions de coordination : mais, ou, et, donc, or, ni, car."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle liste ne contient que des conjonctions de coordination ?",
+                "choix": [
+                    "mais, ou, et, donc, or, ni, car",
+                    "ou, vite, car",
+                    "mais, très, et"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Pour les retenir : « Mais où est donc Ornicar ? »."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-03",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec la conjonction qui convient.",
+                "texte": "Veux-tu du lait ___ du jus ?",
+                "choix": [
+                    [
+                        "ou",
+                        "car",
+                        "donc"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "ou"
+                    ]
+                ]
+            },
+            "explication": "« Ou » propose un choix."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot est un adverbe ?",
+                "choix": [
+                    "lent",
+                    "lenteur",
+                    "lentement"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Lentement est un adverbe ; lent est un adjectif, lenteur un nom."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Il parle doucement », quel est l'adverbe ?",
+                "choix": [
+                    "parle",
+                    "Il",
+                    "doucement"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Doucement » dit comment il parle."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec la conjonction qui convient.",
+                "texte": "Je voulais sortir, ___ il pleuvait.",
+                "choix": [
+                    [
+                        "mais",
+                        "donc",
+                        "car"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "mais"
+                    ]
+                ]
+            },
+            "explication": "« Mais » marque une opposition : je voulais, mais c'était impossible."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-07",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec la conjonction qui convient.",
+                "texte": "Il est malade, ___ il reste au lit.",
+                "choix": [
+                    [
+                        "donc",
+                        "mais",
+                        "ou"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "donc"
+                    ]
+                ]
+            },
+            "explication": "« Donc » annonce une conséquence."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-08",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec la conjonction qui convient.",
+                "texte": "Prends ton manteau, ___ il fait froid.",
+                "choix": [
+                    [
+                        "car",
+                        "mais",
+                        "ni"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "car"
+                    ]
+                ]
+            },
+            "explication": "« Car » donne la raison."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lequel est un adverbe de temps ?",
+                "choix": [
+                    "ici",
+                    "très",
+                    "hier"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Hier, demain, souvent, toujours disent quand. Ici dit où, très dit combien."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-10",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lequel est un adverbe de lieu ?",
+                "choix": [
+                    "bien",
+                    "souvent",
+                    "ici"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Ici, là, loin, partout disent où."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-11",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un adverbe est invariable : il ne change pas d'écriture."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "« Il court vite, elles courent vite » : vite ne change pas."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-12",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Forme l'adverbe en -ment à partir de l'adjectif « rapide »."
+            },
+            "solution": {
+                "reponses": [
+                    "rapidement"
+                ]
+            },
+            "explication": "Rapide + -ment = rapidement."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-13",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Elle est très gentille », quelle est la nature de « très » ?",
+                "choix": [
+                    "adjectif",
+                    "adverbe",
+                    "conjonction"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Très » modifie l'adjectif gentille et ne change jamais : c'est un adverbe."
+        },
+        {
+            "ref": "fr-conjonctions-adverbes-14",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Il aime le chocolat et les bonbons », quelle est la nature de « et » ?",
+                "choix": [
+                    "conjonction de coordination",
+                    "déterminant",
+                    "adverbe"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« Et » relie deux groupes : c'est une conjonction de coordination."
+        }
+    ]
+}

@@ -1,0 +1,243 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-synonymes-antonymes-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot est un synonyme de « content » ?",
+                "choix": [
+                    "triste",
+                    "heureux",
+                    "fâché"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Des synonymes ont presque le même sens : content et heureux."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le contraire de « rapide » ?",
+                "choix": [
+                    "pressé",
+                    "vif",
+                    "lent"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le contraire (l'antonyme) de rapide est lent. Vif et pressé sont proches de rapide."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le contraire de « allumer » ?",
+                "choix": [
+                    "brûler",
+                    "briller",
+                    "éteindre"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "On allume ou on éteint la lumière : ce sont des contraires."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quels mots sont des contraires ?",
+                "choix": [
+                    "crier / hurler",
+                    "bâtir / construire",
+                    "entrer / sortir"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Entrer et sortir sont des contraires. Crier/hurler et bâtir/construire sont des synonymes."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "« Bâtir » et « construire » sont des synonymes."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Bâtir une maison, construire une maison : même sens."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le synonyme de « commencer ».",
+                "texte": "Le spectacle va ___ à 20 heures.",
+                "choix": [
+                    [
+                        "débuter",
+                        "finir",
+                        "durer"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "débuter"
+                    ]
+                ]
+            },
+            "explication": "Débuter veut dire commencer. Finir est son contraire."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot est un synonyme de « effrayé » ?",
+                "choix": [
+                    "courageux",
+                    "apeuré",
+                    "épuisé"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Effrayé et apeuré veulent dire : qui a peur."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le contraire de « généreux » ?",
+                "choix": [
+                    "gentil",
+                    "avare",
+                    "riche"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Une personne généreuse donne volontiers ; une personne avare garde tout pour elle."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-09",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris le contraire de « possible » en ajoutant un préfixe."
+            },
+            "solution": {
+                "reponses": [
+                    "impossible"
+                ]
+            },
+            "explication": "Im- + possible = impossible.",
+            "indice": "Devant p, on écrit im- et pas in-."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-10",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris le contraire de « heureux » en ajoutant un préfixe."
+            },
+            "solution": {
+                "reponses": [
+                    "malheureux"
+                ]
+            },
+            "explication": "Mal- + heureux = malheureux."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-11",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le contraire de « la paix » ?",
+                "choix": [
+                    "la guerre",
+                    "la joie",
+                    "le calme"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La paix et la guerre sont des contraires."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans quelle phrase « fort » a-t-il pour contraire « faible » ?",
+                "choix": [
+                    "Cet athlète est très fort.",
+                    "Il parle fort.",
+                    "Ce café est trop fort."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Un athlète fort ↔ faible. Un café fort ↔ léger. Parler fort ↔ doucement. Le contraire dépend du sens.",
+            "indice": "Essaie de remplacer « fort » par « faible » dans chaque phrase."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-13",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le verbe le plus précis.",
+                "texte": "Le lion ___ dans la savane.",
+                "choix": [
+                    [
+                        "rugit",
+                        "dit",
+                        "parle"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "rugit"
+                    ]
+                ]
+            },
+            "explication": "Le lion rugit : c'est plus précis que « dit » ou « parle »."
+        }
+    ]
+}

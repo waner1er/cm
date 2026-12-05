@@ -4,6 +4,48 @@
 
 ---
 
+## 2026-12-04 (suite) — Phase 3 : premières banques de français et de maths
+
+**Fait**
+- Français : 29 lots (vocabulaire, grammaire, orthographe, conjugaison, écriture), 365 nouveaux brouillons + les 6 exercices de démo de `fr-present`. Les 11 notions de lecture attendent `lecture_comprehension`.
+- Maths : 30 lots (numération, fractions, décimaux, problèmes, suites, grandeurs, géométrie en QCM, probabilités, proportionnalité), 301 brouillons. Les notions qui demandent une figure, une horloge ou un tableau attendent les types visuels.
+- Rédaction dans la session avec un petit script (hors dépôt) qui met en forme les lots : choix de QCM mélangés de façon stable, nombres à la française, réponses des problèmes calculées en Python, variantes « 7 / 12 » des fractions.
+- `exercices:importer` lancé sur la base locale : tout est en brouillon dans la file de relecture de l'admin. 135 tests au vert.
+
+**Décisions**
+- Erwan reporte toutes les relectures à la fin du projet : les cases « relue » restent ouvertes, la liste des relectures en attente est en tête de `Plan.md`.
+
+**Pièges**
+- Le contrôle des doublons porte sur tous les lots : la même question dans deux notions (« Quel outil sert à tracer un cercle ? ») bloque l'import entier.
+
+**Prochaine étape** — Phase 4 : `notion_mastery`, `MasteryCalculator`, `LeitnerScheduler`, modes libre / mission du jour, écrans de progression enfant et parent.
+
+---
+
+## 2026-12-04 — Phase 3 : générateurs procéduraux de calcul
+
+**Fait**
+- `app/Exercises/Generators/` : interface `Generateur` (une notion, `generer(difficulte, Randomizer)`), `ExerciceGenere`, `Nombre` (écriture française), base `GenerateurCalcul` (saisie, QCM à pièges, texte à trous).
+- 8 générateurs, 3 difficultés chacun : `FaitsNumeriques` (tables, divisions exactes, fractions usuelles), `CalculMentalNumeration` (× 10/100/1 000, sans retenue, décimal × ou : 10), `AstucesCalculMental` (± 9/19/29…, × 4/5/8, × dizaines, distributivité), `EstimerParentheses` (parenthèses, QCM d'estimation), `AdditionSoustractionPosees`, `MultiplicationPosee`, `DivisionEuclidienne` (quotient + reste en texte à trous), `EgalitesATrous`.
+- `RegistreGenerateurs` (singleton) : `tirer()` (tirages distincts, validés par `RegistreTypes`, exception sinon), `generer()` (enregistre `source = generateur`, `statut = valide`, `ref = {notion}-gen-{md5}`, `firstOrCreate`).
+- `PracticeSession::demarrer` : notion à générateur → au plus 5 exercices rédigés + compléments générés, mélangés. Page matière : badge « Calculs à volonté », bouton S'entraîner même sans lot.
+- Scope `Exercise::rediges()` : admin, export et orphelins de l'import ignorent les exercices générés.
+- Commande `exercices:generer {notion} [--nombre=6] [--difficulte=]` pour relire des exemples.
+- `VerificateurCalcul` reconnaît maintenant les espaces insécables dans les nombres (« 1 247 + 386 » était ignoré).
+- Tests : oracle indépendant qui recalcule chaque réponse à partir de l'énoncé (8 générateurs × 3 difficultés × 40 tirages), séance mixte, admin/lots, `Nombre`. 135 tests au vert.
+
+**Décisions**
+- Enregistrer les exercices générés plutôt que les garder en mémoire de séance : rien à changer dans tentatives, bilan et future progression. Croissance de la table bornée par la déduplication par `ref`.
+- Opérations posées en `saisie_courte` pour l'instant ; elles passeront à `calcul_pose` en phase 5.
+
+**Pièges**
+- La regex `NOMBRE` de `VerificateurCalcul` ne contenait que des espaces ordinaires (les insécables avaient été perdus).
+- Le terminal de l'outil n'affiche pas « → » dans les sorties de commande : le caractère est bien dans les chaînes.
+
+**Prochaine étape** — Erwan relit quelques exemples (`php artisan exercices:generer maths-…`) puis essaie une séance de calcul. Ensuite : première banque de français, puis de maths.
+
+---
+
 ## 2026-12-03 (aube) — Plus d'IA dans le logiciel ; phase 3 : banques d'exercices
 
 **Fait**

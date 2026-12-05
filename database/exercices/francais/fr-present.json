@@ -113,6 +113,134 @@
             },
             "explication": "Tu lis (avec un s), elle écrit (avec un t).",
             "indice": "Avec « tu », le verbe finit presque toujours par -s."
+        },
+        {
+            "ref": "fr-present-07",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Je ___ (finir) mon dessin et tu ___ (venir) le voir."
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "finis"
+                    ],
+                    [
+                        "viens"
+                    ]
+                ]
+            },
+            "explication": "Je finis (2e groupe : -is) ; tu viens (venir, verbe irrégulier)."
+        },
+        {
+            "ref": "fr-present-08",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Nous ___ nos amis. (voir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "voyons"
+                    ]
+                ]
+            },
+            "explication": "Voir avec nous : nous voyons (le i devient y)."
+        },
+        {
+            "ref": "fr-present-09",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Vous ___ la vérité. (dire)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "dites"
+                    ]
+                ]
+            },
+            "explication": "Vous dites : comme vous faites et vous êtes, pas de -ez.",
+            "indice": "Attention, ce n'est pas -ez."
+        },
+        {
+            "ref": "fr-present-10",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Ils ___ venir avec nous. (vouloir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "veulent"
+                    ]
+                ]
+            },
+            "explication": "Vouloir : je veux, nous voulons, ils veulent."
+        },
+        {
+            "ref": "fr-present-11",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle forme du verbe pouvoir au présent est correcte ?",
+                "choix": [
+                    "je peux",
+                    "je peus",
+                    "je peut"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Je peux, tu peux (avec un x), il peut."
+        },
+        {
+            "ref": "fr-present-12",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Conjugue le verbe prendre au présent avec « nous »."
+            },
+            "solution": {
+                "reponses": [
+                    "nous prenons",
+                    "prenons"
+                ]
+            },
+            "explication": "Nous prenons (un seul n), mais ils prennent (deux n)."
+        },
+        {
+            "ref": "fr-present-13",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Elles ___ le bus. (prendre)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "prennent"
+                    ]
+                ]
+            },
+            "explication": "Elles prennent : deux n avec ils/elles."
         }
     ]
 }

@@ -1,0 +1,171 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-fractions-decimales-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Laquelle est une fraction décimale ?",
+                "choix": [
+                    "7/3",
+                    "7/8",
+                    "7/10"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Une fraction décimale a pour dénominateur 10, 100, 1 000…"
+        },
+        {
+            "ref": "maths-fractions-decimales-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de dixièmes y a-t-il dans 1 unité ?"
+            },
+            "solution": {
+                "reponses": [
+                    "10"
+                ]
+            },
+            "explication": "1 = 10/10."
+        },
+        {
+            "ref": "maths-fractions-decimales-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de centièmes y a-t-il dans 1 dixième ?"
+            },
+            "solution": {
+                "reponses": [
+                    "10"
+                ]
+            },
+            "explication": "1/10 = 10/100."
+        },
+        {
+            "ref": "maths-fractions-decimales-04",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète.",
+                "texte": "3/10 = ___/100"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "30"
+                    ]
+                ]
+            },
+            "explication": "1 dixième = 10 centièmes, donc 3 dixièmes = 30 centièmes."
+        },
+        {
+            "ref": "maths-fractions-decimales-05",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète.",
+                "texte": "1 = ___/100"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "100"
+                    ]
+                ]
+            },
+            "explication": "1 unité = 100 centièmes."
+        },
+        {
+            "ref": "maths-fractions-decimales-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète.",
+                "texte": "25/10 = 2 + ___/10"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "5"
+                    ]
+                ]
+            },
+            "explication": "25/10 = 20/10 + 5/10 = 2 + 5/10."
+        },
+        {
+            "ref": "maths-fractions-decimales-07",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète.",
+                "texte": "347/100 = 3 + ___/10 + 7/100"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "4"
+                    ]
+                ]
+            },
+            "explication": "347/100 = 300/100 + 40/100 + 7/100 = 3 + 4/10 + 7/100."
+        },
+        {
+            "ref": "maths-fractions-decimales-08",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète.",
+                "texte": "158/100 = 1 + ___/100"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "58"
+                    ]
+                ]
+            },
+            "explication": "158/100 = 100/100 + 58/100."
+        },
+        {
+            "ref": "maths-fractions-decimales-09",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "40/100 = 4/10."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "40 centièmes = 4 dixièmes."
+        },
+        {
+            "ref": "maths-fractions-decimales-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris 2 + 6/10 + 3/100 sous la forme d'une seule fraction décimale."
+            },
+            "solution": {
+                "reponses": [
+                    "263/100",
+                    "263 / 100"
+                ]
+            },
+            "explication": "2 = 200/100 ; 6/10 = 60/100 ; total : 263/100."
+        }
+    ]
+}

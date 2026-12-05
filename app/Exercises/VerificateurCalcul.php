@@ -8,7 +8,7 @@ namespace App\Exercises;
  */
 class VerificateurCalcul
 {
-    private const NOMBRE = '(\d[\d  ]*(?:[,.]\d+)?)';
+    private const NOMBRE = '(\d[\d \x{00A0}\x{202F}]*(?:[,.]\d+)?)';
 
     private const OPERATEUR = '([×x*+\-−÷:])';
 
@@ -58,7 +58,7 @@ class VerificateurCalcul
 
     private static function versNombre(string $texte): float
     {
-        return (float) str_replace([' ', ' ', ' ', ','], ['', '', '', '.'], $texte);
+        return (float) str_replace([' ', "\u{00A0}", "\u{202F}", ','], ['', '', '', '.'], $texte);
     }
 
     private static function formater(float $nombre): string

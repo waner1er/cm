@@ -1,0 +1,219 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-sens-des-mots-en-contexte-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le chevalier, intrépide, s'avança seul vers le dragon. » Que veut dire « intrépide » ?",
+                "choix": [
+                    "qui est très fatigué",
+                    "qui n'a pas peur",
+                    "qui est en colère"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Il s'avance seul vers un dragon : il n'a pas peur. Intrépide veut dire courageux, sans peur.",
+            "indice": "Pense à ce que fait le chevalier."
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Après la course, Léo était exténué et s'assit par terre. » Que veut dire « exténué » ?",
+                "choix": [
+                    "très fatigué",
+                    "très pressé",
+                    "très content"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Après une course, on s'assoit parce qu'on est très fatigué : exténué."
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Ce gâteau est succulent, j'en reprendrais bien ! » Que veut dire « succulent » ?",
+                "choix": [
+                    "immangeable",
+                    "délicieux",
+                    "trop sucré"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On veut en reprendre : il est délicieux."
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le randonneur s'est égaré dans la forêt. » Que veut dire « égaré » ?",
+                "choix": [
+                    "endormi",
+                    "perdu",
+                    "blessé"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "S'égarer, c'est se perdre, ne plus retrouver son chemin."
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le chat, aux aguets, surveillait le trou de la souris. » Que veut dire « aux aguets » ?",
+                "choix": [
+                    "affamé",
+                    "endormi",
+                    "attentif, prêt à bondir"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le chat surveille : il est aux aguets, très attentif.",
+            "indice": "Que fait le chat devant le trou ?"
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le magicien fit disparaître la colombe : les spectateurs étaient ébahis. » Que veut dire « ébahis » ?",
+                "choix": [
+                    "très étonnés",
+                    "fâchés",
+                    "ennuyés"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Devant un tour de magie, on est très étonné : ébahi."
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Malgré la tempête, le vieux phare demeurait debout. » Que veut dire « demeurait » ?",
+                "choix": [
+                    "tombait",
+                    "brillait",
+                    "restait"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Demeurer, c'est rester. Malgré la tempête, le phare restait debout."
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le mot « illisible » est formé de « lisible » et du préfixe il-. Que veut dire « illisible » ?",
+                "choix": [
+                    "qu'on lit très vite",
+                    "qu'on ne peut pas lire",
+                    "qu'on lit à voix haute"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le préfixe il- (comme in-, im-) donne le contraire : illisible = pas lisible.",
+            "indice": "Que change le préfixe il- devant « lisible » ?"
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-09",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "« Dénouer » veut dire « faire un nœud »."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Le préfixe dé- veut dire défaire : dénouer, c'est défaire un nœud."
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Ce chemin est impraticable après la pluie. » Que veut dire « impraticable » ?",
+                "choix": [
+                    "il est très joli",
+                    "il est très court",
+                    "on ne peut pas y passer"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Im- donne le contraire de « praticable » (où l'on peut passer) : on ne peut pas y passer.",
+            "indice": "Repère le préfixe im-."
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« La sorcière poussa un ricanement qui fit frissonner les enfants. » Qu'est-ce qu'un « ricanement » ?",
+                "choix": [
+                    "un cri de douleur",
+                    "un rire moqueur et méchant",
+                    "une chanson douce"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Ricaner, c'est rire de façon moqueuse ou méchante : les enfants frissonnent."
+        },
+        {
+            "ref": "fr-sens-des-mots-en-contexte-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le pont était coupé : ils durent rebrousser chemin. » Que veut dire « rebrousser chemin » ?",
+                "choix": [
+                    "courir plus vite",
+                    "faire demi-tour",
+                    "se cacher"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le pont est coupé, ils ne peuvent pas passer : ils font demi-tour."
+        }
+    ]
+}

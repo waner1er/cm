@@ -83,6 +83,17 @@ class Exercise extends Model
     }
 
     /**
+     * Exercices rédigés (lots ou admin), sans ceux des générateurs procéduraux.
+     *
+     * @param  Builder<Exercise>  $query
+     */
+    #[Scope]
+    protected function rediges(Builder $query): void
+    {
+        $query->where('source', '!=', SourceExercice::Generateur);
+    }
+
+    /**
      * @return BelongsTo<Notion, $this>
      */
     public function notion(): BelongsTo

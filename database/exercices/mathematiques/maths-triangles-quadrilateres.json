@@ -1,0 +1,187 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-triangles-quadrilateres-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de côtés a un quadrilatère ?",
+                "choix": [
+                    "5",
+                    "3",
+                    "4"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Quadri- veut dire quatre."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle figure a 4 côtés égaux et 4 angles droits ?",
+                "choix": [
+                    "le losange",
+                    "le carré",
+                    "le rectangle"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le carré a tout égal : côtés et angles droits."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle figure a 4 angles droits et des côtés opposés égaux ?",
+                "choix": [
+                    "le triangle",
+                    "le losange",
+                    "le rectangle"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le rectangle a 4 angles droits ; ses longueurs et ses largeurs sont égales deux à deux."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s'appelle un triangle qui a un angle droit ?",
+                "choix": [
+                    "un triangle isocèle",
+                    "un triangle rectangle",
+                    "un triangle équilatéral"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Rectangle = avec un angle droit."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s'appelle un triangle qui a 3 côtés de même longueur ?",
+                "choix": [
+                    "équilatéral",
+                    "isocèle",
+                    "rectangle"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Équi- = égal : 3 côtés égaux."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s'appelle un triangle qui a 2 côtés de même longueur ?",
+                "choix": [
+                    "équilatéral",
+                    "rectangle",
+                    "isocèle"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le triangle isocèle a deux côtés égaux."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel quadrilatère a 4 côtés égaux mais pas forcément d'angle droit ?",
+                "choix": [
+                    "le trapèze",
+                    "le losange",
+                    "le rectangle"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le losange a 4 côtés égaux."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-08",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un carré est aussi un rectangle."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Il a 4 angles droits : c'est un rectangle particulier."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-09",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un rectangle est toujours un carré."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Seulement si ses 4 côtés sont égaux."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-10",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un carré est aussi un losange."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Il a 4 côtés égaux : c'est un losange particulier."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans un losange, les côtés opposés sont…",
+                "choix": [
+                    "de longueurs différentes",
+                    "perpendiculaires",
+                    "parallèles"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Comme dans le carré et le rectangle, les côtés opposés du losange sont parallèles."
+        }
+    ]
+}

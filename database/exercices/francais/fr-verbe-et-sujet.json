@@ -1,0 +1,235 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-verbe-et-sujet-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le verbe conjugué dans « Les oiseaux chantent dans l'arbre » ?",
+                "choix": [
+                    "chantent",
+                    "arbre",
+                    "oiseaux"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le verbe change si on change le temps : ils chantaient, ils chanteront."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le sujet du verbe dans « Ma petite sœur dessine un chat » ?",
+                "choix": [
+                    "dessine",
+                    "un chat",
+                    "Ma petite sœur"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "C'est ma petite sœur qui dessine : « c'est… qui » encadre le sujet.",
+            "indice": "Qui est-ce qui dessine ?"
+        },
+        {
+            "ref": "fr-verbe-et-sujet-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le verbe conjugué dans « Demain, nous irons à la mer » ?",
+                "choix": [
+                    "Demain",
+                    "mer",
+                    "irons"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Irons » est le verbe aller conjugué au futur."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est l'infinitif du verbe dans « Nous finissons nos devoirs » ?",
+                "choix": [
+                    "finir",
+                    "finissons",
+                    "devoirs"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« Finissons » est le verbe finir conjugué avec nous."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Il court vite », le sujet est…",
+                "choix": [
+                    "un verbe",
+                    "un pronom personnel",
+                    "un groupe nominal"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Il » est un pronom personnel sujet."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Le chien et le chat dorment », quel est le sujet ?",
+                "choix": [
+                    "Le chien",
+                    "le chat",
+                    "Le chien et le chat"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les deux dorment : le sujet est formé de deux noms, d'où le verbe au pluriel."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle manipulation permet de trouver le sujet ?",
+                "choix": [
+                    "l'encadrer par « c'est… qui »",
+                    "le supprimer",
+                    "le déplacer en fin de phrase"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« C'est le chien qui aboie » : le sujet est « le chien ». On ne peut pas supprimer le sujet."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot change si on dit la phrase « Je regarde la télé » au passé ?",
+                "choix": [
+                    "Je",
+                    "regarde",
+                    "télé"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le verbe change avec le temps : je regardais."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-09",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « Chaque matin, Lou boit du lait », le sujet est « Chaque matin »."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "C'est Lou qui boit : le sujet est « Lou ». « Chaque matin » dit quand."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le sujet dans « Dans la forêt vivent des loups » ?",
+                "choix": [
+                    "des loups",
+                    "vivent",
+                    "la forêt"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ce sont des loups qui vivent dans la forêt : ici le sujet est placé après le verbe.",
+            "indice": "Encadre avec « c'est… qui »."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Les enfants du village jouent au ballon », quel est le nom noyau du sujet ?",
+                "choix": [
+                    "ballon",
+                    "enfants",
+                    "village"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Ce sont les enfants qui jouent. « Du village » précise de quels enfants il s'agit."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le verbe conjugué dans « Le maître nous a lu une histoire » ?",
+                "choix": [
+                    "histoire",
+                    "a lu",
+                    "lu"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Au passé composé, le verbe conjugué est en deux mots : l'auxiliaire « a » et le participe « lu »."
+        },
+        {
+            "ref": "fr-verbe-et-sujet-13",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Mes cousins et moi regardons un film. » Quel pronom pourrait remplacer le sujet ?",
+                "choix": [
+                    "ils",
+                    "vous",
+                    "nous"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Mes cousins et moi = nous. Le verbe se termine donc par -ons."
+        }
+    ]
+}

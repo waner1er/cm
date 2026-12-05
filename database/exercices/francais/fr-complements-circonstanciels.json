@@ -1,0 +1,205 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-complements-circonstanciels-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le complément circonstanciel dans « Le train part à midi » ?",
+                "choix": [
+                    "à midi",
+                    "part",
+                    "Le train"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« À midi, le train part. » Le groupe se déplace : c'est un complément circonstanciel."
+        },
+        {
+            "ref": "fr-complements-circonstanciels-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Sous le lit, le chat dort. » Quel groupe est un complément circonstanciel ?",
+                "choix": [
+                    "Sous le lit",
+                    "dort",
+                    "le chat"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On peut le supprimer : « Le chat dort. »"
+        },
+        {
+            "ref": "fr-complements-circonstanciels-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un complément circonstanciel peut souvent être déplacé ou supprimé."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "C'est le moyen de le reconnaître."
+        },
+        {
+            "ref": "fr-complements-circonstanciels-04",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « Elle chante à l'école », « à l'école » est un complément circonstanciel."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "« À l'école, elle chante. » On peut aussi le supprimer : « Elle chante. »"
+        },
+        {
+            "ref": "fr-complements-circonstanciels-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel groupe peut-on déplacer dans « Nous partirons demain matin » ?",
+                "choix": [
+                    "demain matin",
+                    "Nous",
+                    "partirons"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« Demain matin, nous partirons. »"
+        },
+        {
+            "ref": "fr-complements-circonstanciels-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que devient « Hier, Tom a perdu sa clé » si on supprime le complément circonstanciel ?",
+                "choix": [
+                    "Tom a perdu sa clé.",
+                    "Hier, a perdu sa clé.",
+                    "Hier, Tom a perdu."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« Hier » est le complément circonstanciel ; la phrase garde son sens sans lui."
+        },
+        {
+            "ref": "fr-complements-circonstanciels-07",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « Lina mange une pomme », « une pomme » est un complément circonstanciel."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "On ne peut ni le déplacer ni le supprimer facilement : c'est un complément d'objet."
+        },
+        {
+            "ref": "fr-complements-circonstanciels-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Avec son pinceau, Léo peint un bateau », quel est le complément circonstanciel ?",
+                "choix": [
+                    "un bateau",
+                    "Léo",
+                    "Avec son pinceau"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Léo peint un bateau » garde son sens : « avec son pinceau » est circonstanciel."
+        },
+        {
+            "ref": "fr-complements-circonstanciels-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Il marche lentement », quel mot pourrait-on supprimer ?",
+                "choix": [
+                    "Il",
+                    "marche",
+                    "lentement"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Il marche » reste correct : « lentement » est un complément circonstanciel."
+        },
+        {
+            "ref": "fr-complements-circonstanciels-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de compléments circonstanciels y a-t-il dans « Le soir, les hiboux chassent dans la forêt » ?",
+                "choix": [
+                    "1",
+                    "3",
+                    "2"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Le soir » et « dans la forêt » se suppriment : « Les hiboux chassent. »"
+        },
+        {
+            "ref": "fr-complements-circonstanciels-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel groupe n'est pas un complément circonstanciel dans « Chaque matin, mon père prend le bus devant la mairie » ?",
+                "choix": [
+                    "le bus",
+                    "devant la mairie",
+                    "Chaque matin"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Mon père prend quoi ? le bus : c'est un COD, qu'on ne peut pas supprimer."
+        },
+        {
+            "ref": "fr-complements-circonstanciels-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment déplacer le complément circonstanciel de « Il a neigé pendant la nuit » ?",
+                "choix": [
+                    "Il pendant la nuit a neigé.",
+                    "Il a pendant la nuit.",
+                    "Pendant la nuit, il a neigé."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "En tête de phrase, le complément circonstanciel est souvent suivi d'une virgule."
+        }
+    ]
+}

@@ -1,0 +1,238 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-imparfait-01",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au imparfait.",
+                "texte": "Autrefois, les enfants ___ à la marelle. (jouer)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "jouaient"
+                    ]
+                ]
+            },
+            "explication": "Les enfants = ils : ils jouaient (-aient)."
+        },
+        {
+            "ref": "fr-imparfait-02",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au imparfait.",
+                "texte": "Quand j'étais petit, j'___ peur du noir. (avoir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "avais"
+                    ]
+                ]
+            },
+            "explication": "J'avais : terminaison -ais avec je."
+        },
+        {
+            "ref": "fr-imparfait-03",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au imparfait.",
+                "texte": "Nous ___ très contents. (être)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "étions"
+                    ]
+                ]
+            },
+            "explication": "Être à l'imparfait : j'étais, nous étions."
+        },
+        {
+            "ref": "fr-imparfait-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle forme est à l'imparfait ?",
+                "choix": [
+                    "nous prenons",
+                    "nous prendrons",
+                    "nous prenions"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Pren-i-ons : la marque -i- de l'imparfait."
+        },
+        {
+            "ref": "fr-imparfait-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la terminaison de l'imparfait avec « ils » ?",
+                "choix": [
+                    "-ont",
+                    "-ent",
+                    "-aient"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Ils chantaient, ils finissaient : -aient."
+        },
+        {
+            "ref": "fr-imparfait-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au imparfait.",
+                "texte": "Vous ___ vos devoirs le soir. (finir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "finissiez"
+                    ]
+                ]
+            },
+            "explication": "Finir à l'imparfait garde -iss- : vous finissiez."
+        },
+        {
+            "ref": "fr-imparfait-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Conjugue le verbe faire à l'imparfait avec « il »."
+            },
+            "solution": {
+                "reponses": [
+                    "il faisait",
+                    "faisait"
+                ]
+            },
+            "explication": "Il faisait : on écrit « fai » mais on prononce « fe »."
+        },
+        {
+            "ref": "fr-imparfait-08",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au imparfait.",
+                "texte": "Tu ___ à l'école à pied. (aller)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "allais"
+                    ]
+                ]
+            },
+            "explication": "Tu allais : -ais avec tu."
+        },
+        {
+            "ref": "fr-imparfait-09",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au imparfait.",
+                "texte": "Ils ___ toujours la vérité. (dire)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "disaient"
+                    ]
+                ]
+            },
+            "explication": "Dire à l'imparfait : je disais, ils disaient."
+        },
+        {
+            "ref": "fr-imparfait-10",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au imparfait.",
+                "texte": "Je ___ voir la mer depuis ma fenêtre. (pouvoir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "pouvais"
+                    ]
+                ]
+            },
+            "explication": "Je pouvais : radical pouv- + -ais."
+        },
+        {
+            "ref": "fr-imparfait-11",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au imparfait.",
+                "texte": "Nous ___ des crêpes. (manger)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "mangions"
+                    ]
+                ]
+            },
+            "explication": "Nous mangions : pas de e après le g, car le i garde déjà le son [j].",
+            "indice": "Devant -ions, a-t-on besoin du e ?"
+        },
+        {
+            "ref": "fr-imparfait-12",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au imparfait.",
+                "texte": "Elle ___ (vouloir) un chien et ils ___ (venir) souvent la voir."
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "voulait"
+                    ],
+                    [
+                        "venaient"
+                    ]
+                ]
+            },
+            "explication": "Elle voulait (-ait) ; ils venaient (-aient)."
+        },
+        {
+            "ref": "fr-imparfait-13",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Conjugue le verbe voir à l'imparfait avec « vous »."
+            },
+            "solution": {
+                "reponses": [
+                    "vous voyiez",
+                    "voyiez"
+                ]
+            },
+            "explication": "Vous voyiez : y + i (marque de l'imparfait) + ez."
+        }
+    ]
+}

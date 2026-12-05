@@ -47,7 +47,7 @@ class ImporteurExercices
                 }
 
                 $refs = array_column($lot['exercices'], 'ref');
-                $orphelins = $lot['notion']->exercises()->whereNotIn('ref', $refs)->pluck('ref')->all();
+                $orphelins = $lot['notion']->exercises()->rediges()->whereNotIn('ref', $refs)->pluck('ref')->all();
                 array_push($bilan['orphelins'], ...$orphelins);
             }
         });

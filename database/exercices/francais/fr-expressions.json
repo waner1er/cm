@@ -1,0 +1,240 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-expressions-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « être une poule mouillée » ?",
+                "choix": [
+                    "aimer la pluie",
+                    "être trempé",
+                    "être peureux"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Une poule mouillée, c'est quelqu'un qui a peur de tout."
+        },
+        {
+            "ref": "fr-expressions-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « donner son feu vert » ?",
+                "choix": [
+                    "autoriser",
+                    "peindre en vert",
+                    "allumer un feu"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Comme le feu vert qui laisse passer les voitures : donner son feu vert, c'est autoriser."
+        },
+        {
+            "ref": "fr-expressions-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « avoir un chat dans la gorge » ?",
+                "choix": [
+                    "avoir faim",
+                    "avoir avalé quelque chose",
+                    "avoir du mal à parler"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "On a la voix enrouée, on a du mal à parler."
+        },
+        {
+            "ref": "fr-expressions-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « tomber dans les pommes » ?",
+                "choix": [
+                    "faire une chute dans un verger",
+                    "s'évanouir",
+                    "aimer les fruits"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Tomber dans les pommes, c'est perdre connaissance."
+        },
+        {
+            "ref": "fr-expressions-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « poser un lapin » à quelqu'un ?",
+                "choix": [
+                    "ne pas venir au rendez-vous",
+                    "lui offrir un animal",
+                    "s'asseoir à côté de lui"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Poser un lapin, c'est ne pas venir à un rendez-vous sans prévenir."
+        },
+        {
+            "ref": "fr-expressions-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « avoir la tête dans les nuages » ?",
+                "choix": [
+                    "aimer voler",
+                    "être très grand",
+                    "être distrait"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "On rêve, on ne fait pas attention : on est distrait."
+        },
+        {
+            "ref": "fr-expressions-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « mettre les pieds dans le plat » ?",
+                "choix": [
+                    "faire la cuisine",
+                    "marcher dans la nourriture",
+                    "faire une maladresse en parlant"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "C'est dire quelque chose qui gêne, sans faire attention."
+        },
+        {
+            "ref": "fr-expressions-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « coûter les yeux de la tête » ?",
+                "choix": [
+                    "faire mal aux yeux",
+                    "être bon marché",
+                    "être très cher"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Ce qui coûte les yeux de la tête coûte très cher."
+        },
+        {
+            "ref": "fr-expressions-09",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète l'expression.",
+                "texte": "Il pleut des ___ !",
+                "choix": [
+                    [
+                        "cordes",
+                        "ficelles",
+                        "fils"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "cordes"
+                    ]
+                ]
+            },
+            "explication": "« Il pleut des cordes » : il pleut très fort."
+        },
+        {
+            "ref": "fr-expressions-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle expression veut dire « avoir très faim » ?",
+                "choix": [
+                    "avoir la puce à l'oreille",
+                    "avoir une faim de loup",
+                    "avoir le cœur sur la main"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Avoir une faim de loup : avoir très faim."
+        },
+        {
+            "ref": "fr-expressions-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle expression veut dire « être très généreux » ?",
+                "choix": [
+                    "casser les pieds",
+                    "avoir le cœur sur la main",
+                    "avoir les yeux plus gros que le ventre"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Avoir le cœur sur la main, c'est être généreux, donner volontiers."
+        },
+        {
+            "ref": "fr-expressions-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « avoir la puce à l'oreille » ?",
+                "choix": [
+                    "avoir des démangeaisons",
+                    "se douter de quelque chose",
+                    "mal entendre"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Quelque chose nous rend méfiant : on se doute de quelque chose."
+        },
+        {
+            "ref": "fr-expressions-13",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "« Casser les pieds à quelqu'un », c'est l'ennuyer ou l'agacer."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Exemple : « Arrête de me casser les pieds avec tes questions ! »"
+        }
+    ]
+}

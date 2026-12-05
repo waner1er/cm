@@ -1,0 +1,160 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-angles-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s'appelle un angle comme celui du coin d'une feuille ?",
+                "choix": [
+                    "un angle droit",
+                    "un angle obtus",
+                    "un angle aigu"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le coin d'une feuille forme un angle droit."
+        },
+        {
+            "ref": "maths-angles-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel outil permet de vérifier si un angle est droit ?",
+                "choix": [
+                    "l'équerre",
+                    "le compas",
+                    "la règle"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On compare l'angle avec celui de l'équerre."
+        },
+        {
+            "ref": "maths-angles-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s'appelle un angle plus petit qu'un angle droit ?",
+                "choix": [
+                    "un angle obtus",
+                    "un angle plat",
+                    "un angle aigu"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Aigu comme une pointe : plus fermé qu'un angle droit."
+        },
+        {
+            "ref": "maths-angles-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s'appelle un angle plus grand qu'un angle droit ?",
+                "choix": [
+                    "un angle obtus",
+                    "un angle nul",
+                    "un angle aigu"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Obtus : plus ouvert qu'un angle droit."
+        },
+        {
+            "ref": "maths-angles-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "La longueur des côtés tracés change la taille d'un angle."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "La taille d'un angle dépend de son ouverture, pas de la longueur de ses côtés."
+        },
+        {
+            "ref": "maths-angles-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans l'angle noté ABC (avec un chapeau sur le B), quel point est le sommet ?",
+                "choix": [
+                    "B",
+                    "C",
+                    "A"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La lettre du milieu est le sommet de l'angle."
+        },
+        {
+            "ref": "maths-angles-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien d'angles droits a un rectangle ?",
+                "choix": [
+                    "2",
+                    "4",
+                    "0"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les 4 angles d'un rectangle sont droits."
+        },
+        {
+            "ref": "maths-angles-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un triangle peut-il avoir deux angles droits ?",
+                "choix": [
+                    "oui",
+                    "non"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Avec deux angles droits, les deux côtés seraient parallèles et ne se rejoindraient jamais."
+        },
+        {
+            "ref": "maths-angles-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Les aiguilles d'une horloge à 3 h forment…",
+                "choix": [
+                    "un angle aigu",
+                    "un angle droit",
+                    "un angle obtus"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "À 3 h, une aiguille vers le 12, l'autre vers le 3 : un quart de tour, un angle droit."
+        }
+    ]
+}

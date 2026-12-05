@@ -1,0 +1,174 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-ecrits-courts-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Remplace le sujet par un pronom : « Les lions dorment. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Ils dorment."
+                ]
+            },
+            "explication": "Les lions = ils."
+        },
+        {
+            "ref": "fr-ecrits-courts-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris un synonyme de « joli » qui commence par b."
+            },
+            "solution": {
+                "reponses": [
+                    "beau",
+                    "belle"
+                ]
+            },
+            "explication": "Joli et beau ont presque le même sens."
+        },
+        {
+            "ref": "fr-ecrits-courts-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris le contraire de la phrase en changeant seulement l'adjectif : « Il est content. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Il est mécontent.",
+                    "Il est triste.",
+                    "Il est malheureux."
+                ]
+            },
+            "explication": "Mécontent, triste ou malheureux sont des contraires de content."
+        },
+        {
+            "ref": "fr-ecrits-courts-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Récris la phrase au pluriel : « Le chat noir dort. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Les chats noirs dorment."
+                ]
+            },
+            "explication": "Tout s'accorde : les chats noirs dorment.",
+            "indice": "Le déterminant, le nom, l'adjectif et le verbe changent."
+        },
+        {
+            "ref": "fr-ecrits-courts-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Récris la phrase au féminin : « Mon voisin est gentil. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Ma voisine est gentille."
+                ]
+            },
+            "explication": "Mon → ma, voisin → voisine, gentil → gentille (deux l)."
+        },
+        {
+            "ref": "fr-ecrits-courts-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Récris la phrase à l'imparfait : « Nous jouons dehors. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Nous jouions dehors."
+                ]
+            },
+            "explication": "Imparfait avec nous : -ions."
+        },
+        {
+            "ref": "fr-ecrits-courts-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Récris la phrase au futur : « Tu finis tes devoirs. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Tu finiras tes devoirs."
+                ]
+            },
+            "explication": "Futur avec tu : -ras."
+        },
+        {
+            "ref": "fr-ecrits-courts-08",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Récris la phrase en remplaçant « Paul » par « Paul et Zoé » : « Paul est parti. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Paul et Zoé sont partis."
+                ]
+            },
+            "explication": "Deux sujets : le verbe passe au pluriel, et le participe (avec être) s'accorde au masculin pluriel."
+        },
+        {
+            "ref": "fr-ecrits-courts-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Relie ces deux phrases avec « mais » : « J'ai faim. Je n'ai pas le temps de manger. »"
+            },
+            "solution": {
+                "reponses": [
+                    "J'ai faim mais je n'ai pas le temps de manger.",
+                    "J'ai faim, mais je n'ai pas le temps de manger."
+                ]
+            },
+            "explication": "« Mais » relie deux idées qui s'opposent ; on enlève le premier point."
+        },
+        {
+            "ref": "fr-ecrits-courts-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Récris à la forme négative : « Je mange de la soupe. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Je ne mange pas de soupe."
+                ]
+            },
+            "explication": "À la forme négative, « de la » devient « de » : je ne mange pas de soupe."
+        },
+        {
+            "ref": "fr-ecrits-courts-11",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Récris au passé composé : « Il mange une pomme. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Il a mangé une pomme."
+                ]
+            },
+            "explication": "Auxiliaire avoir + participe passé : il a mangé."
+        }
+    ]
+}

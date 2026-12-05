@@ -1,0 +1,239 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-pronoms-personnels-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Par quel pronom remplacer « Lucas » dans « Lucas joue » ?",
+                "choix": [
+                    "Ils",
+                    "Elle",
+                    "Il"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Lucas est un garçon, une seule personne : il."
+        },
+        {
+            "ref": "fr-pronoms-personnels-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Les filles chantent. » Par quel pronom remplacer « Les filles » ?",
+                "choix": [
+                    "Elles",
+                    "Nous",
+                    "Ils"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Plusieurs filles : elles."
+        },
+        {
+            "ref": "fr-pronoms-personnels-03",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec le pronom sujet qui convient.",
+                "texte": "Mes parents ? ___ sont au travail.",
+                "choix": [
+                    [
+                        "Ils",
+                        "Elles",
+                        "Nous"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "Ils"
+                    ]
+                ]
+            },
+            "explication": "Mes parents = un groupe au masculin pluriel : ils."
+        },
+        {
+            "ref": "fr-pronoms-personnels-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Tom et moi partons. » Par quel pronom remplacer « Tom et moi » ?",
+                "choix": [
+                    "Ils",
+                    "Nous",
+                    "Vous"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Quelqu'un et moi = nous."
+        },
+        {
+            "ref": "fr-pronoms-personnels-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Toi et ta sœur venez. » Par quel pronom remplacer « Toi et ta sœur » ?",
+                "choix": [
+                    "Vous",
+                    "Nous",
+                    "Ils"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Toi et quelqu'un d'autre = vous."
+        },
+        {
+            "ref": "fr-pronoms-personnels-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment remplacer « le film » par un pronom dans « Je regarde le film » ?",
+                "choix": [
+                    "Je le regarde.",
+                    "Je lui regarde.",
+                    "Je la regarde."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le film (masculin singulier) devient « le », placé avant le verbe."
+        },
+        {
+            "ref": "fr-pronoms-personnels-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment remplacer « la pomme » par un pronom dans « Nina mange la pomme » ?",
+                "choix": [
+                    "Nina lui mange.",
+                    "Nina le mange.",
+                    "Nina la mange."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "La pomme (féminin singulier) devient « la », placé avant le verbe."
+        },
+        {
+            "ref": "fr-pronoms-personnels-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Elle nous attend », quel est le pronom sujet ?",
+                "choix": [
+                    "Elle",
+                    "nous",
+                    "attend"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "C'est elle qui attend. « Nous » est un pronom complément."
+        },
+        {
+            "ref": "fr-pronoms-personnels-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Je te prête mon livre », « te » est un pronom…",
+                "choix": [
+                    "sujet",
+                    "complément"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le sujet est « je ». « Te » est un pronom complément : je prête mon livre à toi."
+        },
+        {
+            "ref": "fr-pronoms-personnels-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment remplacer « à mon frère » dans « Je parle à mon frère » ?",
+                "choix": [
+                    "Je leur parle.",
+                    "Je le parle.",
+                    "Je lui parle."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Parler à quelqu'un → lui (une seule personne)."
+        },
+        {
+            "ref": "fr-pronoms-personnels-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment remplacer « à ses grands-parents » dans « Il écrit à ses grands-parents » ?",
+                "choix": [
+                    "Il lui écrit.",
+                    "Il leur écrit.",
+                    "Il les écrit."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Écrire à plusieurs personnes → leur (sans s, c'est un pronom)."
+        },
+        {
+            "ref": "fr-pronoms-personnels-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment remplacer « les fleurs » dans « J'arrose les fleurs » ?",
+                "choix": [
+                    "Je leur arrose.",
+                    "Je la arrose.",
+                    "Je les arrose."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Arroser quoi ? les fleurs → les (complément d'objet direct)."
+        },
+        {
+            "ref": "fr-pronoms-personnels-13",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « Nous les aidons », « les » est un pronom complément."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "« Nous » est le sujet ; « les » remplace les personnes qu'on aide : c'est un pronom complément."
+        }
+    ]
+}

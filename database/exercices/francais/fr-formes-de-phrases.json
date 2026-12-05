@@ -1,0 +1,221 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-formes-de-phrases-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase est à la forme négative ?",
+                "choix": [
+                    "Je mange de la viande.",
+                    "Je ne mange pas de viande.",
+                    "Mange de la viande !"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La négation entoure le verbe : ne… pas."
+        },
+        {
+            "ref": "fr-formes-de-phrases-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets à la forme négative : « Il pleut. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Il ne pleut pas."
+                ]
+            },
+            "explication": "On entoure le verbe avec « ne… pas » : il ne pleut pas.",
+            "indice": "Place « ne » avant le verbe et « pas » après."
+        },
+        {
+            "ref": "fr-formes-de-phrases-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quels mots forment la négation dans « Tom ne joue plus au foot » ?",
+                "choix": [
+                    "joue… foot",
+                    "Tom… ne",
+                    "ne… plus"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Ne… plus » est une négation, comme « ne… pas », « ne… jamais », « ne… rien »."
+        },
+        {
+            "ref": "fr-formes-de-phrases-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase est exclamative ?",
+                "choix": [
+                    "Le château est-il beau ?",
+                    "Quel beau château !",
+                    "Le château est beau."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Elle exprime une émotion et se termine par un point d'exclamation."
+        },
+        {
+            "ref": "fr-formes-de-phrases-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets à la forme négative avec « ne… jamais » : « Elle chante. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Elle ne chante jamais."
+                ]
+            },
+            "explication": "« Ne » avant le verbe, « jamais » après : elle ne chante jamais."
+        },
+        {
+            "ref": "fr-formes-de-phrases-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets à la forme négative : « J'aime les épinards. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Je n'aime pas les épinards."
+                ]
+            },
+            "explication": "Devant une voyelle, « ne » devient « n' » : je n'aime pas.",
+            "indice": "Attention à l'apostrophe."
+        },
+        {
+            "ref": "fr-formes-de-phrases-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets à la forme affirmative : « Nous ne sortons pas. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Nous sortons."
+                ]
+            },
+            "explication": "On enlève « ne… pas » : nous sortons."
+        },
+        {
+            "ref": "fr-formes-de-phrases-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Comme il fait chaud ! » Qu'exprime cette phrase ?",
+                "choix": [
+                    "une émotion",
+                    "une question",
+                    "un ordre"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La phrase exclamative exprime une émotion : surprise, joie, colère, admiration…"
+        },
+        {
+            "ref": "fr-formes-de-phrases-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase négative est correctement écrite ?",
+                "choix": [
+                    "On a pas fini.",
+                    "On n'a fini pas.",
+                    "On n'a pas fini."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "À l'oral on oublie souvent le « n' », mais à l'écrit il faut les deux mots : n'… pas.",
+            "indice": "On entend mal le « n' » : écoute « on n'a »."
+        },
+        {
+            "ref": "fr-formes-de-phrases-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets à la forme négative avec « ne… rien » : « Je vois quelque chose. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Je ne vois rien."
+                ]
+            },
+            "explication": "« Quelque chose » devient « rien » : je ne vois rien."
+        },
+        {
+            "ref": "fr-formes-de-phrases-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la forme négative de « Il y a quelqu'un » ?",
+                "choix": [
+                    "Il n'y a personne.",
+                    "Il y a personne.",
+                    "Il n'y a pas quelqu'un."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« Quelqu'un » devient « personne », avec « ne » : il n'y a personne."
+        },
+        {
+            "ref": "fr-formes-de-phrases-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Que ce gâteau est bon ! » est une phrase…",
+                "choix": [
+                    "interrogative et négative",
+                    "injonctive et négative",
+                    "déclarative et exclamative"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Elle dit quelque chose sur le gâteau (déclarative) en exprimant une émotion (forme exclamative)."
+        },
+        {
+            "ref": "fr-formes-de-phrases-13",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "« Ne cours pas ! » est une phrase injonctive à la forme négative."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "C'est un ordre (injonctive) avec « ne… pas » (négative)."
+        }
+    ]
+}

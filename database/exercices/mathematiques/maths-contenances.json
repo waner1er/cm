@@ -1,0 +1,168 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-contenances-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 L = … cL",
+                "unite": "cL"
+            },
+            "solution": {
+                "reponses": [
+                    "100"
+                ]
+            },
+            "explication": "1 litre = 100 centilitres."
+        },
+        {
+            "ref": "maths-contenances-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle unité choisir pour la contenance d'une baignoire ?",
+                "choix": [
+                    "le millilitre",
+                    "le centilitre",
+                    "le litre"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Une baignoire contient environ 150 L."
+        },
+        {
+            "ref": "maths-contenances-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle unité choisir pour une cuillère de sirop ?",
+                "choix": [
+                    "l'hectolitre",
+                    "le litre",
+                    "le millilitre"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Une cuillère contient environ 5 mL."
+        },
+        {
+            "ref": "maths-contenances-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 L = … mL",
+                "unite": "mL"
+            },
+            "solution": {
+                "reponses": [
+                    "1 000",
+                    "1000"
+                ]
+            },
+            "explication": "1 litre = 1 000 millilitres."
+        },
+        {
+            "ref": "maths-contenances-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "2 L = … cL",
+                "unite": "cL"
+            },
+            "solution": {
+                "reponses": [
+                    "200"
+                ]
+            },
+            "explication": "2 × 100 = 200 cL."
+        },
+        {
+            "ref": "maths-contenances-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle contenance est la plus grande ?",
+                "choix": [
+                    "75 cL",
+                    "500 mL",
+                    "1 L"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "1 L = 100 cL = 1 000 mL."
+        },
+        {
+            "ref": "maths-contenances-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 hL = … L",
+                "unite": "L"
+            },
+            "solution": {
+                "reponses": [
+                    "100"
+                ]
+            },
+            "explication": "1 hectolitre = 100 litres."
+        },
+        {
+            "ref": "maths-contenances-08",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une bouteille contient 1 L. On remplit des verres de 20 cL. Combien de verres peut-on remplir ?",
+                "unite": "verres"
+            },
+            "solution": {
+                "reponses": [
+                    "5"
+                ]
+            },
+            "explication": "1 L = 100 cL ; 100 : 20 = 5 verres."
+        },
+        {
+            "ref": "maths-contenances-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 L 50 cL = … cL",
+                "unite": "cL"
+            },
+            "solution": {
+                "reponses": [
+                    "150"
+                ]
+            },
+            "explication": "100 + 50 = 150 cL."
+        },
+        {
+            "ref": "maths-contenances-10",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une canette de 33 cL contient plus d'un demi-litre."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Un demi-litre = 50 cL, et 33 cL < 50 cL."
+        }
+    ]
+}

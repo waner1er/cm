@@ -1,0 +1,332 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-orthographe-des-mots-01",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le mot bien écrit.",
+                "texte": "Je vais à l'école ___ les jours.",
+                "choix": [
+                    [
+                        "tous",
+                        "tout",
+                        "tou"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "tous"
+                    ]
+                ]
+            },
+            "explication": "« Tous les jours » : tous s'écrit avec un s devant un nom au pluriel."
+        },
+        {
+            "ref": "fr-orthographe-des-mots-02",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le mot bien écrit.",
+                "texte": "Il fait ___ froid ce matin.",
+                "choix": [
+                    [
+                        "très",
+                        "trés",
+                        "trais"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "très"
+                    ]
+                ]
+            },
+            "explication": "« Très » s'écrit avec un accent grave et un s."
+        },
+        {
+            "ref": "fr-orthographe-des-mots-03",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis « a » ou « à ».",
+                "texte": "Léo ___ un vélo rouge.",
+                "choix": [
+                    [
+                        "a",
+                        "à"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "a"
+                    ]
+                ]
+            },
+            "explication": "On peut dire « Léo avait un vélo » : c'est le verbe avoir, sans accent.",
+            "indice": "Essaie de remplacer par « avait »."
+        },
+        {
+            "ref": "fr-orthographe-des-mots-04",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis « a » ou « à ».",
+                "texte": "Il va ___ la piscine.",
+                "choix": [
+                    [
+                        "à",
+                        "a"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "à"
+                    ]
+                ]
+            },
+            "explication": "On ne peut pas dire « il va avait la piscine » : c'est « à » avec un accent."
+        },
+        {
+            "ref": "fr-orthographe-des-mots-05",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis « son » ou « sont ».",
+                "texte": "Il range ___ cartable.",
+                "choix": [
+                    [
+                        "son",
+                        "sont"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "son"
+                    ]
+                ]
+            },
+            "explication": "« Son cartable » = le sien. « Sont » est le verbe être (ils sont).",
+            "indice": "Peux-tu dire « étaient » à la place ?"
+        },
+        {
+            "ref": "fr-orthographe-des-mots-06",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis « son » ou « sont ».",
+                "texte": "Mes amis ___ arrivés.",
+                "choix": [
+                    [
+                        "sont",
+                        "son"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "sont"
+                    ]
+                ]
+            },
+            "explication": "On peut dire « mes amis étaient arrivés » : c'est le verbe être."
+        },
+        {
+            "ref": "fr-orthographe-des-mots-07",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis « et » ou « est ».",
+                "texte": "Le ciel ___ bleu ___ le soleil brille.",
+                "choix": [
+                    [
+                        "est",
+                        "et"
+                    ],
+                    [
+                        "et",
+                        "est"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "est"
+                    ],
+                    [
+                        "et"
+                    ]
+                ]
+            },
+            "explication": "« Le ciel était bleu » : verbe être → est. « et » relie les deux parties de la phrase.",
+            "indice": "Remplace par « était » ou par « et puis »."
+        },
+        {
+            "ref": "fr-orthographe-des-mots-08",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis « on » ou « ont ».",
+                "texte": "___ dit qu'ils ___ gagné.",
+                "choix": [
+                    [
+                        "On",
+                        "Ont"
+                    ],
+                    [
+                        "ont",
+                        "on"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "On"
+                    ],
+                    [
+                        "ont"
+                    ]
+                ]
+            },
+            "explication": "« On » est un pronom (= quelqu'un). « Ils ont » : verbe avoir (ils avaient).",
+            "indice": "Peux-tu dire « avaient » ?"
+        },
+        {
+            "ref": "fr-orthographe-des-mots-09",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le mot bien écrit.",
+                "texte": "Il y a ___ de monde au marché.",
+                "choix": [
+                    [
+                        "beaucoup",
+                        "beaucou",
+                        "boucoup"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "beaucoup"
+                    ]
+                ]
+            },
+            "explication": "Beaucoup : b-e-a-u-c-o-u-p."
+        },
+        {
+            "ref": "fr-orthographe-des-mots-10",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le mot bien écrit.",
+                "texte": "Range ta chambre ___ !",
+                "choix": [
+                    [
+                        "maintenant",
+                        "maintenan",
+                        "maintenent"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "maintenant"
+                    ]
+                ]
+            },
+            "explication": "Maintenant se termine par -ant."
+        },
+        {
+            "ref": "fr-orthographe-des-mots-11",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis « ses » ou « ces ».",
+                "texte": "Paul prête ___ crayons à sa sœur.",
+                "choix": [
+                    [
+                        "ses",
+                        "ces"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "ses"
+                    ]
+                ]
+            },
+            "explication": "« Ses crayons » : les siens (déterminant possessif).",
+            "indice": "Peux-tu dire « les siens » ?"
+        },
+        {
+            "ref": "fr-orthographe-des-mots-12",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis « ces » ou « ses ».",
+                "texte": "Regarde ___ oiseaux, là-bas !",
+                "choix": [
+                    [
+                        "ces",
+                        "ses"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "ces"
+                    ]
+                ]
+            },
+            "explication": "« Ces oiseaux » : on les montre (déterminant démonstratif).",
+            "indice": "Peux-tu dire « ceux-là » ?"
+        },
+        {
+            "ref": "fr-orthographe-des-mots-13",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris en lettres le nombre 80."
+            },
+            "solution": {
+                "reponses": [
+                    "quatre-vingts"
+                ]
+            },
+            "explication": "Quatre-vingts : vingt prend un s quand il est multiplié et qu'il termine le nombre.",
+            "indice": "Quatre fois vingt…"
+        }
+    ]
+}

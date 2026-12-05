@@ -1,0 +1,168 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-problemes-additifs-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans un bus, il y a 23 adultes et 18 enfants. Combien de personnes y a-t-il ?",
+                "unite": "personnes"
+            },
+            "solution": {
+                "reponses": [
+                    "41"
+                ]
+            },
+            "explication": "23 + 18 = 41. On cherche le tout : on additionne les parties."
+        },
+        {
+            "ref": "maths-problemes-additifs-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Léa avait 45 billes. Elle en perd 17. Combien lui en reste-t-il ?",
+                "unite": "billes"
+            },
+            "solution": {
+                "reponses": [
+                    "28"
+                ]
+            },
+            "explication": "45 − 17 = 28."
+        },
+        {
+            "ref": "maths-problemes-additifs-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une classe compte 26 élèves dont 14 filles. Combien y a-t-il de garçons ?",
+                "unite": "garçons"
+            },
+            "solution": {
+                "reponses": [
+                    "12"
+                ]
+            },
+            "explication": "26 − 14 = 12. On connaît le tout et une partie : on soustrait."
+        },
+        {
+            "ref": "maths-problemes-additifs-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Tom a 38 cartes. Hugo en a 15 de plus que Tom. Combien Hugo a-t-il de cartes ?",
+                "unite": "cartes"
+            },
+            "solution": {
+                "reponses": [
+                    "53"
+                ]
+            },
+            "explication": "« 15 de plus » : 38 + 15 = 53."
+        },
+        {
+            "ref": "maths-problemes-additifs-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Zoé mesure 142 cm et son frère 127 cm. Combien de centimètres Zoé a-t-elle de plus que son frère ?",
+                "unite": "cm"
+            },
+            "solution": {
+                "reponses": [
+                    "15"
+                ]
+            },
+            "explication": "On compare : 142 − 127 = 15 cm."
+        },
+        {
+            "ref": "maths-problemes-additifs-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un livre coûte 12 € de moins qu'un jeu. Le jeu coûte 35 €. Combien coûte le livre ?",
+                "unite": "€"
+            },
+            "solution": {
+                "reponses": [
+                    "23"
+                ]
+            },
+            "explication": "« 12 de moins » : 35 − 12 = 23 €."
+        },
+        {
+            "ref": "maths-problemes-additifs-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Paul a 50 €. Il achète un ballon à 18 €. Quel calcul donne ce qui lui reste ?",
+                "choix": [
+                    "50 − 18",
+                    "50 + 18",
+                    "18 − 50"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Il dépense : on enlève 18 de 50."
+        },
+        {
+            "ref": "maths-problemes-additifs-08",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une fermière ramasse 124 œufs lundi, 98 mardi et en vend 150. Combien lui en reste-t-il ?",
+                "unite": "œufs"
+            },
+            "solution": {
+                "reponses": [
+                    "72"
+                ]
+            },
+            "explication": "124 + 98 = 222, puis 222 − 150 = 72.",
+            "indice": "Il y a deux étapes."
+        },
+        {
+            "ref": "maths-problemes-additifs-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un randonneur doit parcourir 25 km. Il fait 8 km le matin et 9 km l'après-midi. Combien de kilomètres lui reste-t-il ?",
+                "unite": "km"
+            },
+            "solution": {
+                "reponses": [
+                    "8"
+                ]
+            },
+            "explication": "8 + 9 = 17 km parcourus ; 25 − 17 = 8 km."
+        },
+        {
+            "ref": "maths-problemes-additifs-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une bibliothèque a 1 250 livres. Elle en achète 175 et en donne 60. Combien en a-t-elle maintenant ?",
+                "unite": "livres"
+            },
+            "solution": {
+                "reponses": [
+                    "1 365",
+                    "1365"
+                ]
+            },
+            "explication": "1 250 + 175 − 60 = 1 365."
+        }
+    ]
+}

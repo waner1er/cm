@@ -1,5 +1,6 @@
 <?php
 
+use App\Exercises\RegistreGenerateurs;
 use App\Models\Notion;
 use App\Models\PracticeSession;
 use App\Models\Subject;
@@ -15,7 +16,7 @@ new class extends Component
     public function mount(Subject $subject): void
     {
         $this->subject = $subject->load([
-            'domains.notions' => fn ($query) => $query->withCount(['exercises as exercices_valides_count' => fn ($exercices) => $exercices->valides()]),
+            'domains.notions' => fn ($query) => $query->withCount(['exercises as exercices_valides_count' => fn ($exercices) => $exercices->valides()->rediges()]),
         ]);
     }
 
@@ -32,6 +33,17 @@ new class extends Component
         $seance = PracticeSession::demarrer($enfant, $notion) ?? abort(404);
 
         $this->redirectRoute('enfant.seance', $seance, navigate: true);
+    }
+
+    /**
+     * Slugs des notions qui ont un générateur procédural : on peut toujours s'y entraîner.
+     *
+     * @return list<string>
+     */
+    #[Computed]
+    public function notionsAVolonte(): array
+    {
+        return app(RegistreGenerateurs::class)->notions();
     }
 
     /**
@@ -81,12 +93,15 @@ new class extends Component
 
             <ul class="space-y-2">
                 @foreach ($domaine->notions as $notion)
+                    @php($entrainable = $notion->exercices_valides_count > 0 || in_array($notion->slug, $this->notionsAVolonte, true))
                     <li wire:key="notion-{{ $notion->id }}">
                         <details class="group rounded-xl border border-slate-200 bg-white p-4">
                             <summary class="flex cursor-pointer list-none items-center justify-between gap-3">
                                 <span class="font-medium">{{ $notion->titre }}</span>
                                 <span class="flex shrink-0 items-center gap-2">
-                                    @if ($notion->exercices_valides_count > 0)
+                                    @if (in_array($notion->slug, $this->notionsAVolonte, true))
+                                        <span class="rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-800">Calculs à volonté</span>
+                                    @elseif ($notion->exercices_valides_count > 0)
                                         <span class="rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-800">{{ $notion->exercices_valides_count }} exercice{{ $notion->exercices_valides_count > 1 ? 's' : '' }}</span>
                                     @endif
                                     @if ($notion->periode)
@@ -101,7 +116,7 @@ new class extends Component
                                 @endforeach
                             </ul>
 
-                            @if ($notion->exercices_valides_count > 0)
+                            @if ($entrainable)
                                 <button
                                     type="button"
                                     wire:click="entrainer({{ $notion->id }})"

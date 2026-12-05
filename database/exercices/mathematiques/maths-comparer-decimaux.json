@@ -1,0 +1,180 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-comparer-decimaux-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le plus grand nombre ?",
+                "choix": [
+                    "3,5",
+                    "3,45",
+                    "3,05"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Même partie entière : on compare les dixièmes. 5 > 0 et 5 > 4."
+        },
+        {
+            "ref": "maths-comparer-decimaux-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la partie entière de 12,78 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "12"
+                ]
+            },
+            "explication": "La partie entière est le nombre avant la virgule."
+        },
+        {
+            "ref": "maths-comparer-decimaux-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel signe faut-il entre 4,2 et 4,20 ?",
+                "choix": [
+                    ">",
+                    "<",
+                    "="
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "4,20 = 4,2 : le zéro final ne change rien."
+        },
+        {
+            "ref": "maths-comparer-decimaux-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel signe faut-il entre 2,7 et 2,65 ?",
+                "choix": [
+                    "=",
+                    "<",
+                    ">"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "On compare les dixièmes : 7 > 6.",
+            "indice": "Ce n'est pas le nombre de chiffres qui compte."
+        },
+        {
+            "ref": "maths-comparer-decimaux-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "0,8 < 0,75."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "8 dixièmes > 7 dixièmes : 0,8 > 0,75."
+        },
+        {
+            "ref": "maths-comparer-decimaux-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Arrondis 6,7 à l'unité la plus proche."
+            },
+            "solution": {
+                "reponses": [
+                    "7"
+                ]
+            },
+            "explication": "6,7 est plus près de 7 que de 6."
+        },
+        {
+            "ref": "maths-comparer-decimaux-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Arrondis 9,3 à l'unité la plus proche."
+            },
+            "solution": {
+                "reponses": [
+                    "9"
+                ]
+            },
+            "explication": "9,3 est plus près de 9 que de 10."
+        },
+        {
+            "ref": "maths-comparer-decimaux-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quels nombres sont rangés dans l'ordre croissant ?",
+                "choix": [
+                    "1,1 ; 1,09 ; 1,19",
+                    "1,19 ; 1,1 ; 1,09",
+                    "1,09 ; 1,1 ; 1,19"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "1,09 < 1,10 < 1,19."
+        },
+        {
+            "ref": "maths-comparer-decimaux-09",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Encadre le nombre par deux nombres entiers qui se suivent.",
+                "texte": "___ < 15,6 < ___"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "15"
+                    ],
+                    [
+                        "16"
+                    ]
+                ]
+            },
+            "explication": "15 < 15,6 < 16."
+        },
+        {
+            "ref": "maths-comparer-decimaux-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris un nombre décimal compris entre 2,3 et 2,4. (Une seule réponse.)"
+            },
+            "solution": {
+                "reponses": [
+                    "2,31",
+                    "2,32",
+                    "2,33",
+                    "2,34",
+                    "2,35",
+                    "2,36",
+                    "2,37",
+                    "2,38",
+                    "2,39"
+                ]
+            },
+            "explication": "2,3 = 2,30 et 2,4 = 2,40 : 2,31, 2,35, 2,39… conviennent.",
+            "indice": "Ajoute un chiffre des centièmes."
+        }
+    ]
+}

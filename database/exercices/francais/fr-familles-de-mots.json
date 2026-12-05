@@ -1,0 +1,230 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-familles-de-mots-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot est de la même famille que « terre » ?",
+                "choix": [
+                    "tirer",
+                    "tarte",
+                    "terrain"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Terrain, terrier, enterrer… viennent de « terre »."
+        },
+        {
+            "ref": "fr-familles-de-mots-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot n'appartient pas à la famille de « mer » ?",
+                "choix": [
+                    "mairie",
+                    "maritime",
+                    "marin"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Marin et maritime parlent de la mer. La mairie n'a rien à voir avec la mer."
+        },
+        {
+            "ref": "fr-familles-de-mots-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Trouve le verbe de la famille de « grand » qui veut dire « devenir grand »."
+            },
+            "solution": {
+                "reponses": [
+                    "grandir"
+                ]
+            },
+            "explication": "Grandir vient de « grand » : devenir plus grand."
+        },
+        {
+            "ref": "fr-familles-de-mots-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le préfixe de « reprendre » ?",
+                "choix": [
+                    "pren-",
+                    "-dre",
+                    "re-"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le préfixe se place au début du mot : re- (à nouveau) + prendre."
+        },
+        {
+            "ref": "fr-familles-de-mots-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle lettre muette termine le mot « gran… » ? Pense à « grande ».",
+                "choix": [
+                    "s",
+                    "d",
+                    "t"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On entend [d] dans « grande », donc « grand » se termine par un d muet."
+        },
+        {
+            "ref": "fr-familles-de-mots-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire le préfixe « im- » dans « impossible » ?",
+                "choix": [
+                    "avant",
+                    "à nouveau",
+                    "le contraire"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Im- (comme in-, il-) donne le contraire : impossible = pas possible."
+        },
+        {
+            "ref": "fr-familles-de-mots-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « jardinier », quelle partie désigne la personne qui fait le métier ?",
+                "choix": [
+                    "-ier",
+                    "jardin-",
+                    "jar-"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le suffixe -ier se place à la fin du mot : jardin + -ier = celui qui s'occupe du jardin."
+        },
+        {
+            "ref": "fr-familles-de-mots-08",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec un mot de la famille de « lent ».",
+                "texte": "La tortue avance ___."
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "lentement"
+                    ]
+                ]
+            },
+            "explication": "Lent → lentement (adverbe en -ment).",
+            "indice": "Ajoute un suffixe à « lente »."
+        },
+        {
+            "ref": "fr-familles-de-mots-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle lettre muette termine « bavar… » ? Pense à « bavarder ».",
+                "choix": [
+                    "t",
+                    "d",
+                    "s"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On entend [d] dans « bavarder », donc « bavard » se termine par un d muet."
+        },
+        {
+            "ref": "fr-familles-de-mots-10",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pense à « galoper » : comment s'écrit le nom ?",
+                "choix": [
+                    "un galop",
+                    "un galo",
+                    "un galot"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On entend [p] dans « galoper », donc « galop » se termine par un p muet."
+        },
+        {
+            "ref": "fr-familles-de-mots-11",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "« Chanteur », « chanson » et « chantier » sont tous de la même famille."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Chanteur et chanson viennent de « chanter ». Un chantier (de construction) n'a rien à voir avec le chant.",
+            "indice": "Est-ce qu'on chante sur un chantier ?"
+        },
+        {
+            "ref": "fr-familles-de-mots-12",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Forme un nom à partir du verbe « laver » avec le suffixe -age."
+            },
+            "solution": {
+                "reponses": [
+                    "lavage",
+                    "le lavage"
+                ]
+            },
+            "explication": "Lav(er) + -age = lavage, comme gonfler → gonflage."
+        },
+        {
+            "ref": "fr-familles-de-mots-13",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire le préfixe « pré- » dans « préhistoire » ?",
+                "choix": [
+                    "après",
+                    "avant",
+                    "contre"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La préhistoire, c'est la période avant l'histoire (avant l'écriture). Pré- veut dire avant."
+        }
+    ]
+}

@@ -1,0 +1,168 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-comparer-entiers-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel signe faut-il entre 4 502 et 4 520 ?",
+                "choix": [
+                    "=",
+                    ">",
+                    "<"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Mêmes milliers et centaines ; 0 dizaine < 2 dizaines, donc 4 502 < 4 520."
+        },
+        {
+            "ref": "maths-comparer-entiers-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le plus grand nombre ?",
+                "choix": [
+                    "9 876",
+                    "9 999",
+                    "10 002"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Un nombre à 5 chiffres est plus grand qu'un nombre à 4 chiffres."
+        },
+        {
+            "ref": "maths-comparer-entiers-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "3 060 est supérieur à 3 006."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "6 dizaines > 0 dizaine."
+        },
+        {
+            "ref": "maths-comparer-entiers-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel nombre entier est compris entre 1 999 et 2 001 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "2 000",
+                    "2000"
+                ]
+            },
+            "explication": "1 999 < 2 000 < 2 001."
+        },
+        {
+            "ref": "maths-comparer-entiers-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quels nombres sont rangés dans l'ordre croissant ?",
+                "choix": [
+                    "1 502 ; 1 250 ; 1 205",
+                    "1 250 ; 1 205 ; 1 502",
+                    "1 205 ; 1 250 ; 1 502"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Croissant : du plus petit au plus grand."
+        },
+        {
+            "ref": "maths-comparer-entiers-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Entre quelles centaines se trouve 3 478 ?",
+                "choix": [
+                    "3 000 et 4 000",
+                    "3 470 et 3 480",
+                    "3 400 et 3 500"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Encadrer à la centaine : la centaine juste avant et juste après."
+        },
+        {
+            "ref": "maths-comparer-entiers-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le plus petit nombre de 5 chiffres ?"
+            },
+            "solution": {
+                "reponses": [
+                    "10 000",
+                    "10000"
+                ]
+            },
+            "explication": "10 000 : le plus petit nombre qui a 5 chiffres."
+        },
+        {
+            "ref": "maths-comparer-entiers-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quels nombres sont rangés dans l'ordre décroissant ?",
+                "choix": [
+                    "45 100 ; 45 010 ; 4 510",
+                    "45 010 ; 45 100 ; 4 510",
+                    "4 510 ; 45 010 ; 45 100"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Décroissant : du plus grand au plus petit."
+        },
+        {
+            "ref": "maths-comparer-entiers-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le plus grand nombre de 4 chiffres tous différents ?"
+            },
+            "solution": {
+                "reponses": [
+                    "9 876",
+                    "9876"
+                ]
+            },
+            "explication": "On place les plus grands chiffres d'abord : 9, 8, 7, 6."
+        },
+        {
+            "ref": "maths-comparer-entiers-10",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "78 999 < 79 000."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "78 999 + 1 = 79 000."
+        }
+    ]
+}

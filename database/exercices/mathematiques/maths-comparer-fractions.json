@@ -1,0 +1,169 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-comparer-fractions-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle fraction est la plus grande ?",
+                "choix": [
+                    "5/8",
+                    "3/8",
+                    "1/8"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Même dénominateur : la plus grande a le plus grand numérateur."
+        },
+        {
+            "ref": "maths-comparer-fractions-02",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "2/7 < 4/7."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Même dénominateur : 2 parts < 4 parts."
+        },
+        {
+            "ref": "maths-comparer-fractions-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel signe faut-il entre 3/5 et 1 ?",
+                "choix": [
+                    "=",
+                    ">",
+                    "<"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "3/5 < 5/5 = 1."
+        },
+        {
+            "ref": "maths-comparer-fractions-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle fraction est la plus grande ?",
+                "choix": [
+                    "1/2",
+                    "1/3",
+                    "1/5"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Même numérateur : plus on partage en beaucoup de parts, plus chaque part est petite."
+        },
+        {
+            "ref": "maths-comparer-fractions-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "1/4 est plus grand que 1/3."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Un quart est plus petit qu'un tiers : on partage en plus de parts."
+        },
+        {
+            "ref": "maths-comparer-fractions-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel signe faut-il entre 9/4 et 2 ?",
+                "choix": [
+                    "=",
+                    "<",
+                    ">"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "2 = 8/4, et 9/4 > 8/4."
+        },
+        {
+            "ref": "maths-comparer-fractions-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelles fractions sont rangées dans l'ordre croissant ?",
+                "choix": [
+                    "7/9 ; 5/9 ; 2/9",
+                    "2/9 ; 5/9 ; 7/9",
+                    "5/9 ; 2/9 ; 7/9"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Même dénominateur : on range les numérateurs."
+        },
+        {
+            "ref": "maths-comparer-fractions-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "1/2 = 2/4."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Deux quarts font une moitié."
+        },
+        {
+            "ref": "maths-comparer-fractions-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle fraction est égale à 1/2 ?",
+                "choix": [
+                    "3/5",
+                    "2/6",
+                    "3/6"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "3 est la moitié de 6 : 3/6 = 1/2."
+        },
+        {
+            "ref": "maths-comparer-fractions-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel signe faut-il entre 3/4 et 1/2 ?",
+                "choix": [
+                    ">",
+                    "=",
+                    "<"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "1/2 = 2/4, et 3/4 > 2/4."
+        }
+    ]
+}

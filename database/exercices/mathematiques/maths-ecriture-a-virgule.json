@@ -1,0 +1,168 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-ecriture-a-virgule-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris 7/10 avec une virgule."
+            },
+            "solution": {
+                "reponses": [
+                    "0,7"
+                ]
+            },
+            "explication": "7 dixièmes = 0,7."
+        },
+        {
+            "ref": "maths-ecriture-a-virgule-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris 35/100 avec une virgule."
+            },
+            "solution": {
+                "reponses": [
+                    "0,35"
+                ]
+            },
+            "explication": "35 centièmes = 0,35."
+        },
+        {
+            "ref": "maths-ecriture-a-virgule-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans 4,26, quel est le chiffre des dixièmes ?",
+                "choix": [
+                    "6",
+                    "2",
+                    "4"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le premier chiffre après la virgule est celui des dixièmes."
+        },
+        {
+            "ref": "maths-ecriture-a-virgule-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans 13,58, quel est le chiffre des centièmes ?",
+                "choix": [
+                    "8",
+                    "5",
+                    "3"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le deuxième chiffre après la virgule est celui des centièmes."
+        },
+        {
+            "ref": "maths-ecriture-a-virgule-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris 247/100 avec une virgule."
+            },
+            "solution": {
+                "reponses": [
+                    "2,47"
+                ]
+            },
+            "explication": "247/100 = 2 + 47/100 = 2,47."
+        },
+        {
+            "ref": "maths-ecriture-a-virgule-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris 3 + 4/10 + 5/100 avec une virgule."
+            },
+            "solution": {
+                "reponses": [
+                    "3,45"
+                ]
+            },
+            "explication": "3 unités, 4 dixièmes, 5 centièmes."
+        },
+        {
+            "ref": "maths-ecriture-a-virgule-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris 0,9 sous la forme d'une fraction décimale."
+            },
+            "solution": {
+                "reponses": [
+                    "9/10",
+                    "90/100",
+                    "9 / 10",
+                    "90 / 100"
+                ]
+            },
+            "explication": "0,9 = 9 dixièmes = 9/10."
+        },
+        {
+            "ref": "maths-ecriture-a-virgule-08",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris 5/100 avec une virgule."
+            },
+            "solution": {
+                "reponses": [
+                    "0,05"
+                ]
+            },
+            "explication": "5 centièmes : 0 dixième, 5 centièmes → 0,05.",
+            "indice": "Attention au rang des dixièmes."
+        },
+        {
+            "ref": "maths-ecriture-a-virgule-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris 1,08 sous la forme d'une fraction décimale."
+            },
+            "solution": {
+                "reponses": [
+                    "108/100",
+                    "108 / 100"
+                ]
+            },
+            "explication": "1,08 = 1 + 8/100 = 108/100."
+        },
+        {
+            "ref": "maths-ecriture-a-virgule-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment lit-on 6,04 ?",
+                "choix": [
+                    "six unités et quatre centièmes",
+                    "six unités et quatre dixièmes",
+                    "six unités et quarante centièmes"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le 4 est au rang des centièmes."
+        }
+    ]
+}

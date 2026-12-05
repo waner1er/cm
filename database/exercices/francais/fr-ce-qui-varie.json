@@ -1,0 +1,247 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-ce-qui-varie-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le féminin de « un petit chat » ?",
+                "choix": [
+                    "une petite chatte",
+                    "un petite chat",
+                    "une petit chatte"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Au féminin, le déterminant, le nom et l'adjectif changent : une petite chatte."
+        },
+        {
+            "ref": "fr-ce-qui-varie-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « les grands arbres », le groupe nominal est…",
+                "choix": [
+                    "au masculin singulier",
+                    "au féminin pluriel",
+                    "au masculin pluriel"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Un arbre est masculin ; les arbres sont plusieurs : masculin pluriel."
+        },
+        {
+            "ref": "fr-ce-qui-varie-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « cette vieille maison », le groupe nominal est…",
+                "choix": [
+                    "au féminin singulier",
+                    "au féminin pluriel",
+                    "au masculin singulier"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Une maison (féminin), une seule (singulier)."
+        },
+        {
+            "ref": "fr-ce-qui-varie-04",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Mets le déterminant au pluriel.",
+                "texte": "mon crayon → ___ crayons",
+                "choix": [
+                    [
+                        "mes",
+                        "mon",
+                        "ses"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "mes"
+                    ]
+                ]
+            },
+            "explication": "Mon → mes au pluriel."
+        },
+        {
+            "ref": "fr-ce-qui-varie-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "L'adjectif s'accorde en genre et en nombre avec le nom qu'il précise."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Un chat noir, une chatte noire, des chats noirs."
+        },
+        {
+            "ref": "fr-ce-qui-varie-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle classe de mots change avec le temps (passé, présent, futur) ?",
+                "choix": [
+                    "le déterminant",
+                    "le verbe",
+                    "le nom"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le verbe varie selon le temps : je chante, je chantais, je chanterai."
+        },
+        {
+            "ref": "fr-ce-qui-varie-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le pluriel de « ce livre » ?",
+                "choix": [
+                    "ses livres",
+                    "ce livres",
+                    "ces livres"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le démonstratif « ce » devient « ces » au pluriel."
+        },
+        {
+            "ref": "fr-ce-qui-varie-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le féminin de « mon cousin » ?",
+                "choix": [
+                    "ma cousine",
+                    "me cousine",
+                    "mon cousine"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Mon → ma devant un nom féminin qui commence par une consonne."
+        },
+        {
+            "ref": "fr-ce-qui-varie-09",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Mets le déterminant au pluriel.",
+                "texte": "cet ami → ___ amis",
+                "choix": [
+                    [
+                        "ces",
+                        "ses",
+                        "cets"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "ces"
+                    ]
+                ]
+            },
+            "explication": "Ce, cet, cette → ces au pluriel."
+        },
+        {
+            "ref": "fr-ce-qui-varie-10",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot ne varie jamais ?",
+                "choix": [
+                    "chanter",
+                    "souvent",
+                    "grand"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Souvent » est un adverbe : il est invariable. Grand s'accorde, chanter se conjugue."
+        },
+        {
+            "ref": "fr-ce-qui-varie-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot varie selon la personne (je, tu, il…) ?",
+                "choix": [
+                    "le nom",
+                    "l'adjectif",
+                    "le pronom personnel"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Je, tu, il, nous… : le pronom personnel change selon la personne (le verbe aussi)."
+        },
+        {
+            "ref": "fr-ce-qui-varie-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Elles chantaient », le verbe est…",
+                "choix": [
+                    "au présent, 3e personne du pluriel",
+                    "à l'imparfait, 1re personne du singulier",
+                    "à l'imparfait, 3e personne du pluriel"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "-ai- marque l'imparfait ; « elles » est la 3e personne du pluriel."
+        },
+        {
+            "ref": "fr-ce-qui-varie-13",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le pluriel de « notre » dans « notre maison » → « … maisons » ?",
+                "choix": [
+                    "nôtres",
+                    "notres",
+                    "nos"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Notre → nos : nos maisons."
+        }
+    ]
+}

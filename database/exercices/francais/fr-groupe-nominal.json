@@ -1,0 +1,231 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-groupe-nominal-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le nom noyau du groupe « un petit chat noir » ?",
+                "choix": [
+                    "noir",
+                    "petit",
+                    "chat"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le nom noyau est le nom principal : chat. « Petit » et « noir » le précisent."
+        },
+        {
+            "ref": "fr-groupe-nominal-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lequel de ces groupes est un groupe nominal ?",
+                "choix": [
+                    "le vieux pêcheur",
+                    "répare",
+                    "très vieux"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Un groupe nominal est organisé autour d'un nom : le vieux pêcheur."
+        },
+        {
+            "ref": "fr-groupe-nominal-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel adjectif peut enrichir le groupe nominal « un chien » ?",
+                "choix": [
+                    "vite",
+                    "aboie",
+                    "énorme"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Un énorme chien » : énorme est un adjectif. « Aboie » est un verbe, « vite » un adverbe."
+        },
+        {
+            "ref": "fr-groupe-nominal-04",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le nom noyau du groupe nominal « des chaussettes rouges et vertes » ?"
+            },
+            "solution": {
+                "reponses": [
+                    "chaussettes"
+                ]
+            },
+            "explication": "Les adjectifs rouges et vertes précisent le nom noyau : chaussettes."
+        },
+        {
+            "ref": "fr-groupe-nominal-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel groupe nominal est formé seulement d'un déterminant et d'un nom ?",
+                "choix": [
+                    "la belle mer",
+                    "la mer",
+                    "la mer calme"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La mer = déterminant + nom. Les autres ont aussi un adjectif."
+        },
+        {
+            "ref": "fr-groupe-nominal-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la composition de « une grande tour » ?",
+                "choix": [
+                    "nom + adjectif",
+                    "déterminant + adjectif + nom",
+                    "déterminant + nom + adjectif"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "une (déterminant) + grande (adjectif) + tour (nom)."
+        },
+        {
+            "ref": "fr-groupe-nominal-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la composition de « le ciel bleu » ?",
+                "choix": [
+                    "adjectif + nom",
+                    "déterminant + adjectif + nom",
+                    "déterminant + nom + adjectif"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "le (déterminant) + ciel (nom) + bleu (adjectif)."
+        },
+        {
+            "ref": "fr-groupe-nominal-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « une jolie robe », quel mot est un adjectif épithète ?",
+                "choix": [
+                    "robe",
+                    "une",
+                    "jolie"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "L'adjectif épithète est placé tout près du nom qu'il précise : jolie robe."
+        },
+        {
+            "ref": "fr-groupe-nominal-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de groupes nominaux y a-t-il dans « Les enfants mangent des crêpes » ?",
+                "choix": [
+                    "3",
+                    "1",
+                    "2"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Les enfants » et « des crêpes » : deux groupes nominaux. « Mangent » est le verbe."
+        },
+        {
+            "ref": "fr-groupe-nominal-10",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « un gâteau délicieux », « délicieux » est le nom noyau."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Le nom noyau est « gâteau ». « Délicieux » est un adjectif épithète."
+        },
+        {
+            "ref": "fr-groupe-nominal-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le nom noyau de « la maison de mon grand-père » ?",
+                "choix": [
+                    "grand-père",
+                    "maison",
+                    "mon"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On parle de la maison ; « de mon grand-père » précise de quelle maison il s'agit.",
+            "indice": "De quoi parle-t-on surtout ?"
+        },
+        {
+            "ref": "fr-groupe-nominal-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien d'adjectifs épithètes y a-t-il dans « un énorme dragon vert » ?",
+                "choix": [
+                    "1",
+                    "2",
+                    "3"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Énorme » et « vert » précisent le nom « dragon »."
+        },
+        {
+            "ref": "fr-groupe-nominal-13",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Si on supprime l'adjectif de « un vieux livre », que reste-t-il ?",
+                "choix": [
+                    "vieux livre",
+                    "un vieux",
+                    "un livre"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "L'adjectif épithète peut se supprimer : il reste déterminant + nom."
+        }
+    ]
+}

@@ -1,0 +1,284 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-accord-participe-passe-etre-01",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le participe passé bien accordé.",
+                "texte": "Ma sœur est ___ hier.",
+                "choix": [
+                    [
+                        "partie",
+                        "parti",
+                        "partis"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "partie"
+                    ]
+                ]
+            },
+            "explication": "Avec être, le participe s'accorde avec le sujet : ma sœur (féminin singulier) → partie."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-02",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le participe passé bien accordé.",
+                "texte": "Les garçons sont ___ à la piscine.",
+                "choix": [
+                    [
+                        "allés",
+                        "allé",
+                        "allées"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "allés"
+                    ]
+                ]
+            },
+            "explication": "Les garçons (masculin pluriel) → allés."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-03",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le participe passé bien accordé.",
+                "texte": "Mon oncle est ___ de voyage.",
+                "choix": [
+                    [
+                        "rentré",
+                        "rentrée",
+                        "rentrés"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "rentré"
+                    ]
+                ]
+            },
+            "explication": "Mon oncle (masculin singulier) → rentré."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Avec l'auxiliaire être, le participe passé s'accorde…",
+                "choix": [
+                    "avec le sujet",
+                    "jamais",
+                    "avec le complément"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Elle est venue, ils sont venus : on accorde avec le sujet."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase est correcte ?",
+                "choix": [
+                    "Les fleurs sont fané.",
+                    "Les fleurs sont fanés.",
+                    "Les fleurs sont fanées."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les fleurs (féminin pluriel) → fanées."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le participe passé bien accordé.",
+                "texte": "Les filles sont ___ en retard.",
+                "choix": [
+                    [
+                        "arrivées",
+                        "arrivé",
+                        "arrivés"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "arrivées"
+                    ]
+                ]
+            },
+            "explication": "Les filles (féminin pluriel) → arrivées (e + s)."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-07",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le participe passé bien accordé.",
+                "texte": "Léa et Tom sont ___ ensemble.",
+                "choix": [
+                    [
+                        "venus",
+                        "venues",
+                        "venu"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "venus"
+                    ]
+                ]
+            },
+            "explication": "Un garçon et une fille ensemble : on accorde au masculin pluriel → venus."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-08",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Accorde le participe passé : « Elles sont (tombé) dans la neige. » Écris seulement le participe."
+            },
+            "solution": {
+                "reponses": [
+                    "tombées"
+                ]
+            },
+            "explication": "Elles (féminin pluriel) → tombées."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-09",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Accorde le participe passé : « La porte est (fermé). » Écris seulement le participe."
+            },
+            "solution": {
+                "reponses": [
+                    "fermée"
+                ]
+            },
+            "explication": "La porte (féminin singulier) → fermée."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-10",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « Mes cousines sont arrivé », le participe passé est bien accordé."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Mes cousines (féminin pluriel) : il faut écrire « arrivées »."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-11",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le participe passé bien accordé. (Ce sont des filles qui parlent.)",
+                "texte": "Nous sommes ___ tôt.",
+                "choix": [
+                    [
+                        "parties",
+                        "partis",
+                        "parti"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "parties"
+                    ]
+                ]
+            },
+            "explication": "Nous = des filles (féminin pluriel) → parties.",
+            "indice": "Qui se cache derrière « nous » ?"
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-12",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le participe passé bien accordé.",
+                "texte": "Ma tante et ma mère sont ___ au marché.",
+                "choix": [
+                    [
+                        "allées",
+                        "allés",
+                        "allé"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "allées"
+                    ]
+                ]
+            },
+            "explication": "Deux femmes (féminin pluriel) → allées."
+        },
+        {
+            "ref": "fr-accord-participe-passe-etre-13",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le participe passé bien accordé. (On parle à Paul et Max.)",
+                "texte": "Vous êtes ___ en avance.",
+                "choix": [
+                    [
+                        "arrivés",
+                        "arrivé",
+                        "arrivées"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "arrivés"
+                    ]
+                ]
+            },
+            "explication": "Vous = Paul et Max (masculin pluriel) → arrivés."
+        }
+    ]
+}

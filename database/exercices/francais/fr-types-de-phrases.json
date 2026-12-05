@@ -1,0 +1,238 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-types-de-phrases-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Ferme la porte. » Quel est le type de cette phrase ?",
+                "choix": [
+                    "interrogative",
+                    "déclarative",
+                    "injonctive (impérative)"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Elle donne un ordre : c'est une phrase injonctive."
+        },
+        {
+            "ref": "fr-types-de-phrases-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le soleil se couche. » Quel est le type de cette phrase ?",
+                "choix": [
+                    "interrogative",
+                    "déclarative",
+                    "injonctive (impérative)"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Elle raconte un fait et se termine par un point : c'est une phrase déclarative."
+        },
+        {
+            "ref": "fr-types-de-phrases-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Où habites-tu ? » Quel est le type de cette phrase ?",
+                "choix": [
+                    "déclarative",
+                    "interrogative",
+                    "injonctive (impérative)"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Elle pose une question et se termine par un point d'interrogation."
+        },
+        {
+            "ref": "fr-types-de-phrases-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase est interrogative ?",
+                "choix": [
+                    "Tu viens avec nous.",
+                    "Viens-tu avec nous ?",
+                    "Viens avec nous."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Elle pose une question : sujet inversé et point d'interrogation."
+        },
+        {
+            "ref": "fr-types-de-phrases-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase donne un ordre ou un conseil ?",
+                "choix": [
+                    "Manges-tu tes légumes ?",
+                    "Il mange ses légumes.",
+                    "Mange tes légumes."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Mange » est à l'impératif : la phrase est injonctive."
+        },
+        {
+            "ref": "fr-types-de-phrases-06",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Par quel signe se termine une phrase interrogative ?",
+                "choix": [
+                    "une virgule",
+                    "un point d'interrogation",
+                    "un point"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Une question se termine par « ? »."
+        },
+        {
+            "ref": "fr-types-de-phrases-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle question utilise l'inversion du sujet ?",
+                "choix": [
+                    "Aimes-tu le chocolat ?",
+                    "Tu aimes le chocolat ?",
+                    "Est-ce que tu aimes le chocolat ?"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le sujet « tu » est placé après le verbe, avec un trait d'union : aimes-tu."
+        },
+        {
+            "ref": "fr-types-de-phrases-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle question utilise « est-ce que » ?",
+                "choix": [
+                    "Vous venez ?",
+                    "Est-ce que vous venez ?",
+                    "Venez-vous ?"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Trois façons de poser la même question : intonation, inversion du sujet ou « est-ce que »."
+        },
+        {
+            "ref": "fr-types-de-phrases-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Range ta chambre, s'il te plaît. » Que fait cette phrase ?",
+                "choix": [
+                    "Elle demande de faire quelque chose.",
+                    "Elle pose une question.",
+                    "Elle raconte un fait."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "C'est une phrase injonctive : elle demande d'agir, même poliment."
+        },
+        {
+            "ref": "fr-types-de-phrases-10",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Transforme en question avec « est-ce que » : « Tu aimes lire. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Est-ce que tu aimes lire ?",
+                    "Est-ce que tu aimes lire?",
+                    "Est-ce que tu aimes lire"
+                ]
+            },
+            "explication": "On ajoute « est-ce que » au début et un point d'interrogation à la fin.",
+            "indice": "Commence par « Est-ce que »."
+        },
+        {
+            "ref": "fr-types-de-phrases-11",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Transforme en question avec l'inversion du sujet : « Vous partez demain. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Partez-vous demain ?",
+                    "Partez-vous demain?",
+                    "Partez-vous demain"
+                ]
+            },
+            "explication": "On place le sujet après le verbe avec un trait d'union : partez-vous.",
+            "indice": "Le verbe passe en premier."
+        },
+        {
+            "ref": "fr-types-de-phrases-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle question est écrite correctement ?",
+                "choix": [
+                    "Viens tu ce soir ?",
+                    "Viens-tu ce soir.",
+                    "Viens-tu ce soir ?"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Avec l'inversion, on met un trait d'union entre le verbe et le sujet, et un « ? » à la fin."
+        },
+        {
+            "ref": "fr-types-de-phrases-13",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans une recette de cuisine, quelles phrases trouve-t-on surtout ?",
+                "choix": [
+                    "des phrases injonctives",
+                    "des phrases interrogatives",
+                    "des phrases qui racontent une histoire"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Une recette donne des consignes : « Casse les œufs. Mélange. » Ce sont des phrases injonctives."
+        }
+    ]
+}

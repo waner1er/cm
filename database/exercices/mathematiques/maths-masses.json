@@ -1,0 +1,177 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-masses-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 kg = … g",
+                "unite": "g"
+            },
+            "solution": {
+                "reponses": [
+                    "1 000",
+                    "1000"
+                ]
+            },
+            "explication": "1 kilogramme = 1 000 grammes."
+        },
+        {
+            "ref": "maths-masses-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle unité choisir pour la masse d'une pomme ?",
+                "choix": [
+                    "la tonne",
+                    "le gramme",
+                    "le kilogramme"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Une pomme pèse environ 150 g."
+        },
+        {
+            "ref": "maths-masses-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle unité choisir pour la masse d'un camion ?",
+                "choix": [
+                    "le milligramme",
+                    "la tonne",
+                    "le gramme"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Un camion pèse plusieurs tonnes."
+        },
+        {
+            "ref": "maths-masses-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "3 kg = … g",
+                "unite": "g"
+            },
+            "solution": {
+                "reponses": [
+                    "3 000",
+                    "3000"
+                ]
+            },
+            "explication": "3 × 1 000 = 3 000 g."
+        },
+        {
+            "ref": "maths-masses-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 t = … kg",
+                "unite": "kg"
+            },
+            "solution": {
+                "reponses": [
+                    "1 000",
+                    "1000"
+                ]
+            },
+            "explication": "1 tonne = 1 000 kilogrammes."
+        },
+        {
+            "ref": "maths-masses-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle masse est la plus lourde ?",
+                "choix": [
+                    "2 kg",
+                    "900 g",
+                    "1 500 g"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "2 kg = 2 000 g."
+        },
+        {
+            "ref": "maths-masses-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "2 kg 300 g = … g",
+                "unite": "g"
+            },
+            "solution": {
+                "reponses": [
+                    "2 300",
+                    "2300"
+                ]
+            },
+            "explication": "2 000 + 300 = 2 300 g."
+        },
+        {
+            "ref": "maths-masses-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la masse d'un enfant de CM1, environ ?",
+                "choix": [
+                    "30 g",
+                    "30 kg",
+                    "300 kg"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Un enfant de 9-10 ans pèse environ 30 kg."
+        },
+        {
+            "ref": "maths-masses-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 g = … mg",
+                "unite": "mg"
+            },
+            "solution": {
+                "reponses": [
+                    "1 000",
+                    "1000"
+                ]
+            },
+            "explication": "1 gramme = 1 000 milligrammes."
+        },
+        {
+            "ref": "maths-masses-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un sac contient 4 paquets de 250 g. Quelle est sa masse en kilogrammes ?",
+                "unite": "kg"
+            },
+            "solution": {
+                "reponses": [
+                    "1"
+                ]
+            },
+            "explication": "4 × 250 = 1 000 g = 1 kg."
+        }
+    ]
+}

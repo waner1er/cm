@@ -1,0 +1,177 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-multiples-diviseurs-01",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "348 est un multiple de 2."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Un nombre pair (terminé par 0, 2, 4, 6 ou 8) est un multiple de 2."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-02",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "125 est un multiple de 10."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Les multiples de 10 se terminent par 0."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel nombre est un multiple de 5 ?",
+                "choix": [
+                    "235",
+                    "238",
+                    "232"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les multiples de 5 se terminent par 0 ou 5."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel nombre est un multiple de 3 ?",
+                "choix": [
+                    "28",
+                    "27",
+                    "29"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "3 × 9 = 27."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "6 est un diviseur de 42."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "6 × 7 = 42 : 42 est dans la table de 6."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-06",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "4 est un diviseur de 30."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "4 × 7 = 28 et 4 × 8 = 32 : 30 n'est pas dans la table de 4."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lequel de ces nombres n'est pas un multiple de 2 ?",
+                "choix": [
+                    "72",
+                    "71",
+                    "70"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "71 se termine par 1 : il est impair."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel nombre est à la fois multiple de 2 et de 5 ?",
+                "choix": [
+                    "142",
+                    "140",
+                    "145"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Multiple de 2 et de 5, c'est multiple de 10 : il se termine par 0."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est un diviseur de 56 ?",
+                "choix": [
+                    "8",
+                    "5",
+                    "6"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "8 × 7 = 56."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-10",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "9 est un diviseur de 81."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "9 × 9 = 81."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel nombre est un multiple de 7 ?",
+                "choix": [
+                    "64",
+                    "65",
+                    "63"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "7 × 9 = 63."
+        }
+    ]
+}

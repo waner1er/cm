@@ -1,0 +1,246 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-accords-groupe-nominal-01",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis l'adjectif bien accordé.",
+                "texte": "une robe ___",
+                "choix": [
+                    [
+                        "verte",
+                        "vert",
+                        "vertes"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "verte"
+                    ]
+                ]
+            },
+            "explication": "Robe est féminin singulier : verte."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-02",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis l'adjectif bien accordé.",
+                "texte": "des ballons ___",
+                "choix": [
+                    [
+                        "rouges",
+                        "rouge",
+                        "rougent"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "rouges"
+                    ]
+                ]
+            },
+            "explication": "Ballons est au pluriel : rouges, avec un s. « Rougent » serait un verbe."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-03",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis l'adjectif bien accordé.",
+                "texte": "de ___ fleurs",
+                "choix": [
+                    [
+                        "jolies",
+                        "joli",
+                        "jolis"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "jolies"
+                    ]
+                ]
+            },
+            "explication": "Fleurs est féminin pluriel : jolies (e + s)."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel groupe nominal est bien accordé ?",
+                "choix": [
+                    "des petite maisons",
+                    "des petites maisons",
+                    "des petites maison"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Tous les mots du groupe s'accordent avec le nom noyau : des petites maisons."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « des chaussures neuves », quel mot donne son accord aux autres ?",
+                "choix": [
+                    "neuves",
+                    "chaussures",
+                    "des"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le nom noyau donne son genre et son nombre au déterminant et à l'adjectif."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets au pluriel : « un cheval noir »"
+            },
+            "solution": {
+                "reponses": [
+                    "des chevaux noirs"
+                ]
+            },
+            "explication": "Cheval → chevaux (-al devient -aux) ; noir → noirs.",
+            "indice": "Les noms en -al font souvent -aux."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-07",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Accorde les adjectifs entre parenthèses.",
+                "texte": "Ma grand-mère a des yeux ___ (bleu) et des cheveux ___ (blanc)."
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "bleus"
+                    ],
+                    [
+                        "blancs"
+                    ]
+                ]
+            },
+            "explication": "Yeux et cheveux sont masculins pluriel : bleus, blancs."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le féminin de « un loup gris » ?",
+                "choix": [
+                    "une louve grise",
+                    "une loupe grise",
+                    "une louve gris"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Loup → louve ; gris → grise."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-09",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « des oiseaux bleu », l'adjectif est bien accordé."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Oiseaux est au pluriel : il faut écrire « des oiseaux bleus »."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets au féminin : « un chanteur célèbre »"
+            },
+            "solution": {
+                "reponses": [
+                    "une chanteuse célèbre"
+                ]
+            },
+            "explication": "Chanteur → chanteuse ; célèbre ne change pas au féminin (il finit déjà par e)."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-11",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets au pluriel : « le gâteau délicieux »"
+            },
+            "solution": {
+                "reponses": [
+                    "les gâteaux délicieux"
+                ]
+            },
+            "explication": "Gâteau → gâteaux (-eau prend un x) ; délicieux ne change pas (il finit déjà par x)."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-12",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets au pluriel : « un bijou précieux »"
+            },
+            "solution": {
+                "reponses": [
+                    "des bijoux précieux"
+                ]
+            },
+            "explication": "Bijou fait partie des 7 noms en -ou qui prennent un x : bijoux, cailloux, choux, genoux, hiboux, joujoux, poux."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-13",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Accorde l'adjectif entre parenthèses.",
+                "texte": "Les ___ (nouveau) élèves arrivent."
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "nouveaux"
+                    ]
+                ]
+            },
+            "explication": "Élèves est au pluriel ; nouveau → nouveaux (-eau prend un x)."
+        }
+    ]
+}

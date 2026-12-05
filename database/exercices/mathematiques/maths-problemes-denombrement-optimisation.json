@@ -1,0 +1,131 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-problemes-denombrement-optimisation-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lina a 3 hauts et 2 pantalons. Combien de tenues différentes peut-elle faire ?",
+                "unite": "tenues"
+            },
+            "solution": {
+                "reponses": [
+                    "6"
+                ]
+            },
+            "explication": "Pour chaque haut, 2 pantalons possibles : 3 × 2 = 6 tenues."
+        },
+        {
+            "ref": "maths-problemes-denombrement-optimisation-02",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un menu propose 2 entrées, 3 plats et 2 desserts. Combien de menus différents peut-on composer ?",
+                "unite": "menus"
+            },
+            "solution": {
+                "reponses": [
+                    "12"
+                ]
+            },
+            "explication": "2 × 3 × 2 = 12 menus."
+        },
+        {
+            "ref": "maths-problemes-denombrement-optimisation-03",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de nombres de deux chiffres différents peut-on écrire avec les chiffres 1, 2 et 3 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "6"
+                ]
+            },
+            "explication": "12, 13, 21, 23, 31, 32 : 6 nombres.",
+            "indice": "Fais la liste en commençant par 1, puis 2, puis 3."
+        },
+        {
+            "ref": "maths-problemes-denombrement-optimisation-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "4 enfants se serrent la main deux à deux, une seule fois. Combien de poignées de main en tout ?"
+            },
+            "solution": {
+                "reponses": [
+                    "6"
+                ]
+            },
+            "explication": "A-B, A-C, A-D, B-C, B-D, C-D : 6 poignées de main."
+        },
+        {
+            "ref": "maths-problemes-denombrement-optimisation-05",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Des œufs sont vendus par boîtes de 6. Il en faut 40. Combien de boîtes faut-il acheter au minimum ?",
+                "unite": "boîtes"
+            },
+            "solution": {
+                "reponses": [
+                    "7"
+                ]
+            },
+            "explication": "6 boîtes = 36 œufs : pas assez. 7 boîtes = 42 œufs."
+        },
+        {
+            "ref": "maths-problemes-denombrement-optimisation-06",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Avec des pièces de 2 € et de 1 €, quel est le plus petit nombre de pièces pour payer 9 € ?",
+                "unite": "pièces"
+            },
+            "solution": {
+                "reponses": [
+                    "5"
+                ]
+            },
+            "explication": "4 pièces de 2 € (8 €) + 1 pièce de 1 € = 5 pièces.",
+            "indice": "Utilise le plus possible de grosses pièces."
+        },
+        {
+            "ref": "maths-problemes-denombrement-optimisation-07",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On veut ranger 25 photos dans un album de pages de 4 photos. Combien de pages faut-il au minimum ?",
+                "unite": "pages"
+            },
+            "solution": {
+                "reponses": [
+                    "7"
+                ]
+            },
+            "explication": "6 pages = 24 photos, il en reste 1 : il faut 7 pages."
+        },
+        {
+            "ref": "maths-problemes-denombrement-optimisation-08",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de façons différentes y a-t-il de ranger 3 livres côte à côte sur une étagère ?"
+            },
+            "solution": {
+                "reponses": [
+                    "6"
+                ]
+            },
+            "explication": "3 choix pour la 1re place, 2 pour la 2e, 1 pour la 3e : 3 × 2 × 1 = 6."
+        }
+    ]
+}

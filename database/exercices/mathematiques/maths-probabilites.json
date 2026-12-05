@@ -1,0 +1,176 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-probabilites-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On lance un dé à 6 faces. Obtenir 7, c'est…",
+                "choix": [
+                    "impossible",
+                    "certain",
+                    "possible"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les faces vont de 1 à 6 : 7 ne peut pas sortir."
+        },
+        {
+            "ref": "maths-probabilites-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On lance un dé à 6 faces. Obtenir un nombre plus petit que 7, c'est…",
+                "choix": [
+                    "peu probable",
+                    "impossible",
+                    "certain"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Toutes les faces (1 à 6) sont plus petites que 7."
+        },
+        {
+            "ref": "maths-probabilites-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On lance une pièce. Obtenir « pile », c'est…",
+                "choix": [
+                    "possible",
+                    "impossible",
+                    "certain"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Pile ou face : les deux peuvent sortir."
+        },
+        {
+            "ref": "maths-probabilites-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On lance une pièce. Quelle est la chance d'obtenir « face » ?",
+                "choix": [
+                    "une chance sur trois",
+                    "une chance sur deux",
+                    "aucune chance"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Deux issues qui ont autant de chances : pile ou face."
+        },
+        {
+            "ref": "maths-probabilites-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On lance un dé à 6 faces. Combien y a-t-il d'issues possibles ?"
+            },
+            "solution": {
+                "reponses": [
+                    "6"
+                ]
+            },
+            "explication": "1, 2, 3, 4, 5 ou 6."
+        },
+        {
+            "ref": "maths-probabilites-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un sac contient 9 billes rouges et 1 bille bleue. Tirer une bille bleue, c'est…",
+                "choix": [
+                    "certain",
+                    "impossible",
+                    "peu probable"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Il n'y a qu'une bille bleue sur 10 : c'est possible mais peu probable."
+        },
+        {
+            "ref": "maths-probabilites-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un sac contient 9 billes rouges et 1 bille bleue. Tirer une bille rouge, c'est…",
+                "choix": [
+                    "peu probable",
+                    "impossible",
+                    "probable"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "9 billes sur 10 sont rouges."
+        },
+        {
+            "ref": "maths-probabilites-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Demain, il pleuvra ou il ne pleuvra pas : il y a donc une chance sur deux qu'il pleuve."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Deux issues ne veulent pas dire une chance sur deux : cela dépend du temps qu'il fait, de la saison…"
+        },
+        {
+            "ref": "maths-probabilites-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une roue a 4 secteurs égaux : 3 verts et 1 jaune. Quelle couleur a le plus de chances de sortir ?",
+                "choix": [
+                    "jaune",
+                    "autant l'une que l'autre",
+                    "vert"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le vert occupe 3 secteurs sur 4."
+        },
+        {
+            "ref": "maths-probabilites-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Laquelle est une expérience aléatoire ?",
+                "choix": [
+                    "lancer un dé",
+                    "additionner 2 et 3",
+                    "lire l'heure"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On ne peut pas savoir à l'avance quel nombre va sortir."
+        }
+    ]
+}

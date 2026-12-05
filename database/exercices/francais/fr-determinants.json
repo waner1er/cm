@@ -1,0 +1,277 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-determinants-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le déterminant dans « une pomme rouge » ?",
+                "choix": [
+                    "pomme",
+                    "une",
+                    "rouge"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le déterminant se place devant le nom : une pomme."
+        },
+        {
+            "ref": "fr-determinants-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« le », « la », « les » sont des…",
+                "choix": [
+                    "déterminants possessifs",
+                    "articles définis",
+                    "articles indéfinis"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le, la, l', les sont des articles définis."
+        },
+        {
+            "ref": "fr-determinants-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« un », « une », « des » sont des…",
+                "choix": [
+                    "articles indéfinis",
+                    "articles définis",
+                    "déterminants démonstratifs"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Un, une, des sont des articles indéfinis."
+        },
+        {
+            "ref": "fr-determinants-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel groupe contient un article indéfini ?",
+                "choix": [
+                    "les chaussures",
+                    "ces chaussures",
+                    "des chaussures"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Des » est un article indéfini ; « les » est défini, « ces » est démonstratif."
+        },
+        {
+            "ref": "fr-determinants-05",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec l'article défini qui convient.",
+                "texte": "J'ai vu ___ lune et ___ étoiles.",
+                "choix": [
+                    [
+                        "la",
+                        "le",
+                        "les"
+                    ],
+                    [
+                        "les",
+                        "la",
+                        "le"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "la"
+                    ],
+                    [
+                        "les"
+                    ]
+                ]
+            },
+            "explication": "La lune (féminin singulier), les étoiles (pluriel)."
+        },
+        {
+            "ref": "fr-determinants-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« mon », « ta », « leurs » sont des…",
+                "choix": [
+                    "déterminants possessifs",
+                    "articles définis",
+                    "déterminants démonstratifs"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ils disent à qui appartient la chose : mon livre, ta veste, leurs jeux."
+        },
+        {
+            "ref": "fr-determinants-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« ce », « cette », « ces » sont des…",
+                "choix": [
+                    "déterminants possessifs",
+                    "articles indéfinis",
+                    "déterminants démonstratifs"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Ils servent à montrer : ce chat-là, cette maison, ces arbres."
+        },
+        {
+            "ref": "fr-determinants-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la nature de « cet » dans « cet arbre » ?",
+                "choix": [
+                    "article défini",
+                    "déterminant démonstratif",
+                    "déterminant possessif"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Devant un nom masculin qui commence par une voyelle, « ce » devient « cet »."
+        },
+        {
+            "ref": "fr-determinants-09",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec le bon déterminant démonstratif.",
+                "texte": "___ oiseau chante très tôt.",
+                "choix": [
+                    [
+                        "Cet",
+                        "Ce",
+                        "Cette"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "Cet"
+                    ]
+                ]
+            },
+            "explication": "Oiseau est masculin et commence par une voyelle : cet oiseau."
+        },
+        {
+            "ref": "fr-determinants-10",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Nous prenons nos vélos », quel est le déterminant possessif ?",
+                "choix": [
+                    "Nous",
+                    "vélos",
+                    "nos"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Nos » est devant le nom « vélos » : c'est un déterminant possessif. « Nous » est un pronom."
+        },
+        {
+            "ref": "fr-determinants-11",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « Ces fleurs sentent bon », « ces » est un déterminant possessif."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "« Ces » sert à montrer : c'est un déterminant démonstratif. Le possessif serait « ses »."
+        },
+        {
+            "ref": "fr-determinants-12",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec un déterminant possessif.",
+                "texte": "Julie a perdu ___ écharpe.",
+                "choix": [
+                    [
+                        "son",
+                        "sa",
+                        "ses"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "son"
+                    ]
+                ]
+            },
+            "explication": "Écharpe est féminin, mais commence par une voyelle : on dit « son écharpe » pour que ce soit plus facile à prononcer."
+        },
+        {
+            "ref": "fr-determinants-13",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète avec les déterminants qui conviennent.",
+                "texte": "___ enfants jouent avec ___ ballon.",
+                "choix": [
+                    [
+                        "Les",
+                        "Le",
+                        "La"
+                    ],
+                    [
+                        "leur",
+                        "leurs",
+                        "sa"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "Les"
+                    ],
+                    [
+                        "leur"
+                    ]
+                ]
+            },
+            "explication": "Les enfants (pluriel) ; un seul ballon pour eux tous : leur ballon, sans s."
+        }
+    ]
+}

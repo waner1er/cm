@@ -1,0 +1,158 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-proportionnalite-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "1 baguette coûte 1 €. Combien coûtent 4 baguettes ?",
+                "unite": "€"
+            },
+            "solution": {
+                "reponses": [
+                    "4"
+                ]
+            },
+            "explication": "4 fois plus de baguettes, 4 fois plus cher : 4 €."
+        },
+        {
+            "ref": "maths-proportionnalite-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "2 cahiers coûtent 6 €. Combien coûtent 4 cahiers ?",
+                "unite": "€"
+            },
+            "solution": {
+                "reponses": [
+                    "12"
+                ]
+            },
+            "explication": "Deux fois plus de cahiers : 6 × 2 = 12 €."
+        },
+        {
+            "ref": "maths-proportionnalite-03",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "3 kg de pommes coûtent 6 €. Combien coûte 1 kg ?",
+                "unite": "€"
+            },
+            "solution": {
+                "reponses": [
+                    "2"
+                ]
+            },
+            "explication": "6 : 3 = 2 € le kilo."
+        },
+        {
+            "ref": "maths-proportionnalite-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pour 4 personnes, il faut 200 g de farine. Combien en faut-il pour 8 personnes ?",
+                "unite": "g"
+            },
+            "solution": {
+                "reponses": [
+                    "400"
+                ]
+            },
+            "explication": "Deux fois plus de personnes : 400 g."
+        },
+        {
+            "ref": "maths-proportionnalite-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "5 stylos coûtent 10 €. Combien coûtent 15 stylos ?",
+                "unite": "€"
+            },
+            "solution": {
+                "reponses": [
+                    "30"
+                ]
+            },
+            "explication": "15 stylos = 3 fois 5 stylos : 3 × 10 = 30 €."
+        },
+        {
+            "ref": "maths-proportionnalite-06",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "L'âge d'un enfant et sa taille sont proportionnels."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "À 2 ans on ne mesure pas la moitié de sa taille de 4 ans, et on arrête de grandir un jour."
+        },
+        {
+            "ref": "maths-proportionnalite-07",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le prix de bonbons vendus au poids est proportionnel à leur masse."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Deux fois plus de bonbons, deux fois plus cher."
+        },
+        {
+            "ref": "maths-proportionnalite-08",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une voiture roule toujours à la même vitesse : 60 km en 1 heure. Quelle distance parcourt-elle en 30 minutes ?",
+                "unite": "km"
+            },
+            "solution": {
+                "reponses": [
+                    "30"
+                ]
+            },
+            "explication": "30 minutes, c'est la moitié d'une heure : 60 : 2 = 30 km."
+        },
+        {
+            "ref": "maths-proportionnalite-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "6 croissants coûtent 9 €. Combien coûtent 2 croissants ?",
+                "unite": "€"
+            },
+            "solution": {
+                "reponses": [
+                    "3"
+                ]
+            },
+            "explication": "2 croissants = 3 fois moins que 6 : 9 : 3 = 3 €."
+        },
+        {
+            "ref": "maths-proportionnalite-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pour 3 crêpes, il faut 1 œuf. Combien d'œufs pour 12 crêpes ?",
+                "unite": "œufs"
+            },
+            "solution": {
+                "reponses": [
+                    "4"
+                ]
+            },
+            "explication": "12 crêpes = 4 fois 3 crêpes : 4 œufs."
+        }
+    ]
+}

@@ -1,0 +1,277 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-accord-sujet-verbe-01",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis la bonne forme du verbe.",
+                "texte": "Les oiseaux ___ dans le ciel.",
+                "choix": [
+                    [
+                        "volent",
+                        "vole",
+                        "voles"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "volent"
+                    ]
+                ]
+            },
+            "explication": "Les oiseaux = ils : ils volent."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-02",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis la bonne forme du verbe.",
+                "texte": "Tu ___ ton goûter.",
+                "choix": [
+                    [
+                        "manges",
+                        "mange",
+                        "mangent"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "manges"
+                    ]
+                ]
+            },
+            "explication": "Avec « tu », le verbe se termine par -s."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-03",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis la bonne forme du verbe.",
+                "texte": "Nous ___ nos chaussures.",
+                "choix": [
+                    [
+                        "mettons",
+                        "mettez",
+                        "mettent"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "mettons"
+                    ]
+                ]
+            },
+            "explication": "Avec « nous », le verbe se termine par -ons."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-04",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « Les chats de Léa dort », le verbe est bien accordé."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Les chats = ils : ils dorment. Il faut écrire « Les chats de Léa dorment »."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-05",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis la bonne forme du verbe.",
+                "texte": "Mon frère et moi ___ au foot.",
+                "choix": [
+                    [
+                        "jouons",
+                        "jouent",
+                        "joue"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "jouons"
+                    ]
+                ]
+            },
+            "explication": "Mon frère et moi = nous : nous jouons."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis la bonne forme du verbe.",
+                "texte": "Les enfants de la classe ___ une chanson.",
+                "choix": [
+                    [
+                        "chantent",
+                        "chante",
+                        "chantes"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "chantent"
+                    ]
+                ]
+            },
+            "explication": "Le nom noyau du sujet est « enfants » (pluriel) : ils chantent."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-07",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis la bonne forme du verbe.",
+                "texte": "Ma sœur et ma cousine ___ au cinéma.",
+                "choix": [
+                    [
+                        "vont",
+                        "va",
+                        "vas"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "vont"
+                    ]
+                ]
+            },
+            "explication": "Deux personnes = elles : elles vont."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Les fleurs du jardin poussent vite », avec quel mot le verbe s'accorde-t-il ?",
+                "choix": [
+                    "fleurs",
+                    "vite",
+                    "jardin"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ce sont les fleurs qui poussent. « Du jardin » précise seulement de quelles fleurs il s'agit."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-09",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Récris la phrase avec « nous » : « Je regarde la mer. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Nous regardons la mer."
+                ]
+            },
+            "explication": "Nous regardons : terminaison -ons."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-10",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis la bonne forme du verbe.",
+                "texte": "Le chien de mes voisins ___ toute la nuit.",
+                "choix": [
+                    [
+                        "aboie",
+                        "aboient",
+                        "aboies"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "aboie"
+                    ]
+                ]
+            },
+            "explication": "C'est le chien qui aboie (singulier). « De mes voisins » ne commande pas l'accord.",
+            "indice": "Qui est-ce qui aboie ?"
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans quelle phrase « élèves » est-il un verbe ?",
+                "choix": [
+                    "Deux élèves sont absents.",
+                    "Les élèves écoutent.",
+                    "Tu élèves des lapins."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Tu élèves » : verbe élever, avec -s pour « tu ». Dans les autres phrases, « élèves » est un nom au pluriel."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Elles élèvent des poules », « élèvent » est…",
+                "choix": [
+                    "un nom",
+                    "un verbe",
+                    "un adjectif"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "-ent est la marque du verbe avec « elles ». Un nom au pluriel prend -s : des élèves."
+        },
+        {
+            "ref": "fr-accord-sujet-verbe-13",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Récris la phrase avec « ils » : « Elle prend le train. »"
+            },
+            "solution": {
+                "reponses": [
+                    "Ils prennent le train."
+                ]
+            },
+            "explication": "Prendre avec « ils » : ils prennent (deux n)."
+        }
+    ]
+}

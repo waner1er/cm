@@ -1,0 +1,164 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-perpendiculaires-paralleles-01",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Deux droites perpendiculaires se coupent en formant un angle droit."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "C'est la définition."
+        },
+        {
+            "ref": "maths-perpendiculaires-paralleles-02",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Deux droites parallèles ne se coupent jamais."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Elles gardent toujours le même écartement."
+        },
+        {
+            "ref": "maths-perpendiculaires-paralleles-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel outil permet de vérifier que deux droites sont perpendiculaires ?",
+                "choix": [
+                    "l'équerre",
+                    "la gomme",
+                    "le compas"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On place l'angle droit de l'équerre à l'intersection."
+        },
+        {
+            "ref": "maths-perpendiculaires-paralleles-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans un rectangle, deux côtés qui se suivent sont…",
+                "choix": [
+                    "perpendiculaires",
+                    "de même longueur",
+                    "parallèles"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Un rectangle a 4 angles droits."
+        },
+        {
+            "ref": "maths-perpendiculaires-paralleles-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans un rectangle, deux côtés opposés sont…",
+                "choix": [
+                    "parallèles",
+                    "sécants",
+                    "perpendiculaires"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les côtés opposés d'un rectangle sont parallèles."
+        },
+        {
+            "ref": "maths-perpendiculaires-paralleles-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel objet montre des lignes parallèles ?",
+                "choix": [
+                    "les aiguilles d'une horloge",
+                    "les rails d'un train",
+                    "une étoile"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les deux rails restent toujours à la même distance."
+        },
+        {
+            "ref": "maths-perpendiculaires-paralleles-07",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Deux droites qui se coupent sont toujours perpendiculaires."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Elles sont perpendiculaires seulement si elles forment un angle droit."
+        },
+        {
+            "ref": "maths-perpendiculaires-paralleles-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Si deux droites sont perpendiculaires à une même troisième droite, elles sont parallèles entre elles."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Comme les barreaux d'une échelle, tous perpendiculaires aux montants."
+        },
+        {
+            "ref": "maths-perpendiculaires-paralleles-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment note-t-on « la droite (d) est parallèle à la droite (d') » ?",
+                "choix": [
+                    "(d) = (d')",
+                    "(d) ⊥ (d')",
+                    "(d) // (d')"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "// veut dire parallèle ; ⊥ veut dire perpendiculaire."
+        },
+        {
+            "ref": "maths-perpendiculaires-paralleles-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire le symbole ⊥ ?",
+                "choix": [
+                    "égal",
+                    "parallèle",
+                    "perpendiculaire"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "(d) ⊥ (d') : (d) est perpendiculaire à (d')."
+        }
+    ]
+}

@@ -1,0 +1,221 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-futur-01",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au futur.",
+                "texte": "Demain, je ___ mes grands-parents. (visiter)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "visiterai"
+                    ]
+                ]
+            },
+            "explication": "Je visiterai : infinitif + -ai."
+        },
+        {
+            "ref": "fr-futur-02",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au futur.",
+                "texte": "Tu ___ ce livre. (finir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "finiras"
+                    ]
+                ]
+            },
+            "explication": "Tu finiras : infinitif + -as."
+        },
+        {
+            "ref": "fr-futur-03",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au futur.",
+                "texte": "Ils ___ dix ans en mai. (avoir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "auront"
+                    ]
+                ]
+            },
+            "explication": "Avoir au futur : j'aurai, ils auront."
+        },
+        {
+            "ref": "fr-futur-04",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au futur.",
+                "texte": "Vous ___ contents. (être)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "serez"
+                    ]
+                ]
+            },
+            "explication": "Être au futur : je serai, vous serez."
+        },
+        {
+            "ref": "fr-futur-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase est au futur ?",
+                "choix": [
+                    "Nous prenions le train.",
+                    "Nous prendrons le train.",
+                    "Nous prenons le train."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Prend-r-ons : la marque -r- du futur."
+        },
+        {
+            "ref": "fr-futur-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au futur.",
+                "texte": "Nous ___ à la plage. (aller)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "irons"
+                    ]
+                ]
+            },
+            "explication": "Aller au futur change de radical : j'irai, nous irons."
+        },
+        {
+            "ref": "fr-futur-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Conjugue le verbe faire au futur avec « je »."
+            },
+            "solution": {
+                "reponses": [
+                    "je ferai",
+                    "ferai"
+                ]
+            },
+            "explication": "Faire au futur : je ferai, tu feras."
+        },
+        {
+            "ref": "fr-futur-08",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au futur.",
+                "texte": "Elle ___ demain. (venir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "viendra"
+                    ]
+                ]
+            },
+            "explication": "Venir au futur : je viendrai, elle viendra."
+        },
+        {
+            "ref": "fr-futur-09",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au futur.",
+                "texte": "Nous ___ la mer. (voir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "verrons"
+                    ]
+                ]
+            },
+            "explication": "Voir au futur : je verrai, nous verrons (deux r)."
+        },
+        {
+            "ref": "fr-futur-10",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au futur.",
+                "texte": "Tu ___ venir si tu veux. (pouvoir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "pourras"
+                    ]
+                ]
+            },
+            "explication": "Pouvoir au futur : je pourrai, tu pourras (deux r)."
+        },
+        {
+            "ref": "fr-futur-11",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au futur.",
+                "texte": "Ils ___ un gâteau. (vouloir)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "voudront"
+                    ]
+                ]
+            },
+            "explication": "Vouloir au futur : je voudrai, ils voudront."
+        },
+        {
+            "ref": "fr-futur-12",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au futur.",
+                "texte": "Vous ___ (dire) merci et vous ___ (prendre) vos manteaux."
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "direz"
+                    ],
+                    [
+                        "prendrez"
+                    ]
+                ]
+            },
+            "explication": "Vous direz, vous prendrez : -rez au futur."
+        }
+    ]
+}

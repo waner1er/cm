@@ -1,0 +1,186 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-nombres-jusqua-9999-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans 4 627, quel est le chiffre des centaines ?",
+                "choix": [
+                    "4",
+                    "2",
+                    "6"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "4 627 : 4 milliers, 6 centaines, 2 dizaines, 7 unités."
+        },
+        {
+            "ref": "maths-nombres-jusqua-9999-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans 3 058, quel est le chiffre des dizaines ?",
+                "choix": [
+                    "0",
+                    "8",
+                    "5"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "3 058 : 3 milliers, 0 centaine, 5 dizaines, 8 unités."
+        },
+        {
+            "ref": "maths-nombres-jusqua-9999-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris en chiffres : deux mille trois cent quarante."
+            },
+            "solution": {
+                "reponses": [
+                    "2 340",
+                    "2340"
+                ]
+            },
+            "explication": "2 milliers, 3 centaines, 4 dizaines, 0 unité."
+        },
+        {
+            "ref": "maths-nombres-jusqua-9999-04",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de dizaines y a-t-il dans 1 centaine ?"
+            },
+            "solution": {
+                "reponses": [
+                    "10"
+                ]
+            },
+            "explication": "1 centaine = 10 dizaines = 100 unités."
+        },
+        {
+            "ref": "maths-nombres-jusqua-9999-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris en chiffres : 5 milliers, 7 dizaines et 2 unités."
+            },
+            "solution": {
+                "reponses": [
+                    "5 072",
+                    "5072"
+                ]
+            },
+            "explication": "Il n'y a pas de centaines : on écrit 0 au rang des centaines.",
+            "indice": "Pense au chiffre 0 pour le rang vide."
+        },
+        {
+            "ref": "maths-nombres-jusqua-9999-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de centaines y a-t-il en tout dans 3 milliers ?"
+            },
+            "solution": {
+                "reponses": [
+                    "30"
+                ]
+            },
+            "explication": "1 millier = 10 centaines, donc 3 milliers = 30 centaines."
+        },
+        {
+            "ref": "maths-nombres-jusqua-9999-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel nombre vaut 4 milliers + 3 unités ?",
+                "choix": [
+                    "4 003",
+                    "4 030",
+                    "4 300"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "4 milliers, 0 centaine, 0 dizaine, 3 unités."
+        },
+        {
+            "ref": "maths-nombres-jusqua-9999-08",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien y a-t-il de dizaines en tout dans 2 350 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "235"
+                ]
+            },
+            "explication": "2 350 = 235 dizaines (on enlève le chiffre des unités, qui vaut 0)."
+        },
+        {
+            "ref": "maths-nombres-jusqua-9999-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel nombre s'écrit « six mille quatre-vingt-dix-neuf » ?",
+                "choix": [
+                    "6 099",
+                    "6 990",
+                    "6 909"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Six mille (6 000) + quatre-vingt-dix-neuf (99)."
+        },
+        {
+            "ref": "maths-nombres-jusqua-9999-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel nombre vient juste après 3 999 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "4 000",
+                    "4000"
+                ]
+            },
+            "explication": "3 999 + 1 = 4 000 : toutes les retenues s'enchaînent."
+        },
+        {
+            "ref": "maths-nombres-jusqua-9999-11",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris en chiffres : 12 centaines et 5 unités."
+            },
+            "solution": {
+                "reponses": [
+                    "1 205",
+                    "1205"
+                ]
+            },
+            "explication": "12 centaines = 1 200 ; 1 200 + 5 = 1 205."
+        }
+    ]
+}

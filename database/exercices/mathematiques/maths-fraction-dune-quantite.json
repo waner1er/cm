@@ -1,0 +1,160 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-fraction-dune-quantite-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien vaut la moitié de 18 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "9"
+                ]
+            },
+            "explication": "18 : 2 = 9."
+        },
+        {
+            "ref": "maths-fraction-dune-quantite-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien vaut le quart de 20 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "5"
+                ]
+            },
+            "explication": "20 : 4 = 5."
+        },
+        {
+            "ref": "maths-fraction-dune-quantite-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien vaut un tiers de 12 billes ?",
+                "unite": "billes"
+            },
+            "solution": {
+                "reponses": [
+                    "4"
+                ]
+            },
+            "explication": "12 : 3 = 4 billes."
+        },
+        {
+            "ref": "maths-fraction-dune-quantite-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien vaut un quart de 100 mètres ?",
+                "unite": "m"
+            },
+            "solution": {
+                "reponses": [
+                    "25"
+                ]
+            },
+            "explication": "100 : 4 = 25 m."
+        },
+        {
+            "ref": "maths-fraction-dune-quantite-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien vaut 3/4 de 20 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "15"
+                ]
+            },
+            "explication": "Un quart de 20 = 5, donc trois quarts = 3 × 5 = 15.",
+            "indice": "Calcule d'abord un quart."
+        },
+        {
+            "ref": "maths-fraction-dune-quantite-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien vaut 2/3 de 15 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "10"
+                ]
+            },
+            "explication": "Un tiers de 15 = 5, donc deux tiers = 10."
+        },
+        {
+            "ref": "maths-fraction-dune-quantite-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une classe a 28 élèves. La moitié sont des filles. Combien y a-t-il de filles ?"
+            },
+            "solution": {
+                "reponses": [
+                    "14"
+                ]
+            },
+            "explication": "28 : 2 = 14."
+        },
+        {
+            "ref": "maths-fraction-dune-quantite-08",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un gâteau pèse 600 g. Léo en mange 1/6. Quelle masse a-t-il mangée ?",
+                "unite": "g"
+            },
+            "solution": {
+                "reponses": [
+                    "100"
+                ]
+            },
+            "explication": "600 : 6 = 100 g."
+        },
+        {
+            "ref": "maths-fraction-dune-quantite-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un livre a 120 pages. Zoé en a lu les 3/4. Combien de pages a-t-elle lues ?",
+                "unite": "pages"
+            },
+            "solution": {
+                "reponses": [
+                    "90"
+                ]
+            },
+            "explication": "Un quart de 120 = 30, donc 3/4 = 90 pages."
+        },
+        {
+            "ref": "maths-fraction-dune-quantite-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Il reste 2/5 d'un trajet de 35 km. Combien de kilomètres reste-t-il ?",
+                "unite": "km"
+            },
+            "solution": {
+                "reponses": [
+                    "14"
+                ]
+            },
+            "explication": "Un cinquième de 35 = 7, donc 2/5 = 14 km."
+        }
+    ]
+}

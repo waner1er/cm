@@ -1,0 +1,174 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-vocabulaire-outils-geometrie-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel outil sert à tracer un cercle ?",
+                "choix": [
+                    "le compas",
+                    "la règle",
+                    "l'équerre"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le compas trace des cercles."
+        },
+        {
+            "ref": "maths-vocabulaire-outils-geometrie-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel outil sert à vérifier un angle droit ?",
+                "choix": [
+                    "le compas",
+                    "le rapporteur de vitesse",
+                    "l'équerre"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "L'équerre a un angle droit : on la pose dans l'angle à vérifier."
+        },
+        {
+            "ref": "maths-vocabulaire-outils-geometrie-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel outil sert à mesurer une longueur ?",
+                "choix": [
+                    "le compas",
+                    "l'équerre",
+                    "la règle graduée"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "La règle graduée a des graduations en centimètres et millimètres."
+        },
+        {
+            "ref": "maths-vocabulaire-outils-geometrie-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment appelle-t-on une ligne droite limitée par deux points ?",
+                "choix": [
+                    "une droite",
+                    "un segment",
+                    "un cercle"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Un segment a deux extrémités ; une droite n'a pas de fin."
+        },
+        {
+            "ref": "maths-vocabulaire-outils-geometrie-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une droite a deux extrémités."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Une droite est illimitée : c'est le segment qui a deux extrémités."
+        },
+        {
+            "ref": "maths-vocabulaire-outils-geometrie-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Sur une figure, un petit carré dans un angle signifie…",
+                "choix": [
+                    "que les côtés sont égaux",
+                    "que l'angle est droit",
+                    "que la figure est un carré"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "C'est le codage de l'angle droit."
+        },
+        {
+            "ref": "maths-vocabulaire-outils-geometrie-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Sur une figure, des petits traits identiques sur deux segments signifient…",
+                "choix": [
+                    "que les segments sont parallèles",
+                    "que les segments ont la même longueur",
+                    "que les segments sont perpendiculaires"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Même codage = même longueur."
+        },
+        {
+            "ref": "maths-vocabulaire-outils-geometrie-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment note-t-on le segment d'extrémités A et B ?",
+                "choix": [
+                    "[AB]",
+                    "(AB)",
+                    "AB°"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les crochets notent un segment ; les parenthèses notent une droite."
+        },
+        {
+            "ref": "maths-vocabulaire-outils-geometrie-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment note-t-on la droite qui passe par A et B ?",
+                "choix": [
+                    "{AB}",
+                    "(AB)",
+                    "[AB]"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Une droite se note avec des parenthèses."
+        },
+        {
+            "ref": "maths-vocabulaire-outils-geometrie-10",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le point où deux côtés d'un polygone se rejoignent s'appelle un sommet."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Un triangle a 3 sommets, un carré en a 4."
+        }
+    ]
+}

@@ -1,0 +1,233 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-complements-objet-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le complément d'objet direct dans « Léa lit un roman » ?",
+                "choix": [
+                    "un roman",
+                    "lit",
+                    "Léa"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Léa lit quoi ? un roman : c'est le COD, directement après le verbe."
+        },
+        {
+            "ref": "fr-complements-objet-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Je mange une crêpe », « une crêpe » est…",
+                "choix": [
+                    "complément d'objet direct",
+                    "complément d'objet indirect",
+                    "complément circonstanciel"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Je mange quoi ? une crêpe, sans petit mot devant : COD."
+        },
+        {
+            "ref": "fr-complements-objet-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle question pose-t-on pour trouver le COD de « Le chat boit du lait » ?",
+                "choix": [
+                    "Le chat boit quoi ?",
+                    "Qui boit ?",
+                    "Le chat boit où ?"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On pose « quoi ? » ou « qui ? » après le verbe. « Qui boit ? » donne le sujet."
+        },
+        {
+            "ref": "fr-complements-objet-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans quelle phrase y a-t-il un complément d'objet direct ?",
+                "choix": [
+                    "Tom dort.",
+                    "Tom part demain.",
+                    "Tom attrape le ballon."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Tom attrape quoi ? le ballon. Dans les autres phrases, le verbe n'a pas de COD."
+        },
+        {
+            "ref": "fr-complements-objet-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le complément d'objet indirect dans « Max téléphone à sa mamie » ?",
+                "choix": [
+                    "téléphone",
+                    "Max",
+                    "à sa mamie"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Max téléphone à qui ? à sa mamie : le COI commence par une préposition (à, de)."
+        },
+        {
+            "ref": "fr-complements-objet-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Il pense à ses vacances », « à ses vacances » est…",
+                "choix": [
+                    "complément d'objet indirect",
+                    "complément d'objet direct",
+                    "complément circonstanciel"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Il pense à quoi ? à ses vacances : COI, introduit par « à »."
+        },
+        {
+            "ref": "fr-complements-objet-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel groupe peut-on supprimer dans « Ce soir, Lou prépare le dîner » ?",
+                "choix": [
+                    "le dîner",
+                    "Ce soir",
+                    "Lou"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Ce soir » est un complément circonstanciel : on peut le supprimer. Le COD « le dîner » reste."
+        },
+        {
+            "ref": "fr-complements-objet-08",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "En général, on ne peut ni déplacer ni supprimer un complément d'objet."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "C'est ce qui le distingue du complément circonstanciel, qu'on peut souvent déplacer ou supprimer."
+        },
+        {
+            "ref": "fr-complements-objet-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le complément d'objet indirect est souvent introduit par…",
+                "choix": [
+                    "un déterminant possessif",
+                    "un adjectif",
+                    "une préposition comme « à » ou « de »"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Parler à quelqu'un, se souvenir de quelque chose : « à » et « de » sont des prépositions."
+        },
+        {
+            "ref": "fr-complements-objet-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Elle offre des fleurs à sa voisine », quel est le complément d'objet direct ?",
+                "choix": [
+                    "des fleurs",
+                    "Elle",
+                    "à sa voisine"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Elle offre quoi ? des fleurs (COD). À qui ? à sa voisine (COI)."
+        },
+        {
+            "ref": "fr-complements-objet-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Elle offre des fleurs à sa voisine », quel est le complément d'objet indirect ?",
+                "choix": [
+                    "des fleurs",
+                    "à sa voisine",
+                    "Elle"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Elle offre à qui ? à sa voisine : COI introduit par « à »."
+        },
+        {
+            "ref": "fr-complements-objet-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Nous parlons de nos vacances », « de nos vacances » est…",
+                "choix": [
+                    "complément d'objet direct",
+                    "complément circonstanciel",
+                    "complément d'objet indirect"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Nous parlons de quoi ? de nos vacances : COI introduit par « de »."
+        },
+        {
+            "ref": "fr-complements-objet-13",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Paul joue au football dans le jardin », quel groupe est un complément circonstanciel ?",
+                "choix": [
+                    "au football",
+                    "dans le jardin",
+                    "Paul"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Dans le jardin » peut se déplacer ou se supprimer. « Au football » complète le verbe jouer : c'est un COI."
+        }
+    ]
+}

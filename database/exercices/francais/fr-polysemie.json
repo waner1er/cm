@@ -1,0 +1,233 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-polysemie-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le chat a attrapé une souris. » Ici, que désigne « souris » ?",
+                "choix": [
+                    "un objet pour l'ordinateur",
+                    "un petit animal",
+                    "un sourire"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le chat attrape un petit animal. Le même mot désigne aussi l'objet de l'ordinateur."
+        },
+        {
+            "ref": "fr-polysemie-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Clique avec la souris. » Ici, que désigne « souris » ?",
+                "choix": [
+                    "un petit animal",
+                    "un objet pour l'ordinateur",
+                    "un sourire"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On clique avec la souris de l'ordinateur."
+        },
+        {
+            "ref": "fr-polysemie-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Ferme la porte à clé. » Ici, que veut dire « clé » ?",
+                "choix": [
+                    "un objet pour ouvrir une serrure",
+                    "la solution d'une énigme",
+                    "un signe de musique"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On ferme une porte avec une clé, l'objet en métal."
+        },
+        {
+            "ref": "fr-polysemie-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans quelle phrase « feuille » désigne une feuille de papier ?",
+                "choix": [
+                    "Écris ton nom sur la feuille.",
+                    "Les feuilles jaunissent en automne.",
+                    "La feuille du chêne est tombée."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On écrit sur une feuille de papier ; les autres sont des feuilles d'arbre."
+        },
+        {
+            "ref": "fr-polysemie-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le facteur apporte une lettre. » Ici, que désigne « lettre » ?",
+                "choix": [
+                    "un livre",
+                    "un message écrit",
+                    "un signe de l'alphabet"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le facteur apporte un message écrit."
+        },
+        {
+            "ref": "fr-polysemie-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Voici la clé de l'énigme. » Ici, que veut dire « clé » ?",
+                "choix": [
+                    "un objet en métal",
+                    "la solution",
+                    "un outil"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La clé d'une énigme, c'est ce qui permet de la résoudre."
+        },
+        {
+            "ref": "fr-polysemie-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Elle se regarde dans la glace. » Ici, que désigne « glace » ?",
+                "choix": [
+                    "un miroir",
+                    "un dessert",
+                    "de l'eau gelée"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On se regarde dans un miroir, qu'on appelle aussi une glace."
+        },
+        {
+            "ref": "fr-polysemie-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le pied de la table est cassé. » Ici, que désigne « pied » ?",
+                "choix": [
+                    "la partie du corps",
+                    "une unité de mesure",
+                    "la partie qui soutient la table"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Une table tient sur ses pieds : ce sont ses supports."
+        },
+        {
+            "ref": "fr-polysemie-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans quelle phrase « vol » veut dire « action de voler dans les airs » ?",
+                "choix": [
+                    "Le vol du sac a été signalé.",
+                    "Le voleur a commis un vol.",
+                    "Le vol de l'aigle est majestueux."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "L'aigle vole dans les airs. Dans les autres phrases, « vol » veut dire « action de voler quelque chose »."
+        },
+        {
+            "ref": "fr-polysemie-10",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « Le mot ami a trois lettres », « lettre » désigne un message envoyé par la poste."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Ici, une lettre est un signe de l'alphabet : a, m, i."
+        },
+        {
+            "ref": "fr-polysemie-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "En géométrie, que désigne « une droite » ?",
+                "choix": [
+                    "une ligne droite sans fin",
+                    "le côté droit de la route",
+                    "la main droite"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "En mathématiques, une droite est une ligne droite qui ne s'arrête pas."
+        },
+        {
+            "ref": "fr-polysemie-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "En musique, que désigne « une note » ?",
+                "choix": [
+                    "un petit message écrit",
+                    "une appréciation sur un devoir",
+                    "un son"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "En musique, do, ré, mi… sont des notes : des sons."
+        },
+        {
+            "ref": "fr-polysemie-13",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "En sciences, dans « le cycle de l'eau », que veut dire « cycle » ?",
+                "choix": [
+                    "une suite d'étapes qui recommence sans fin",
+                    "une course",
+                    "un vélo"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "L'eau s'évapore, forme des nuages, retombe en pluie… et cela recommence : c'est un cycle."
+        }
+    ]
+}

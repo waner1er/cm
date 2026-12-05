@@ -1,5 +1,7 @@
 <?php
 
+use App\Exercises\SourceExercice;
+use App\Exercises\StatutExercice;
 use App\Models\Child;
 use App\Models\Domain;
 use App\Models\Exercise;
@@ -47,6 +49,30 @@ it('lance une séance avec les seuls exercices validés de la notion', function 
     expect($seance->child_id)->toBe($this->enfant->id)
         ->and($seance->notion_id)->toBe($this->notion->id)
         ->and($seance->exercices)->toEqualCanonicalizing($valides->pluck('id')->all());
+});
+
+it('propose de s’entraîner sur une notion de calcul qui a un générateur, même sans exercice rédigé', function () {
+    $calcul = Notion::factory()->for($this->notion->domain)->create(['slug' => 'maths-faits-numeriques']);
+
+    enTantQueEnfant($this->enfant)
+        ->test('pages::matiere', ['subject' => $this->matiere])
+        ->assertSeeHtml('wire:click="entrainer('.$calcul->id.')"')
+        ->assertSee('Calculs à volonté');
+});
+
+it('complète par le générateur une séance qui prend au plus la moitié d’exercices rédigés', function () {
+    $calcul = Notion::factory()->for($this->notion->domain)->create(['slug' => 'maths-faits-numeriques']);
+    $rediges = Exercise::factory()->for($calcul)->count(8)->create();
+
+    enTantQueEnfant($this->enfant)
+        ->test('pages::matiere', ['subject' => $this->matiere])
+        ->call('entrainer', $calcul->id);
+
+    $exercices = Exercise::query()->findMany(PracticeSession::sole()->exercices);
+
+    expect($exercices)->toHaveCount(PracticeSession::TAILLE)
+        ->and($exercices->whereIn('id', $rediges->modelKeys()))->toHaveCount(5)
+        ->and($exercices->where('source', SourceExercice::Generateur)->where('statut', StatutExercice::Valide))->toHaveCount(5);
 });
 
 it('déroule une séance complète jusqu’au bilan', function () {

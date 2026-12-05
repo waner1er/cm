@@ -1,0 +1,234 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-relire-ameliorer-texte-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase est bien écrite ?",
+                "choix": [
+                    "le chat dort.",
+                    "Le chat dort",
+                    "Le chat dort."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Une phrase commence par une majuscule et se termine par un point."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase est correctement ponctuée ?",
+                "choix": [
+                    "où vas-tu ?",
+                    "Où vas-tu.",
+                    "Où vas-tu ?"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Majuscule au début, point d'interrogation à la fin d'une question."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-03",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le signe de ponctuation qui convient.",
+                "texte": "Quelle belle journée ___",
+                "choix": [
+                    [
+                        "!",
+                        ".",
+                        "?"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "!"
+                    ]
+                ]
+            },
+            "explication": "La phrase exprime une émotion : point d'exclamation."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans quel ordre utiliser ces mots pour raconter les étapes d'une histoire ?",
+                "choix": [
+                    "D'abord, ensuite, enfin",
+                    "Enfin, d'abord, ensuite",
+                    "Ensuite, enfin, d'abord"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ces mots aident le lecteur à suivre l'ordre des événements."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quand on commence un nouveau paragraphe, on…",
+                "choix": [
+                    "va à la ligne",
+                    "met une virgule",
+                    "écrit un point d'exclamation"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Un nouveau paragraphe commence sur une nouvelle ligne, souvent avec un petit retrait."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle suite de phrases évite le mieux la répétition ?",
+                "choix": [
+                    "Le renard vit dans la forêt. Elle chasse la nuit.",
+                    "Le renard vit dans la forêt. Il chasse la nuit.",
+                    "Le renard vit dans la forêt. Le renard chasse la nuit."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le pronom « il » reprend « le renard » sans le répéter. « Elle » ne convient pas : le renard est masculin."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-07",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Choisis le mot qui relie le mieux les deux phrases.",
+                "texte": "Il pleuvait. ___, nous sommes restés à la maison.",
+                "choix": [
+                    [
+                        "Alors",
+                        "Pourtant",
+                        "D'abord"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "Alors"
+                    ]
+                ]
+            },
+            "explication": "« Alors » annonce la conséquence de la pluie."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase contient une erreur d'accord ?",
+                "choix": [
+                    "Le chien aboie.",
+                    "Les chiens aboient.",
+                    "Les chiens aboie."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les chiens = ils : ils aboient. En relisant, on vérifie l'accord du verbe."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-09",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase contient une faute d'orthographe ?",
+                "choix": [
+                    "Il a mangé une poire.",
+                    "Il a mangé une pomme.",
+                    "Il a mangé une pome."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Pomme s'écrit avec deux m."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Hier, Léa est allée au parc. Elle… » Quelle suite garde le même temps ?",
+                "choix": [
+                    "jouera avec ses amis.",
+                    "joue demain avec ses amis.",
+                    "a joué avec ses amis."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "L'histoire se passe hier, au passé composé : on garde le passé."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-11",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pour reprendre « la princesse » sans la répéter, on peut écrire…",
+                "choix": [
+                    "la jeune fille",
+                    "les princesses",
+                    "le prince"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« La jeune fille » désigne la même personne avec d'autres mots."
+        },
+        {
+            "ref": "fr-relire-ameliorer-texte-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase est la plus précise ?",
+                "choix": [
+                    "Le chien noir aboie devant le portail.",
+                    "Le chien fait du bruit.",
+                    "Il y a un chien."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le verbe précis (aboie), l'adjectif (noir) et le complément (devant le portail) aident le lecteur à imaginer la scène."
+        }
+    ]
+}

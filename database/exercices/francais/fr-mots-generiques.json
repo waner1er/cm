@@ -1,0 +1,215 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-mots-generiques-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le mot générique de : chaise, tabouret, banc ?",
+                "choix": [
+                    "siège",
+                    "bois",
+                    "table"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Chaise, tabouret et banc sont des sièges : on s'assoit dessus."
+        },
+        {
+            "ref": "fr-mots-generiques-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le mot générique de : rose, tulipe, marguerite ?",
+                "choix": [
+                    "légume",
+                    "fleur",
+                    "arbre"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Ce sont toutes des fleurs."
+        },
+        {
+            "ref": "fr-mots-generiques-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot est un mot particulier de « fruit » ?",
+                "choix": [
+                    "la carotte",
+                    "le pain",
+                    "la poire"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "La poire est un fruit. La carotte est un légume."
+        },
+        {
+            "ref": "fr-mots-generiques-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le mot générique de : marteau, tournevis, scie ?",
+                "choix": [
+                    "jouets",
+                    "outils",
+                    "vêtements"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Ce sont des outils pour bricoler."
+        },
+        {
+            "ref": "fr-mots-generiques-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot ne fait pas partie des instruments de musique ?",
+                "choix": [
+                    "pinceau",
+                    "violon",
+                    "trompette"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le pinceau sert à peindre : ce n'est pas un instrument de musique."
+        },
+        {
+            "ref": "fr-mots-generiques-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le mot générique de : moineau, merle, pigeon ?",
+                "choix": [
+                    "oiseau",
+                    "poisson",
+                    "insecte"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Moineau, merle et pigeon sont des oiseaux."
+        },
+        {
+            "ref": "fr-mots-generiques-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Trouve le mot générique de : pantalon, chemise, manteau."
+            },
+            "solution": {
+                "reponses": [
+                    "vêtement",
+                    "vêtements",
+                    "des vêtements",
+                    "les vêtements"
+                ]
+            },
+            "explication": "Pantalon, chemise et manteau sont des vêtements."
+        },
+        {
+            "ref": "fr-mots-generiques-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le mot générique de : requin, saumon, truite ?",
+                "choix": [
+                    "coquillage",
+                    "reptile",
+                    "poisson"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Ce sont des poissons."
+        },
+        {
+            "ref": "fr-mots-generiques-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le mot générique de : colère, joie, peur ?",
+                "choix": [
+                    "maladies",
+                    "saisons",
+                    "émotions"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "La colère, la joie et la peur sont des émotions."
+        },
+        {
+            "ref": "fr-mots-generiques-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lequel de ces mots est un mot générique ?",
+                "choix": [
+                    "vélo",
+                    "véhicule",
+                    "camion"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Véhicule regroupe camion, vélo, voiture… C'est le mot générique."
+        },
+        {
+            "ref": "fr-mots-generiques-11",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "« Mammifère » est un mot générique qui convient pour « baleine »."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "La baleine est un mammifère : elle respire de l'air et allaite ses petits."
+        },
+        {
+            "ref": "fr-mots-generiques-12",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le chien aboie. L'animal veut sortir. » Quel mot reprend « le chien » sans le répéter ?",
+                "choix": [
+                    "l'animal",
+                    "sortir",
+                    "aboie"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On utilise le mot générique « l'animal » pour éviter de répéter « le chien »."
+        }
+    ]
+}

@@ -33,5 +33,6 @@ it('recalcule les énoncés qui sont un calcul simple', function (string $type, 
     'saisie décimale juste' => ['saisie_courte', ['question' => '12,5 + 3 = …'], ['reponses' => ['15,5']], []],
     'saisie fausse' => ['saisie_courte', ['question' => 'Calcule : 100 − 37'], ['reponses' => ['73']], ['Calcul : le résultat est 63, pas 73.']],
     'division' => ['saisie_courte', ['question' => '100 ÷ 8 = …'], ['reponses' => ['12,5']], []],
+    'milliers séparés par une espace insécable' => ['saisie_courte', ['question' => "Calcule : 1\u{202F}247 + 386"], ['reponses' => ['1 643']], ['Calcul : le résultat est 1633, pas 1 643.']],
     'énoncé qui n’est pas un calcul' => ['saisie_courte', ['question' => 'Léa a 3 billes et en gagne 4. Combien en a-t-elle ?'], ['reponses' => ['8']], []],
 ]);

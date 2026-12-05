@@ -1,0 +1,241 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-01",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Nous ___ nos affaires. (ranger)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "rangeons"
+                    ]
+                ]
+            },
+            "explication": "On garde le e après le g pour entendre « je » : nous rangeons.",
+            "indice": "Sans e, on lirait « rangons »."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-02",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Nous ___ la partie. (commencer)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "commençons"
+                    ]
+                ]
+            },
+            "explication": "Le c prend une cédille devant o pour garder le son [s] : nous commençons."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-03",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Nous ___ dans le lac. (nager)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "nageons"
+                    ]
+                ]
+            },
+            "explication": "Nous nageons : e après le g devant o."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle forme est correcte ?",
+                "choix": [
+                    "il appelle",
+                    "il appele",
+                    "il apèle"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Appeler double le l devant un e muet : il appelle."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-05",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "J'___ un message à mon ami. (envoyer)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "envoie"
+                    ]
+                ]
+            },
+            "explication": "Les verbes en -yer changent le y en i devant un e muet : j'envoie."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Il ___ ses chaussures. (essuyer)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "essuie"
+                    ]
+                ]
+            },
+            "explication": "Essuyer : le y devient i devant e muet → il essuie."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-07",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Je m'___ Léo. (appeler)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "appelle"
+                    ]
+                ]
+            },
+            "explication": "Je m'appelle : deux l devant le e muet."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-08",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Tu ___ tes papiers à la poubelle. (jeter)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "jettes"
+                    ]
+                ]
+            },
+            "explication": "Jeter double le t devant un e muet : tu jettes."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-09",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Elle ___ du pain. (acheter)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "achète"
+                    ]
+                ]
+            },
+            "explication": "Acheter prend un accent grave devant un e muet : elle achète."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-10",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi écrit-on « nous mangeons » avec un e après le g ?",
+                "choix": [
+                    "parce que c'est le futur",
+                    "parce que c'est le pluriel",
+                    "pour garder le son « je »"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Sans e, « gon » se lirait comme dans « wagon »."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-11",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Vous ___ la main. (lever)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "levez"
+                    ]
+                ]
+            },
+            "explication": "Avec vous, la terminaison -ez se prononce : pas de e muet, donc pas d'accent : vous levez.",
+            "indice": "Le e de la fin est-il muet ici ?"
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-12",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Je ___ le chocolat. (préférer)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "préfère"
+                    ]
+                ]
+            },
+            "explication": "Préférer : le deuxième é devient è devant un e muet → je préfère."
+        },
+        {
+            "ref": "fr-verbes-1er-groupe-particuliers-13",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Conjugue le verbe entre parenthèses au présent.",
+                "texte": "Ils ___ leurs places. (payer)"
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "paient",
+                        "payent"
+                    ]
+                ]
+            },
+            "explication": "Les verbes en -ayer peuvent garder le y ou le changer en i : ils paient ou ils payent."
+        }
+    ]
+}

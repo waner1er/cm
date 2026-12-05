@@ -1,0 +1,168 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-problemes-multiplicatifs-01",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une boîte contient 6 œufs. Combien d'œufs y a-t-il dans 5 boîtes ?",
+                "unite": "œufs"
+            },
+            "solution": {
+                "reponses": [
+                    "30"
+                ]
+            },
+            "explication": "6 × 5 = 30."
+        },
+        {
+            "ref": "maths-problemes-multiplicatifs-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On partage 24 bonbons entre 4 enfants. Combien chacun en reçoit-il ?",
+                "unite": "bonbons"
+            },
+            "solution": {
+                "reponses": [
+                    "6"
+                ]
+            },
+            "explication": "24 : 4 = 6."
+        },
+        {
+            "ref": "maths-problemes-multiplicatifs-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un cahier coûte 3 €. Combien coûtent 7 cahiers ?",
+                "unite": "€"
+            },
+            "solution": {
+                "reponses": [
+                    "21"
+                ]
+            },
+            "explication": "3 × 7 = 21 €."
+        },
+        {
+            "ref": "maths-problemes-multiplicatifs-04",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Léo a 8 ans. Son père a 4 fois son âge. Quel âge a son père ?",
+                "unite": "ans"
+            },
+            "solution": {
+                "reponses": [
+                    "32"
+                ]
+            },
+            "explication": "« 4 fois plus » : 8 × 4 = 32 ans."
+        },
+        {
+            "ref": "maths-problemes-multiplicatifs-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une corde de 45 m est coupée en 5 morceaux égaux. Quelle est la longueur d'un morceau ?",
+                "unite": "m"
+            },
+            "solution": {
+                "reponses": [
+                    "9"
+                ]
+            },
+            "explication": "45 : 5 = 9 m."
+        },
+        {
+            "ref": "maths-problemes-multiplicatifs-06",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mia a 36 images, c'est 3 fois plus que Sam. Combien Sam a-t-il d'images ?",
+                "unite": "images"
+            },
+            "solution": {
+                "reponses": [
+                    "12"
+                ]
+            },
+            "explication": "Sam en a 3 fois moins : 36 : 3 = 12.",
+            "indice": "Qui en a le plus ?"
+        },
+        {
+            "ref": "maths-problemes-multiplicatifs-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On range 30 livres sur des étagères de 6 livres. Quel calcul donne le nombre d'étagères ?",
+                "choix": [
+                    "30 : 6",
+                    "30 − 6",
+                    "30 × 6"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On cherche combien de fois 6 dans 30 : c'est une division."
+        },
+        {
+            "ref": "maths-problemes-multiplicatifs-08",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Au cinéma, une place coûte 8 € pour un adulte et 5 € pour un enfant. Combien paient 2 adultes et 3 enfants ?",
+                "unite": "€"
+            },
+            "solution": {
+                "reponses": [
+                    "31"
+                ]
+            },
+            "explication": "2 × 8 = 16 ; 3 × 5 = 15 ; 16 + 15 = 31 €."
+        },
+        {
+            "ref": "maths-problemes-multiplicatifs-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un fleuriste a 50 roses. Il fait 6 bouquets de 7 roses. Combien de roses lui reste-t-il ?",
+                "unite": "roses"
+            },
+            "solution": {
+                "reponses": [
+                    "8"
+                ]
+            },
+            "explication": "6 × 7 = 42 ; 50 − 42 = 8."
+        },
+        {
+            "ref": "maths-problemes-multiplicatifs-10",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un car de 52 places transporte des élèves. Il faut emmener 150 élèves. Combien de cars faut-il au minimum ?",
+                "unite": "cars"
+            },
+            "solution": {
+                "reponses": [
+                    "3"
+                ]
+            },
+            "explication": "2 cars = 104 places : pas assez. 3 cars = 156 places : ça suffit.",
+            "indice": "Attention, le reste compte aussi."
+        }
+    ]
+}

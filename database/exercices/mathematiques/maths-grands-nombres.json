@@ -1,0 +1,171 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-grands-nombres-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans 345 678, quel est le chiffre des milliers ?",
+                "choix": [
+                    "4",
+                    "6",
+                    "5"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "La classe des mille est 345 : 3 centaines de mille, 4 dizaines de mille, 5 unités de mille."
+        },
+        {
+            "ref": "maths-grands-nombres-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris en chiffres : vingt-cinq mille."
+            },
+            "solution": {
+                "reponses": [
+                    "25 000",
+                    "25000"
+                ]
+            },
+            "explication": "25 mille = 25 000."
+        },
+        {
+            "ref": "maths-grands-nombres-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris en chiffres : cent mille."
+            },
+            "solution": {
+                "reponses": [
+                    "100 000",
+                    "100000"
+                ]
+            },
+            "explication": "Cent mille = 100 000 (six chiffres)."
+        },
+        {
+            "ref": "maths-grands-nombres-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s'écrit « trois cent mille quarante » ?",
+                "choix": [
+                    "300 400",
+                    "300 040",
+                    "340 000"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Trois cent mille (300 000) + quarante (40)."
+        },
+        {
+            "ref": "maths-grands-nombres-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris en chiffres : soixante-dix mille cinq cent huit."
+            },
+            "solution": {
+                "reponses": [
+                    "70 508",
+                    "70508"
+                ]
+            },
+            "explication": "70 mille, 5 centaines, 0 dizaine, 8 unités."
+        },
+        {
+            "ref": "maths-grands-nombres-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans 608 250, que vaut le chiffre 6 ?",
+                "choix": [
+                    "6 milliers",
+                    "6 centaines de mille",
+                    "6 dizaines de mille"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "608 250 : le 6 est le premier chiffre de la classe des mille."
+        },
+        {
+            "ref": "maths-grands-nombres-07",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de milliers y a-t-il en tout dans 254 000 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "254"
+                ]
+            },
+            "explication": "254 000 = 254 milliers."
+        },
+        {
+            "ref": "maths-grands-nombres-08",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel nombre vient juste après 99 999 ?"
+            },
+            "solution": {
+                "reponses": [
+                    "100 000",
+                    "100000"
+                ]
+            },
+            "explication": "99 999 + 1 = 100 000."
+        },
+        {
+            "ref": "maths-grands-nombres-09",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris en chiffres : 4 centaines de mille, 2 milliers et 9 dizaines."
+            },
+            "solution": {
+                "reponses": [
+                    "402 090",
+                    "402090"
+                ]
+            },
+            "explication": "4 centaines de mille, 0 dizaine de mille, 2 milliers, 0 centaine, 9 dizaines, 0 unité."
+        },
+        {
+            "ref": "maths-grands-nombres-10",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel nombre est égal à 1 000 milliers ?",
+                "choix": [
+                    "1 million",
+                    "10 000",
+                    "100 000"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "1 000 × 1 000 = 1 000 000, un million."
+        }
+    ]
+}
