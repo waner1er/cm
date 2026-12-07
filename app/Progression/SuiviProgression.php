@@ -27,6 +27,7 @@ class SuiviProgression
     {
         $aujourdhui = CarbonImmutable::now();
         $tentativesParNotion = $seance->attempts()
+            ->corrigees()
             ->with('exercise:id,notion_id')
             ->get()
             ->groupBy(fn (Attempt $tentative): int => $tentative->exercise->notion_id);
@@ -53,6 +54,20 @@ class SuiviProgression
                 'derniere_activite' => $aujourdhui,
             ])->save();
         }
+    }
+
+    /**
+     * Après la correction d'un dessin libre par le parent : recalcule le score de maîtrise de sa notion,
+     * sans toucher au planning des révisions (il a été fait à la fin de la séance).
+     */
+    public function recalculerNotion(int $enfantId, int $notionId): void
+    {
+        $maitrise = NotionMastery::query()->firstOrNew(['child_id' => $enfantId, 'notion_id' => $notionId]);
+
+        $maitrise->fill([
+            'score' => $this->calculateur->score($this->historique($enfantId, $notionId)),
+            'derniere_activite' => $maitrise->derniere_activite ?? CarbonImmutable::now(),
+        ])->save();
     }
 
     /**
@@ -88,6 +103,7 @@ class SuiviProgression
     private function historique(int $enfantId, int $notionId, ?CarbonInterface $avant = null): array
     {
         return Attempt::query()
+            ->corrigees()
             ->whereRelation('practiceSession', 'child_id', $enfantId)
             ->whereRelation('exercise', 'notion_id', $notionId)
             ->when($avant, fn ($query) => $query->where('created_at', '<', $avant))

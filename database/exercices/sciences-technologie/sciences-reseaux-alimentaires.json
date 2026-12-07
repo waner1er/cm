@@ -1,0 +1,145 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-reseaux-alimentaires-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets cette chaîne alimentaire dans l’ordre, du mangé vers le mangeur.",
+                "elements": [
+                    "l’herbe",
+                    "le criquet",
+                    "la grenouille",
+                    "le héron"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "La flèche va du mangé vers le mangeur : l’herbe est mangée par le criquet…"
+        },
+        {
+            "ref": "sciences-reseaux-alimentaires-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans une chaîne alimentaire, que veut dire la flèche « herbe → lapin » ?",
+                "choix": [
+                    "Le lapin est mangé par l’herbe.",
+                    "L’herbe est mangée par le lapin.",
+                    "Le lapin plante l’herbe."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La flèche se lit « est mangé par »."
+        },
+        {
+            "ref": "sciences-reseaux-alimentaires-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Par quoi commence toujours une chaîne alimentaire ?",
+                "choix": [
+                    "par un carnivore",
+                    "par un humain",
+                    "par un végétal"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les végétaux fabriquent leur propre matière : ce sont les producteurs."
+        },
+        {
+            "ref": "sciences-reseaux-alimentaires-04",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces animaux mangent-ils des végétaux ou d’autres animaux ?",
+                "elements": [
+                    "le lapin",
+                    "le renard",
+                    "la vache",
+                    "la chouette",
+                    "la chenille",
+                    "l’araignée"
+                ],
+                "categories": [
+                    "Végétaux (herbivore)",
+                    "Animaux (carnivore)"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Certains animaux, comme le hérisson ou l’humain, mangent des deux : ce sont des omnivores."
+        },
+        {
+            "ref": "sciences-reseaux-alimentaires-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Si on pêche trop de petits poissons, que risque-t-il d’arriver aux gros poissons qui les mangent ?",
+                "choix": [
+                    "Ils deviendront plus nombreux.",
+                    "Rien du tout.",
+                    "Ils manqueront de nourriture."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Dans un réseau, toucher une espèce a des conséquences sur les autres."
+        },
+        {
+            "ref": "sciences-reseaux-alimentaires-06",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le frelon asiatique, arrivé en France par accident, menace les abeilles."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "C’est une espèce invasive : il chasse les abeilles près des ruches."
+        },
+        {
+            "ref": "sciences-reseaux-alimentaires-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi un animal a-t-il besoin de manger ?",
+                "choix": [
+                    "seulement pour le plaisir",
+                    "pour fabriquer sa propre matière et avoir de l’énergie",
+                    "pour aider les plantes"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les animaux grandissent grâce à la matière des êtres vivants qu’ils mangent."
+        }
+    ]
+}

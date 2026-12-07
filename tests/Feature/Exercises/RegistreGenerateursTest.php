@@ -39,6 +39,30 @@ function verifierReponse(ExerciceGenere $exercice): void
         default => null,
     };
 
+    if ($exercice->type === 'conjugaison_tableau') {
+        expect($payload['personnes'])->toHaveCount(count($exercice->solution['formes']))
+            ->and(count($payload['personnes']))->toBeIn($exercice->difficulte === 1 ? [3] : [4, 6]);
+
+        foreach ($payload['personnes'] as $rang => $personne) {
+            $forme = $exercice->solution['formes'][$rang][0];
+            expect($forme)->not->toBeEmpty();
+
+            if (in_array($personne, ['je', "j'"], true)) {
+                expect($personne === "j'")->toBe(preg_match('/^[aeiouyéèêh]/u', $forme) === 1);
+            }
+        }
+
+        return;
+    }
+
+    if ($exercice->type === 'calcul_pose') {
+        $signe = ['addition' => '+', 'soustraction' => '-', 'multiplication' => '*'][$payload['operation']];
+
+        expect(evaluer($exercice->solution['resultat']))->toEqualWithDelta(evaluer(implode(" {$signe} ", $payload['operandes'])), 1e-9);
+
+        return;
+    }
+
     if ($exercice->type === 'texte_a_trous') {
         preg_match('/division de (.+) par (\d)\./u', $payload['consigne'], $morceaux);
         [$quotient, $reste] = array_map(fn (array $trou): float => evaluer($trou[0]), $exercice->solution['trous']);
@@ -100,8 +124,8 @@ it('enregistre les exercices générés comme validés et réutilise un tirage d
 });
 
 it('refuse de tirer pour une notion sans générateur', function () {
-    $this->generateurs->tirer('fr-present', 3);
-})->throws(LogicException::class, 'Aucun générateur pour la notion fr-present.');
+    $this->generateurs->tirer('fr-synonymes-antonymes', 3);
+})->throws(LogicException::class, 'Aucun générateur pour la notion fr-synonymes-antonymes.');
 
 it('affiche des exemples d’un générateur sans rien enregistrer', function () {
     $this->artisan('exercices:generer', ['notion' => 'maths-division-euclidienne', '--nombre' => 2])
@@ -111,8 +135,15 @@ it('affiche des exemples d’un générateur sans rien enregistrer', function ()
     expect(Exercise::count())->toBe(0);
 });
 
+it('affiche les exemples d’opérations posées', function () {
+    $this->artisan('exercices:generer', ['notion' => 'maths-multiplication-posee', '--nombre' => 1, '--difficulte' => 3])
+        ->expectsOutputToContain('calcul_pose Pose et calcule.')
+        ->expectsOutputToContain('(virgule à placer)')
+        ->assertSuccessful();
+});
+
 it('refuse d’afficher des exemples pour une notion sans générateur', function () {
-    $this->artisan('exercices:generer', ['notion' => 'fr-present'])
+    $this->artisan('exercices:generer', ['notion' => 'fr-synonymes-antonymes'])
         ->expectsOutputToContain('Aucun générateur')
         ->assertFailed();
 });

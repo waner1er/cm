@@ -113,6 +113,19 @@ class TexteATrous implements ExerciseType
         return true;
     }
 
+    public function reglesReponse(): array
+    {
+        return [
+            'trous' => ['nullable', 'array', 'max:30'],
+            'trous.*' => ['nullable', 'string', 'max:100'],
+        ];
+    }
+
+    public function reponseLisible(array $payload, array $answer): string
+    {
+        return isset($answer['trous']) ? implode(' · ', array_map(strval(...), $answer['trous'])) : '—';
+    }
+
     public function component(): string
     {
         return 'exercices.texte-a-trous';

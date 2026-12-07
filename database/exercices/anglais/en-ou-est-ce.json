@@ -1,0 +1,159 @@
+{
+    "exercices": [
+        {
+            "ref": "en-ou-est-ce-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque préposition à sa traduction.",
+                "gauche": [
+                    "in",
+                    "on",
+                    "under",
+                    "next to",
+                    "behind",
+                    "in front of"
+                ],
+                "droite": [
+                    "dans",
+                    "sur",
+                    "sous",
+                    "à côté de",
+                    "derrière",
+                    "devant"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Ces petits mots disent où se trouvent les choses."
+        },
+        {
+            "ref": "en-ou-est-ce-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le chat est sur la chaise. Comment le dit-on ?",
+                "choix": [
+                    "The cat is under the chair.",
+                    "The cat is on the chair.",
+                    "The cat is in the chair."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On = sur."
+        },
+        {
+            "ref": "en-ou-est-ce-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le ballon est sous le lit. Comment le dit-on ?",
+                "choix": [
+                    "The ball is on the bed.",
+                    "The ball is next to the bed.",
+                    "The ball is under the bed."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Under = sous."
+        },
+        {
+            "ref": "en-ou-est-ce-04",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Where is the dog? It’s behind the door.",
+                "langue": "en-GB",
+                "question": "Où est le chien ?",
+                "choix": [
+                    "derrière la porte",
+                    "devant la porte",
+                    "sous la table"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Behind = derrière."
+        },
+        {
+            "ref": "en-ou-est-ce-05",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Turn left, then go straight on.",
+                "langue": "en-GB",
+                "question": "Que faut-il faire ?",
+                "choix": [
+                    "Tourner à droite puis s’arrêter.",
+                    "Tourner à gauche puis aller tout droit.",
+                    "Aller tout droit puis tourner à droite."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Turn left = tourne à gauche ; go straight on = va tout droit."
+        },
+        {
+            "ref": "en-ou-est-ce-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "My book is ___ my bag. I can’t see it!",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "in",
+                        "on",
+                        "next to"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "in"
+                    ]
+                ]
+            },
+            "explication": "Le livre est dans le sac : in."
+        },
+        {
+            "ref": "en-ou-est-ce-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « Turn right » ?",
+                "choix": [
+                    "Tourne à droite.",
+                    "Tourne à gauche.",
+                    "Va tout droit."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Right = droite, left = gauche."
+        }
+    ]
+}

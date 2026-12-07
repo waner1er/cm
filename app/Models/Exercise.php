@@ -4,6 +4,7 @@ namespace App\Models;
 
 use App\Exercises\SourceExercice;
 use App\Exercises\StatutExercice;
+use App\Exercises\Types\CalculPose;
 use Database\Factories\ExerciseFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
@@ -12,6 +13,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Support\Str;
 
 /**
  * Exercice d'une notion. `payload` (ce que voit l'enfant) et `solution` suivent le schéma de son type.
@@ -114,6 +116,13 @@ class Exercise extends Model
      */
     public function enonce(): string
     {
-        return (string) ($this->payload['question'] ?? $this->payload['affirmation'] ?? $this->payload['consigne'] ?? $this->payload['texte'] ?? '');
+        $payload = $this->payload ?? [];
+
+        return match ($this->type) {
+            'lecture_comprehension' => 'Lecture : '.($payload['titre'] ?? Str::limit((string) $payload['texte'], 60)),
+            'calcul_pose' => 'Pose et calcule : '.implode(' '.(CalculPose::OPERATIONS[$payload['operation']] ?? '?').' ', $payload['operandes']),
+            'conjugaison_tableau' => "Conjugue « {$payload['verbe']} » au {$payload['temps']}",
+            default => (string) ($payload['question'] ?? $payload['affirmation'] ?? $payload['consigne'] ?? $payload['texte'] ?? ''),
+        };
     }
 }

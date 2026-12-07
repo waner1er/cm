@@ -1,0 +1,154 @@
+{
+    "exercices": [
+        {
+            "ref": "en-prononciation-intonation-01",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Are you happy?",
+                "langue": "en-GB",
+                "question": "Est-ce une question ou une affirmation ?",
+                "choix": [
+                    "une affirmation",
+                    "une question",
+                    "une exclamation"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La voix monte à la fin : c’est une question."
+        },
+        {
+            "ref": "en-prononciation-intonation-02",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I’m happy.",
+                "langue": "en-GB",
+                "question": "Est-ce une question ou une affirmation ?",
+                "choix": [
+                    "une question",
+                    "une affirmation"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La voix descend à la fin : c’est une affirmation."
+        },
+        {
+            "ref": "en-prononciation-intonation-03",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Wow, that’s great!",
+                "langue": "en-GB",
+                "question": "Que ressent la personne ?",
+                "choix": [
+                    "Elle pose une question.",
+                    "Elle est enthousiaste.",
+                    "Elle est triste."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Wow et great disent l’enthousiasme : c’est une exclamation."
+        },
+        {
+            "ref": "en-prononciation-intonation-04",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "three",
+                "langue": "en-GB",
+                "question": "Quel mot as-tu entendu ?",
+                "choix": [
+                    "three",
+                    "tree",
+                    "free"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Th se prononce la langue entre les dents : three = trois.",
+            "indice": "Écoute bien le premier son."
+        },
+        {
+            "ref": "en-prononciation-intonation-05",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "ship",
+                "langue": "en-GB",
+                "question": "Quel mot as-tu entendu ?",
+                "choix": [
+                    "ship",
+                    "sheep"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ship (bateau) a un i court ; sheep (mouton) a un i long."
+        },
+        {
+            "ref": "en-prononciation-intonation-06",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "hat",
+                "langue": "en-GB",
+                "question": "Quel mot as-tu entendu ?",
+                "choix": [
+                    "at",
+                    "cat",
+                    "hat"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "En anglais, le h se prononce : on souffle. Hat = chapeau."
+        },
+        {
+            "ref": "en-prononciation-intonation-07",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "En anglais, la lettre H se prononce souvent, comme un souffle (house, hello)."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "On souffle le h : house, hello, happy."
+        },
+        {
+            "ref": "en-prononciation-intonation-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « What’s your name? », la voix…",
+                "choix": [
+                    "monte à la fin",
+                    "descend à la fin",
+                    "reste toujours pareille"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les questions qui commencent par what, where, who… se terminent souvent en descendant."
+        }
+    ]
+}

@@ -1,0 +1,154 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-cle-de-determination-01",
+            "type": "lecture_comprehension",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Une clé pour les petites bêtes",
+                "texte": "1. L’animal a-t-il des pattes ?\n— Non : c’est un ver de terre.\n— Oui : va à la question 2.\n\n2. Combien de pattes a-t-il ?\n— 6 pattes : c’est un insecte. Va à la question 3.\n— 8 pattes : c’est une araignée.\n— Beaucoup de pattes : c’est un mille-pattes.\n\n3. L’insecte a-t-il des ailes ?\n— Non : c’est une fourmi ouvrière.\n— Oui : c’est une coccinelle.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Un animal a 8 pattes. Qu’est-ce que c’est ?",
+                        "choix": [
+                            "un insecte",
+                            "un mille-pattes",
+                            "une araignée"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Un animal a 6 pattes et des ailes. Qu’est-ce que c’est ?",
+                        "choix": [
+                            "une fourmi ouvrière",
+                            "une araignée",
+                            "une coccinelle"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Un animal n’a pas de pattes. Qu’est-ce que c’est ?",
+                        "choix": [
+                            "un ver de terre",
+                            "une araignée",
+                            "une coccinelle"
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 0
+                    }
+                ]
+            },
+            "explication": "Une clé de détermination pose des questions les unes après les autres, et chaque réponse mène à une autre question ou à un nom."
+        },
+        {
+            "ref": "sciences-cle-de-determination-02",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Une clé pour les arbres",
+                "texte": "1. L’arbre a-t-il des aiguilles ?\n— Oui : va à la question 2.\n— Non, il a des feuilles plates : va à la question 3.\n\n2. Les aiguilles sont-elles groupées par deux ?\n— Oui : c’est un pin.\n— Non, elles sont seules : c’est un sapin.\n\n3. La feuille est-elle découpée en lobes arrondis ?\n— Oui : c’est un chêne.\n— Non, son bord est ondulé : c’est un hêtre.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "L’arbre a des aiguilles groupées par deux. Qu’est-ce que c’est ?",
+                        "choix": [
+                            "un sapin",
+                            "un chêne",
+                            "un pin"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "L’arbre a des feuilles plates avec des lobes arrondis. Qu’est-ce que c’est ?",
+                        "choix": [
+                            "un chêne",
+                            "un hêtre",
+                            "un pin"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Pour reconnaître un sapin, on passe par la question 3."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "valeur": false
+                    }
+                ]
+            },
+            "explication": "On suit les questions dans l’ordre, sans en sauter."
+        },
+        {
+            "ref": "sciences-cle-de-determination-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "À quoi sert une clé de détermination ?",
+                "choix": [
+                    "à ouvrir un vivarium",
+                    "à compter les animaux",
+                    "à trouver le nom d’un être vivant en répondant à des questions"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Chaque question porte sur un caractère observable."
+        },
+        {
+            "ref": "sciences-cle-de-determination-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle question peut-on poser dans une clé de détermination ?",
+                "choix": [
+                    "Est-il joli ?",
+                    "A-t-il des ailes ?",
+                    "Est-il gentil ?"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Une bonne question porte sur ce qu’on peut observer, pas sur un avis."
+        },
+        {
+            "ref": "sciences-cle-de-determination-05",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans une clé de détermination, chaque question a une réponse qui se vérifie en observant l’être vivant."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Nombre de pattes, ailes, forme des feuilles…"
+        }
+    ]
+}

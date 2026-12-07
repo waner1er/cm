@@ -2,11 +2,14 @@
 
 namespace App\Models;
 
+use App\Exercises\RegistreTypes;
 use Database\Factories\AttemptFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasOne;
 
 /**
  * Réponse d'un enfant à un exercice, pendant une séance.
@@ -58,19 +61,42 @@ class Attempt extends Model
     }
 
     /**
-     * Réponse de l'enfant en clair (choix du QCM, Vrai/Faux, texte saisi, trous remplis).
+     * Dessin libre de la tentative (correction par le parent).
+     *
+     * @return HasOne<Drawing, $this>
+     */
+    public function drawing(): HasOne
+    {
+        return $this->hasOne(Drawing::class);
+    }
+
+    /**
+     * Tentatives déjà corrigées : un dessin libre attend son parent (`correct` à null) et ne compte pas encore.
+     *
+     * @param  Builder<Attempt>  $query
+     */
+    protected function scopeCorrigees(Builder $query): void
+    {
+        $query->whereNotNull('correct');
+    }
+
+    public function estEnAttente(): bool
+    {
+        return $this->correct === null;
+    }
+
+    /**
+     * Réponse de l'enfant en clair, mise en forme par le type de l'exercice.
      */
     public function reponseLisible(): string
     {
-        $reponse = $this->reponse ?? [];
+        $registre = app(RegistreTypes::class);
 
-        return match (true) {
-            isset($reponse['index']) => (string) ($this->exercise->payload['choix'][$reponse['index']] ?? '—'),
-            array_key_exists('valeur', $reponse) => filter_var($reponse['valeur'], FILTER_VALIDATE_BOOLEAN) ? 'Vrai' : 'Faux',
-            isset($reponse['texte']) => (string) $reponse['texte'],
-            isset($reponse['trous']) => implode(' · ', array_map(strval(...), $reponse['trous'])),
-            default => '—',
-        };
+        if (! $registre->existe($this->exercise->type)) {
+            return '—';
+        }
+
+        return $registre->get($this->exercise->type)->reponseLisible($this->exercise->payload, $this->reponse ?? []);
     }
 
     /**

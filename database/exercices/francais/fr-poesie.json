@@ -1,0 +1,213 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-poesie-01",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le chat qui dormait",
+                "texte": "Sur le rebord de la fenêtre,\nLe chat dormait, rond comme un pain.\nLe soleil venait lui remettre\nUn peu d'or au bout du museau fin.\n\nUne mouche passa, légère ;\nIl ouvrit un œil, paresseux,\nPuis replongea dans sa rivière\nDe rêves tièdes et soyeux.",
+                "questions": [
+                    {
+                        "type": "saisie_courte",
+                        "question": "Combien de strophes compte ce poème ? (écris un nombre)"
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "« Rond comme un pain » : quelle figure est-ce ?",
+                        "choix": [
+                            "une rime",
+                            "une comparaison",
+                            "une question"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Quel mot rime avec « fenêtre » ?",
+                        "choix": [
+                            "pain",
+                            "mouche",
+                            "remettre"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Le chat chasse la mouche."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "reponses": [
+                            "2",
+                            "deux"
+                        ]
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "valeur": false
+                    }
+                ]
+            },
+            "explication": "Une comparaison rapproche deux choses avec un mot outil (comme) ; une strophe est un groupe de vers séparé par une ligne vide."
+        },
+        {
+            "ref": "fr-poesie-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot rime avec « bateau » ?",
+                "choix": [
+                    "bâton",
+                    "château",
+                    "bateleur"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Bateau et château finissent par le même son « o »."
+        },
+        {
+            "ref": "fr-poesie-03",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le vent chante dans les arbres. » Que fait le poète ici ?",
+                "choix": [
+                    "il compare deux arbres",
+                    "il pose une question",
+                    "il donne au vent une action humaine"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Prêter des gestes humains à une chose s’appelle une personnification."
+        },
+        {
+            "ref": "fr-poesie-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans un poème, comment s’appelle une ligne ?",
+                "choix": [
+                    "un vers",
+                    "une phrase",
+                    "un paragraphe"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Un poème est fait de vers, regroupés en strophes."
+        },
+        {
+            "ref": "fr-poesie-05",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Il pleut, il pleut, bergère, rentre tes blancs moutons, allons sous ma chaumière, bergère, vite, allons.",
+                "langue": "fr-FR",
+                "question": "Quel mot se répète au début ?",
+                "consigne": "Écoute le début de cette vieille chanson (domaine public).",
+                "choix": [
+                    "il pleut",
+                    "bergère",
+                    "moutons"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La répétition « il pleut, il pleut » crée un rythme, comme dans une chanson."
+        },
+        {
+            "ref": "fr-poesie-06",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces mots selon la rime.",
+                "elements": [
+                    "maison",
+                    "chouette",
+                    "garçon",
+                    "trompette",
+                    "chanson",
+                    "bicyclette"
+                ],
+                "categories": [
+                    "Rime en « on »",
+                    "Rime en « ette »"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Deux mots riment quand ils finissent par le même son."
+        },
+        {
+            "ref": "fr-poesie-07",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un calligramme est un poème dont les mots forment un dessin."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Guillaume Apollinaire en a écrit de célèbres, en forme de pluie ou de cœur."
+        },
+        {
+            "ref": "fr-poesie-08",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un poème doit toujours être triste."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Il existe des poèmes drôles, tendres, rêveurs, en colère… tous les tons sont possibles."
+        },
+        {
+            "ref": "fr-poesie-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Mon cœur est un oiseau qui s’envole. » Quelle figure de style est-ce ?",
+                "choix": [
+                    "une comparaison avec « comme »",
+                    "une métaphore",
+                    "une rime"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La métaphore rapproche deux choses sans mot de comparaison."
+        }
+    ]
+}

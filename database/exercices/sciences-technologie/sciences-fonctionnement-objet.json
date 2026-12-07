@@ -1,0 +1,135 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-fonctionnement-objet-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque partie du vélo à sa fonction.",
+                "gauche": [
+                    "le guidon",
+                    "les freins",
+                    "les pédales et la chaîne",
+                    "la selle",
+                    "les pneus"
+                ],
+                "droite": [
+                    "diriger",
+                    "ralentir et s’arrêter",
+                    "transmettre le mouvement à la roue arrière",
+                    "s’asseoir",
+                    "adhérer à la route"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Chaque partie d’un objet technique assure une fonction."
+        },
+        {
+            "ref": "sciences-fonctionnement-objet-02",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi les pneus de vélo sont-ils en caoutchouc ?",
+                "choix": [
+                    "Le caoutchouc est le matériau le plus lourd.",
+                    "Pour faire du bruit.",
+                    "Le caoutchouc adhère à la route et amortit les chocs."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le choix du matériau dépend de la fonction."
+        },
+        {
+            "ref": "sciences-fonctionnement-objet-03",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque partie d’une lampe de poche à sa fonction.",
+                "gauche": [
+                    "la pile",
+                    "l’interrupteur",
+                    "l’ampoule ou la LED",
+                    "le boîtier"
+                ],
+                "droite": [
+                    "fournir l’énergie électrique",
+                    "allumer et éteindre",
+                    "produire de la lumière",
+                    "protéger et tenir les éléments"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Une lampe de poche contient un circuit électrique simple."
+        },
+        {
+            "ref": "sciences-fonctionnement-objet-04",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces objets fonctionnent-ils avec de l’énergie électrique ?",
+                "elements": [
+                    "la lampe de poche",
+                    "le vélo",
+                    "le grille-pain",
+                    "la trottinette classique",
+                    "la trottinette électrique",
+                    "l’essoreuse à salade"
+                ],
+                "categories": [
+                    "Énergie électrique",
+                    "Énergie musculaire"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Certains objets fonctionnent grâce à la force de nos muscles."
+        },
+        {
+            "ref": "sciences-fonctionnement-objet-05",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi le manche d’une casserole est-il souvent en plastique ou en bois ?",
+                "choix": [
+                    "Ils sont plus brillants.",
+                    "Ils chauffent plus vite.",
+                    "Ces matériaux ne laissent pas passer la chaleur et on ne se brûle pas."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le bois et le plastique conduisent mal la chaleur, contrairement au métal."
+        }
+    ]
+}

@@ -1,0 +1,134 @@
+{
+    "exercices": [
+        {
+            "ref": "emc-empathie-debat-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que l’empathie ?",
+                "choix": [
+                    "Être toujours content.",
+                    "Se mettre à la place de l’autre pour comprendre ce qu’il ressent.",
+                    "Donner des ordres."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Avoir de l’empathie, c’est imaginer ce que vit l’autre."
+        },
+        {
+            "ref": "emc-empathie-debat-02",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces attitudes respectent-elles les règles du débat ?",
+                "elements": [
+                    "lever la main pour parler",
+                    "couper la parole",
+                    "écouter jusqu’au bout",
+                    "se moquer d’une idée",
+                    "dire « je ne suis pas d’accord parce que… »",
+                    "crier pour avoir raison"
+                ],
+                "categories": [
+                    "Je respecte le débat",
+                    "Je ne respecte pas le débat"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Dans un débat, on critique les idées, jamais les personnes."
+        },
+        {
+            "ref": "emc-empathie-debat-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Ton ami est triste parce que son chat est malade. Quelle réponse montre de l’empathie ?",
+                "choix": [
+                    "Ce n’est qu’un chat.",
+                    "Viens jouer, tu vas oublier.",
+                    "Je comprends que tu sois triste. Tu veux en parler ?"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Reconnaître la tristesse de l’autre l’aide à se sentir compris."
+        },
+        {
+            "ref": "emc-empathie-debat-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans un débat, Léo n’est pas d’accord avec Inès. Que peut-il dire ?",
+                "choix": [
+                    "Je ne suis pas d’accord, parce que…",
+                    "Tu dis n’importe quoi !",
+                    "Tais-toi !"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On donne son avis avec un argument, sans blesser."
+        },
+        {
+            "ref": "emc-empathie-debat-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans un débat, le but est de gagner à tout prix."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Le but est d’échanger des idées, de comprendre et parfois de changer d’avis."
+        },
+        {
+            "ref": "emc-empathie-debat-06",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "L’empathie peut aider à lutter contre le harcèlement."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Quand on comprend ce que ressent la victime, on a envie de l’aider et d’arrêter les moqueries."
+        },
+        {
+            "ref": "emc-empathie-debat-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot désigne une raison qu’on donne pour défendre son avis ?",
+                "choix": [
+                    "une insulte",
+                    "un exemple de calcul",
+                    "un argument"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Je pense que… parce que… » : ce qui suit parce que est l’argument."
+        }
+    ]
+}

@@ -1,0 +1,161 @@
+{
+    "exercices": [
+        {
+            "ref": "en-nombres-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque nombre écrit en anglais à son chiffre.",
+                "gauche": [
+                    "three",
+                    "seven",
+                    "eight",
+                    "twelve",
+                    "fifteen",
+                    "twenty"
+                ],
+                "droite": [
+                    "3",
+                    "7",
+                    "8",
+                    "12",
+                    "15",
+                    "20"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Twelve = 12 est un nombre à apprendre par cœur."
+        },
+        {
+            "ref": "en-nombres-02",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "thirteen",
+                "langue": "en-GB",
+                "question": "Quel nombre as-tu entendu ?",
+                "choix": [
+                    "30",
+                    "13",
+                    "3"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Thirteen = 13 : la fin -teen est longue et accentuée.",
+            "indice": "Écoute bien la fin du mot : -teen ou -ty ?"
+        },
+        {
+            "ref": "en-nombres-03",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "forty",
+                "langue": "en-GB",
+                "question": "Quel nombre as-tu entendu ?",
+                "choix": [
+                    "40",
+                    "14",
+                    "4"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Forty = 40 : la fin -ty est courte."
+        },
+        {
+            "ref": "en-nombres-04",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "sixteen",
+                "langue": "en-GB",
+                "question": "Écris en chiffres le nombre entendu."
+            },
+            "solution": {
+                "reponses": [
+                    "16"
+                ]
+            },
+            "explication": "Six + teen = 16."
+        },
+        {
+            "ref": "en-nombres-05",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "fifty-five",
+                "langue": "en-GB",
+                "question": "Écris en chiffres le nombre entendu."
+            },
+            "solution": {
+                "reponses": [
+                    "55"
+                ]
+            },
+            "explication": "Fifty = 50, five = 5 : 55."
+        },
+        {
+            "ref": "en-nombres-06",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Écris en chiffres : eleven."
+            },
+            "solution": {
+                "reponses": [
+                    "11"
+                ]
+            },
+            "explication": "Eleven = 11, comme twelve = 12, il s’apprend par cœur."
+        },
+        {
+            "ref": "en-nombres-07",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien font « two + three » ?",
+                "choix": [
+                    "four",
+                    "five",
+                    "six"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Two + three = five (2 + 3 = 5)."
+        },
+        {
+            "ref": "en-nombres-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Les nombres de 13 à 19 finissent par -teen en anglais."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Thirteen, fourteen… nineteen : c’est pour ça qu’on dit les teenagers (de 13 à 19 ans)."
+        }
+    ]
+}

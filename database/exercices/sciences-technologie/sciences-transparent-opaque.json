@@ -1,0 +1,123 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-transparent-opaque-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces matériaux selon la lumière qu’ils laissent passer.",
+                "elements": [
+                    "une vitre",
+                    "du papier calque",
+                    "du carton",
+                    "un verre d’eau claire",
+                    "du verre dépoli",
+                    "une planche de bois",
+                    "un film alimentaire",
+                    "du papier sulfurisé",
+                    "une plaque de métal"
+                ],
+                "categories": [
+                    "Transparent",
+                    "Translucide",
+                    "Opaque"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "Transparent : on voit à travers. Translucide : la lumière passe mais on ne voit pas nettement. Opaque : la lumière ne passe pas."
+        },
+        {
+            "ref": "sciences-transparent-opaque-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "À travers un matériau translucide…",
+                "choix": [
+                    "la lumière passe, mais on ne voit pas nettement les objets.",
+                    "on voit tout parfaitement.",
+                    "la lumière ne passe pas du tout."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le papier calque est translucide."
+        },
+        {
+            "ref": "sciences-transparent-opaque-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel matériau choisir pour des rideaux qui font le noir complet ?",
+                "choix": [
+                    "un tissu translucide",
+                    "un film transparent",
+                    "un tissu opaque"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Un matériau opaque arrête la lumière."
+        },
+        {
+            "ref": "sciences-transparent-opaque-04",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Les vitres de la salle de bains sont souvent translucides pour laisser passer la lumière sans qu’on voie à l’intérieur."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "C’est le verre dépoli."
+        },
+        {
+            "ref": "sciences-transparent-opaque-05",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un objet opaque produit une ombre quand il est éclairé."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "La lumière ne le traverse pas : derrière lui, il y a de l’ombre."
+        },
+        {
+            "ref": "sciences-transparent-opaque-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une feuille de papier blanc ordinaire tenue devant une lampe est plutôt…",
+                "choix": [
+                    "translucide",
+                    "transparente",
+                    "opaque"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La lumière passe un peu, mais on ne voit pas la lampe nettement."
+        }
+    ]
+}

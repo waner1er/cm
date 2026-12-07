@@ -119,6 +119,10 @@ new #[Title('Qui es-tu ?')] class extends Component
 
 <div class="space-y-8">
     @if ($this->parent === null)
+        <x-hamster-bulle humeur="attente" :attentif="false" class="justify-center">
+            Zzz… Je dors tant qu’un parent n’a pas allumé cet appareil.
+        </x-hamster-bulle>
+
         <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
             <h1 class="text-2xl font-bold">Bienvenue !</h1>
             <p class="mt-3 text-slate-600">
@@ -129,6 +133,10 @@ new #[Title('Qui es-tu ?')] class extends Component
             </a>
         </div>
     @elseif ($this->enfant === null)
+        <x-hamster-bulle :humeur="$this->enfants->isEmpty() ? 'reflexion' : 'neutre'" class="justify-center">
+            {{ $this->enfants->isEmpty() ? 'Il n’y a encore personne avec qui jouer…' : 'Coucou ! Qui vient travailler avec moi ?' }}
+        </x-hamster-bulle>
+
         <h1 class="text-center text-3xl font-bold">Qui es-tu ?</h1>
 
         @if ($this->enfants->isEmpty())
@@ -154,6 +162,10 @@ new #[Title('Qui es-tu ?')] class extends Component
             </div>
         @endif
     @else
+        <x-hamster-bulle :humeur="$erreur ? 'surprise' : 'neutre'" :attentif="false" class="justify-center" wire:key="bulle-pin-{{ $erreur ? 'erreur' : 'ok' }}">
+            {{ $erreur ? 'Oups ! Essaie encore, je cache mes yeux.' : 'Tape ton code secret, je cache mes yeux !' }}
+        </x-hamster-bulle>
+
         <div class="mx-auto max-w-xs space-y-6 text-center">
             <span class="mx-auto flex size-20 items-center justify-center rounded-full text-3xl font-bold text-white {{ $this->enfant->couleurAvatar() }}">
                 {{ $this->enfant->initiale() }}

@@ -5,7 +5,7 @@ namespace App\Exercises\Generators;
 use Random\Randomizer;
 
 /**
- * Outils communs aux générateurs de calcul : fabrique des saisies courtes, QCM et textes à trous.
+ * Outils communs aux générateurs de calcul : fabrique des saisies courtes, QCM, textes à trous et opérations posées.
  */
 abstract class GenerateurCalcul implements Generateur
 {
@@ -29,6 +29,21 @@ abstract class GenerateurCalcul implements Generateur
             $difficulte,
             ['question' => $question, 'choix' => $choix],
             ['index' => array_search($bonne, $choix, true)],
+            $explication,
+            $indice,
+        );
+    }
+
+    /**
+     * Opération à poser en colonnes, corrigée case par case (`calcul_pose`).
+     */
+    protected function pose(int $difficulte, string $operation, string $a, string $b, string $resultat, string $explication, string $indice, bool $virguleAPlacer = false): ExerciceGenere
+    {
+        return new ExerciceGenere(
+            'calcul_pose',
+            $difficulte,
+            ['consigne' => 'Pose et calcule.', 'operation' => $operation, 'operandes' => [$a, $b], ...($virguleAPlacer ? ['virgule_a_placer' => true] : [])],
+            ['resultat' => $resultat],
             $explication,
             $indice,
         );

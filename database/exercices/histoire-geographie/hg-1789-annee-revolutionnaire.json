@@ -1,0 +1,183 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-1789-annee-revolutionnaire-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces évènements de 1789 dans l’ordre.",
+                "elements": [
+                    "Ouverture des États généraux (5 mai)",
+                    "Prise de la Bastille (14 juillet)",
+                    "Abolition des privilèges (nuit du 4 août)",
+                    "Déclaration des droits de l’homme et du citoyen (26 août)",
+                    "Les femmes ramènent le roi à Paris (5-6 octobre)"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Mai, juillet, août, août, octobre : 1789 est une année pleine d’évènements."
+        },
+        {
+            "ref": "hg-1789-annee-revolutionnaire-02",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Le ___ juillet 1789, les Parisiens prennent la ___, une prison qui symbolise le pouvoir du roi.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "14",
+                        "4",
+                        "26"
+                    ],
+                    [
+                        "Bastille",
+                        "Concorde",
+                        "Sorbonne"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "14"
+                    ],
+                    [
+                        "Bastille"
+                    ]
+                ]
+            },
+            "explication": "Le 14 juillet est devenu notre fête nationale."
+        },
+        {
+            "ref": "hg-1789-annee-revolutionnaire-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que sont les cahiers de doléances ?",
+                "choix": [
+                    "des cahiers où les Français écrivent leurs plaintes et leurs souhaits pour le roi",
+                    "des cahiers d’écolier",
+                    "des livres de comptes du roi"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ils ont été rédigés dans tout le royaume au printemps 1789."
+        },
+        {
+            "ref": "hg-1789-annee-revolutionnaire-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que se passe-t-il pendant la nuit du 4 août 1789 ?",
+                "choix": [
+                    "Les députés abolissent les privilèges.",
+                    "Le roi s’enfuit.",
+                    "La Bastille est prise."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les droits seigneuriaux et les avantages de la noblesse et du clergé sont supprimés."
+        },
+        {
+            "ref": "hg-1789-annee-revolutionnaire-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Les 5 et 6 octobre 1789, qui marche sur Versailles pour réclamer du pain ?",
+                "choix": [
+                    "les soldats du roi",
+                    "les nobles",
+                    "des femmes de Paris"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Elles ramènent la famille royale à Paris : « le boulanger, la boulangère et le petit mitron »."
+        },
+        {
+            "ref": "hg-1789-annee-revolutionnaire-06",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces droits sont-ils dans la Déclaration des droits de l’homme et du citoyen ?",
+                "elements": [
+                    "la liberté",
+                    "les privilèges de la noblesse",
+                    "l’égalité devant la loi",
+                    "le pouvoir absolu du roi",
+                    "la liberté d’opinion",
+                    "la propriété"
+                ],
+                "categories": [
+                    "Dans la Déclaration",
+                    "Pas dans la Déclaration"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "explication": "La Déclaration met fin à la société des privilèges."
+        },
+        {
+            "ref": "hg-1789-annee-revolutionnaire-07",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "La Déclaration des droits de l’homme et du citoyen a été adoptée le 26 août 1789."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Son article 1 : les hommes naissent et demeurent libres et égaux en droits."
+        },
+        {
+            "ref": "hg-1789-annee-revolutionnaire-08",
+            "type": "droite_graduee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Place le 14 juillet 1789 sur la frise des mois de l’année 1789 (1 = janvier, 12 = décembre).",
+                "min": 1,
+                "max": 12,
+                "pas": 1,
+                "etiquettes": [
+                    1,
+                    6,
+                    12
+                ]
+            },
+            "solution": {
+                "valeur": 7
+            },
+            "explication": "Juillet est le 7e mois de l’année."
+        }
+    ]
+}

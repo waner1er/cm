@@ -1,0 +1,197 @@
+{
+    "exercices": [
+        {
+            "ref": "en-pronoms-possessifs-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque pronom à sa traduction.",
+                "gauche": [
+                    "I",
+                    "you",
+                    "he",
+                    "she",
+                    "it",
+                    "we",
+                    "they"
+                ],
+                "droite": [
+                    "je",
+                    "tu, vous",
+                    "il (un garçon)",
+                    "elle (une fille)",
+                    "il, elle (une chose, un animal)",
+                    "nous",
+                    "ils, elles"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ]
+            },
+            "explication": "He pour un garçon, she pour une fille, it pour une chose ou un animal."
+        },
+        {
+            "ref": "en-pronoms-possessifs-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Emma is my friend. ___ is nine. »",
+                "choix": [
+                    "She",
+                    "He",
+                    "It"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Emma est une fille : she."
+        },
+        {
+            "ref": "en-pronoms-possessifs-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Look at the dog! ___ is big. »",
+                "choix": [
+                    "She",
+                    "We",
+                    "It"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Pour un animal, on utilise souvent it."
+        },
+        {
+            "ref": "en-pronoms-possessifs-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Tom and Ben are brothers. ___ are twins. »",
+                "choix": [
+                    "We",
+                    "He",
+                    "They"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Tom et Ben = deux personnes : they."
+        },
+        {
+            "ref": "en-pronoms-possessifs-05",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I’ve got a cat. ___ cat is black.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "My",
+                        "Your",
+                        "Her"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "My"
+                    ]
+                ]
+            },
+            "explication": "My = mon, ma, mes."
+        },
+        {
+            "ref": "en-pronoms-possessifs-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Sarah has got a bike. ___ bike is blue.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "Her",
+                        "His",
+                        "Its"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "Her"
+                    ]
+                ]
+            },
+            "explication": "Le vélo de Sarah = her bike."
+        },
+        {
+            "ref": "en-pronoms-possessifs-07",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Mark has got a dog. ___ dog is funny.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "His",
+                        "Her",
+                        "Their"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "His"
+                    ]
+                ]
+            },
+            "explication": "Le chien de Mark = his dog."
+        },
+        {
+            "ref": "en-pronoms-possessifs-08",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "We love ___ school.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "our",
+                        "their",
+                        "your"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "our"
+                    ]
+                ]
+            },
+            "explication": "We → our (notre)."
+        }
+    ]
+}

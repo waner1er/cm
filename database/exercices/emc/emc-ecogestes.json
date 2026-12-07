@@ -1,0 +1,155 @@
+{
+    "exercices": [
+        {
+            "ref": "emc-ecogestes-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces gestes protègent-ils la planète ?",
+                "elements": [
+                    "éteindre la lumière en quittant une pièce",
+                    "laisser la télé en veille toute la nuit",
+                    "fermer le robinet pendant le brossage des dents",
+                    "jeter du pain encore bon",
+                    "trier ses déchets",
+                    "prendre un bain tous les jours",
+                    "venir à l’école à pied ou à vélo",
+                    "imprimer sans en avoir besoin"
+                ],
+                "categories": [
+                    "Écogeste",
+                    "Gaspillage"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Économiser l’eau, l’énergie et les objets, c’est moins puiser dans les ressources de la planète."
+        },
+        {
+            "ref": "emc-ecogestes-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Dans quelle poubelle va chaque déchet ? (les consignes varient un peu selon les communes)",
+                "elements": [
+                    "une bouteille en plastique",
+                    "un pot de confiture vide",
+                    "des épluchures de légumes",
+                    "un journal",
+                    "une bouteille en verre",
+                    "un trognon de pomme",
+                    "une boîte de céréales"
+                ],
+                "categories": [
+                    "Tri (emballages, papiers)",
+                    "Verre",
+                    "Compost"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2,
+                    0
+                ]
+            },
+            "explication": "Le verre se recycle à l’infini ; les épluchures font un bon engrais au compost."
+        },
+        {
+            "ref": "emc-ecogestes-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le verre peut être recyclé de nombreuses fois."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Le verre se refond pour faire de nouvelles bouteilles, encore et encore."
+        },
+        {
+            "ref": "emc-ecogestes-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi faut-il éviter de gaspiller l’eau ?",
+                "choix": [
+                    "Parce que l’eau potable est précieuse et qu’il faut de l’énergie pour la rendre propre.",
+                    "Parce que l’eau est gratuite.",
+                    "Parce que l’eau abîme les tuyaux."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Rendre l’eau potable et l’amener jusqu’au robinet demande du travail et de l’énergie."
+        },
+        {
+            "ref": "emc-ecogestes-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « réduire ses déchets » ?",
+                "choix": [
+                    "Les écraser pour qu’ils prennent moins de place.",
+                    "En produire moins, par exemple avec une gourde au lieu de bouteilles jetables.",
+                    "Les brûler dans le jardin."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le meilleur déchet est celui qu’on ne produit pas."
+        },
+        {
+            "ref": "emc-ecogestes-06",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans la nature, on peut laisser ses déchets s’ils sont petits."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Un petit déchet met parfois des centaines d’années à disparaître et peut tuer un animal."
+        },
+        {
+            "ref": "emc-ecogestes-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Ta classe veut agir pour l’environnement. Quelle action est possible à l’école ?",
+                "choix": [
+                    "Installer des bacs de tri dans la classe.",
+                    "Laisser les fenêtres ouvertes avec le chauffage allumé.",
+                    "Utiliser une feuille neuve pour chaque mot."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le tri en classe est un projet collectif simple."
+        }
+    ]
+}

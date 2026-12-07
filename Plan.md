@@ -13,20 +13,17 @@
 | 0 — Socle                     | ✅ terminée |
 | 1 — Référentiel               | ✅ terminée |
 | 2 — Moteur d'exercices simple | ✅ terminée |
-| 3 — Banques d'exercices       | 🟡 rédigée, relectures en attente |
+| 3 — Banques d'exercices       | ✅ terminée |
 | 4 — Progression               | ✅ terminée |
-| 5 — Types interactifs         | ⬜          |
-| 6 — Dessin                    | ⬜          |
+| 5 — Types interactifs         | ✅ terminée |
+| 6 — Dessin                    | 🟡 en cours (banques géométrie et arts plastiques) |
 | 7 — Ludification              | ⬜          |
-| 8 — Mise en ligne             | ⬜          |
+| 8 — Relectures d'Erwan        | ⬜          |
+| 9 — Mise en ligne             | ⬜          |
 
 Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-route).
 
-**Relectures en attente (Erwan les fait à la fin du projet)**
-
-- Exemples des générateurs de calcul : `php artisan exercices:generer {notion}` (niveau, vocabulaire, méthodes de la classe)
-- Banque de français : 365 brouillons dans la file de relecture de l'admin, puis `exercices:exporter`
-- Banque de maths : 301 brouillons dans la file de relecture de l'admin, puis `exercices:exporter`
+Les relectures de contenu par Erwan sont toutes regroupées dans la phase 8 (décision du 07/12/2026) : les phases de rédaction se cochent quand le contenu est écrit en brouillon et passe les tests.
 
 ---
 
@@ -161,8 +158,9 @@ practice_sessions      id, child_id, subject_id? (null pour une mission), notion
                        exercices (json : ids dans l'ordre), debut, fin, score
 attempts               id, practice_session_id, exercise_id, reponse (json), correct (bool|null),
                        score (0-1), duree_ms, indice_utilise — unique (séance, exercice)
-drawings               id, attempt_id, chemin_png, statut (en_attente|corrige|valide),
-                       note_parent, commentaire_parent
+drawings               id, attempt_id (unique), chemin_png, statut (en_attente|corrige),
+                       criteres (json : rangs des critères remplis), note_parent (étoiles 1-3),
+                       commentaire_parent, corrige_le
 notion_mastery         child_id, notion_id, score (0-100), boite_leitner (1-5),
                        prochaine_revision, derniere_activite
 rewards                child_id, type (badge|zone|tenue), slug, obtenu_le
@@ -182,6 +180,18 @@ Les `payload` et `solution` sont validés par un schéma propre à chaque type d
 Un **type d'exercice** = une classe PHP (`app/Exercises/Types/`) + un composant Blade anonyme (`resources/views/components/exercices/{type}.blade.php`).
 
 Décision phase 2 : les composants d'exercice sont des composants **Blade**, pas Livewire. La page de séance (`pages::seance`) est le seul composant Livewire ; elle lie la réponse via `wire:model="reponse.…"` (prop `modele`) et garde la solution côté serveur jusqu'à la correction. Le même composant sert à l'aperçu admin (sans `modele`, avec la solution affichée). Les types de la phase 5 qui ont besoin de JS (glisser-déposer, JSXGraph) utiliseront Alpine dans leur composant Blade.
+
+Décision phase 5 (types interactifs) :
+- Le contrat `ExerciseType` gagne `reglesReponse()` (règles de la réponse, clés relatives à `reponse.` ; la séance ne garde que ces clés) et `reponseLisible()` (réponse en clair pour le suivi parent). Plus rien de propre à un type dans `pages::seance` ni dans `Attempt`.
+- JS : `resources/js/exercices.js` (importé par `app.js`, chargé aussi dans le panel admin par un render hook) enregistre les composants Alpine sur `alpine:init` — Alpine vient de Livewire, jamais réimporté. Les réponses partent par `$wire.$set(…, false)` : rien n'est envoyé avant « Valider ». SortableJS (dépendance npm) pour le glisser-déposer.
+- Zones manipulées en JS (`classement`, `appariement`, point de `droite_graduee`) : `wire:ignore` pendant la saisie, puis rendu fixe coloré (clé `wire:key` différente) après correction et en aperçu.
+- Ordre d'affichage mélangé par `Melangeur` : stable (graine = contenu), jamais l'ordre d'origine.
+- `classement` : par catégories (`affectation`) ou dans l'ordre (`ordre`) ; en mode ordre, le score partiel est la plus longue suite déjà bien ordonnée (un élément déplacé coûte peu). `appariement` : intrus possibles à droite, une étiquette par case (déposer sur une case pleine échange).
+- `droite_graduee` : modes « placer » (point aimanté à `precision`, clic / glisser / flèches, `tolerance` dans la solution) et « lire » (abscisse tapée, fractions acceptées). La frise de la phase 6 en est une variante : `periodes` ajoute des bandes nommées au-dessus de la droite.
+- `calcul_pose` : addition, soustraction (virgules alignées), multiplication par un entier (produits partiels, zéros de décalage écrits d'avance, virgule à placer par l'enfant si `virgule_a_placer`). Disposition et chiffres attendus recalculés en PHP : un lot dont le résultat est faux est refusé. Ligne de retenues = brouillon non corrigé. Pas de division posée (la potence reste à part).
+- `conjugaison_tableau` : pronom affiché, ignoré s'il est retapé (« je chante », « j'aime »), correction case par case.
+- `ecoute` : synthèse vocale du navigateur (`speechSynthesis`, voix choisie par langue, bouton « plus lentement »), question QCM ou saisie corrigée par ces types ; le texte lu n'est affiché qu'après correction. Sans synthèse vocale, le texte s'affiche pour qu'un adulte le lise.
+- `lecture_comprehension` : texte + 1 à 6 sous-questions `qcm` / `vrai_faux` / `saisie_courte`, validées et corrigées par leur type, rendues par leurs composants (`modele = reponse.questions.{n}`) ; score = moyenne.
 
 Le registre `App\Exercises\RegistreTypes` (singleton) liste les types, fournit les libellés et `valider($type, $payload, $solution)` (règles Laravel + `coherence()` qui croise contenu et solution). En plus de l'interface ci-dessous, chaque type a `libelle()`, `coherence()` et `estRepondu()`.
 
@@ -224,11 +234,14 @@ Décision phase 3 (générateurs) :
 - Les exercices tirés sont **enregistrés** dans `exercises` (`source = generateur`, `statut = valide`, `ref = {notion}-gen-{empreinte}`), réutilisés s'ils existent déjà : séance, tentatives, bilan et progression fonctionnent sans cas particulier. Ils restent hors de l'admin, des lots JSON et des orphelins de l'import (scope `rediges()`).
 - Séance sur une notion qui a un générateur : au plus la moitié d'exercices rédigés validés, le générateur complète jusqu'à 10, difficulté croissante (la phase 4 l'adaptera au palier).
 - `exercices:generer {notion} [--nombre] [--difficulte]` affiche des exemples pour relire la formulation, sans rien écrire.
-- 8 notions couvertes : faits numériques, calcul mental (numération, procédures), parenthèses et estimation, additions/soustractions, multiplication, division euclidienne (quotient + reste), égalités à trous. Les opérations posées passeront au type `calcul_pose` en phase 5.
+- Conjugaison (phase 5) : `Conjugueur` calcule les formes (plusieurs formes acceptées quand l'usage le permet : « paie / paye », « espérerai / espèrerai », accords du participe avec être) ; 5 générateurs de `conjugaison_tableau` pour le présent, l'imparfait, le futur, le passé composé et les verbes du 1er groupe qui changent de radical. Difficulté 1 : 1er groupe (ou -cer / -ger), 3 personnes ; 2 : 2e groupe (ou -eler, -eter, è, -yer), 4 personnes ou tableau complet ; 3 : irréguliers (ou futur / imparfait des verbes particuliers). Le badge de la page matière devient « Exercices à volonté ».
+- 8 notions couvertes : faits numériques, calcul mental (numération, procédures), parenthèses et estimation, additions/soustractions, multiplication, division euclidienne (quotient + reste), égalités à trous. Depuis la phase 5, additions, soustractions et multiplications posées produisent des `calcul_pose` (les tirages anciens en `saisie_courte` restent en base, jamais régénérés).
 
 ---
 
 ## 6. Le dessin : solution retenue
+
+> **Décision phase 6 (05/12/2026, avec Erwan)** : pas de JSXGraph. La géométrie guidée est un **outil maison en SVG + Alpine** (aucune dépendance) : quadrillage ou papier pointé, points aimantés sur les nœuds, outils point, segment, droite, cercle, règle (mesure), équerre (guide perpendiculaire), gomme, annuler. JSXGraph (environ 900 Ko, pensé pour le lycée) était surdimensionné pour des tracés de CM1. Seule dépendance ajoutée pour la phase : **perfect-freehand** (dessin libre). Fonds de carte : **Natural Earth** (domaine public) pour le monde et **gregoiredavid/france-geojson** (licence ouverte Etalab) pour les régions françaises, téléchargés une fois et convertis en SVG simplifiés versionnés dans `resources/svg/maps/` ; le site n'appelle jamais ces sources.
 
 ### 6.1 Géométrie guidée (correction automatique)
 
@@ -253,7 +266,7 @@ Décision phase 3 (générateurs) :
 
 - **Carte à zones** : fonds de carte SVG libres de droits (France, régions, continents, océans). L'enfant clique ou dépose des étiquettes.
 - **Frise chronologique** : variante de `droite_graduee` avec périodes et événements à placer.
-- **Schéma à légender** : image SVG fixe (circuit électrique, plante, squelette) avec étiquettes à glisser au bon endroit. Couvre la majorité des « schémas » de sciences sans dessin libre.
+- **Schéma à légender** : image SVG fixe (circuit électrique, plante, squelette) avec étiquettes à poser au bon endroit (toucher l’étiquette, puis la pièce). Couvre la majorité des « schémas » de sciences sans dessin libre.
 
 ### 6.3 Dessin libre (correction par le parent)
 
@@ -263,6 +276,8 @@ Décision phase 3 (générateurs) :
 - Pas de correction automatique : aucune IA ne regarde le dessin.
 - L'enfant voit tout de suite « Dessin envoyé ! », puis le retour une fois validé.
 - Le parent coche les critères de la grille, met une note et un commentaire dans Filament. Le résultat ne compte dans la progression **qu'après validation**.
+
+> **Décision phase 6** : deux statuts seulement (`en_attente`, `corrige`) : la correction du parent vaut validation. Tant qu'il n'a pas corrigé, la tentative a `correct = null` et un score de 0 ignorés partout (portée `Attempt::corrigees()`) ; ensuite le score est la part des critères cochés, la maîtrise de la notion est recalculée (sans toucher au planning des révisions) et le score de la séance aussi. La note est en étoiles (1 à 3), plus parlante pour un enfant qu'une note chiffrée. Le PNG n'est jamais gardé dans la tentative.
 
 ---
 
@@ -395,6 +410,16 @@ Les répliques des personnages (encouragements, réactions aux erreurs, félicit
 - **Avatar personnalisable** avec des éléments débloqués.
 
 En attendant le design : avatars en placeholder (initiales + couleur du personnage), carte en grille de cases.
+
+### 9.4 Le hamster (ajouté le 05/12/2026)
+
+Un hamster animé accompagne chaque exercice de la séance (`<x-hamster>`), en attendant les personnages par matière.
+
+- **Images** : planche fournie par Erwan (12 émotions × 12 frames) découpée par composantes connexes de l'alpha (chaque étincelle, cœur, « zZ » rattaché à son hamster, aucun morceau de voisin), voile d'alpha parasite supprimé, frames alignées sur un repère commun (centre de masse du corps, ligne de sol) et tailles des lignes harmonisées. Résultat : 12 bandes `public/images/hamster/{humeur}.webp`, 12 frames de 256 × 256 (affichées à 112 px, donc nettes sur écran haute densité). WebP plutôt que GIF : le GIF n'a pas d'alpha progressif (halos autour du pelage). 1,7 Mo en tout, préchargés au début de la séance.
+- **Animation** : frames pilotées par Alpine à 6 images/s (10 au départ, jugé trop rapide par Erwan) ; selon l'humeur, boucle complète, boucle sur les dernières frames après une première lecture (succès, fête, sommeil), lecture unique puis retour au neutre (erreur, surprise, calme), ou arrêt sur la dernière frame (K.O.). `prefers-reduced-motion` : image fixe.
+- **Humeurs liées aux réponses** (serveur, `App\Support\Humeur::pourSeance`) : neutre pendant la question ; pensif si l'indice est affiché ; surpris si l'enfant valide sans répondre ; succès quand c'est juste, fête à partir de 3 réussites de suite ou en fin de séance réussie à 80 % ; encouragement pour une réponse à moitié juste ; vexé à la 1re erreur, déçu à la 2e de suite, stressé à partir de la 3e ; « retour au calme » sur la question qui suit deux erreurs ; K.O. si la dernière réponse est fausse et que la séance est sous la moyenne.
+- **Humeurs liées au temps** (navigateur) : après 20 s sans geste pendant une question, il réfléchit ; après 60 s, il s'endort ; le moindre geste le réveille en sursaut puis il revient au neutre.
+- **Fil conducteur de toute l'application** (demande d'Erwan, 05/12/2026) : le hamster est présent sur chaque écran. Côté enfant, `<x-hamster-bulle>` (le hamster et une bulle qui dit où on en est) en haut de chaque page : endormi sur un appareil pas encore reconnu, accueillant au choix du profil, surpris après un mauvais code, en fête quand la mission du jour est accomplie, encourageant sur la page matière. Sur le bilan, `Humeur::pourBilan` : fête sans faute, succès à partir de 70 %, encouragement à partir de 40 %, « retour au calme » en dessous (jamais de K.O. sur le bilan, qui doit donner envie de rejouer). Sur « Ma progression », `Humeur::pourProgression` : fête si des notions ont progressé cette semaine, encouragement s'il y a eu des séances, endormi sinon. Sur ces écrans, le hamster s'endort aussi si l'enfant ne touche à rien. Côté parent et admin : portrait du hamster dans le logo des deux panels Filament et en icône d'onglet. Pages d'erreur (403, 404, 419, 500, 503) avec le hamster, autonomes (styles en ligne, image fixe) pour s'afficher même si le reste est en panne.
 
 ---
 
@@ -563,12 +588,8 @@ resources/svg/schemas/         (schémas à légender)
 - [x] Contrôles auto : recalcul des calculs simples en PHP (`VerificateurCalcul`, « a op b » en QCM et saisie courte) — bloquant, aussi dans le formulaire admin
 - [x] File de relecture Filament (brouillons par défaut, aperçu, valider / rejeter avec motif, validation groupée)
 - [x] Générateurs procéduraux maths (calcul) — 8 notions, `exercices:generer`, séances mixtes rédigés + générés, réponses recalculées par un test indépendant (135 tests au total)
-- [ ] Première banque rédigée et relue : français
-  - [x] Rédigée (brouillons) : 29 notions de vocabulaire, grammaire, orthographe, conjugaison et écriture, 371 exercices (dont les 6 de démo). Les 11 notions de lecture attendent le type `lecture_comprehension` (phase 5)
-  - [ ] Relue par Erwan dans l'admin, puis `exercices:exporter` (relecture reportée à la fin du projet)
-- [ ] Première banque rédigée et relue : maths
-  - [x] Rédigée (brouillons) : 30 notions, 301 exercices ; réponses des problèmes calculées par le script de rédaction, calculs simples revérifiés par `VerificateurCalcul`. Les 8 notions de calcul ont leurs générateurs. Attendent un type visuel (phases 5-6) : aires, construire des figures, symétrie axiale, patrons du cube, repérage, tableaux et diagrammes, fractions sur la droite graduée
-  - [ ] Relue par Erwan dans l'admin, puis `exercices:exporter` (relecture reportée à la fin du projet)
+- [x] Banque rédigée (brouillons) : français — 29 notions de vocabulaire, grammaire, orthographe, conjugaison et écriture, 371 exercices (dont les 6 de démo). Les 11 notions de lecture attendent le type `lecture_comprehension` (phase 5)
+- [x] Banque rédigée (brouillons) : maths — 30 notions, 301 exercices ; réponses des problèmes calculées par le script de rédaction, calculs simples revérifiés par `VerificateurCalcul`. Les 8 notions de calcul ont leurs générateurs. Attendent un type visuel (phases 5-6) : aires, construire des figures, symétrie axiale, patrons du cube, repérage, tableaux et diagrammes, fractions sur la droite graduée
 - [x] Test de contenu : toutes les banques du dépôt s'importent sans erreur (schéma, cohérence, calculs, doublons) — 94 tests au total
 
 ### Phase 4 — Progression (2 à 3 jours)
@@ -585,36 +606,40 @@ resources/svg/schemas/         (schémas à légender)
 
 ### Phase 5 — Types interactifs (4 à 5 jours)
 
-- [ ] SortableJS intégré
-- [ ] Type `classement`
-- [ ] Type `appariement`
-- [ ] Type `droite_graduee` (avec tolérance)
-- [ ] Type `calcul_pose` (case par case)
-- [ ] Type `conjugaison_tableau`
-- [ ] Type `ecoute` (Web Speech API)
-- [ ] Type `lecture_comprehension` (sous-questions)
-- [ ] Générateurs procéduraux conjugaison
-- [ ] Banque validée : anglais
-- [ ] Banque validée : EMC
-- [ ] Banque validée : histoire-géographie
-- [ ] Banque validée : sciences et technologie
+- [x] SortableJS intégré — module `resources/js/exercices.js`, composants Alpine sur `alpine:init` (aussi dans le panel admin)
+- [x] Type `classement` — par catégories ou dans l'ordre
+- [x] Type `appariement` — intrus possibles
+- [x] Type `droite_graduee` (avec tolérance) — modes placer / lire
+- [x] Type `calcul_pose` (case par case) — addition, soustraction, multiplication (produits partiels, virgule à placer)
+- [x] Générateurs d'opérations posées passés à `calcul_pose` — multiplicateur sans 0 au niveau 2, virgule à placer au niveau 3 ; `exercices:generer` affiche ces exercices
+- [x] Type `conjugaison_tableau`
+- [x] Type `ecoute` (Web Speech API)
+- [x] Type `lecture_comprehension` (sous-questions) — tests de correction, séance Livewire et aperçu admin pour les 7 types (268 tests au total)
+- [x] Hamster animé dans chaque exercice (12 humeurs, voir §9.4)
+- [x] Hamster sur tous les écrans (enfant avec bulle, logo des espaces parent et admin, pages d'erreur) — voir §9.4
+- [x] Banque rédigée (brouillons) : 11 notions de lecture du français (`lecture_comprehension`) — 82 exercices (textes courts écrits pour le site, fables de La Fontaine « d'après », poèmes du domaine public), importés dans `database/exercices/francais/`
+- [x] Générateurs procéduraux conjugaison — `Conjugueur` (4 temps, 1er groupe et ses variantes, 2e groupe, être, avoir, 8 irréguliers ; testé contre une table écrite à la main) + 5 générateurs `conjugaison_tableau` (330 tests au total)
+- [x] Banque rédigée (brouillons) : anglais — 23 notions, 175 exercices (QCM, appariement, classement, textes à trous, 46 écoutes en voix anglaise, 3 lectures)
+- [x] Banque rédigée (brouillons) : EMC — 10 notions, 77 exercices (numéros d'urgence, vote, discriminations, cyberviolences : faits à revérifier à la relecture)
+- [x] Banque rédigée (brouillons) : histoire-géographie — 16 notions, 117 exercices en plus des 6 de démo (frises sur droite graduée, classements, une lecture sur Versailles). Les cartes attendent `carte_zones` (phase 6)
+- [x] Banque rédigée (brouillons) : sciences et technologie — 20 notions, 125 exercices en plus des 6 de démo (dont deux clés de détermination et une expérience en `lecture_comprehension`, thermomètre sur droite graduée). Les schémas à légender attendent la phase 6
 
 ### Phase 6 — Dessin (4 à 6 jours)
 
-- [ ] JSXGraph intégré (grille, outils point/segment/droite/cercle/règle/équerre/gomme/annuler)
-- [ ] Type `geometrie_guidee` + correction par contraintes en PHP + tests
-- [ ] Fonds de carte SVG (France, régions, continents, océans)
-- [ ] Type `carte_zones`
-- [ ] Frise chronologique (variante `droite_graduee`)
-- [ ] Schémas SVG à légender (circuit, plante, squelette…)
-- [ ] Canvas de dessin libre (perfect-freehand, couleurs, épaisseurs, gomme, annuler)
-- [ ] Migration `drawings` + stockage privé + route authentifiée
-- [ ] Type `dessin_libre` avec grille de critères
-- [ ] Écran parent « Dessins à corriger » (grille, note, commentaire)
-- [ ] Écran enfant « Mes dessins »
-- [ ] Banque validée : géométrie
-- [ ] Banque validée : arts plastiques
-- [ ] Test Livewire : envoi d'un dessin
+- [x] Outil de géométrie maison en SVG (grille, outils point/segment/droite/cercle/règle/équerre/gomme/annuler) — remplace JSXGraph, voir §6 ; `resources/js/geometrie.js`, vérifié dans Chrome sur une page de test (tracés, aimantation, règle, guide d'équerre, gomme, annuler)
+- [x] Type `geometrie_guidee` + correction par contraintes en PHP + tests — `App\Exercises\Geometrie` (polygones fermés retrouvés dans les traits, côtés tracés en plusieurs fois réunis) ; 9 contraintes (polygone, segment, longueur, perpendiculaire, parallèle, cercle, point, symétrique, reproduction) ; l'exemple de solution est corrigé à l'import ; lettres A, B, C… sur la correction
+- [x] Fonds de carte SVG (France, régions, continents, océans) — `resources/svg/maps/` : `monde-continents`, `monde-oceans` (mers bordières rattachées à leur océan), `monde-regions` (grandes régions du programme), `france-regions` (13 régions de métropole) ; pays fusionnés par zone (frontières internes effacées) ; sources et licences en §6
+- [x] Type `carte_zones` — modes `cliquer` (toucher la zone demandée) et `etiquettes` (toucher une étiquette puis sa zone) ; zones actives au choix ; base commune `ZonesSvg` réutilisable pour les schémas ; vérifié dans Chrome sur une page de test
+- [x] Frise chronologique (variante `droite_graduee`) — `periodes: [{nom, debut, fin}]` (6 au plus) dessinées en bandes colorées au-dessus de la droite ; le nom d'une bande trop étroite passe en info-bulle
+- [x] Schémas SVG à légender (circuit, plante, squelette…) — type `schema_a_legender` (même moteur que `carte_zones`) ; `resources/svg/schemas/` : plante, circuit-electrique, appareil-digestif, cycle-de-l-eau, squelette ; étiquettes posées au bout de traits de rappel ; pièces fines élargies par des zones de toucher transparentes (`data-cible`)
+- [x] Canvas de dessin libre (perfect-freehand, couleurs, épaisseurs, gomme, annuler) — `resources/js/dessin.js` (composant Alpine `dessinLibre`) : 8 couleurs, 3 épaisseurs, gomme, annuler, tout effacer, pression du stylet ; ardoise de 800 × 560 envoyée en PNG après chaque trait ; vérifié dans Chrome
+- [x] Migration `drawings` + stockage privé + route authentifiée — PNG vérifié (vrai PNG, pas plus grand que l'ardoise) puis rangé dans `storage/app/private/drawings/{enfant}/{tentative}.png` ; `GET /dessins/{drawing}/image` servi seulement à l'enfant (session PIN) ou à son parent
+- [x] Type `dessin_libre` avec grille de critères — 1 à 6 critères ; `correct` à null tant que le parent n'a pas corrigé (portée `Attempt::corrigees()` : séance, bilan, maîtrise, notions en difficulté l'ignorent) ; après correction, score = part des critères cochés et maîtrise recalculée
+- [x] Écran parent « Dessins à corriger » (grille, note, commentaire) — ressource Filament du panel parent, badge du nombre en attente ; note en étoiles (1 à 3)
+- [x] Écran enfant « Mes dessins » — `/dessins`, lien depuis l'accueil : dessin, étoiles, critères remplis, commentaire du parent
+- [ ] Banque rédigée (brouillons) : géométrie (`geometrie_guidee`, cartes, schémas à légender)
+- [ ] Banque rédigée (brouillons) : arts plastiques (`dessin_libre`)
+- [x] Test Livewire : envoi d'un dessin — `tests/Feature/Enfant/DessinLibreTest.php` (envoi, PNG refusé, progression après correction, accès à l'image, « Mes dessins ») et `tests/Feature/Parent/DessinsACorrigerTest.php`
 
 ### Phase 7 — Ludification (3 à 4 jours)
 
@@ -623,7 +648,7 @@ resources/svg/schemas/         (schémas à légender)
 - [ ] Choix de l'univers par l'enfant (premier lancement + changement)
 - [ ] Vocabulaire du thème appliqué partout (séance, notion…)
 - [ ] Personnage par matière dans les onglets
-- [ ] Rédaction + relecture des répliques des personnages
+- [ ] Rédaction des répliques des personnages
 - [ ] XP et niveaux
 - [ ] Badges (`rewards`)
 - [ ] Carte de l'univers (zones débloquées)
@@ -631,7 +656,24 @@ resources/svg/schemas/         (schémas à légender)
 - [ ] Avatar personnalisable (placeholder initiales + couleur)
 - [ ] Réglages enfant côté parent (matières actives, durée, PIN, thème)
 
-### Phase 8 — Mise en ligne (1 à 2 jours)
+### Phase 8 — Relectures d'Erwan
+
+Toutes les relectures de contenu, faites par Erwan avant la mise en ligne : seuls les exercices `valide` sont proposés aux enfants. Après chaque séance de relecture : `exercices:exporter`, puis commit.
+
+- [ ] Exemples des générateurs de calcul : `php artisan exercices:generer {notion}` (niveau, vocabulaire, méthodes de la classe)
+- [ ] Exemples des générateurs de conjugaison : `php artisan exercices:generer fr-present` (et `fr-imparfait`, `fr-futur`, `fr-passe-compose`, `fr-verbes-1er-groupe-particuliers`)
+- [ ] Banque de français : 365 brouillons + 82 exercices de lecture
+- [ ] Banque de maths : 301 brouillons
+- [ ] Banque d'anglais : 175 brouillons ; écouter les exercices d'écoute avec la voix du navigateur
+- [ ] Banque d'EMC : 77 brouillons ; faits à revérifier en priorité (numéros d'urgence, vote, lois)
+- [ ] Banque d'histoire-géographie : 117 brouillons
+- [ ] Banque de sciences et technologie : 125 brouillons
+- [ ] Banque de géométrie (phase 6)
+- [ ] Banque d'arts plastiques (phase 6)
+- [ ] Répliques des personnages (phase 7)
+- [ ] Essai d'une vraie séance avec Lise (types interactifs, hamster, dessin)
+
+### Phase 9 — Mise en ligne (1 à 2 jours)
 
 - [ ] Déploiement o2switch avec `composer install --no-dev`
 - [ ] Cron `schedule:run` + `queue:work --stop-when-empty`

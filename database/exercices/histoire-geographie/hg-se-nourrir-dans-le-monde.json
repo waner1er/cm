@@ -1,0 +1,130 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-se-nourrir-dans-le-monde-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « sous-nutrition » ?",
+                "choix": [
+                    "manger trop de sucre",
+                    "ne pas manger assez pour vivre en bonne santé",
+                    "manger seulement des légumes"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On parle de sous-nutrition quand on n’a pas assez de nourriture."
+        },
+        {
+            "ref": "hg-se-nourrir-dans-le-monde-02",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « malnutrition » ?",
+                "choix": [
+                    "avoir faim avant le repas",
+                    "manger dans un restaurant",
+                    "manger de façon déséquilibrée (pas assez, trop ou mal)"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "On peut être en malnutrition en mangeant trop de gras et de sucre."
+        },
+        {
+            "ref": "hg-se-nourrir-dans-le-monde-03",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces pays selon leur ration alimentaire moyenne.",
+                "elements": [
+                    "les États-Unis",
+                    "Madagascar",
+                    "la France",
+                    "Haïti"
+                ],
+                "categories": [
+                    "Ration très riche",
+                    "Ration insuffisante"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Les États-Unis et la France sont des pays riches ; Madagascar (Afrique) et Haïti (Amérique) sont parmi les pays où beaucoup d’habitants ont faim."
+        },
+        {
+            "ref": "hg-se-nourrir-dans-le-monde-04",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans les pays riches, certaines personnes ont des problèmes de santé parce qu’elles mangent trop."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "L’obésité est une forme de malnutrition."
+        },
+        {
+            "ref": "hg-se-nourrir-dans-le-monde-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Aujourd’hui, plus personne ne souffre de la faim dans le monde."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Des centaines de millions de personnes ont encore faim."
+        },
+        {
+            "ref": "hg-se-nourrir-dans-le-monde-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans un pays pauvre, une famille de paysans mange surtout…",
+                "choix": [
+                    "des plats préparés surgelés",
+                    "de la viande à chaque repas",
+                    "ce qu’elle cultive : céréales, racines, légumes"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Elle dépend de ses récoltes : une sécheresse peut provoquer la famine."
+        },
+        {
+            "ref": "hg-se-nourrir-dans-le-monde-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi une famine peut-elle arriver ?",
+                "choix": [
+                    "parce que les gens n’aiment pas manger",
+                    "à cause de la neige en été",
+                    "à cause d’une sécheresse, d’une guerre ou de la pauvreté"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les famines touchent les régions fragiles."
+        }
+    ]
+}

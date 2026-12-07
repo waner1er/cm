@@ -1,0 +1,313 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-lire-avec-fluidite-01",
+            "type": "lecture_comprehension",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le marché du samedi",
+                "texte": "Chaque samedi, Inès accompagne son grand-père au marché. Ils partent tôt, avec un grand panier en osier.\n\nLe grand-père achète toujours des pommes chez la même marchande, puis du fromage de chèvre. Inès, elle, choisit les fleurs : cette fois, ce sont des tulipes jaunes.\n\nAvant de rentrer, ils s'arrêtent à la boulangerie. Le grand-père prend une baguette bien cuite et Inès un croissant, qu'elle mange sur le chemin.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Avec qui Inès va-t-elle au marché ?",
+                        "choix": [
+                            "sa mère",
+                            "son grand-père",
+                            "sa sœur"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que choisit Inès ?",
+                        "choix": [
+                            "des tulipes jaunes",
+                            "des pommes",
+                            "du fromage"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Ils vont au marché le dimanche."
+                    },
+                    {
+                        "type": "saisie_courte",
+                        "question": "Qu’est-ce qu’Inès mange sur le chemin ?"
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "valeur": false
+                    },
+                    {
+                        "reponses": [
+                            "un croissant",
+                            "croissant",
+                            "le croissant"
+                        ]
+                    }
+                ]
+            },
+            "explication": "Toutes les réponses sont écrites dans le texte : il suffit de bien relire la phrase qui parle de chaque chose."
+        },
+        {
+            "ref": "fr-lire-avec-fluidite-02",
+            "type": "lecture_comprehension",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "La bibliothèque",
+                "texte": "Le mercredi, la bibliothèque du quartier ouvre à dix heures. Malo y va avec sa carte de lecteur.\n\nIl a le droit d'emprunter quatre livres pour trois semaines. Aujourd'hui, il prend deux bandes dessinées, un livre sur les volcans et un roman d'aventures.\n\nLa bibliothécaire lui rappelle de rapporter les livres à temps, sinon il ne pourra plus en emprunter.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Combien de livres Malo peut-il emprunter ?",
+                        "choix": [
+                            "deux",
+                            "quatre",
+                            "trois"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Pour combien de temps ?",
+                        "choix": [
+                            "une semaine",
+                            "un mois",
+                            "trois semaines"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Malo emprunte un livre sur les volcans."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que se passe-t-il s’il rapporte les livres en retard ?",
+                        "choix": [
+                            "Il devra payer une amende.",
+                            "Il devra acheter les livres.",
+                            "Il ne pourra plus emprunter."
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "valeur": true
+                    },
+                    {
+                        "index": 2
+                    }
+                ]
+            },
+            "explication": "Le texte donne les règles : quatre livres, trois semaines, et ne plus pouvoir emprunter en cas de retard."
+        },
+        {
+            "ref": "fr-lire-avec-fluidite-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot est écrit correctement ?",
+                "choix": [
+                    "maintenant",
+                    "maintenent",
+                    "mintenant"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On écrit « maintenant », avec -ant à la fin."
+        },
+        {
+            "ref": "fr-lire-avec-fluidite-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot est écrit correctement ?",
+                "choix": [
+                    "baucoup",
+                    "beaucoup",
+                    "beaucou"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "« Beaucoup » s’écrit avec eau et un p muet à la fin."
+        },
+        {
+            "ref": "fr-lire-avec-fluidite-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot est écrit correctement ?",
+                "choix": [
+                    "aujourdhui",
+                    "aujourd’ui",
+                    "aujourd’hui"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Aujourd’hui » prend une apostrophe et un h."
+        },
+        {
+            "ref": "fr-lire-avec-fluidite-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel mot est écrit correctement ?",
+                "choix": [
+                    "lontemps",
+                    "longtemp",
+                    "longtemps"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Longtemps » : long + temps."
+        },
+        {
+            "ref": "fr-lire-avec-fluidite-07",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le cerf-volant",
+                "texte": "Dimanche, le vent soufflait fort sur la plage. Yanis a sorti son cerf-volant rouge, celui que sa tante lui avait offert pour ses dix ans.\n\nIl a couru contre le vent en tenant la ficelle. Le cerf-volant a monté d'un coup, très haut, au-dessus des mouettes. Mais une rafale l'a fait tourner, et il est tombé dans l'eau.\n\nYanis l'a récupéré, tout trempé. Il l'a fait sécher sur le sable, puis il a recommencé : cette fois, il a tenu la ficelle à deux mains.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Qui a offert le cerf-volant à Yanis ?",
+                        "choix": [
+                            "son père",
+                            "son ami",
+                            "sa tante"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi le cerf-volant tombe-t-il ?",
+                        "choix": [
+                            "parce que la ficelle casse",
+                            "à cause des mouettes",
+                            "à cause d’une rafale de vent"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Yanis abandonne après la chute."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que fait Yanis de différent la deuxième fois ?",
+                        "choix": [
+                            "Il tient la ficelle à deux mains.",
+                            "Il court moins vite.",
+                            "Il choisit un autre cerf-volant."
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "valeur": false
+                    },
+                    {
+                        "index": 0
+                    }
+                ]
+            },
+            "explication": "La chute vient d’une rafale ; ensuite Yanis fait sécher son cerf-volant et recommence en le tenant à deux mains."
+        },
+        {
+            "ref": "fr-lire-avec-fluidite-08",
+            "type": "lecture_comprehension",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Une drôle de panne",
+                "texte": "Ce matin-là, toute l'école attendait l'autobus de la sortie au musée. À huit heures et demie, il n'était toujours pas là. La maîtresse a téléphoné : le chauffeur avait une roue crevée sur la route du village.\n\nPendant ce temps, les élèves ont joué aux devinettes dans la cour. Quand l'autobus est enfin arrivé, avec quarante minutes de retard, tout le monde a applaudi le chauffeur, un peu gêné.\n\nAu musée, la guide a raccourci la visite, mais elle n'a pas oublié la salle des dinosaures.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi l’autobus est-il en retard ?",
+                        "choix": [
+                            "Il a une roue crevée.",
+                            "Le chauffeur s’est trompé de route.",
+                            "Il n’y a plus d’essence."
+                        ]
+                    },
+                    {
+                        "type": "saisie_courte",
+                        "question": "Combien de minutes de retard a-t-il ? (écris un nombre)"
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Les élèves ont attendu en classe."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi le chauffeur est-il « un peu gêné » ?",
+                        "choix": [
+                            "Il avait froid.",
+                            "Il ne connaissait pas l’école.",
+                            "Il ne s’attendait pas à être applaudi alors qu’il était en retard."
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 0
+                    },
+                    {
+                        "reponses": [
+                            "40",
+                            "quarante"
+                        ]
+                    },
+                    {
+                        "valeur": false
+                    },
+                    {
+                        "index": 2
+                    }
+                ]
+            },
+            "explication": "La dernière réponse n’est pas écrite mot pour mot : on la devine, c’est une information implicite."
+        }
+    ]
+}

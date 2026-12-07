@@ -93,6 +93,69 @@
                 "valeur": false
             },
             "explication": "Il est toujours là : l’eau a un goût sucré et la masse totale ne change pas."
+        },
+        {
+            "ref": "sciences-dissolution-07",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces solides se dissolvent-ils dans l’eau ?",
+                "elements": [
+                    "le sel",
+                    "le sable",
+                    "le sucre",
+                    "le café moulu",
+                    "le sirop de grenadine en poudre",
+                    "la farine"
+                ],
+                "categories": [
+                    "Se dissout",
+                    "Ne se dissout pas"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Un solide dissous ne se voit plus, mais il est toujours là."
+        },
+        {
+            "ref": "sciences-dissolution-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On dissout 10 g de sel dans 200 g d’eau. Combien pèse l’eau salée ?",
+                "choix": [
+                    "200 g",
+                    "210 g",
+                    "190 g"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le sel n’a pas disparu : sa masse s’ajoute à celle de l’eau."
+        },
+        {
+            "ref": "sciences-dissolution-09",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "On peut dissoudre autant de sucre qu’on veut dans un verre d’eau."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Au bout d’un moment, l’eau est saturée : le sucre reste au fond."
         }
     ]
 }

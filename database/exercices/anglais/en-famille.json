@@ -1,0 +1,184 @@
+{
+    "exercices": [
+        {
+            "ref": "en-famille-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque membre de la famille à sa traduction.",
+                "gauche": [
+                    "mother",
+                    "father",
+                    "sister",
+                    "brother",
+                    "grandmother",
+                    "grandfather"
+                ],
+                "droite": [
+                    "mère",
+                    "père",
+                    "sœur",
+                    "frère",
+                    "grand-mère",
+                    "grand-père"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Mum et dad sont les mots qu’on utilise à la maison pour mother et father."
+        },
+        {
+            "ref": "en-famille-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « uncle » ?",
+                "choix": [
+                    "oncle",
+                    "cousin",
+                    "neveu"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Uncle = oncle, aunt = tante."
+        },
+        {
+            "ref": "en-famille-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le frère de ton père est ton…",
+                "choix": [
+                    "uncle",
+                    "brother",
+                    "cousin"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le frère de ton père est ton oncle : uncle."
+        },
+        {
+            "ref": "en-famille-04",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "This is my sister. Her name is Anna.",
+                "langue": "en-GB",
+                "question": "De qui parle-t-on ?",
+                "choix": [
+                    "de sa sœur",
+                    "de son frère",
+                    "de sa mère"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Sister = sœur."
+        },
+        {
+            "ref": "en-famille-05",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I’ve got two brothers and one sister.",
+                "langue": "en-GB",
+                "question": "Combien de frères a cet enfant ?",
+                "choix": [
+                    "un",
+                    "trois",
+                    "deux"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Two brothers = deux frères."
+        },
+        {
+            "ref": "en-famille-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« My grandfather is very funny. » Comment est le grand-père ?",
+                "choix": [
+                    "drôle",
+                    "grand",
+                    "gentil"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Funny = drôle."
+        },
+        {
+            "ref": "en-famille-07",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "This is my brother. ___ name is Leo.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "His",
+                        "Her",
+                        "Its"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "His"
+                    ]
+                ]
+            },
+            "explication": "Brother est un garçon : his name."
+        },
+        {
+            "ref": "en-famille-08",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "This is my mum. ___ name is Kate.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "Her",
+                        "His",
+                        "My"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "Her"
+                    ]
+                ]
+            },
+            "explication": "Mum est une femme : her name."
+        }
+    ]
+}

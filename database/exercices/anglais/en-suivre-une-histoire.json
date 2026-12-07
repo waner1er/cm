@@ -1,0 +1,207 @@
+{
+    "exercices": [
+        {
+            "ref": "en-suivre-une-histoire-01",
+            "type": "lecture_comprehension",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "The big carrot",
+                "texte": "Grandpa has got a big carrot in his garden. He pulls and pulls, but the carrot doesn’t move.\n\nGrandma comes. Grandpa and Grandma pull and pull, but the carrot doesn’t move.\n\nThe dog comes. Then the cat comes. Then a little mouse comes. They pull and pull… and pop! The carrot comes out!",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Qu’y a-t-il dans le jardin ?",
+                        "choix": [
+                            "une grosse pomme",
+                            "un gros chou",
+                            "une grosse carotte"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Qui vient en dernier ?",
+                        "choix": [
+                            "le chien",
+                            "une petite souris",
+                            "le chat"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Grand-père arrive à sortir la carotte tout seul."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "valeur": false
+                    }
+                ]
+            },
+            "explication": "C’est une histoire en randonnée : à chaque étape, un personnage de plus vient aider."
+        },
+        {
+            "ref": "en-suivre-une-histoire-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Dans l’histoire « The big carrot », remets les personnages dans leur ordre d’arrivée.",
+                "elements": [
+                    "Grandpa",
+                    "Grandma",
+                    "the dog",
+                    "the cat",
+                    "the mouse"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Chacun arrive à son tour, du plus grand au plus petit."
+        },
+        {
+            "ref": "en-suivre-une-histoire-03",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Where is Teddy?",
+                "texte": "Lucy can’t find her teddy bear. Is it under the bed? No, it isn’t. Is it in the bath? No, it isn’t. Is it on the table? No, it isn’t.\n\nLucy is sad. Then she looks in her schoolbag. Yes! Teddy is in the schoolbag!",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Que cherche Lucy ?",
+                        "choix": [
+                            "son cartable",
+                            "son chat",
+                            "son ours en peluche"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Où est l’ours, finalement ?",
+                        "choix": [
+                            "sous le lit",
+                            "dans le cartable",
+                            "sur la table"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Comment se sent Lucy avant de trouver son ours ?",
+                        "choix": [
+                            "contente",
+                            "triste",
+                            "en colère"
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 1
+                    }
+                ]
+            },
+            "explication": "Under = sous, in = dans, on = sur, sad = triste."
+        },
+        {
+            "ref": "en-suivre-une-histoire-04",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Once upon a time, there was a little red hen.",
+                "langue": "en-GB",
+                "question": "De quel animal parle l’histoire ?",
+                "choix": [
+                    "un renard",
+                    "un chat",
+                    "une poule"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Hen = poule. Once upon a time = il était une fois."
+        },
+        {
+            "ref": "en-suivre-une-histoire-05",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "The wolf knocks on the door: knock, knock! \"Little pig, little pig, let me come in!\"",
+                "langue": "en-GB",
+                "question": "Qui frappe à la porte ?",
+                "choix": [
+                    "le petit cochon",
+                    "le loup",
+                    "la poule"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Wolf = loup, little pig = petit cochon."
+        },
+        {
+            "ref": "en-suivre-une-histoire-06",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « Once upon a time » au début d’une histoire ?",
+                "choix": [
+                    "Et ils vécurent heureux",
+                    "Il était une fois",
+                    "Un jour de pluie"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "C’est le début des contes en anglais."
+        },
+        {
+            "ref": "en-suivre-une-histoire-07",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « The end » ?",
+                "choix": [
+                    "Début",
+                    "Fin",
+                    "Suite"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "The end = la fin de l’histoire."
+        }
+    ]
+}

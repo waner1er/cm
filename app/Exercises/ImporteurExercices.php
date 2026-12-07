@@ -89,7 +89,7 @@ class ImporteurExercices
             'exercices.*.statut' => ['required', Rule::enum(StatutExercice::class)],
             'exercices.*.motif_rejet' => ['nullable', 'string', 'max:255'],
             'exercices.*.payload' => ['required', 'array'],
-            'exercices.*.solution' => ['required', 'array'],
+            'exercices.*.solution' => ['present', 'array'],
             'exercices.*.explication' => ['nullable', 'string', 'max:1000'],
             'exercices.*.indice' => ['nullable', 'string', 'max:500'],
         ], [
@@ -243,7 +243,7 @@ class ImporteurExercices
      */
     private function avertissements(array $donnees): array
     {
-        $enonce = (new Exercise(['payload' => $donnees['payload']]))->enonce();
+        $enonce = (new Exercise(['type' => $donnees['type'], 'payload' => $donnees['payload']]))->enonce();
 
         if (mb_strlen($enonce) > self::LONGUEUR_MAX_ENONCE) {
             return ["{$donnees['ref']} : énoncé de ".mb_strlen($enonce).' caractères (plus de '.self::LONGUEUR_MAX_ENONCE.').'];

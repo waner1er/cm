@@ -1,0 +1,178 @@
+{
+    "exercices": [
+        {
+            "ref": "en-gouts-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « I like apples » ?",
+                "choix": [
+                    "Je n’aime pas les pommes.",
+                    "Je mange une pomme.",
+                    "J’aime les pommes."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "I like = j’aime."
+        },
+        {
+            "ref": "en-gouts-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment dit-on « Je n’aime pas les carottes » ?",
+                "choix": [
+                    "I don’t like carrots.",
+                    "I like carrots.",
+                    "I’m not carrots."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Don’t like = n’aime pas."
+        },
+        {
+            "ref": "en-gouts-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « I love chocolate » ?",
+                "choix": [
+                    "Je déteste le chocolat.",
+                    "J’adore le chocolat.",
+                    "J’achète du chocolat."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "I love = j’adore."
+        },
+        {
+            "ref": "en-gouts-04",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces enfants aiment-ils ou n’aiment-ils pas ?",
+                "elements": [
+                    "I like pizza.",
+                    "I don’t like rain.",
+                    "I love football.",
+                    "I hate spiders.",
+                    "I really like cats.",
+                    "I don’t like fish."
+                ],
+                "categories": [
+                    "Ils aiment",
+                    "Ils n’aiment pas"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Like et love disent qu’on aime ; don’t like et hate disent qu’on n’aime pas."
+        },
+        {
+            "ref": "en-gouts-05",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I like bananas, but I don’t like oranges.",
+                "langue": "en-GB",
+                "question": "Qu’est-ce que la personne n’aime pas ?",
+                "choix": [
+                    "les bananes",
+                    "les pommes",
+                    "les oranges"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Don’t like = n’aime pas : elle n’aime pas les oranges."
+        },
+        {
+            "ref": "en-gouts-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "— Do you like milk?\n— Yes, I ___.",
+                "consigne": "Complète la réponse courte.",
+                "choix": [
+                    [
+                        "do",
+                        "like",
+                        "am"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "do"
+                    ]
+                ]
+            },
+            "explication": "On répond à Do you like…? par Yes, I do ou No, I don’t."
+        },
+        {
+            "ref": "en-gouts-07",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "— Do you like tea?\n— No, I ___.",
+                "consigne": "Complète la réponse courte.",
+                "choix": [
+                    [
+                        "don’t",
+                        "do",
+                        "not"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "don’t"
+                    ]
+                ]
+            },
+            "explication": "Réponse courte négative : No, I don’t."
+        },
+        {
+            "ref": "en-gouts-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Ton ami dit « I love cats! ». Tu es d’accord. Que réponds-tu ?",
+                "choix": [
+                    "Me neither.",
+                    "No, thanks.",
+                    "Me too!"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Me too = moi aussi."
+        }
+    ]
+}

@@ -1,0 +1,118 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-attention-memoire-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pour bien apprendre ta leçon, que vaut-il mieux faire ?",
+                "choix": [
+                    "la lire une seule fois très vite",
+                    "l’apprendre devant la télévision",
+                    "la revoir plusieurs fois, sur plusieurs jours"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Revoir à plusieurs jours d’écart fait passer la leçon dans la mémoire à long terme."
+        },
+        {
+            "ref": "sciences-attention-memoire-02",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces habitudes aident-elles ou gênent-elles l’attention ?",
+                "elements": [
+                    "ranger son bureau avant de travailler",
+                    "regarder son téléphone en même temps",
+                    "faire une chose à la fois",
+                    "travailler avec la télé allumée",
+                    "bien dormir",
+                    "se coucher très tard",
+                    "se poser des questions sur la leçon"
+                ],
+                "categories": [
+                    "Aide",
+                    "Gêne"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ]
+            },
+            "explication": "Le cerveau ne peut pas bien faire attention à deux choses en même temps."
+        },
+        {
+            "ref": "sciences-attention-memoire-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "La mémoire qui retient un numéro le temps de le noter s’appelle…",
+                "choix": [
+                    "la mémoire à long terme",
+                    "la mémoire à court terme",
+                    "la mémoire d’éléphant"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La mémoire à court terme garde peu d’informations, pendant peu de temps."
+        },
+        {
+            "ref": "sciences-attention-memoire-04",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le sommeil aide à mémoriser ce qu’on a appris dans la journée."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Pendant la nuit, le cerveau consolide les souvenirs."
+        },
+        {
+            "ref": "sciences-attention-memoire-05",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle méthode t’aide à vérifier que tu sais ta leçon ?",
+                "choix": [
+                    "la relire dix fois de suite",
+                    "fermer le cahier et essayer de la redire ou de l’écrire",
+                    "la surligner entièrement"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Se tester est l’une des meilleures façons de mémoriser."
+        },
+        {
+            "ref": "sciences-attention-memoire-06",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "On peut faire deux choses difficiles en même temps sans perdre en attention."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Quand on fait deux choses à la fois, on fait les deux moins bien."
+        }
+    ]
+}

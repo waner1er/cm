@@ -1,0 +1,165 @@
+{
+    "exercices": [
+        {
+            "ref": "en-fetes-traditions-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque fête à ce qu’on y fait.",
+                "gauche": [
+                    "Halloween",
+                    "Christmas",
+                    "Easter",
+                    "Thanksgiving"
+                ],
+                "droite": [
+                    "On se déguise et on dit « Trick or treat! »",
+                    "On ouvre ses cadeaux le 25 décembre.",
+                    "On cherche des œufs en chocolat.",
+                    "Les Américains mangent de la dinde en novembre."
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Ce sont quatre grandes fêtes des pays anglophones."
+        },
+        {
+            "ref": "en-fetes-traditions-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que crient les enfants à Halloween en frappant aux portes ?",
+                "choix": [
+                    "Trick or treat!",
+                    "Happy birthday!",
+                    "Merry Christmas!"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Trick or treat = une farce ou une friandise !"
+        },
+        {
+            "ref": "en-fetes-traditions-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que dit-on le 25 décembre ?",
+                "choix": [
+                    "Happy Easter!",
+                    "Happy Halloween!",
+                    "Merry Christmas!"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Merry Christmas = Joyeux Noël."
+        },
+        {
+            "ref": "en-fetes-traditions-04",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Bonfire Night, le 5 novembre, est une fête britannique avec des feux d’artifice."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Les Britanniques allument des feux de joie (bonfires) et tirent des feux d’artifice."
+        },
+        {
+            "ref": "en-fetes-traditions-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Au Royaume-Uni, on roule à droite comme en France."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Au Royaume-Uni, on roule à gauche !"
+        },
+        {
+            "ref": "en-fetes-traditions-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la capitale du Royaume-Uni ?",
+                "choix": [
+                    "Edinburgh",
+                    "London",
+                    "Dublin"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Londres. Édimbourg est la capitale de l’Écosse, Dublin celle de l’Irlande."
+        },
+        {
+            "ref": "en-fetes-traditions-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel jour fête-t-on la Saint-Patrick, la fête de l’Irlande ?",
+                "choix": [
+                    "le 1er janvier",
+                    "le 14 juillet",
+                    "le 17 mars"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le 17 mars, on s’habille en vert pour la Saint-Patrick."
+        },
+        {
+            "ref": "en-fetes-traditions-08",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces villes dans leur pays.",
+                "elements": [
+                    "London",
+                    "Edinburgh",
+                    "New York",
+                    "Manchester",
+                    "Glasgow",
+                    "Chicago"
+                ],
+                "categories": [
+                    "England",
+                    "Scotland",
+                    "USA"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "L’Angleterre et l’Écosse font partie du Royaume-Uni ; New York et Chicago sont aux États-Unis."
+        }
+    ]
+}

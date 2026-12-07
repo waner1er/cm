@@ -1,0 +1,295 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-comprendre-un-texte-01",
+            "type": "lecture_comprehension",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le parapluie",
+                "texte": "Léna regarda par la fenêtre et soupira. Elle enfila ses bottes, prit son grand parapluie bleu et sortit en courant pour attraper le bus.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Quel temps fait-il probablement ?",
+                        "choix": [
+                            "Il fait très chaud.",
+                            "Il neige beaucoup.",
+                            "Il pleut."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Comment sait-on que Léna est pressée ?",
+                        "choix": [
+                            "Elle soupire.",
+                            "Elle met ses bottes.",
+                            "Elle sort en courant pour attraper le bus."
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 2
+                    }
+                ]
+            },
+            "explication": "Le texte ne dit pas « il pleut », mais les bottes et le parapluie le font comprendre : c’est une information implicite."
+        },
+        {
+            "ref": "fr-comprendre-un-texte-02",
+            "type": "lecture_comprehension",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le gâteau",
+                "texte": "Quand maman rentra, la cuisine sentait le brûlé. Sur la table, Théo avait posé une assiette avec un gâteau tout noir sur les bords. Il avait de la farine jusque dans les cheveux et un grand sourire.\n« Bon anniversaire ! » dit-il.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Qui a fait le gâteau ?",
+                        "choix": [
+                            "maman",
+                            "Théo",
+                            "la voisine"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi la cuisine sent-elle le brûlé ?",
+                        "choix": [
+                            "Le four est cassé.",
+                            "Le gâteau a trop cuit.",
+                            "Il y a un feu de cheminée."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Pour qui est le gâteau ?",
+                        "choix": [
+                            "pour Théo",
+                            "pour maman, c’est son anniversaire",
+                            "pour un ami de Théo"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Théo est triste d’avoir raté son gâteau."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "valeur": false
+                    }
+                ]
+            },
+            "explication": "Les indices (bords noirs, odeur de brûlé, « Bon anniversaire ! », grand sourire) permettent de comprendre ce que le texte ne dit pas directement."
+        },
+        {
+            "ref": "fr-comprendre-un-texte-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Mathis ferma son cahier, rangea sa trousse et enfila son manteau. » Que va faire Mathis ?",
+                "choix": [
+                    "Il va commencer ses devoirs.",
+                    "Il va sortir.",
+                    "Il va se coucher."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Ranger ses affaires et mettre son manteau : il s’apprête à partir."
+        },
+        {
+            "ref": "fr-comprendre-un-texte-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Le chien remuait la queue et sautait autour de la porte. » Que ressent le chien ?",
+                "choix": [
+                    "Il a peur.",
+                    "Il est content.",
+                    "Il est malade."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Remuer la queue et sauter partout montre la joie."
+        },
+        {
+            "ref": "fr-comprendre-un-texte-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Les feuilles tombaient en tourbillonnant et les enfants ramassaient des marrons. » En quelle saison sommes-nous ?",
+                "choix": [
+                    "en automne",
+                    "au printemps",
+                    "en été"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Feuilles qui tombent et marrons : c’est l’automne."
+        },
+        {
+            "ref": "fr-comprendre-un-texte-06",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le nouveau",
+                "texte": "Le premier jour, Samir ne parla à personne. À la récréation, il resta près du mur, les mains dans les poches, à regarder les autres jouer au ballon.\nLe lendemain, Clara lui lança le ballon. Samir le rattrapa, hésita, puis le renvoya d'un coup de pied si fort qu'il passa au-dessus du grillage. Tout le monde éclata de rire, et Samir aussi.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi Samir ne parle-t-il à personne le premier jour ?",
+                        "choix": [
+                            "Il est malade.",
+                            "Il est fâché contre Clara.",
+                            "Il est nouveau et ne connaît personne."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que fait Clara pour l’aider ?",
+                        "choix": [
+                            "Elle lui lance le ballon.",
+                            "Elle lui prête un livre.",
+                            "Elle le présente à la maîtresse."
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "À la fin, Samir est vexé que les autres rient."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Quel mot résume la fin du texte ?",
+                        "choix": [
+                            "l’amitié qui commence",
+                            "la dispute",
+                            "la punition"
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "valeur": false
+                    },
+                    {
+                        "index": 0
+                    }
+                ]
+            },
+            "explication": "Samir rit avec les autres : il n’est pas vexé, il commence à faire partie du groupe."
+        },
+        {
+            "ref": "fr-comprendre-un-texte-07",
+            "type": "lecture_comprehension",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "La lettre",
+                "texte": "Grand-mère relut la lettre trois fois. Puis elle la posa sur la table, sortit son plus beau service à thé et alla chercher la boîte de biscuits qu'elle gardait « pour les grandes occasions ».\n— Il arrive par le train de cinq heures, murmura-t-elle en regardant l'horloge.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Que contient sans doute la lettre ?",
+                        "choix": [
+                            "une facture",
+                            "une mauvaise nouvelle",
+                            "l’annonce d’une visite"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Comment se sent grand-mère ?",
+                        "choix": [
+                            "heureuse et impatiente",
+                            "inquiète et triste",
+                            "en colère"
+                        ]
+                    },
+                    {
+                        "type": "saisie_courte",
+                        "question": "À quelle heure arrive le visiteur ? (écris l’heure en chiffres)"
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Grand-mère prépare un goûter pour quelqu’un."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "reponses": [
+                            "5 h",
+                            "5h",
+                            "17 h",
+                            "17h",
+                            "5",
+                            "17",
+                            "cinq heures"
+                        ]
+                    },
+                    {
+                        "valeur": true
+                    }
+                ]
+            },
+            "explication": "Le service à thé, les biscuits « des grandes occasions » et le regard vers l’horloge montrent qu’elle attend quelqu’un avec joie."
+        },
+        {
+            "ref": "fr-comprendre-un-texte-08",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une information implicite est écrite mot pour mot dans le texte."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Implicite veut dire qu’on la devine grâce à des indices ; ce qui est écrit mot pour mot est explicite."
+        }
+    ]
+}

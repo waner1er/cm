@@ -1,0 +1,134 @@
+{
+    "exercices": [
+        {
+            "ref": "emc-egalite-discriminations-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que dit l’article 1 de la Déclaration des droits de l’homme et du citoyen (1789) ?",
+                "choix": [
+                    "Les hommes naissent et demeurent libres et égaux en droits.",
+                    "Les plus forts ont plus de droits.",
+                    "Chacun a les droits que ses parents lui donnent."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Égaux en droits : la loi doit traiter tout le monde de la même façon."
+        },
+        {
+            "ref": "emc-egalite-discriminations-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce qu’une discrimination ?",
+                "choix": [
+                    "Choisir son goûter préféré.",
+                    "Traiter quelqu’un moins bien à cause de son origine, son sexe, son handicap, son apparence…",
+                    "Donner une note à une évaluation."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La discrimination est interdite par la loi."
+        },
+        {
+            "ref": "emc-egalite-discriminations-03",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces situations sont-elles des discriminations ?",
+                "elements": [
+                    "refuser un enfant dans une équipe parce que c’est une fille",
+                    "choisir le gardien de but qui arrête le plus de tirs",
+                    "se moquer d’un camarade à cause de son accent",
+                    "donner la parole à celui qui lève la main",
+                    "refuser un logement à cause du nom de famille",
+                    "demander le silence pendant un contrôle"
+                ],
+                "categories": [
+                    "Discrimination",
+                    "Pas une discrimination"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Une discrimination, c’est rejeter quelqu’un pour ce qu’il est, pas pour ce qu’il fait."
+        },
+        {
+            "ref": "emc-egalite-discriminations-04",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Certains métiers sont réservés aux garçons."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Filles et garçons peuvent exercer tous les métiers : pompière, infirmier, ingénieure, sage-femme…"
+        },
+        {
+            "ref": "emc-egalite-discriminations-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un enfant en fauteuil roulant a le droit d’aller à l’école comme les autres."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "L’école doit s’adapter (rampes, ascenseurs, aide) pour accueillir tous les enfants."
+        },
+        {
+            "ref": "emc-egalite-discriminations-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « respecter la dignité » d’une personne ?",
+                "choix": [
+                    "Lui offrir des cadeaux.",
+                    "Être toujours d’accord avec elle.",
+                    "La traiter comme un être humain qui a de la valeur, quoi qu’il arrive."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Personne ne doit être humilié, maltraité ou rabaissé."
+        },
+        {
+            "ref": "emc-egalite-discriminations-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "À la récréation, des garçons disent : « Le foot, c’est pas pour les filles ! » Que peux-tu répondre ?",
+                "choix": [
+                    "C’est vrai, les filles doivent jouer à autre chose.",
+                    "Le foot est pour tout le monde, filles et garçons.",
+                    "Rien, ce n’est pas grave."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Réserver un jeu à un sexe, c’est une inégalité entre filles et garçons."
+        }
+    ]
+}

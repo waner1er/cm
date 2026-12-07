@@ -1,0 +1,170 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-eglise-moyen-age-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces caractéristiques : art roman ou art gothique ?",
+                "elements": [
+                    "murs épais",
+                    "grands vitraux",
+                    "petites fenêtres",
+                    "arcs brisés",
+                    "arcs arrondis (en plein cintre)",
+                    "arcs-boutants",
+                    "intérieur sombre",
+                    "édifice très haut"
+                ],
+                "categories": [
+                    "Roman",
+                    "Gothique"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Le gothique, plus récent, permet de construire plus haut et de faire entrer la lumière."
+        },
+        {
+            "ref": "hg-eglise-moyen-age-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le rôle d’une abbaye ?",
+                "choix": [
+                    "C’est là que vivent les moines, qui prient et travaillent.",
+                    "C’est le château du roi.",
+                    "C’est un marché couvert."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les moines prient, cultivent, copient des livres et accueillent les voyageurs."
+        },
+        {
+            "ref": "hg-eglise-moyen-age-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Où se trouve la célèbre abbaye de Cluny, fondée en 910 ?",
+                "choix": [
+                    "en Bretagne",
+                    "en Provence",
+                    "en Bourgogne"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Cluny est devenue la plus grande abbaye de la chrétienté."
+        },
+        {
+            "ref": "hg-eglise-moyen-age-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle cathédrale gothique a été commencée à Paris en 1163 ?",
+                "choix": [
+                    "Notre-Dame de Paris",
+                    "le Sacré-Cœur",
+                    "le Mont-Saint-Michel"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Notre-Dame a été reconstruite après l’incendie de 2019."
+        },
+        {
+            "ref": "hg-eglise-moyen-age-05",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Que faisait l’Église au Moyen Âge pour les habitants ?",
+                "elements": [
+                    "soigner les malades à l’hôtel-Dieu",
+                    "organiser les élections",
+                    "aider les pauvres",
+                    "vendre des voitures",
+                    "enseigner la lecture dans les écoles",
+                    "célébrer baptêmes et mariages"
+                ],
+                "categories": [
+                    "Elle le faisait",
+                    "Elle ne le faisait pas"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "explication": "L’Église encadrait la vie de chacun, de la naissance à la mort, dans la paroisse."
+        },
+        {
+            "ref": "hg-eglise-moyen-age-06",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Avant l’imprimerie, les moines copiaient les livres à la main."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "On appelle ces livres des manuscrits (écrits à la main)."
+        },
+        {
+            "ref": "hg-eglise-moyen-age-07",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une paroisse est le territoire qui dépend d’une église et de son curé."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Chaque village avait sa paroisse."
+        },
+        {
+            "ref": "hg-eglise-moyen-age-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi les cathédrales gothiques ont-elles de grands vitraux ?",
+                "choix": [
+                    "Pour économiser les pierres.",
+                    "Les arcs-boutants soutiennent les murs, qui peuvent donc avoir de grandes ouvertures.",
+                    "Parce que le verre coûtait moins cher que la pierre."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les arcs-boutants portent le poids de la voûte à l’extérieur."
+        }
+    ]
+}

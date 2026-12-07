@@ -1,0 +1,161 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-empires-coloniaux-traite-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces aliments viennent-ils d’Amérique ? (avant 1492, les Européens ne les connaissaient pas)",
+                "elements": [
+                    "la tomate",
+                    "le blé",
+                    "la pomme de terre",
+                    "le raisin",
+                    "le maïs",
+                    "le chou",
+                    "le cacao",
+                    "le haricot"
+                ],
+                "categories": [
+                    "Venus d’Amérique",
+                    "Déjà connus en Europe"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "explication": "Ces aliments américains ont changé la cuisine du monde entier."
+        },
+        {
+            "ref": "hg-empires-coloniaux-traite-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi beaucoup d’Amérindiens sont-ils morts après l’arrivée des Européens ?",
+                "choix": [
+                    "à cause d’un volcan",
+                    "parce qu’ils sont partis en Europe",
+                    "à cause des maladies apportées d’Europe, des guerres et du travail forcé"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "La variole, inconnue en Amérique, a tué des millions de personnes."
+        },
+        {
+            "ref": "hg-empires-coloniaux-traite-03",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre les trois étapes du commerce triangulaire, au départ de l’Europe.",
+                "elements": [
+                    "Des navires partent d’Europe avec des marchandises (tissus, armes).",
+                    "En Afrique, ils échangent ces marchandises contre des captifs africains.",
+                    "En Amérique, les captifs sont vendus comme esclaves.",
+                    "Les navires rentrent en Europe avec du sucre, du café, du coton."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "C’est un « triangle » entre l’Europe, l’Afrique et l’Amérique."
+        },
+        {
+            "ref": "hg-empires-coloniaux-traite-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que le Code noir de 1685 ?",
+                "choix": [
+                    "un code secret de pirates",
+                    "un livre de cuisine",
+                    "un texte de loi qui fixe le sort des esclaves dans les colonies françaises"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Il considère l’esclave comme un bien qu’on peut vendre."
+        },
+        {
+            "ref": "hg-empires-coloniaux-traite-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans les plantations, les esclaves travaillaient sans salaire, sous la menace de châtiments."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Ils cultivaient la canne à sucre, le café ou le coton dans des conditions très dures."
+        },
+        {
+            "ref": "hg-empires-coloniaux-traite-06",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque pays européen à une de ses colonies.",
+                "gauche": [
+                    "l’Espagne",
+                    "le Portugal",
+                    "la France",
+                    "l’Angleterre"
+                ],
+                "droite": [
+                    "le Mexique",
+                    "le Brésil",
+                    "la Nouvelle-France (Canada)",
+                    "les colonies d’Amérique du Nord"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Au Brésil, on parle encore portugais ; au Québec, français."
+        },
+        {
+            "ref": "hg-empires-coloniaux-traite-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "En quelle année l’esclavage est-il définitivement aboli dans les colonies françaises ?",
+                "choix": [
+                    "1848",
+                    "1685",
+                    "1492"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Il est aboli une première fois en 1794, rétabli en 1802, puis aboli définitivement en 1848."
+        }
+    ]
+}

@@ -1,0 +1,172 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-ecouter-pour-comprendre-01",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Bonjour à tous. Demain, la sortie au zoo est maintenue. Rendez-vous devant l'école à huit heures. N'oubliez pas votre pique-nique et une casquette.",
+                "langue": "fr-FR",
+                "question": "À quelle heure est le rendez-vous ?",
+                "consigne": "Écoute le message.",
+                "choix": [
+                    "à neuf heures",
+                    "à huit heures",
+                    "à huit heures et demie"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On écoute l’heure annoncée : huit heures."
+        },
+        {
+            "ref": "fr-ecouter-pour-comprendre-02",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Bonjour à tous. Demain, la sortie au zoo est maintenue. Rendez-vous devant l'école à huit heures. N'oubliez pas votre pique-nique et une casquette.",
+                "langue": "fr-FR",
+                "question": "Que faut-il apporter ?",
+                "consigne": "Écoute le message.",
+                "choix": [
+                    "un pique-nique et une casquette",
+                    "un maillot de bain",
+                    "de l’argent pour la cantine"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le message demande un pique-nique et une casquette."
+        },
+        {
+            "ref": "fr-ecouter-pour-comprendre-03",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Mesdames et messieurs, le train à destination de Lyon partira avec vingt minutes de retard, voie trois. Nous vous prions de nous excuser pour la gêne occasionnée.",
+                "langue": "fr-FR",
+                "question": "De combien de minutes le train est-il en retard ?",
+                "consigne": "Écoute l’annonce en gare.",
+                "choix": [
+                    "dix minutes",
+                    "trois minutes",
+                    "vingt minutes"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "L’annonce dit « vingt minutes de retard »."
+        },
+        {
+            "ref": "fr-ecouter-pour-comprendre-04",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Mesdames et messieurs, le train à destination de Lyon partira avec vingt minutes de retard, voie trois. Nous vous prions de nous excuser pour la gêne occasionnée.",
+                "langue": "fr-FR",
+                "question": "Quel genre de message est-ce ?",
+                "consigne": "Écoute l’annonce en gare.",
+                "choix": [
+                    "une annonce dans une gare",
+                    "une publicité",
+                    "une histoire"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Une annonce informe les voyageurs dans une gare."
+        },
+        {
+            "ref": "fr-ecouter-pour-comprendre-05",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Aujourd'hui, nous recevons Lucie, qui a traversé la Manche à la nage. — Lucie, combien de temps avez-vous nagé ? — Un peu plus de douze heures. L'eau était froide, mais je ne voulais pas abandonner.",
+                "langue": "fr-FR",
+                "question": "Quel genre d’émission entend-on ?",
+                "consigne": "Écoute l’extrait d’émission.",
+                "choix": [
+                    "un bulletin météo",
+                    "un conte",
+                    "une interview"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Une personne pose des questions et une autre répond : c’est une interview."
+        },
+        {
+            "ref": "fr-ecouter-pour-comprendre-06",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Aujourd'hui, nous recevons Lucie, qui a traversé la Manche à la nage. — Lucie, combien de temps avez-vous nagé ? — Un peu plus de douze heures. L'eau était froide, mais je ne voulais pas abandonner.",
+                "langue": "fr-FR",
+                "question": "Quel trait de caractère montre Lucie ?",
+                "consigne": "Écoute l’extrait d’émission.",
+                "choix": [
+                    "la persévérance",
+                    "la timidité",
+                    "la paresse"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« Je ne voulais pas abandonner » montre qu’elle est persévérante."
+        },
+        {
+            "ref": "fr-ecouter-pour-comprendre-07",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Demain, le soleil brillera sur tout le pays le matin. L'après-midi, des orages éclateront dans le sud-est. Les températures iront de quinze à vingt-huit degrés.",
+                "langue": "fr-FR",
+                "question": "Où y aura-t-il des orages ?",
+                "consigne": "Écoute le bulletin météo.",
+                "choix": [
+                    "dans le nord",
+                    "dans le sud-est",
+                    "partout le matin"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le bulletin annonce des orages dans le sud-est, l’après-midi."
+        },
+        {
+            "ref": "fr-ecouter-pour-comprendre-08",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Il était une fois un renard très rusé qui voulait voler le fromage du corbeau. Il s'assit au pied de l'arbre et commença à lui faire des compliments.",
+                "langue": "fr-FR",
+                "question": "Par quelle formule commence ce texte ?",
+                "consigne": "Écoute le début de l’histoire.",
+                "choix": [
+                    "Mesdames et messieurs",
+                    "Bonjour à tous",
+                    "Il était une fois"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "« Il était une fois » est la formule d’ouverture des contes."
+        }
+    ]
+}

@@ -49,9 +49,10 @@ class AttemptsRelationManager extends RelationManager
                     ->limit(40),
                 TextColumn::make('score')
                     ->label('Résultat')
-                    ->formatStateUsing(fn (float $state): string => round($state * 100).' %')
+                    ->formatStateUsing(fn (float $state, Attempt $record): string => $record->estEnAttente() ? 'À corriger' : round($state * 100).' %')
                     ->badge()
-                    ->color(fn (float $state): string => match (true) {
+                    ->color(fn (float $state, Attempt $record): string => match (true) {
+                        $record->estEnAttente() => 'gray',
                         $state >= 1 => 'success',
                         $state > 0 => 'warning',
                         default => 'danger',
@@ -67,7 +68,7 @@ class AttemptsRelationManager extends RelationManager
             ->filters([
                 Filter::make('erreurs')
                     ->label('Seulement les erreurs')
-                    ->query(fn (Builder $query) => $query->where('attempts.score', '<', 1)),
+                    ->query(fn (Builder $query) => $query->whereNotNull('attempts.correct')->where('attempts.score', '<', 1)),
             ]);
     }
 }

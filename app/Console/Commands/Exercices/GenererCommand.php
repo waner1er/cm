@@ -4,6 +4,8 @@ namespace App\Console\Commands\Exercices;
 
 use App\Exercises\Generators\ExerciceGenere;
 use App\Exercises\RegistreGenerateurs;
+use App\Exercises\Types\CalculPose;
+use App\Exercises\Types\ConjugaisonTableau;
 use App\Exercises\Types\TexteATrous;
 use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
@@ -57,6 +59,9 @@ class GenererCommand extends Command
         return match ($exemple->type) {
             'qcm' => $exemple->payload['question'].' ['.implode(' | ', $exemple->payload['choix']).']',
             'texte_a_trous' => $exemple->payload['consigne'].' '.$exemple->payload['texte'],
+            'calcul_pose' => $exemple->payload['consigne'].' '.implode(' '.CalculPose::OPERATIONS[$exemple->payload['operation']].' ', $exemple->payload['operandes'])
+                .(empty($exemple->payload['virgule_a_placer']) ? '' : ' (virgule à placer)'),
+            'conjugaison_tableau' => $exemple->payload['verbe'].' au '.$exemple->payload['temps'],
             default => $exemple->payload['question'],
         };
     }
@@ -69,6 +74,12 @@ class GenererCommand extends Command
                 fn (string $morceau, ?array $trou): string => $morceau.($trou === null ? '' : $trou[0]),
                 TexteATrous::morceaux($exemple->payload['texte']),
                 [...$exemple->solution['trous'], null],
+            )),
+            'calcul_pose' => $exemple->solution['resultat'],
+            'conjugaison_tableau' => implode(', ', array_map(
+                fn (string $personne, array $formes): string => ConjugaisonTableau::avecPronom($personne, implode(' / ', $formes)),
+                $exemple->payload['personnes'],
+                $exemple->solution['formes'],
             )),
             default => $exemple->solution['reponses'][0],
         };

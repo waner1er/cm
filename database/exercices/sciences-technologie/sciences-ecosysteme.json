@@ -1,0 +1,127 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-ecosysteme-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce qu’un écosystème ?",
+                "choix": [
+                    "un milieu de vie, les êtres vivants qui l’habitent et leurs relations",
+                    "un groupe de pays",
+                    "une seule espèce d’animal"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Une mare, une forêt, une haie sont des écosystèmes."
+        },
+        {
+            "ref": "sciences-ecosysteme-02",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque relation à son exemple.",
+                "gauche": [
+                    "la prédation",
+                    "la coopération"
+                ],
+                "droite": [
+                    "la chouette mange le mulot",
+                    "l’abeille butine la fleur et transporte son pollen"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1
+                ]
+            },
+            "explication": "Dans la prédation, l’un mange l’autre ; dans la coopération, les deux y gagnent."
+        },
+        {
+            "ref": "sciences-ecosysteme-03",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Dans l’écosystème d’une mare, ces éléments sont-ils vivants ou non vivants ?",
+                "elements": [
+                    "la grenouille",
+                    "l’eau",
+                    "le nénuphar",
+                    "la vase",
+                    "la libellule",
+                    "les cailloux"
+                ],
+                "categories": [
+                    "Vivant",
+                    "Non vivant"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Un écosystème réunit des êtres vivants et un milieu non vivant."
+        },
+        {
+            "ref": "sciences-ecosysteme-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi trouve-t-on peu d’arbres en haute montagne ?",
+                "choix": [
+                    "Les animaux les ont tous mangés.",
+                    "Il y fait trop froid et le vent est trop fort.",
+                    "Il n’y a pas de soleil en montagne."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La température change avec l’altitude : les êtres vivants s’adaptent à leur milieu."
+        },
+        {
+            "ref": "sciences-ecosysteme-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Les plantes qui poussent dans un sous-bois sombre ne sont pas les mêmes qu’en plein soleil."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "La luminosité influence les êtres vivants qu’on trouve dans un milieu."
+        },
+        {
+            "ref": "sciences-ecosysteme-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le poisson-clown vit dans l’anémone de mer, qui le protège, et il la nettoie. C’est…",
+                "choix": [
+                    "de la prédation",
+                    "de la compétition",
+                    "de la coopération"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les deux espèces en profitent."
+        }
+    ]
+}

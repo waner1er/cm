@@ -1,0 +1,195 @@
+{
+    "exercices": [
+        {
+            "ref": "en-date-jours-mois-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets les jours de la semaine dans l’ordre, en commençant par lundi.",
+                "elements": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                    "Sunday"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ]
+            },
+            "explication": "En anglais, les jours prennent une majuscule."
+        },
+        {
+            "ref": "en-date-jours-mois-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets ces mois dans l’ordre.",
+                "elements": [
+                    "January",
+                    "March",
+                    "June",
+                    "September",
+                    "December"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Janvier, mars, juin, septembre, décembre."
+        },
+        {
+            "ref": "en-date-jours-mois-03",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque jour à sa traduction.",
+                "gauche": [
+                    "Monday",
+                    "Wednesday",
+                    "Friday",
+                    "Sunday"
+                ],
+                "droite": [
+                    "lundi",
+                    "mercredi",
+                    "vendredi",
+                    "dimanche"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Sunday = le jour du soleil (sun), Monday = le jour de la lune (moon)."
+        },
+        {
+            "ref": "en-date-jours-mois-04",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Today is Thursday.",
+                "langue": "en-GB",
+                "question": "Quel jour sommes-nous ?",
+                "choix": [
+                    "mardi",
+                    "samedi",
+                    "jeudi"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Thursday = jeudi.",
+            "indice": "Tuesday et Thursday se ressemblent : écoute le début du mot."
+        },
+        {
+            "ref": "en-date-jours-mois-05",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "My birthday is in August.",
+                "langue": "en-GB",
+                "question": "Quand est son anniversaire ?",
+                "choix": [
+                    "en août",
+                    "en avril",
+                    "en octobre"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "August = août."
+        },
+        {
+            "ref": "en-date-jours-mois-06",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces mois selon la saison (dans l’hémisphère nord).",
+                "elements": [
+                    "January",
+                    "July",
+                    "February",
+                    "August"
+                ],
+                "categories": [
+                    "Winter (hiver)",
+                    "Summer (été)"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Winter = hiver, summer = été."
+        },
+        {
+            "ref": "en-date-jours-mois-07",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « What’s the date today? » ?",
+                "choix": [
+                    "Quel temps fait-il aujourd’hui ?",
+                    "Quelle est la date aujourd’hui ?",
+                    "Quel âge as-tu ?"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Date = date, today = aujourd’hui."
+        },
+        {
+            "ref": "en-date-jours-mois-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment écrit-on « le 3 mai » en anglais ?",
+                "choix": [
+                    "the third of May",
+                    "the three May",
+                    "the May third of"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Pour la date, on dit the first, the second, the third… of May."
+        }
+    ]
+}

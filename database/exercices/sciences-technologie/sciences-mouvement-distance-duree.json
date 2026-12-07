@@ -1,0 +1,147 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-mouvement-distance-duree-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque grandeur à son instrument de mesure.",
+                "gauche": [
+                    "une distance",
+                    "une durée",
+                    "une masse"
+                ],
+                "droite": [
+                    "le mètre ruban",
+                    "le chronomètre",
+                    "la balance"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "Chaque grandeur a son instrument et ses unités."
+        },
+        {
+            "ref": "sciences-mouvement-distance-duree-02",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces unités mesurent-elles une distance ou une durée ?",
+                "elements": [
+                    "le mètre",
+                    "la seconde",
+                    "le kilomètre",
+                    "la minute",
+                    "le centimètre",
+                    "l’heure"
+                ],
+                "categories": [
+                    "Distance",
+                    "Durée"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Mètre, kilomètre, centimètre : des longueurs. Seconde, minute, heure : des durées."
+        },
+        {
+            "ref": "sciences-mouvement-distance-duree-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lors d’une course de 50 m, Léa met 9 secondes et Tom 11 secondes. Qui est le plus rapide ?",
+                "choix": [
+                    "Tom",
+                    "Ils vont aussi vite.",
+                    "Léa"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Pour la même distance, le plus rapide met le moins de temps."
+        },
+        {
+            "ref": "sciences-mouvement-distance-duree-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une petite voiture parcourt 2 m en 4 s, une autre 2 m en 2 s. Laquelle va le plus vite ?",
+                "choix": [
+                    "celle qui met 4 s",
+                    "celle qui met 2 s",
+                    "elles vont aussi vite"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Même distance, durée plus courte : elle va plus vite."
+        },
+        {
+            "ref": "sciences-mouvement-distance-duree-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une course commence à 10 h 05 et finit à 10 h 25. Combien de minutes a-t-elle duré ?",
+                "unite": "min"
+            },
+            "solution": {
+                "reponses": [
+                    "20",
+                    "20 min"
+                ]
+            },
+            "explication": "25 − 5 = 20 minutes."
+        },
+        {
+            "ref": "sciences-mouvement-distance-duree-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une bille roule 3 m en 1 seconde. Quelle distance parcourt-elle en 4 secondes, si elle garde la même vitesse ?",
+                "choix": [
+                    "7 m",
+                    "4 m",
+                    "12 m"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "3 × 4 = 12 m."
+        },
+        {
+            "ref": "sciences-mouvement-distance-duree-07",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une durée est l’intervalle de temps entre deux instants."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Par exemple entre le départ et l’arrivée d’une course."
+        }
+    ]
+}

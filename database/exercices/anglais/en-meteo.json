@@ -1,0 +1,168 @@
+{
+    "exercices": [
+        {
+            "ref": "en-meteo-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque phrase à sa traduction.",
+                "gauche": [
+                    "It’s sunny.",
+                    "It’s raining.",
+                    "It’s snowing.",
+                    "It’s windy.",
+                    "It’s cloudy.",
+                    "It’s cold."
+                ],
+                "droite": [
+                    "Il fait soleil.",
+                    "Il pleut.",
+                    "Il neige.",
+                    "Il y a du vent.",
+                    "C’est nuageux.",
+                    "Il fait froid."
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Pour parler du temps, on commence par It’s…"
+        },
+        {
+            "ref": "en-meteo-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que demande « What’s the weather like? » ?",
+                "choix": [
+                    "Quel temps fait-il ?",
+                    "Quelle heure est-il ?",
+                    "Quel jour sommes-nous ?"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Weather = le temps qu’il fait."
+        },
+        {
+            "ref": "en-meteo-03",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Today it’s hot and sunny.",
+                "langue": "en-GB",
+                "question": "Quel temps fait-il ?",
+                "choix": [
+                    "Il fait froid et il neige.",
+                    "Il pleut.",
+                    "Il fait chaud et il y a du soleil."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Hot = chaud, sunny = ensoleillé."
+        },
+        {
+            "ref": "en-meteo-04",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Take your umbrella, it’s raining!",
+                "langue": "en-GB",
+                "question": "Pourquoi faut-il prendre un parapluie ?",
+                "choix": [
+                    "Parce qu’il neige.",
+                    "Parce qu’il fait soleil.",
+                    "Parce qu’il pleut."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "It’s raining = il pleut."
+        },
+        {
+            "ref": "en-meteo-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Il neige. Que portes-tu ?",
+                "choix": [
+                    "a T-shirt and shorts",
+                    "a swimsuit",
+                    "a scarf and gloves"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Scarf = écharpe, gloves = gants : quand il neige, il fait froid."
+        },
+        {
+            "ref": "en-meteo-06",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces mots : temps chaud ou temps froid ?",
+                "elements": [
+                    "sunny",
+                    "snowy",
+                    "hot",
+                    "cold",
+                    "summer",
+                    "winter"
+                ],
+                "categories": [
+                    "Hot weather",
+                    "Cold weather"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Summer = été, winter = hiver."
+        },
+        {
+            "ref": "en-meteo-07",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "It’s foggy this morning.",
+                "langue": "en-GB",
+                "question": "Quel temps fait-il ce matin ?",
+                "choix": [
+                    "Il y a du brouillard.",
+                    "Il y a de l’orage.",
+                    "Il fait beau."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Foggy = il y a du brouillard (fog)."
+        }
+    ]
+}

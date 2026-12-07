@@ -4,6 +4,87 @@
 
 ---
 
+## 2026-12-05 (nuit) — Phase 6 : géométrie, cartes, frises et schémas
+
+**Fait**
+- Outil de géométrie maison en SVG (`resources/js/geometrie.js`) et type `geometrie_guidee` corrigé par contraintes en PHP (`App\Exercises\Geometrie`) : polygones retrouvés dans les traits, côtés tracés en plusieurs fois réunis, lettres A, B, C… sur la correction.
+- Fonds de carte SVG dans `resources/svg/maps/` à partir de Natural Earth et france-geojson (téléchargés une fois, convertis par un script Python hors dépôt) : continents, océans, grandes régions du monde, régions de France. Les pays d'une même zone sont fusionnés.
+- Types `carte_zones` et `schema_a_legender` sur une base commune `ZonesSvg` : toucher la zone demandée, ou toucher une étiquette puis sa zone ; correction en vert/orange sur le dessin. `FondsSvg` lit les zones (`data-zone`, `data-nom`, `data-x`, `data-y`) et injecte les états.
+- 5 schémas dessinés en SVG (`resources/svg/schemas/`) : plante, circuit électrique, appareil digestif, cycle de l'eau, squelette ; étiquettes au bout de traits de rappel.
+- Frise chronologique : `periodes` sur `droite_graduee` (bandes nommées au-dessus de la droite).
+- Tout vérifié dans Chrome sur des pages de test statiques ; tests au vert.
+
+**Pièges**
+- Remplissage SVG : avec `evenodd`, un trou d'océan qui ne coïncide pas exactement avec le polygone de la mer bordière laisse un trou blanc (golfe du Mexique). Solution : anneaux orientés (extérieur / trous en sens contraires), rendu `nonzero`, et océans sans leurs trous (les terres sont dessinées par-dessus).
+- Dans un schéma, une règle CSS d'état qui peint `fill` remplirait aussi les traits (`fill="none"`) : ces traits reçoivent la couleur en `stroke`, et les zones de toucher transparentes (`data-cible`) sont exclues.
+- Un `dataset` Pest calculé par une closure est évalué avant le démarrage de l'application : pas de `resource_path()` dedans.
+
+**Prochaine étape** — dessin libre : canvas perfect-freehand, table `drawings`, type `dessin_libre` corrigé par le parent, écrans « Dessins à corriger » et « Mes dessins ». Puis les banques (géométrie, cartes, schémas, arts plastiques).
+
+---
+
+## 2026-12-05 (soir) — Le hamster sur tous les écrans
+
+**Fait** (demande d'Erwan : un fil conducteur dans toute l'application)
+- `<x-hamster-bulle>` : le hamster et une bulle de texte, en haut du choix du profil, du code PIN, de l'accueil, de la page matière, du bilan et de « Ma progression ». Humeur selon la situation (voir §9.4) ; `Humeur::pourBilan` et `Humeur::pourProgression` testés.
+- Portrait fixe du hamster (`portrait.webp`, `favicon.png`) extrait de la première image de la bande neutre : logo des panels parent et admin, icône d'onglet partout.
+- Pages d'erreur 403, 404, 419, 500, 503 avec le hamster, sans Vite ni JavaScript.
+- 348 tests au vert, assets recompilés. Vérifié dans Chrome : appareil non reconnu, connexion parent, page 404.
+- Animation ralentie de 10 à 6 images/s (trop rapide d'après Erwan) : `IMAGES_PAR_SECONDE` dans `resources/js/exercices.js`.
+
+**Pièges**
+- Un composant de page Livewire monofichier partage ses `use` avec son gabarit : `Humeur::` s'écrit sans chemin complet.
+- `@props` ne marche que dans un composant anonyme : la vue du logo Filament (`view('filament.logo', …)`) n'en a pas.
+- Deux fichiers de test Pest qui déclarent la même fonction globale font planter toute la suite : nommer les aides de test de façon unique.
+
+**Prochaine étape** — essayer une vraie séance avec Lise (PIN 1234), puis phase 6 (dessin).
+
+---
+
+## 2026-12-05 (fin) — Phase 5 : générateurs de conjugaison et banques
+
+**Fait**
+- Opérations posées : les générateurs d'addition, de soustraction et de multiplication produisent des `calcul_pose` (multiplicateur sans 0 au niveau 2, virgule à placer au niveau 3). `exercices:generer` sait afficher `calcul_pose` et `conjugaison_tableau`.
+- `Conjugueur` : présent, imparfait, futur et passé composé ; 1er groupe et ses variantes (-cer, -ger, -eler/-eter, é/è, -yer), 2e groupe, être, avoir et 8 irréguliers. Testé contre 45 formes écrites à la main. 5 générateurs `conjugaison_tableau` (`fr-present`, `fr-imparfait`, `fr-futur`, `fr-passe-compose`, `fr-verbes-1er-groupe-particuliers`).
+- Lots en brouillon, importés : 11 notions de lecture du français (82 exercices), anglais (175), EMC (77), histoire-géographie (117 en plus des 6 de démo), sciences et technologie (125 en plus des 6 de démo). 1 296 exercices dans la base, tous rendus sans erreur dans l'aperçu.
+- `Exercise::enonce()` résume les types sans question (« Lecture : titre », « Pose et calcule : … », « Conjugue … ») : le contrôle de longueur ne mesure plus le texte d'une lecture.
+- Texte à trous : les retours à la ligne du texte sont affichés (dialogues, carte postale).
+- 333 tests au vert.
+
+**Décisions**
+- Relecture reportée comme pour le français et les maths : sous-cases « rédigée » cochées, « relue » non cochées. Les faits d'EMC (numéros d'urgence, lois) sont à revérifier en priorité.
+- Les lots de la phase 5 utilisent les nouveaux types là où ils apportent quelque chose : écoute en anglais, frises sur droite graduée, clés de détermination en lecture.
+
+**Pièges**
+- Texte à trous : une liste de réponses acceptées pour un seul trou doit être imbriquée (`[["fine"]]`), sinon chaque réponse compte comme un trou. Et toutes les réponses acceptées doivent figurer dans `choix`.
+- Mettre `whitespace-pre-line` sur le paragraphe d'un texte à trous ferait apparaître les retours à la ligne du gabarit Blade : on passe par `nl2br(e(...))` sur chaque morceau.
+
+**Prochaine étape** — essayer une vraie séance avec Lise (PIN 1234) sur les nouveaux types et le hamster, notamment les voix anglaises de la synthèse vocale. Ensuite phase 6 (dessin). Les fractions sur la droite graduée (maths) peuvent maintenant être rédigées avec `droite_graduee`.
+
+---
+
+## 2026-12-05 (suite) — Phase 5 : types interactifs et hamster
+
+**Fait**
+- SortableJS (dépendance npm) + `resources/js/exercices.js` : composants Alpine `glisserDeposer`, `droiteGraduee`, `calculPose`, `lectureAVoixHaute`, `hamster`, enregistrés sur `alpine:init`, chargés aussi dans le panel admin (render hook `HEAD_END`).
+- Contrat `ExerciseType` : `reglesReponse()` et `reponseLisible()` ; la séance et `Attempt::reponseLisible()` délèguent au type.
+- 7 types : `classement` (catégories ou ordre), `appariement`, `droite_graduee` (placer / lire, tolérance), `calcul_pose` (disposition recalculée en PHP, produits partiels, virgule à placer), `conjugaison_tableau`, `ecoute` (synthèse vocale du navigateur), `lecture_comprehension` (sous-questions corrigées par leur type). `Melangeur` pour un ordre mélangé stable.
+- Hamster animé en haut de chaque exercice (demande d'Erwan) : planche découpée en 12 bandes WebP 12 × 256 px, humeurs selon les réponses (`App\Support\Humeur`) et le temps (navigateur). Voir §9.4 du plan.
+- Tests : correction des 7 types, schémas, séance Livewire, aperçu admin, humeurs. 268 tests au vert. Assets recompilés.
+- Vérifié dans Chrome sur une page de test statique (composants rendus en HTML, faux `$wire`) : glisser-déposer et échange d'étiquettes, point aimanté sur la droite, saisie de droite à gauche, virgule, enchaînements d'animation du hamster.
+
+**Décisions** — voir §5.1 (« Décision phase 5 ») et §9.4 du plan.
+
+**Pièges**
+- Dans un même fichier Blade, `@php(...)` en ligne mélangé à des blocs `@php … @endphp` casse la compilation : n'utiliser que des blocs.
+- `@js()` échappe les `/` : une URL passée à Alpine n'est pas réécrite par un simple remplacement de texte.
+- La planche du hamster a un voile d'alpha très faible partout et des lignes de tailles différentes : découpe par composantes connexes (seuil d'alpha 24, halo de 3 px), facteur d'échelle par ligne. Script de découpe gardé hors dépôt (Python, numpy, scipy).
+- Écrire une séance de démo dans la base locale a été refusé par les permissions : vérification navigateur faite sur une page statique à la place. Reste à essayer une vraie séance (PIN de Lise) avec des exercices des nouveaux types.
+
+**Prochaine étape** — générateurs d'opérations posées vers `calcul_pose`, générateurs de conjugaison, lots de lecture, puis banques anglais, EMC, histoire-géographie, sciences (fait, voir l'entrée suivante).
+
+---
+
 ## 2026-12-05 — Phase 4 : progression
 
 **Fait**

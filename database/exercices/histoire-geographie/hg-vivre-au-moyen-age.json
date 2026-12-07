@@ -1,0 +1,181 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-vivre-au-moyen-age-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque mot à sa définition.",
+                "gauche": [
+                    "la corvée",
+                    "la dîme",
+                    "le seigneur",
+                    "le serf"
+                ],
+                "droite": [
+                    "le travail gratuit dû au seigneur",
+                    "la part des récoltes donnée à l’Église",
+                    "le noble qui possède les terres",
+                    "le paysan attaché à la terre du seigneur"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Les paysans devaient beaucoup au seigneur et à l’Église."
+        },
+        {
+            "ref": "hg-vivre-au-moyen-age-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces travaux des paysans selon la saison.",
+                "elements": [
+                    "la moisson du blé",
+                    "les vendanges",
+                    "couper du bois",
+                    "la fenaison (couper le foin)",
+                    "les semailles du blé d’hiver",
+                    "réparer les outils"
+                ],
+                "categories": [
+                    "Été",
+                    "Automne",
+                    "Hiver"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "Le calendrier des paysans suit les saisons."
+        },
+        {
+            "ref": "hg-vivre-au-moyen-age-03",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que devaient payer les paysans pour utiliser le moulin, le four ou le pressoir du seigneur ?",
+                "choix": [
+                    "la dîme",
+                    "les banalités",
+                    "le salaire"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le seigneur possédait le moulin, le four et le pressoir ; les paysans payaient pour s’en servir."
+        },
+        {
+            "ref": "hg-vivre-au-moyen-age-04",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Au Moyen Âge, la plupart des gens vivaient à la campagne."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Presque 9 personnes sur 10 étaient des paysans."
+        },
+        {
+            "ref": "hg-vivre-au-moyen-age-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce qu’une foire au Moyen Âge ?",
+                "choix": [
+                    "Une fête religieuse.",
+                    "Un tournoi de chevaliers.",
+                    "Un grand marché où viennent des marchands de régions lointaines."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les foires de Champagne étaient célèbres dans toute l’Europe."
+        },
+        {
+            "ref": "hg-vivre-au-moyen-age-06",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces personnes vivent-elles plutôt en ville ou à la campagne au Moyen Âge ?",
+                "elements": [
+                    "le boulanger",
+                    "le berger",
+                    "le cordonnier",
+                    "le serf",
+                    "le marchand de tissus",
+                    "le laboureur",
+                    "le forgeron du quartier"
+                ],
+                "categories": [
+                    "En ville",
+                    "À la campagne"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ]
+            },
+            "explication": "En ville vivent surtout les artisans et les marchands ; à la campagne, les paysans."
+        },
+        {
+            "ref": "hg-vivre-au-moyen-age-07",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Les artisans d’un même métier s’organisaient en corporations."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Une corporation fixait les règles du métier : apprentissage, qualité, prix."
+        },
+        {
+            "ref": "hg-vivre-au-moyen-age-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment appelle-t-on les habitants des villes, souvent marchands ou artisans aisés ?",
+                "choix": [
+                    "les bourgeois",
+                    "les serfs",
+                    "les moines"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le mot vient de « bourg » : la ville."
+        }
+    ]
+}

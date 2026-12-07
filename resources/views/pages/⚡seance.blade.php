@@ -2,8 +2,11 @@
 
 use App\Exercises\Contracts\ExerciseType;
 use App\Exercises\RegistreTypes;
+use App\Exercises\Types\DessinLibre;
+use App\Models\Drawing;
 use App\Models\Exercise;
 use App\Models\PracticeSession;
+use App\Support\Humeur;
 use App\Support\SessionEnfant;
 use Illuminate\Support\Arr;
 use Livewire\Attributes\Computed;
@@ -76,6 +79,24 @@ new class extends Component
         return app(RegistreTypes::class)->get($this->exercice->type);
     }
 
+    /**
+     * Humeur du hamster selon les réponses de la séance (voir `Humeur::pourSeance`).
+     */
+    public function humeur(): Humeur
+    {
+        if ($this->correction !== null && $this->correction['correct'] === null) {
+            return Humeur::Succes;
+        }
+
+        return Humeur::pourSeance(
+            $this->seance->attempts()->corrigees()->orderBy('id')->pluck('score')->map(fn (mixed $score): float => (float) $score)->all(),
+            corrige: $this->correction !== null,
+            indiceAffiche: $this->indiceAffiche,
+            reponseManquante: $this->getErrorBag()->has('reponse'),
+            dernier: $this->position + 1 >= $this->total(),
+        );
+    }
+
     public function afficherIndice(): void
     {
         if ($this->correction === null && filled($this->exercice->indice)) {
@@ -89,15 +110,11 @@ new class extends Component
             return;
         }
 
-        $this->validate([
-            'reponse.index' => ['nullable', 'integer'],
-            'reponse.texte' => ['nullable', 'string', 'max:200'],
-            'reponse.trous' => ['nullable', 'array', 'max:30'],
-            'reponse.trous.*' => ['nullable', 'string', 'max:100'],
-        ]);
+        $regles = $this->type->reglesReponse();
+        $this->validate(Arr::mapWithKeys($regles, fn (mixed $regle, string $cle): array => ["reponse.{$cle}" => $regle]));
 
         $exercice = $this->exercice;
-        $reponse = Arr::only($this->reponse, ['index', 'valeur', 'texte', 'trous']);
+        $reponse = Arr::only($this->reponse, array_filter(array_keys($regles), fn (string $cle): bool => ! str_contains($cle, '.')));
 
         if (! $this->type->estRepondu($exercice->payload, $reponse)) {
             $this->addError('reponse', 'Réponds avant de valider.');
@@ -107,13 +124,18 @@ new class extends Component
 
         $resultat = $this->type->grade($exercice->payload, $exercice->solution, $reponse);
 
-        $this->seance->attempts()->firstOrCreate(['exercise_id' => $exercice->id], [
-            'reponse' => $reponse,
+        $tentative = $this->seance->attempts()->firstOrCreate(['exercise_id' => $exercice->id], [
+            'reponse' => $resultat->needsReview ? Arr::except($reponse, 'image') : $reponse,
             'correct' => $resultat->correct,
             'score' => $resultat->score,
             'duree_ms' => max(0, now()->getTimestampMs() - $this->debutQuestion),
             'indice_utilise' => $this->indiceAffiche,
         ]);
+
+        if ($resultat->needsReview) {
+            $dessin = $tentative->drawing ?? Drawing::enregistrer($tentative, DessinLibre::png($reponse));
+            $this->reponse = ['dessin' => route('dessins.image', $dessin)];
+        }
 
         $this->correction = [
             'correct' => $resultat->correct,
@@ -152,6 +174,7 @@ new class extends Component
 
 @php
     $avancement = $position + ($correction ? 1 : 0);
+    $humeur = $this->humeur();
 @endphp
 
 <div class="space-y-6">
@@ -165,6 +188,8 @@ new class extends Component
     </div>
 
     <form wire:submit="{{ $correction ? 'suivant' : 'valider' }}" wire:key="exercice-{{ $position }}" class="space-y-6 rounded-2xl border border-slate-200 bg-white p-6">
+        <x-hamster :humeur="$humeur" :attentif="! $correction" wire:key="hamster-{{ $position }}-{{ $humeur->value }}-{{ $correction ? 'corrige' : 'question' }}" class="-mt-2" />
+
         <x-dynamic-component
             :component="$this->type->component()"
             :payload="$this->exercice->payload"
@@ -184,12 +209,15 @@ new class extends Component
         @if ($correction)
             <div @class([
                 'space-y-2 rounded-xl p-4',
-                'bg-green-50 text-green-900' => $correction['correct'],
-                'bg-amber-50 text-amber-900' => ! $correction['correct'] && $correction['score'] > 0,
-                'bg-red-50 text-red-900' => ! $correction['correct'] && $correction['score'] == 0,
+                'bg-sky-50 text-sky-900' => $correction['correct'] === null,
+                'bg-green-50 text-green-900' => $correction['correct'] === true,
+                'bg-amber-50 text-amber-900' => $correction['correct'] === false && $correction['score'] > 0,
+                'bg-red-50 text-red-900' => $correction['correct'] === false && $correction['score'] == 0,
             ])>
                 <p class="text-lg font-semibold">
-                    @if ($correction['correct'])
+                    @if ($correction['correct'] === null)
+                        Bien reçu !
+                    @elseif ($correction['correct'])
                         Exact !
                     @elseif ($correction['score'] > 0)
                         Presque.

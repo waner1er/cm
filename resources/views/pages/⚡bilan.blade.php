@@ -4,6 +4,7 @@ use App\Models\Attempt;
 use App\Models\PracticeSession;
 use App\Progression\Palier;
 use App\Progression\SuiviProgression;
+use App\Support\Humeur;
 use App\Support\SessionEnfant;
 use Livewire\Attributes\Computed;
 use Livewire\Attributes\Locked;
@@ -71,13 +72,34 @@ new class extends Component
 
 @php
     $tentatives = $seance->attempts->sortBy('id');
-    $justes = $tentatives->where('correct', true)->count();
+    $corrigees = $tentatives->reject(fn (Attempt $tentative): bool => $tentative->estEnAttente());
+    $justes = $corrigees->where('correct', true)->count();
+    $dessinsEnvoyes = $tentatives->count() - $corrigees->count();
 @endphp
 
 <div class="space-y-6">
+    @php
+        $humeur = $corrigees->isEmpty() ? Humeur::Succes : Humeur::pourBilan($justes, $corrigees->count());
+        $message = match ($humeur) {
+            Humeur::Celebration => 'Sans faute ! On fait la fête !',
+            Humeur::Succes => 'Super séance, bravo !',
+            Humeur::Encouragement => 'Pas mal du tout ! En rejouant, tu vas encore progresser.',
+            default => 'C’était difficile, et c’est comme ça qu’on apprend. On réessaie tranquillement ?',
+        };
+    @endphp
+
+    <x-hamster-bulle :humeur="$humeur" :attentif="false" class="justify-center">{{ $message }}</x-hamster-bulle>
+
     <div class="space-y-2 rounded-2xl border border-slate-200 bg-white p-6 text-center">
         <p class="text-sm font-medium text-slate-600">{{ $seance->mode === 'mission' ? 'Mission du jour' : $seance->notion?->titre }}</p>
-        <h1 class="text-3xl font-bold">{{ $justes }} réponse{{ $justes > 1 ? 's' : '' }} juste{{ $justes > 1 ? 's' : '' }} sur {{ $tentatives->count() }}</h1>
+        @if ($corrigees->isNotEmpty())
+            <h1 class="text-3xl font-bold">{{ $justes }} réponse{{ $justes > 1 ? 's' : '' }} juste{{ $justes > 1 ? 's' : '' }} sur {{ $corrigees->count() }}</h1>
+        @endif
+        @if ($dessinsEnvoyes > 0)
+            <p @class(['font-semibold text-sky-800', 'text-3xl' => $corrigees->isEmpty()])>
+                {{ $dessinsEnvoyes }} dessin{{ $dessinsEnvoyes > 1 ? 's' : '' }} envoyé{{ $dessinsEnvoyes > 1 ? 's' : '' }} : ton parent va {{ $dessinsEnvoyes > 1 ? 'les' : 'le' }} regarder.
+            </p>
+        @endif
         <p class="text-xl font-semibold text-sky-700">+{{ $seance->points() }} points</p>
     </div>
 
@@ -100,15 +122,16 @@ new class extends Component
             <li wire:key="tentative-{{ $tentative->id }}" class="flex items-start gap-3 rounded-xl border border-slate-200 bg-white p-4">
                 <span @class([
                     'mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white',
-                    'bg-green-600' => $tentative->correct,
-                    'bg-amber-500' => ! $tentative->correct && $tentative->score > 0,
-                    'bg-red-500' => ! $tentative->correct && $tentative->score == 0,
+                    'bg-sky-500' => $tentative->estEnAttente(),
+                    'bg-green-600' => $tentative->correct === true,
+                    'bg-amber-500' => $tentative->correct === false && $tentative->score > 0,
+                    'bg-red-500' => $tentative->correct === false && $tentative->score == 0,
                 ])>
-                    {{ $tentative->correct ? '✓' : ($tentative->score > 0 ? '~' : '✗') }}
+                    {{ $tentative->estEnAttente() ? '✎' : ($tentative->correct ? '✓' : ($tentative->score > 0 ? '~' : '✗')) }}
                 </span>
                 <span class="flex-1">{{ $tentative->exercise->enonce() }}</span>
                 <span class="shrink-0 text-sm text-slate-600">
-                    {{ $tentative->points() }} pts
+                    {{ $tentative->estEnAttente() ? 'à corriger' : $tentative->points().' pts' }}
                     @if ($tentative->indice_utilise)
                         · indice
                     @endif

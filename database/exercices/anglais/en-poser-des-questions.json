@@ -1,0 +1,179 @@
+{
+    "exercices": [
+        {
+            "ref": "en-poser-des-questions-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque mot interrogatif à sa traduction.",
+                "gauche": [
+                    "What?",
+                    "Where?",
+                    "Who?",
+                    "When?",
+                    "How many?"
+                ],
+                "droite": [
+                    "Quoi ? Quel ?",
+                    "Où ?",
+                    "Qui ?",
+                    "Quand ?",
+                    "Combien ?"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Les mots interrogatifs anglais commencent presque tous par wh-."
+        },
+        {
+            "ref": "en-poser-des-questions-02",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque question à sa réponse.",
+                "gauche": [
+                    "Where is my bag?",
+                    "Who is she?",
+                    "When is your birthday?",
+                    "How many pens have you got?"
+                ],
+                "droite": [
+                    "Under the table.",
+                    "She’s my sister.",
+                    "In May.",
+                    "Three."
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Where demande un lieu, who une personne, when un moment, how many un nombre."
+        },
+        {
+            "ref": "en-poser-des-questions-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle question pose-t-on pour connaître l’âge de quelqu’un ?",
+                "choix": [
+                    "Who are you?",
+                    "How old are you?",
+                    "Where are you?"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "How old = quel âge."
+        },
+        {
+            "ref": "en-poser-des-questions-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Complète : « ___ is your favourite colour? »",
+                "choix": [
+                    "What",
+                    "Where",
+                    "Who"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "What = quel / quoi : What is your favourite colour?"
+        },
+        {
+            "ref": "en-poser-des-questions-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Can you swim? » — Tu sais nager. Que réponds-tu ?",
+                "choix": [
+                    "Yes, I do.",
+                    "Yes, I can.",
+                    "Yes, I am."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On reprend le mot de la question : Can you…? → Yes, I can."
+        },
+        {
+            "ref": "en-poser-des-questions-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Are you ten? » — Tu as neuf ans. Que réponds-tu ?",
+                "choix": [
+                    "No, I don’t.",
+                    "No, I’m not.",
+                    "No, I can’t."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Are you…? → Yes, I am / No, I’m not."
+        },
+        {
+            "ref": "en-poser-des-questions-07",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Where do you live?",
+                "langue": "en-GB",
+                "question": "Quelle question as-tu entendue ?",
+                "choix": [
+                    "Comment t’appelles-tu ?",
+                    "Où habites-tu ?",
+                    "Quel âge as-tu ?"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Where = où : Où habites-tu ?"
+        },
+        {
+            "ref": "en-poser-des-questions-08",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "What’s your favourite animal?",
+                "langue": "en-GB",
+                "question": "Quelle est la bonne réponse à cette question ?",
+                "choix": [
+                    "I’m ten years old.",
+                    "My favourite animal is the dog.",
+                    "I live in Nice."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Favourite animal = animal préféré."
+        }
+    ]
+}

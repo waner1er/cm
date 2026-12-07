@@ -1,0 +1,168 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-louis-14-versailles-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel surnom donne-t-on à Louis XIV ?",
+                "choix": [
+                    "le Roi-Lune",
+                    "le Bon Roi",
+                    "le Roi-Soleil"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le soleil était son symbole : tout tourne autour de lui."
+        },
+        {
+            "ref": "hg-louis-14-versailles-02",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de temps a duré le règne de Louis XIV (1643-1715) ?",
+                "choix": [
+                    "15 ans",
+                    "72 ans",
+                    "40 ans"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "1715 − 1643 = 72 ans : c’est le plus long règne de l’histoire de France."
+        },
+        {
+            "ref": "hg-louis-14-versailles-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce qu’une monarchie absolue ?",
+                "choix": [
+                    "Le roi a tous les pouvoirs : il fait les lois, les fait appliquer et rend la justice.",
+                    "Le peuple vote les lois.",
+                    "Le roi partage le pouvoir avec un parlement élu."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Louis XIV dit tenir son pouvoir de Dieu."
+        },
+        {
+            "ref": "hg-louis-14-versailles-04",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Louis XIV oblige les grands nobles à vivre à la cour de Versailles pour mieux les surveiller."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Occupés par les fêtes et l’étiquette, les nobles ne complotent plus contre lui."
+        },
+        {
+            "ref": "hg-louis-14-versailles-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la pièce la plus célèbre du château de Versailles ?",
+                "choix": [
+                    "la galerie des Glaces",
+                    "la salle des Pas perdus",
+                    "la tour Eiffel"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "357 miroirs et des peintures à la gloire du roi."
+        },
+        {
+            "ref": "hg-louis-14-versailles-06",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Une journée du roi",
+                "texte": "À Versailles, toute la journée du roi est réglée comme une cérémonie. Le matin, le « lever » du roi se fait devant des courtisans choisis : c’est un honneur d’y assister.\n\nLe roi travaille avec ses ministres, va à la messe, puis dîne en public. L’après-midi, il chasse ou se promène dans les jardins. Le soir, il y a des fêtes, des concerts ou des pièces de théâtre, comme celles de Molière.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi les courtisans veulent-ils assister au lever du roi ?",
+                        "choix": [
+                            "C’est un honneur.",
+                            "Ils doivent l’habiller seuls.",
+                            "C’est obligatoire pour tout le monde."
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Le roi mange en public."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Quel auteur de théâtre est cité ?",
+                        "choix": [
+                            "Victor Hugo",
+                            "La Fontaine",
+                            "Molière"
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 0
+                    },
+                    {
+                        "valeur": true
+                    },
+                    {
+                        "index": 2
+                    }
+                ]
+            },
+            "explication": "À Versailles, même les gestes de tous les jours montrent la puissance du roi."
+        },
+        {
+            "ref": "hg-louis-14-versailles-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Madame de Maintenon, épouse secrète de Louis XIV, a fondé à Saint-Cyr…",
+                "choix": [
+                    "un hôpital militaire",
+                    "une manufacture de miroirs",
+                    "une école pour les jeunes filles nobles pauvres"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "À la cour, certaines femmes ont un vrai rôle : conseillères, écrivaines, éducatrices."
+        },
+        {
+            "ref": "hg-louis-14-versailles-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Madame de Sévigné est célèbre pour ses lettres qui racontent la vie à la cour."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Elle a écrit plus de mille lettres, surtout à sa fille."
+        }
+    ]
+}

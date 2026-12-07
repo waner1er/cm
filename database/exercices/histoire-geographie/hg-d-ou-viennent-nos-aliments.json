@@ -1,0 +1,167 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces aliments sont-ils agricoles (bruts) ou transformés ?",
+                "elements": [
+                    "une pomme",
+                    "un yaourt",
+                    "du lait",
+                    "un biscuit",
+                    "une carotte",
+                    "de la confiture",
+                    "du blé",
+                    "du pain"
+                ],
+                "categories": [
+                    "Produit agricole",
+                    "Produit transformé"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Un produit transformé a été préparé, souvent dans une usine, à partir de produits agricoles."
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre la fabrication d’un yaourt.",
+                "elements": [
+                    "La vache est traite à la ferme.",
+                    "Un camion emporte le lait à l’usine.",
+                    "À l’usine, le lait devient yaourt.",
+                    "Le yaourt est vendu au supermarché."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "De la ferme à l’usine puis au magasin."
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-03",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque aliment à une région du monde qui le produit beaucoup.",
+                "gauche": [
+                    "le cacao",
+                    "le café",
+                    "le riz",
+                    "la banane"
+                ],
+                "droite": [
+                    "l’Afrique de l’Ouest (Côte d’Ivoire)",
+                    "l’Amérique du Sud (Brésil)",
+                    "l’Asie",
+                    "l’Amérique centrale et les Antilles"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Beaucoup de nos aliments viennent de très loin, par bateau."
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « produit local » ?",
+                "choix": [
+                    "un produit vendu dans un local",
+                    "un produit étranger",
+                    "un produit fabriqué ou cultivé près de chez nous"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Acheter local réduit les transports."
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Les bananes vendues en France métropolitaine poussent dans les champs du Nord de la France."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Les bananiers ont besoin de chaleur : elles viennent des Antilles, d’Afrique ou d’Amérique latine."
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-06",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre la fabrication d’un biscuit.",
+                "elements": [
+                    "L’agriculteur récolte le blé.",
+                    "Le moulin transforme le blé en farine.",
+                    "L’usine mélange la farine, le sucre et le beurre et cuit les biscuits.",
+                    "Les paquets sont livrés aux magasins."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Plusieurs produits agricoles se rencontrent dans un biscuit."
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment arrivent en France la plupart des aliments venus d’autres continents ?",
+                "choix": [
+                    "par bateau",
+                    "à pied",
+                    "par la poste"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les porte-conteneurs transportent d’énormes quantités."
+        }
+    ]
+}

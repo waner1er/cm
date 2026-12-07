@@ -1,0 +1,169 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-francois-1er-henri-4-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces rois dans l’ordre chronologique.",
+                "elements": [
+                    "François Ier",
+                    "Henri IV",
+                    "Louis XIV"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "François Ier règne à partir de 1515, Henri IV à partir de 1589, Louis XIV à partir de 1643."
+        },
+        {
+            "ref": "hg-francois-1er-henri-4-02",
+            "type": "droite_graduee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Place 1515, le début du règne de François Ier, sur la frise.",
+                "min": 1500,
+                "max": 1600,
+                "pas": 10,
+                "etiquettes": [
+                    1500,
+                    1550,
+                    1600
+                ],
+                "precision": 5
+            },
+            "solution": {
+                "valeur": 1515
+            },
+            "explication": "1515 : François Ier devient roi et gagne la bataille de Marignan."
+        },
+        {
+            "ref": "hg-francois-1er-henri-4-03",
+            "type": "droite_graduee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Place 1598, l’édit de Nantes, sur la frise.",
+                "min": 1500,
+                "max": 1700,
+                "pas": 10,
+                "etiquettes": [
+                    1500,
+                    1600,
+                    1700
+                ],
+                "precision": 1
+            },
+            "solution": {
+                "valeur": 1598,
+                "tolerance": 2
+            },
+            "explication": "En 1598, Henri IV signe l’édit de Nantes."
+        },
+        {
+            "ref": "hg-francois-1er-henri-4-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel artiste italien François Ier fait-il venir en France ?",
+                "choix": [
+                    "Michel-Ange",
+                    "Molière",
+                    "Léonard de Vinci"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Léonard de Vinci s’installe près d’Amboise en 1516 et y meurt en 1519. Il apporte la Joconde."
+        },
+        {
+            "ref": "hg-francois-1er-henri-4-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que la Renaissance ?",
+                "choix": [
+                    "Un renouveau des arts et des sciences, inspiré de l’Antiquité.",
+                    "Une guerre entre deux rois.",
+                    "Une maladie."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Elle naît en Italie puis se répand en France, notamment grâce à François Ier."
+        },
+        {
+            "ref": "hg-francois-1er-henri-4-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel château de la Loire François Ier a-t-il fait construire ?",
+                "choix": [
+                    "Versailles",
+                    "le Louvre",
+                    "Chambord"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Son escalier à double hélice est peut-être inspiré par Léonard de Vinci."
+        },
+        {
+            "ref": "hg-francois-1er-henri-4-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pendant les guerres de religion, qui s’affrontent ?",
+                "choix": [
+                    "les Français et les Anglais",
+                    "les catholiques et les protestants",
+                    "les paysans et les nobles"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Ces guerres ont duré plus de trente ans."
+        },
+        {
+            "ref": "hg-francois-1er-henri-4-08",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Par l’édit de Nantes, Henri IV autorise les protestants à pratiquer leur religion."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "L’édit de Nantes (1598) ramène la paix en accordant des droits aux protestants."
+        },
+        {
+            "ref": "hg-francois-1er-henri-4-09",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Henri IV était catholique de naissance et l’est resté toute sa vie."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Henri IV était protestant ; il s’est converti au catholicisme pour devenir roi de tout le royaume."
+        }
+    ]
+}

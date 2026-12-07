@@ -24,7 +24,7 @@
                     type="radio"
                     value="{{ $valeur }}"
                     class="size-5 accent-sky-600"
-                    @if ($modele) wire:model="{{ $modele }}.valeur" name="{{ $modele }}-valeur" @else name="apercu-valeur" @endif
+                    @if ($modele) wire:model="{{ $modele }}.valeur" name="{{ $modele }}-valeur" @else name="apercu-{{ md5(json_encode($payload)) }}" @endif
                     @disabled($solution !== null)
                     @checked($choisie === $valeur)
                 >

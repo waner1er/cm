@@ -16,7 +16,7 @@
 
     <p class="text-lg leading-loose">
         @foreach ($morceaux as $position => $morceau)
-            {{ $morceau }}
+            {!! nl2br(e($morceau), false) !!}
             @if (! $loop->last)
                 @php
                     $choix = $payload['choix'][$position] ?? null;

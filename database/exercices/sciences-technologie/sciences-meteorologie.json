@@ -1,0 +1,165 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-meteorologie-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque instrument à ce qu’il mesure.",
+                "gauche": [
+                    "le thermomètre",
+                    "le pluviomètre",
+                    "l’anémomètre",
+                    "la girouette"
+                ],
+                "droite": [
+                    "la température",
+                    "la quantité de pluie",
+                    "la vitesse du vent",
+                    "la direction du vent"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Ces instruments forment une petite station météo."
+        },
+        {
+            "ref": "sciences-meteorologie-02",
+            "type": "droite_graduee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Le thermomètre indique 15 °C. Place cette température sur la graduation.",
+                "min": -10,
+                "max": 30,
+                "pas": 5,
+                "etiquettes": [
+                    -10,
+                    0,
+                    10,
+                    20,
+                    30
+                ]
+            },
+            "solution": {
+                "valeur": 15
+            },
+            "explication": "15 est entre 10 et 20, au milieu."
+        },
+        {
+            "ref": "sciences-meteorologie-03",
+            "type": "droite_graduee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Il gèle : le thermomètre indique −5 °C. Place cette température.",
+                "min": -10,
+                "max": 30,
+                "pas": 5,
+                "etiquettes": [
+                    -10,
+                    0,
+                    10,
+                    20,
+                    30
+                ]
+            },
+            "solution": {
+                "valeur": -5
+            },
+            "explication": "−5 est en dessous de 0, entre −10 et 0."
+        },
+        {
+            "ref": "sciences-meteorologie-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans quelle unité mesure-t-on la température ?",
+                "choix": [
+                    "en kilomètres",
+                    "en degrés Celsius (°C)",
+                    "en litres"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "L’eau gèle à 0 °C."
+        },
+        {
+            "ref": "sciences-meteorologie-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le pluviomètre indique 12 mm le lundi et 8 mm le mardi. Combien de pluie est tombée en tout ?",
+                "choix": [
+                    "4 mm",
+                    "96 mm",
+                    "20 mm"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "12 + 8 = 20 mm."
+        },
+        {
+            "ref": "sciences-meteorologie-06",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "En France, il fait en général plus chaud en été qu’en hiver."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Les températures varient selon les saisons."
+        },
+        {
+            "ref": "sciences-meteorologie-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lundi : 12 °C, mardi : 15 °C, mercredi : 9 °C. Quel jour a été le plus froid ?",
+                "choix": [
+                    "lundi",
+                    "mercredi",
+                    "mardi"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "9 est le plus petit nombre."
+        },
+        {
+            "ref": "sciences-meteorologie-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi relève-t-on la température toujours à la même heure ?",
+                "choix": [
+                    "parce que le thermomètre s’éteint ensuite",
+                    "pour pouvoir comparer les jours entre eux",
+                    "pour faire plaisir au maître"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Il fait plus frais le matin que l’après-midi : il faut comparer ce qui est comparable."
+        }
+    ]
+}

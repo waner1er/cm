@@ -1,0 +1,195 @@
+{
+    "exercices": [
+        {
+            "ref": "en-cuisine-recette-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque ustensile à sa traduction.",
+                "gauche": [
+                    "a bowl",
+                    "a spoon",
+                    "a fork",
+                    "a knife",
+                    "a pan"
+                ],
+                "droite": [
+                    "un bol, un saladier",
+                    "une cuillère",
+                    "une fourchette",
+                    "un couteau",
+                    "une poêle"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Ces mots servent à lire une recette."
+        },
+        {
+            "ref": "en-cuisine-recette-02",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque ingrédient à sa traduction.",
+                "gauche": [
+                    "flour",
+                    "sugar",
+                    "eggs",
+                    "milk",
+                    "butter"
+                ],
+                "droite": [
+                    "farine",
+                    "sucre",
+                    "œufs",
+                    "lait",
+                    "beurre"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Ce sont les ingrédients des pancakes !"
+        },
+        {
+            "ref": "en-cuisine-recette-03",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque verbe de recette à sa traduction.",
+                "gauche": [
+                    "mix",
+                    "pour",
+                    "cut",
+                    "cook",
+                    "add"
+                ],
+                "droite": [
+                    "mélanger",
+                    "verser",
+                    "couper",
+                    "faire cuire",
+                    "ajouter"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Dans une recette, les verbes sont à l’impératif : Mix! Pour!"
+        },
+        {
+            "ref": "en-cuisine-recette-04",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets la recette des pancakes dans l’ordre.",
+                "elements": [
+                    "Put the flour in a bowl.",
+                    "Add the eggs and the milk.",
+                    "Mix well.",
+                    "Pour a little in a hot pan.",
+                    "Cook and eat!"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "On prépare la pâte, puis on la fait cuire dans la poêle."
+        },
+        {
+            "ref": "en-cuisine-recette-05",
+            "type": "lecture_comprehension",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Fruit salad",
+                "texte": "You need: two apples, one banana, ten strawberries and some orange juice.\n\n1. Wash the fruit.\n2. Cut the apples and the banana into small pieces.\n3. Put the fruit in a big bowl.\n4. Pour the orange juice on the fruit.\n5. Mix and enjoy!",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Combien de pommes faut-il ?",
+                        "choix": [
+                            "une",
+                            "deux",
+                            "dix"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que faut-il faire en premier ?",
+                        "choix": [
+                            "laver les fruits",
+                            "couper les fruits",
+                            "verser le jus"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "On met le jus d’orange sur les fruits."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "valeur": true
+                    }
+                ]
+            },
+            "explication": "Wash = laver, cut = couper, pour = verser."
+        },
+        {
+            "ref": "en-cuisine-recette-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « Don’t touch, it’s hot! » ?",
+                "choix": [
+                    "Touche, c’est froid !",
+                    "Ne touche pas, c’est chaud !",
+                    "Mange, c’est bon !"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Don’t touch = ne touche pas."
+        }
+    ]
+}

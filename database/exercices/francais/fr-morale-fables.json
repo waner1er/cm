@@ -1,0 +1,268 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-morale-fables-01",
+            "type": "lecture_comprehension",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le Lion et le Rat (d’après La Fontaine)",
+                "texte": "Un lion, sortant de sa tanière, laissa la vie sauve à un petit rat qui s'était jeté entre ses pattes. Quelques jours plus tard, le lion fut pris dans un filet de chasseurs. Il rugit, se débattit, mais ne put se libérer.\n\nLe rat accourut et rongea une maille, puis une autre, tant et si bien que le filet céda. Le lion était libre.\n\nMorale : « On a souvent besoin d'un plus petit que soi. »",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Que fait d’abord le lion ?",
+                        "choix": [
+                            "Il mange le rat.",
+                            "Il laisse partir le rat.",
+                            "Il chasse les chasseurs."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Comment le rat sauve-t-il le lion ?",
+                        "choix": [
+                            "Il appelle d’autres lions.",
+                            "Il mord les chasseurs.",
+                            "Il ronge les mailles du filet."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que veut dire la morale ?",
+                        "choix": [
+                            "Les lions sont toujours les plus forts.",
+                            "Il ne faut jamais aider personne.",
+                            "Même un petit peut aider un grand."
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Dans une fable, la morale est souvent écrite au début ou à la fin."
+                    }
+                ],
+                "source": "D’après Jean de La Fontaine, Fables, livre II"
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "valeur": true
+                    }
+                ]
+            },
+            "explication": "La fable illustre la morale par une petite histoire ; ici, la générosité du lion lui est rendue."
+        },
+        {
+            "ref": "fr-morale-fables-02",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "La Cigale et la Fourmi (d’après La Fontaine)",
+                "texte": "La cigale avait chanté tout l'été. Quand l'hiver arriva, elle n'avait plus rien à manger. Elle alla chez la fourmi, sa voisine, pour lui demander quelques grains.\n« Que faisiez-vous au temps chaud ? demanda la fourmi.\n— Je chantais, ne vous déplaise.\n— Vous chantiez ? J'en suis fort aise. Eh bien ! dansez maintenant. »",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi la cigale a-t-elle faim ?",
+                        "choix": [
+                            "La fourmi lui a volé ses grains.",
+                            "Elle n’a pas fait de réserves pendant l’été.",
+                            "Il n’y a pas eu d’été."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que répond la fourmi ?",
+                        "choix": [
+                            "Elle partage ses grains.",
+                            "Elle l’invite à chanter avec elle.",
+                            "Elle refuse et se moque de la cigale."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Quelle leçon peut-on en tirer ?",
+                        "choix": [
+                            "Il faut chanter tout le temps.",
+                            "Il faut toujours tout partager.",
+                            "Il faut prévoir l’avenir."
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "On peut aussi trouver la fourmi égoïste."
+                    }
+                ],
+                "source": "D’après Jean de La Fontaine, Fables, livre I"
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "valeur": true
+                    }
+                ]
+            },
+            "explication": "La fable invite à réfléchir : la fourmi est prévoyante, mais elle manque aussi de générosité. Les deux lectures se discutent."
+        },
+        {
+            "ref": "fr-morale-fables-03",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque histoire à sa morale.",
+                "gauche": [
+                    "Le Lièvre et la Tortue",
+                    "Le Corbeau et le Renard",
+                    "Le Lion et le Rat",
+                    "Le Garçon qui criait au loup"
+                ],
+                "droite": [
+                    "Rien ne sert de courir, il faut partir à point.",
+                    "Tout flatteur vit aux dépens de celui qui l’écoute.",
+                    "On a souvent besoin d’un plus petit que soi.",
+                    "À force de mentir, on n’est plus cru."
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Ces morales sont devenues des proverbes que l’on cite encore aujourd’hui."
+        },
+        {
+            "ref": "fr-morale-fables-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « Le Corbeau et le Renard », comment le renard obtient-il le fromage ?",
+                "choix": [
+                    "en le menaçant",
+                    "en l’achetant",
+                    "en flattant le corbeau"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le renard fait des compliments pour que le corbeau ouvre son bec et chante."
+        },
+        {
+            "ref": "fr-morale-fables-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce qu’une fable ?",
+                "choix": [
+                    "une courte histoire, souvent avec des animaux, qui donne une leçon",
+                    "un long roman d’aventures",
+                    "un article de journal"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ésope puis La Fontaine en ont écrit beaucoup."
+        },
+        {
+            "ref": "fr-morale-fables-06",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans « Le Lièvre et la Tortue », le lièvre gagne la course."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Trop sûr de lui, le lièvre traîne ; la tortue, partie à temps, arrive la première."
+        },
+        {
+            "ref": "fr-morale-fables-07",
+            "type": "lecture_comprehension",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le partage",
+                "texte": "Deux frères trouvèrent un sac de pommes au bord du chemin. L'aîné dit : « Je suis le plus grand, j'en prends sept, tu en auras trois. » Le cadet ne répondit rien.\n\nPlus loin, l'aîné glissa dans un fossé plein de boue. Il appela à l'aide. Le cadet lui tendit la main et le tira de là. Couvert de boue, l'aîné regarda son frère, puis le sac. Il en sortit deux pommes et les lui donna.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Comment l’aîné partage-t-il d’abord ?",
+                        "choix": [
+                            "à égalité",
+                            "il donne tout à son frère",
+                            "injustement, il en garde plus"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que fait le cadet quand son frère tombe ?",
+                        "choix": [
+                            "Il l’aide à sortir.",
+                            "Il se moque de lui.",
+                            "Il part avec le sac."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi l’aîné donne-t-il deux pommes de plus ?",
+                        "choix": [
+                            "Les pommes sont abîmées.",
+                            "Il n’a plus faim.",
+                            "Il comprend qu’il a été injuste."
+                        ]
+                    },
+                    {
+                        "type": "saisie_courte",
+                        "question": "Combien de pommes chaque frère a-t-il à la fin ? (écris un nombre)"
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "reponses": [
+                            "5",
+                            "cinq"
+                        ]
+                    }
+                ]
+            },
+            "explication": "Sept moins deux, trois plus deux : cinq chacun. La générosité du cadet fait réfléchir l’aîné sur la justice."
+        }
+    ]
+}

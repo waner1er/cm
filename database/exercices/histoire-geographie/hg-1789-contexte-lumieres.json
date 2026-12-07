@@ -1,0 +1,135 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-1789-contexte-lumieres-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que défendent les philosophes des Lumières ?",
+                "choix": [
+                    "la liberté, l’égalité, la tolérance et la raison",
+                    "le pouvoir absolu du roi",
+                    "les privilèges de la noblesse"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ils veulent « éclairer » les esprits par la raison."
+        },
+        {
+            "ref": "hg-1789-contexte-lumieres-02",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque personne des Lumières à une de ses idées ou œuvres.",
+                "gauche": [
+                    "Voltaire",
+                    "Montesquieu",
+                    "Rousseau",
+                    "Diderot",
+                    "Émilie du Châtelet"
+                ],
+                "droite": [
+                    "défend la tolérance religieuse",
+                    "veut séparer les pouvoirs",
+                    "pense que le peuple doit choisir les lois",
+                    "dirige l’Encyclopédie",
+                    "traduit et explique les travaux scientifiques de Newton"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Les Lumières, c’est le XVIIIe siècle."
+        },
+        {
+            "ref": "hg-1789-contexte-lumieres-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi le peuple a-t-il faim au printemps 1789 ?",
+                "choix": [
+                    "Il n’y a plus de boulangers.",
+                    "Les récoltes de 1788 ont été mauvaises et le pain est très cher.",
+                    "Le roi a interdit le pain."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le pain représentait une grande partie des dépenses d’une famille."
+        },
+        {
+            "ref": "hg-1789-contexte-lumieres-04",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "En 1789, les caisses du royaume sont presque vides."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Les guerres et les dépenses de la cour ont ruiné l’État : le roi a besoin de nouveaux impôts."
+        },
+        {
+            "ref": "hg-1789-contexte-lumieres-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Les philosophes des Lumières étaient tous d’accord avec le pouvoir absolu du roi."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Ils critiquent le pouvoir absolu et l’injustice des privilèges."
+        },
+        {
+            "ref": "hg-1789-contexte-lumieres-06",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que l’Encyclopédie ?",
+                "choix": [
+                    "un grand ouvrage qui rassemble les connaissances de l’époque",
+                    "un journal de mode",
+                    "un roman d’aventures"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Elle a été dirigée par Diderot et d’Alembert."
+        },
+        {
+            "ref": "hg-1789-contexte-lumieres-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans les salons du XVIIIe siècle, que fait-on ?",
+                "choix": [
+                    "On discute des idées nouvelles, souvent chez une femme qui reçoit.",
+                    "On danse toute la nuit sans parler.",
+                    "On y vote les lois."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Des femmes comme Madame Geoffrin réunissaient philosophes et savants."
+        }
+    ]
+}

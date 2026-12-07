@@ -1,0 +1,129 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-masse-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Sur une balance à plateaux, le plateau de gauche descend. Que peut-on dire ?",
+                "choix": [
+                    "L’objet de droite est plus lourd.",
+                    "Les deux objets ont la même masse.",
+                    "L’objet de gauche est plus lourd."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le plateau qui porte l’objet le plus lourd descend."
+        },
+        {
+            "ref": "sciences-masse-02",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « tarer » une balance ?",
+                "choix": [
+                    "La casser.",
+                    "La remettre à zéro avec le récipient posé dessus.",
+                    "La nettoyer."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On tare pour ne mesurer que ce qu’on met dans le récipient."
+        },
+        {
+            "ref": "sciences-masse-03",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de grammes y a-t-il dans 1 kilogramme ?",
+                "unite": "g"
+            },
+            "solution": {
+                "reponses": [
+                    "1000",
+                    "1 000"
+                ]
+            },
+            "explication": "1 kg = 1 000 g."
+        },
+        {
+            "ref": "sciences-masse-04",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces objets du plus léger au plus lourd.",
+                "elements": [
+                    "une plume",
+                    "une pomme",
+                    "un litre d’eau",
+                    "un cartable rempli"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Quelques grammes, environ 150 g, 1 kg, plusieurs kilos."
+        },
+        {
+            "ref": "sciences-masse-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un kilogramme de plumes est plus léger qu’un kilogramme de plomb."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Un kilogramme, c’est un kilogramme : les deux ont la même masse, mais les plumes prennent plus de place."
+        },
+        {
+            "ref": "sciences-masse-06",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un bocal vide pèse 200 g. Rempli de farine, il pèse 700 g. Quelle est la masse de la farine ?",
+                "unite": "g"
+            },
+            "solution": {
+                "reponses": [
+                    "500",
+                    "500 g"
+                ]
+            },
+            "explication": "700 − 200 = 500 g. C’est ce que fait la tare."
+        },
+        {
+            "ref": "sciences-masse-07",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel instrument permet de mesurer une masse ?",
+                "choix": [
+                    "un thermomètre",
+                    "une balance",
+                    "une règle"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le thermomètre mesure la température, la règle les longueurs."
+        }
+    ]
+}

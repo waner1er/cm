@@ -1,0 +1,149 @@
+{
+    "exercices": [
+        {
+            "ref": "emc-tolerance-cyberviolences-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que la tolérance ?",
+                "choix": [
+                    "Respecter les idées, les croyances et les différences des autres.",
+                    "Être d’accord avec tout le monde.",
+                    "Ne jamais donner son avis."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On peut ne pas penser pareil et se respecter."
+        },
+        {
+            "ref": "emc-tolerance-cyberviolences-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que le harcèlement ?",
+                "choix": [
+                    "Une dispute qui arrive une fois.",
+                    "Un jeu où tout le monde s’amuse.",
+                    "Des moqueries, insultes ou violences répétées contre la même personne."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "C’est la répétition et l’isolement de la victime qui font le harcèlement."
+        },
+        {
+            "ref": "emc-tolerance-cyberviolences-03",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces messages sont-ils des cyberviolences ?",
+                "elements": [
+                    "publier une photo gênante d’un camarade",
+                    "souhaiter un bon anniversaire",
+                    "écrire des insultes dans un groupe de discussion",
+                    "partager un dessin avec l’accord de son auteur",
+                    "créer un faux compte pour se moquer de quelqu’un",
+                    "demander des nouvelles d’un ami malade"
+                ],
+                "categories": [
+                    "Cyberviolence",
+                    "Pas une cyberviolence"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Une cyberviolence utilise les écrans pour blesser, humilier ou exclure."
+        },
+        {
+            "ref": "emc-tolerance-cyberviolences-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Tu reçois un message qui se moque d’un camarade et on te demande de le transférer. Que fais-tu ?",
+                "choix": [
+                    "Je ne le transfère pas et j’en parle à un adulte.",
+                    "Je le transfère, ce n’est pas moi qui l’ai écrit.",
+                    "J’ajoute un émoji qui rigole."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Transférer, c’est participer au harcèlement."
+        },
+        {
+            "ref": "emc-tolerance-cyberviolences-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le numéro national gratuit pour les victimes de harcèlement et de cyberharcèlement ?"
+            },
+            "solution": {
+                "reponses": [
+                    "3018"
+                ]
+            },
+            "explication": "Le 3018 est gratuit, anonyme et confidentiel. On peut aussi en parler à un adulte de confiance."
+        },
+        {
+            "ref": "emc-tolerance-cyberviolences-06",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le harcèlement à l’école est puni par la loi."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Depuis 2022, le harcèlement scolaire est un délit."
+        },
+        {
+            "ref": "emc-tolerance-cyberviolences-07",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Celui qui regarde sans rien dire n’a aucun rôle dans le harcèlement."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Les témoins peuvent tout changer : soutenir la victime et prévenir un adulte aide à arrêter le harcèlement."
+        },
+        {
+            "ref": "emc-tolerance-cyberviolences-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une camarade porte un foulard, un autre ne mange pas de porc. Quelle attitude est tolérante ?",
+                "choix": [
+                    "Leur demander de faire comme tout le monde.",
+                    "Les exclure du jeu.",
+                    "Respecter ces choix sans se moquer."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "À l’école publique, chacun est respecté dans ses convictions."
+        }
+    ]
+}

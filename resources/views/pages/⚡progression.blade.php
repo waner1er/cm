@@ -6,6 +6,7 @@ use App\Models\PracticeSession;
 use App\Models\Subject;
 use App\Progression\Palier;
 use App\Progression\SuiviProgression;
+use App\Support\Humeur;
 use App\Support\SessionEnfant;
 use Carbon\CarbonImmutable;
 use Illuminate\Database\Eloquent\Builder;
@@ -97,6 +98,17 @@ new #[Title('Ma progression')] class extends Component
     <a href="{{ route('enfant.accueil') }}" wire:navigate class="text-sm text-slate-600 underline">← Accueil</a>
 
     <h1 class="text-2xl font-bold">Ma progression</h1>
+
+    @php
+        $humeur = Humeur::pourProgression($this->seancesDeLaSemaine->count(), $this->notionsQuiOntProgresse->count());
+        $message = match ($humeur) {
+            Humeur::Celebration => 'Regarde tout ce qui a progressé cette semaine !',
+            Humeur::Encouragement => 'Continue comme ça, les progrès arrivent !',
+            default => 'Zzz… Pas encore de séance cette semaine. On s’y met ?',
+        };
+    @endphp
+
+    <x-hamster-bulle :humeur="$humeur" :attentif="false">{{ $message }}</x-hamster-bulle>
 
     <section class="space-y-3" aria-labelledby="semaine">
         <h2 id="semaine" class="text-lg font-semibold">Cette semaine</h2>

@@ -1,0 +1,193 @@
+{
+    "exercices": [
+        {
+            "ref": "en-saluer-politesse-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque formule anglaise à sa traduction.",
+                "gauche": [
+                    "Hello!",
+                    "Goodbye!",
+                    "Thank you.",
+                    "Please.",
+                    "Sorry!"
+                ],
+                "droite": [
+                    "Bonjour !",
+                    "Au revoir !",
+                    "Merci.",
+                    "S’il te plaît.",
+                    "Pardon !"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Hello pour arriver, goodbye pour partir ; please et thank you sont les mots magiques."
+        },
+        {
+            "ref": "en-saluer-politesse-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Il est 9 heures du matin. Que dis-tu à ta maîtresse d’anglais ?",
+                "choix": [
+                    "Good night!",
+                    "Good evening!",
+                    "Good morning!"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Morning = le matin. Good night se dit seulement pour aller se coucher."
+        },
+        {
+            "ref": "en-saluer-politesse-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Ton ami te donne un crayon. Que lui dis-tu ?",
+                "choix": [
+                    "Please!",
+                    "Thank you!",
+                    "Goodbye!"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Thank you = merci."
+        },
+        {
+            "ref": "en-saluer-politesse-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On te dit « Thank you! ». Que peux-tu répondre ?",
+                "choix": [
+                    "Good morning!",
+                    "I’m sorry.",
+                    "You’re welcome!"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "You’re welcome = de rien, avec plaisir."
+        },
+        {
+            "ref": "en-saluer-politesse-05",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Good afternoon!",
+                "langue": "en-GB",
+                "question": "Quelle formule as-tu entendue ?",
+                "choix": [
+                    "Good morning!",
+                    "Good evening!",
+                    "Good afternoon!"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Afternoon = l’après-midi : on dit good afternoon après midi."
+        },
+        {
+            "ref": "en-saluer-politesse-06",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Goodbye! See you tomorrow!",
+                "langue": "en-GB",
+                "question": "Que veut dire la personne ?",
+                "choix": [
+                    "Bonjour, comment ça va ?",
+                    "Au revoir, à demain !",
+                    "Merci beaucoup !"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Goodbye = au revoir, see you tomorrow = à demain."
+        },
+        {
+            "ref": "en-saluer-politesse-07",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets ce petit dialogue dans l’ordre.",
+                "elements": [
+                    "Hello, Tom!",
+                    "Hello, Lucy! How are you?",
+                    "I’m fine, thank you.",
+                    "Goodbye, Tom!"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "On se salue, on prend des nouvelles, on répond, puis on se dit au revoir."
+        },
+        {
+            "ref": "en-saluer-politesse-08",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Excuse me, can I have a pencil, ___?",
+                "consigne": "Complète avec le mot poli qui convient.",
+                "choix": [
+                    [
+                        "please",
+                        "goodbye",
+                        "hello"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "please"
+                    ]
+                ]
+            },
+            "explication": "Please = s’il te plaît : on le met à la fin d’une demande polie."
+        },
+        {
+            "ref": "en-saluer-politesse-09",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "« Good night » se dit quand on arrive le soir chez quelqu’un."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Good night se dit pour aller dormir ou pour partir le soir. En arrivant le soir, on dit good evening."
+        }
+    ]
+}

@@ -1,0 +1,129 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-inegalites-dans-le-monde-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que le niveau de vie ?",
+                "choix": [
+                    "l’altitude où l’on vit",
+                    "ce qu’une personne peut se payer : logement, nourriture, soins…",
+                    "l’âge moyen des habitants"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Il dépend de ce que gagnent les habitants."
+        },
+        {
+            "ref": "hg-inegalites-dans-le-monde-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces situations montrent-elles un niveau de vie élevé ou faible ?",
+                "elements": [
+                    "l’eau potable au robinet",
+                    "marcher des heures pour chercher de l’eau",
+                    "un médecin près de chez soi",
+                    "pas d’hôpital dans la région",
+                    "tous les enfants vont à l’école",
+                    "des enfants qui travaillent au lieu d’aller à l’école"
+                ],
+                "categories": [
+                    "Niveau de vie élevé",
+                    "Niveau de vie faible"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "L’accès à l’eau, à la santé et à l’école révèle les inégalités."
+        },
+        {
+            "ref": "hg-inegalites-dans-le-monde-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans le monde, tous les enfants vont à l’école."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Des millions d’enfants ne vont pas à l’école, souvent à cause de la pauvreté ou de la guerre."
+        },
+        {
+            "ref": "hg-inegalites-dans-le-monde-04",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Avoir de l’eau potable chez soi n’est pas possible partout dans le monde."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Dans certaines régions, il faut aller chercher l’eau au puits ou à la rivière."
+        },
+        {
+            "ref": "hg-inegalites-dans-le-monde-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi l’accès à l’eau potable est-il si important ?",
+                "choix": [
+                    "Pour remplir les piscines.",
+                    "Pour arroser les pelouses.",
+                    "Une eau sale transmet des maladies graves."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "L’eau potable sauve des vies."
+        },
+        {
+            "ref": "hg-inegalites-dans-le-monde-06",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Il y a aussi des inégalités à l’intérieur d’un même pays, entre riches et pauvres."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Même dans les pays riches, certaines personnes sont pauvres."
+        },
+        {
+            "ref": "hg-inegalites-dans-le-monde-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle région du monde compte le plus de pays pauvres ?",
+                "choix": [
+                    "l’Amérique du Nord",
+                    "l’Europe",
+                    "l’Afrique subsaharienne"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Beaucoup de pays d’Afrique subsaharienne ont un niveau de vie faible, même si la situation progresse."
+        }
+    ]
+}

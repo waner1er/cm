@@ -80,6 +80,18 @@ new #[Title('Accueil')] class extends Component
         </button>
     </div>
 
+    @php
+        $missionPossible = $this->programmeMission['revisions']->isNotEmpty() || $this->programmeMission['en_cours'];
+        [$humeur, $message] = match (true) {
+            (bool) $this->mission?->estTerminee() => ['celebration', 'Mission accomplie ! Tu peux encore t’entraîner si tu veux.'],
+            $this->mission !== null => ['encouragement', 'On termine ta mission ensemble ?'],
+            (bool) $missionPossible => ['neutre', 'Ta mission du jour t’attend. On y va ?'],
+            default => ['neutre', 'Choisis une matière, je te suis !'],
+        };
+    @endphp
+
+    <x-hamster-bulle :humeur="$humeur">{{ $message }}</x-hamster-bulle>
+
     <section class="space-y-3 rounded-2xl border border-sky-200 bg-sky-50 p-6" aria-labelledby="mission">
         <h2 id="mission" class="text-xl font-bold">Mission du jour</h2>
 
@@ -91,7 +103,7 @@ new #[Title('Accueil')] class extends Component
             <button type="button" wire:click="lancerMission" class="rounded-xl bg-sky-600 px-5 py-2 font-semibold text-white hover:bg-sky-700">
                 Reprendre la mission
             </button>
-        @elseif ($this->programmeMission['revisions']->isNotEmpty() || $this->programmeMission['en_cours'])
+        @elseif ($missionPossible)
             <ul class="space-y-1 text-slate-700">
                 @foreach ($this->programmeMission['revisions'] as $revision)
                     <li wire:key="revision-{{ $revision->id }}">🔁 À réviser : {{ $revision->titre }}</li>
@@ -110,7 +122,10 @@ new #[Title('Accueil')] class extends Component
 
     <div class="flex items-center justify-between gap-4">
         <h2 class="text-xl font-bold">Entraînement libre</h2>
-        <a href="{{ route('enfant.progression') }}" wire:navigate class="text-sm font-medium text-sky-800 underline">Ma progression</a>
+        <span class="flex gap-4">
+            <a href="{{ route('enfant.dessins') }}" wire:navigate class="text-sm font-medium text-sky-800 underline">Mes dessins</a>
+            <a href="{{ route('enfant.progression') }}" wire:navigate class="text-sm font-medium text-sky-800 underline">Ma progression</a>
+        </span>
     </div>
 
     @if ($this->matieres->isEmpty())

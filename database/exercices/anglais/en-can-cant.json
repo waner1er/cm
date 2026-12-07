@@ -1,0 +1,159 @@
+{
+    "exercices": [
+        {
+            "ref": "en-can-cant-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « I can swim » ?",
+                "choix": [
+                    "Je ne sais pas nager.",
+                    "Je veux nager.",
+                    "Je sais nager."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Can = savoir, pouvoir."
+        },
+        {
+            "ref": "en-can-cant-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « I can’t fly » ?",
+                "choix": [
+                    "Je peux voler.",
+                    "J’aime voler.",
+                    "Je ne peux pas voler."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Can’t = ne peut pas."
+        },
+        {
+            "ref": "en-can-cant-03",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Que sait faire un poisson ?",
+                "elements": [
+                    "swim",
+                    "fly",
+                    "eat",
+                    "run",
+                    "breathe in water",
+                    "climb a tree"
+                ],
+                "categories": [
+                    "It can",
+                    "It can’t"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Un poisson nage (swim) mais ne vole pas (fly) et ne court pas (run)."
+        },
+        {
+            "ref": "en-can-cant-04",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "A bird ___ fly, but a dog ___ fly.",
+                "consigne": "Complète avec can ou can’t.",
+                "choix": [
+                    [
+                        "can",
+                        "can’t"
+                    ],
+                    [
+                        "can",
+                        "can’t"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "can"
+                    ],
+                    [
+                        "can’t"
+                    ]
+                ]
+            },
+            "explication": "L’oiseau peut voler, le chien ne peut pas."
+        },
+        {
+            "ref": "en-can-cant-05",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I can ride a bike, but I can’t skate.",
+                "langue": "en-GB",
+                "question": "Que ne sait pas faire cet enfant ?",
+                "choix": [
+                    "faire du vélo",
+                    "nager",
+                    "patiner"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Can’t skate = ne sait pas patiner."
+        },
+        {
+            "ref": "en-can-cant-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment demander poliment « Est-ce que je peux aller aux toilettes ? »",
+                "choix": [
+                    "Can I go to the toilet, please?",
+                    "I can go to the toilet.",
+                    "Go to the toilet!"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Can I…, please? = Est-ce que je peux…, s’il te plaît ?"
+        },
+        {
+            "ref": "en-can-cant-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Can you play the guitar? » Tu ne sais pas. Que réponds-tu ?",
+                "choix": [
+                    "No, I don’t.",
+                    "Yes, I can.",
+                    "No, I can’t."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Réponse courte : No, I can’t."
+        }
+    ]
+}

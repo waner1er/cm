@@ -1,0 +1,191 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-imaginer-autres-vies-01",
+            "type": "lecture_comprehension",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Journal de Nour",
+                "texte": "Lundi 4 septembre\nAujourd'hui, première journée dans ma nouvelle école, à Marseille. Avant, j'habitais dans un petit village de montagne. Ici, il y a la mer, mais aussi beaucoup de bruit et des immeubles partout.\nÀ la cantine, personne ne m'a parlé. Puis une fille, Jade, m'a demandé si je savais jouer aux échecs. J'ai dit oui. Demain, on fait une partie.\nJe crois que ça va aller.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Quel genre de texte est-ce ?",
+                        "choix": [
+                            "une recette",
+                            "une affiche",
+                            "un journal intime"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Où habitait Nour avant ?",
+                        "choix": [
+                            "à Marseille",
+                            "dans un village de montagne",
+                            "au bord de la mer"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "La journée de Nour a été parfaite du début à la fin."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Comment se sent Nour à la fin ?",
+                        "choix": [
+                            "désespérée",
+                            "plus confiante",
+                            "en colère"
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "valeur": false
+                    },
+                    {
+                        "index": 1
+                    }
+                ]
+            },
+            "explication": "Le journal intime raconte la vie de quelqu’un, à la première personne, avec ses émotions : « Je crois que ça va aller »."
+        },
+        {
+            "ref": "fr-imaginer-autres-vies-02",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le berger du XIXe siècle",
+                "texte": "En 1860, Jean avait dix ans et ne savait ni lire ni écrire. De mai à octobre, il gardait les moutons dans la montagne, seul avec son chien. Il dormait dans une cabane de pierre et mangeait du pain, du fromage et des châtaignes.\n\nL'hiver, quand il redescendait, il allait parfois à l'école du village. Il apprenait ses lettres à la lueur d'une bougie, car il voulait un jour lire les lettres que lui envoyait son frère, parti travailler à Paris.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi Jean ne va-t-il pas à l’école de mai à octobre ?",
+                        "choix": [
+                            "L’école est fermée en été.",
+                            "Il garde les moutons dans la montagne.",
+                            "Il est malade."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi veut-il apprendre à lire ?",
+                        "choix": [
+                            "pour devenir maître d’école",
+                            "pour lire les lettres de son frère",
+                            "pour lire des bandes dessinées"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Au XIXe siècle, beaucoup d’enfants travaillaient."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Qu’est-ce qui est différent de ta vie à toi ?",
+                        "choix": [
+                            "Il travaille seul à dix ans et va peu à l’école.",
+                            "Il a un chien.",
+                            "Il mange du fromage."
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "valeur": true
+                    },
+                    {
+                        "index": 0
+                    }
+                ]
+            },
+            "explication": "Lire la vie d’un enfant d’une autre époque aide à comparer avec la sienne : aujourd’hui, l’école est obligatoire de 3 à 16 ans."
+        },
+        {
+            "ref": "fr-imaginer-autres-vies-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un récit à la première personne utilise surtout…",
+                "choix": [
+                    "« je »",
+                    "« il »",
+                    "« on » uniquement"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le narrateur raconte sa propre histoire : « je »."
+        },
+        {
+            "ref": "fr-imaginer-autres-vies-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une autobiographie, c’est…",
+                "choix": [
+                    "un conte avec des fées",
+                    "le récit de sa propre vie par l’auteur",
+                    "une pièce de théâtre"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Auto = soi-même, bio = vie, graphie = écrire."
+        },
+        {
+            "ref": "fr-imaginer-autres-vies-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Lire la vie d’un personnage peut nous aider à comprendre ce que ressentent les autres."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "En se mettant à la place des personnages, on développe l’empathie."
+        },
+        {
+            "ref": "fr-imaginer-autres-vies-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Si j’étais à la place de Nour, j’aurais… » Que fait-on quand on dit cela ?",
+                "choix": [
+                    "on s’identifie au personnage",
+                    "on résume le texte",
+                    "on cherche une définition"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "S’identifier, c’est imaginer ce qu’on ressentirait à sa place."
+        }
+    ]
+}

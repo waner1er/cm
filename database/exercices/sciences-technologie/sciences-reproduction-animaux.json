@@ -1,0 +1,155 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-reproduction-animaux-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces animaux sont-ils ovipares ou vivipares ?",
+                "elements": [
+                    "la poule",
+                    "le chat",
+                    "la grenouille",
+                    "la vache",
+                    "le saumon",
+                    "le dauphin",
+                    "la tortue",
+                    "l’humain"
+                ],
+                "categories": [
+                    "Ovipare (pond des œufs)",
+                    "Vivipare (le petit grandit dans le ventre)"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Les ovipares pondent des œufs ; chez les vivipares, le petit se développe dans le ventre de sa mère."
+        },
+        {
+            "ref": "sciences-reproduction-animaux-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre le développement d’un poussin.",
+                "elements": [
+                    "fécondation",
+                    "ponte de l’œuf",
+                    "développement de l’embryon dans l’œuf",
+                    "éclosion"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Dans l’œuf, l’embryon devient un poussin qui casse la coquille."
+        },
+        {
+            "ref": "sciences-reproduction-animaux-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que la fécondation ?",
+                "choix": [
+                    "la rencontre d’une cellule mâle et d’une cellule femelle",
+                    "la naissance du petit",
+                    "la ponte des œufs"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Après la fécondation, un embryon se forme."
+        },
+        {
+            "ref": "sciences-reproduction-animaux-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Chez la grenouille, la fécondation est externe. Cela veut dire que…",
+                "choix": [
+                    "les œufs sont fécondés dans l’eau, hors du corps de la femelle.",
+                    "le petit naît vivant.",
+                    "la femelle n’a pas de petits."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le mâle dépose ses cellules sur les œufs pondus dans l’eau."
+        },
+        {
+            "ref": "sciences-reproduction-animaux-05",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Chez les oiseaux, la fécondation est interne, mais ils pondent des œufs."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "L’œuf est fécondé dans le corps de la femelle, puis pondu."
+        },
+        {
+            "ref": "sciences-reproduction-animaux-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s’appelle le petit être qui se développe dans l’œuf ou dans le ventre ?",
+                "choix": [
+                    "un embryon",
+                    "un têtard",
+                    "un adulte"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "L’embryon devient ensuite fœtus chez les mammifères."
+        },
+        {
+            "ref": "sciences-reproduction-animaux-07",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre le développement d’une grenouille.",
+                "elements": [
+                    "œuf",
+                    "têtard",
+                    "têtard avec des pattes",
+                    "grenouille adulte"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Le têtard vit dans l’eau et respire avec des branchies ; la grenouille adulte respire aussi avec des poumons."
+        }
+    ]
+}

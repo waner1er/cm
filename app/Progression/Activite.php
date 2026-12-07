@@ -53,6 +53,7 @@ class Activite
             ->join('exercises', 'exercises.id', '=', 'attempts.exercise_id')
             ->where('practice_sessions.child_id', $enfant->id)
             ->where('attempts.created_at', '>=', $depuis)
+            ->whereNotNull('attempts.correct')
             ->groupBy('exercises.notion_id')
             ->havingRaw('count(*) >= ?', [self::TENTATIVES_MIN])
             ->havingRaw('avg(attempts.score) < '.self::TAUX_DIFFICULTE)

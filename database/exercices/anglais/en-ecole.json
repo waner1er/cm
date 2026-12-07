@@ -1,0 +1,186 @@
+{
+    "exercices": [
+        {
+            "ref": "en-ecole-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque fourniture à sa traduction.",
+                "gauche": [
+                    "a pencil",
+                    "a pen",
+                    "a rubber",
+                    "a ruler",
+                    "scissors",
+                    "a schoolbag"
+                ],
+                "droite": [
+                    "un crayon",
+                    "un stylo",
+                    "une gomme",
+                    "une règle",
+                    "des ciseaux",
+                    "un cartable"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Rubber est le mot britannique ; aux États-Unis on dit eraser."
+        },
+        {
+            "ref": "en-ecole-02",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Take your ruler.",
+                "langue": "en-GB",
+                "question": "Que dois-tu prendre ?",
+                "choix": [
+                    "ma règle",
+                    "mon crayon",
+                    "ma gomme"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ruler = règle."
+        },
+        {
+            "ref": "en-ecole-03",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I’ve got two red pens.",
+                "langue": "en-GB",
+                "question": "Qu’a la personne ?",
+                "choix": [
+                    "deux stylos rouges",
+                    "deux crayons bleus",
+                    "un stylo rouge"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Two = deux, red = rouge, pens = stylos."
+        },
+        {
+            "ref": "en-ecole-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « a glue stick » ?",
+                "choix": [
+                    "un taille-crayon",
+                    "une trousse",
+                    "un bâton de colle"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Glue = colle, stick = bâton."
+        },
+        {
+            "ref": "en-ecole-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment dit-on « une trousse » ?",
+                "choix": [
+                    "a pencil sharpener",
+                    "a pencil case",
+                    "a book"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Pencil case = la boîte (case) à crayons."
+        },
+        {
+            "ref": "en-ecole-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "In my pencil case, I’ve got a ___ to cut paper.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "pair of scissors",
+                        "ruler",
+                        "rubber"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "pair of scissors"
+                    ]
+                ]
+            },
+            "explication": "Pour couper du papier, on utilise des ciseaux : scissors."
+        },
+        {
+            "ref": "en-ecole-07",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces mots : objet de la trousse ou meuble de la classe ?",
+                "elements": [
+                    "pencil",
+                    "desk",
+                    "rubber",
+                    "chair",
+                    "sharpener",
+                    "board"
+                ],
+                "categories": [
+                    "Dans la trousse",
+                    "Dans la classe"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Desk = bureau, chair = chaise, board = tableau."
+        },
+        {
+            "ref": "en-ecole-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "« I haven’t got a pen » veut dire « Je n’ai pas de stylo »."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Haven’t got = n’ai pas."
+        }
+    ]
+}

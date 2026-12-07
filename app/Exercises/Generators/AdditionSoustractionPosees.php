@@ -5,7 +5,7 @@ namespace App\Exercises\Generators;
 use Random\Randomizer;
 
 /**
- * Additions et soustractions à poser (réponse tapée, en attendant le type `calcul_pose`).
+ * Additions et soustractions posées en colonnes (`calcul_pose`), corrigées case par case.
  *
  * 1 : addition d'entiers — 2 : soustraction d'entiers — 3 : addition ou soustraction de décimaux.
  */
@@ -70,6 +70,14 @@ class AdditionSoustractionPosees extends GenerateurCalcul
         $resultat = $ajouter ? $a + $b : $a - $b;
         $calcul = $this->n($a, $decimales).($ajouter ? ' + ' : ' − ').$this->n($b, $decimales);
 
-        return $this->saisie($difficulte, "Calcule : {$calcul}", $this->n($resultat, $decimales), "{$calcul} = ".$this->n($resultat, $decimales).'.', $indice);
+        return $this->pose(
+            $difficulte,
+            $ajouter ? 'addition' : 'soustraction',
+            $this->n($a, $decimales),
+            $this->n($b, $decimales),
+            $this->n($resultat, $decimales),
+            "{$calcul} = ".$this->n($resultat, $decimales).'.',
+            $indice,
+        );
     }
 }

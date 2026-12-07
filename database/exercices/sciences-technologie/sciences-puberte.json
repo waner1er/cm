@@ -1,0 +1,117 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-puberte-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que la puberté ?",
+                "choix": [
+                    "la période où le corps de l’enfant se transforme pour devenir un corps d’adulte",
+                    "une maladie de l’enfance",
+                    "les vacances d’été"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Elle commence généralement entre 8 et 14 ans, à des âges différents selon chacun."
+        },
+        {
+            "ref": "sciences-puberte-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces changements arrivent-ils à la puberté ?",
+                "elements": [
+                    "des poils apparaissent",
+                    "la voix devient plus grave (la mue)",
+                    "les seins se développent",
+                    "on grandit plus vite",
+                    "les règles apparaissent",
+                    "la peau peut devenir plus grasse"
+                ],
+                "categories": [
+                    "Chez les filles et les garçons",
+                    "Surtout chez les garçons",
+                    "Surtout chez les filles"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    2,
+                    0
+                ]
+            },
+            "explication": "Ces changements sont normaux et arrivent à chacun à son rythme."
+        },
+        {
+            "ref": "sciences-puberte-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Tous les enfants commencent leur puberté exactement au même âge."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Chacun a son rythme : certains commencent tôt, d’autres plus tard, et c’est normal."
+        },
+        {
+            "ref": "sciences-puberte-04",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Les changements de la puberté sont normaux, même s’ils peuvent surprendre ou inquiéter."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "On peut en parler à un adulte de confiance, à l’infirmière scolaire ou au médecin."
+        },
+        {
+            "ref": "sciences-puberte-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que la « mue » de la voix ?",
+                "choix": [
+                    "une maladie de la gorge",
+                    "une voix qui devient aiguë chez les filles",
+                    "la voix des garçons qui devient plus grave"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Pendant la mue, la voix peut « dérailler » quelque temps."
+        },
+        {
+            "ref": "sciences-puberte-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pendant la puberté, pourquoi est-il important de se laver tous les jours ?",
+                "choix": [
+                    "On devient sale plus vite à cause de l’école.",
+                    "Ce n’est pas important.",
+                    "On transpire davantage."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "La transpiration augmente : l’hygiène devient encore plus utile."
+        }
+    ]
+}

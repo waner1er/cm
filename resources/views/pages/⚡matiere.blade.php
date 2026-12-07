@@ -100,6 +100,8 @@ new class extends Component
 
     <h1 class="text-2xl font-bold">{{ $subject->icone }} {{ $subject->nom }}</h1>
 
+    <x-hamster-bulle>Ouvre une notion, puis appuie sur « S'entraîner ».</x-hamster-bulle>
+
     @forelse ($subject->domains as $domaine)
         <section wire:key="domaine-{{ $domaine->id }}" class="space-y-3">
             <h2 class="text-lg font-semibold">{{ $domaine->nom }}</h2>
@@ -116,7 +118,7 @@ new class extends Component
                                         <span class="rounded-full px-2 py-0.5 text-xs font-medium {{ $palier->classeCouleur() }}">{{ $palier->libelle() }}</span>
                                     @endif
                                     @if (in_array($notion->slug, $this->notionsAVolonte, true))
-                                        <span class="rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-800">Calculs à volonté</span>
+                                        <span class="rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-800">Exercices à volonté</span>
                                     @elseif ($notion->exercices_valides_count > 0)
                                         <span class="rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-800">{{ $notion->exercices_valides_count }} exercice{{ $notion->exercices_valides_count > 1 ? 's' : '' }}</span>
                                     @endif

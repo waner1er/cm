@@ -1,0 +1,216 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-heroines-heros-01",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Ama et le pont de lianes",
+                "texte": "Au village d'Ama, le pont de lianes qui traversait la rivière s'était rompu pendant l'orage. De l'autre côté, sa petite sœur était restée seule, avec la fièvre.\n\nLes adultes disaient qu'il fallait attendre la fin de la crue. Ama, elle, avait peur de l'eau depuis toujours. Pourtant, elle attacha une corde à un tronc, la serra autour de sa taille et avança dans le courant, les dents serrées.\n\nDeux fois, elle glissa. Deux fois, elle se releva. Quand elle atteignit l'autre rive, elle tremblait de tout son corps, mais elle prit sa sœur dans ses bras.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi Ama traverse-t-elle la rivière ?",
+                        "choix": [
+                            "pour réparer le pont",
+                            "pour attraper des poissons",
+                            "pour rejoindre sa petite sœur malade"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Quelle est la fragilité d’Ama ?",
+                        "choix": [
+                            "Elle ne sait pas faire de nœuds.",
+                            "Elle a peur de l’eau.",
+                            "Elle est malade."
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Ama n’a pas peur du tout."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Qu’est-ce qui fait d’Ama une héroïne ?",
+                        "choix": [
+                            "Elle agit malgré sa peur pour sauver quelqu’un.",
+                            "Elle est la plus forte du village.",
+                            "Elle a un pouvoir magique."
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "valeur": false
+                    },
+                    {
+                        "index": 0
+                    }
+                ]
+            },
+            "explication": "Un héros n’est pas quelqu’un qui n’a jamais peur : c’est quelqu’un qui agit pour les autres malgré sa peur."
+        },
+        {
+            "ref": "fr-heroines-heros-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce qui motive le plus souvent un héros de conte ou d’épopée ?",
+                "choix": [
+                    "devenir riche à tout prix",
+                    "faire peur aux autres",
+                    "protéger les autres ou réparer une injustice"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les héros agissent pour une cause plus grande qu’eux."
+        },
+        {
+            "ref": "fr-heroines-heros-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un héros peut avoir des défauts ou des faiblesses."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Ulysse est rusé mais orgueilleux, Achille est invincible sauf au talon : leurs fragilités les rendent plus humains."
+        },
+        {
+            "ref": "fr-heroines-heros-04",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque héros ou héroïne à son exploit.",
+                "gauche": [
+                    "Ulysse",
+                    "Jeanne d’Arc",
+                    "Robin des Bois",
+                    "Hercule"
+                ],
+                "droite": [
+                    "rentre chez lui après un long voyage plein d’épreuves",
+                    "mène l’armée du roi de France",
+                    "vole les riches pour aider les pauvres",
+                    "accomplit douze travaux"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Ce sont des héros de récits, de légendes ou de l’histoire, que l’on retrouve souvent en lecture."
+        },
+        {
+            "ref": "fr-heroines-heros-05",
+            "type": "lecture_comprehension",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le chevalier qui ne savait pas nager",
+                "texte": "Le chevalier Bertrand était le plus brave du royaume. Il avait vaincu trois géants et un dragon à deux têtes. Mais il gardait un secret : il ne savait pas nager.\n\nUn jour, la fille du roi tomba dans le lac. Bertrand resta figé sur la rive. C'est un jeune pêcheur, Paul, qui plongea et la ramena.\n\nLe soir, au banquet, le roi voulut récompenser Bertrand comme d'habitude. Le chevalier se leva : « Ce soir, le héros, c'est Paul. » Et il lui offrit son épée.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Quel est le secret de Bertrand ?",
+                        "choix": [
+                            "Il ne sait pas nager.",
+                            "Il a peur des dragons.",
+                            "Il n’est pas un vrai chevalier."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Qui sauve la fille du roi ?",
+                        "choix": [
+                            "Bertrand",
+                            "le roi",
+                            "Paul, le pêcheur"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Quelle qualité Bertrand montre-t-il au banquet ?",
+                        "choix": [
+                            "la ruse",
+                            "l’honnêteté",
+                            "la jalousie"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Bertrand garde la récompense pour lui."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 0
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "valeur": false
+                    }
+                ]
+            },
+            "explication": "Bertrand reconnaît qu’il n’a pas été le héros ce jour-là : c’est une autre forme de courage."
+        },
+        {
+            "ref": "fr-heroines-heros-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans une épopée, le héros…",
+                "choix": [
+                    "reste chez lui sans rien faire",
+                    "raconte sa journée à l’école",
+                    "affronte de grandes épreuves et devient un modèle"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "L’épopée raconte les exploits d’un héros (l’Odyssée, la Chanson de Roland…)."
+        },
+        {
+            "ref": "fr-heroines-heros-07",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une héroïne peut être une fille ou une femme ordinaire qui fait un acte courageux."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Pas besoin de pouvoirs : le courage, la solidarité ou la ténacité suffisent."
+        }
+    ]
+}

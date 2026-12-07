@@ -1,0 +1,237 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-merveilleux-etrange-01",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "La clé de verre",
+                "texte": "En vidant le grenier, Zoé trouva une petite clé de verre, froide comme de la glace. Elle l'approcha de la vieille armoire, et la serrure se mit à briller.\n\nQuand elle ouvrit la porte, il n'y avait pas de vêtements, mais un escalier de neige qui descendait dans l'obscurité. Une odeur de sapin monta jusqu'à elle, et une voix chuchota son prénom.\n\nZoé recula, le cœur battant. Elle referma l'armoire… puis, après une longue minute, elle la rouvrit.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Qu’est-ce qui est merveilleux dans ce texte ?",
+                        "choix": [
+                            "une armoire qui cache un escalier de neige",
+                            "un grenier rempli de cartons",
+                            "une vieille armoire"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que ressent Zoé quand elle entend la voix ?",
+                        "choix": [
+                            "de l’ennui",
+                            "de la colère",
+                            "de la peur"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "À la fin, Zoé décide de ne plus jamais ouvrir l’armoire."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi rouvre-t-elle l’armoire ?",
+                        "choix": [
+                            "par curiosité, plus forte que sa peur",
+                            "pour ranger ses vêtements",
+                            "parce que sa mère le lui demande"
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 0
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "valeur": false
+                    },
+                    {
+                        "index": 0
+                    }
+                ]
+            },
+            "explication": "Le merveilleux fait entrer l’impossible dans la vie ordinaire ; il mêle souvent peur et curiosité."
+        },
+        {
+            "ref": "fr-merveilleux-etrange-02",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces éléments : merveilleux ou réalité ?",
+                "elements": [
+                    "un tapis volant",
+                    "un renard dans la forêt",
+                    "une fée qui exauce trois vœux",
+                    "un roi au Moyen Âge",
+                    "un ogre",
+                    "une tempête en mer",
+                    "des bottes de sept lieues"
+                ],
+                "categories": [
+                    "Merveilleux",
+                    "Réalité"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ]
+            },
+            "explication": "Le merveilleux réunit les êtres et objets impossibles dans la réalité."
+        },
+        {
+            "ref": "fr-merveilleux-etrange-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle formule ouvre souvent un conte merveilleux ?",
+                "choix": [
+                    "Mesdames et messieurs",
+                    "Il était une fois",
+                    "Chère grand-mère"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Elle place tout de suite le récit dans un temps imaginaire."
+        },
+        {
+            "ref": "fr-merveilleux-etrange-04",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans un récit fantastique, on se demande parfois si l’événement étrange est réel ou imaginé."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "C’est ce doute qui crée le frisson du fantastique."
+        },
+        {
+            "ref": "fr-merveilleux-etrange-05",
+            "type": "lecture_comprehension",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le reflet",
+                "texte": "Chaque soir, quand Hugo se brossait les dents, son reflet dans le miroir faisait la même chose que lui. Normal.\n\nMais ce soir-là, Hugo posa sa brosse… et son reflet continua de se brosser les dents. Puis il fit un clin d'œil et sourit.\n\nHugo éteignit la lumière d'un coup. Quand il la ralluma, le reflet le regardait sagement, la brosse posée. « J'ai rêvé », se dit Hugo. Pourtant, sur la vitre du miroir, il restait un peu de mousse.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Quel événement étrange se produit ?",
+                        "choix": [
+                            "Le miroir se casse.",
+                            "Le reflet bouge tout seul.",
+                            "La lumière ne marche plus."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que pense Hugo à la fin ?",
+                        "choix": [
+                            "qu’il a rêvé",
+                            "qu’il est malade",
+                            "que son frère lui joue un tour"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Quel détail fait douter que ce soit un rêve ?",
+                        "choix": [
+                            "la mousse sur la vitre du miroir",
+                            "la lumière éteinte",
+                            "la brosse posée"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "L’histoire explique clairement ce qui s’est passé."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "valeur": false
+                    }
+                ]
+            },
+            "explication": "Le texte laisse le lecteur dans le doute : c’est le propre du récit fantastique."
+        },
+        {
+            "ref": "fr-merveilleux-etrange-06",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque personnage merveilleux à ce qu’il fait souvent dans les contes.",
+                "gauche": [
+                    "la fée",
+                    "l’ogre",
+                    "la sorcière",
+                    "le génie"
+                ],
+                "droite": [
+                    "offre un don ou exauce un vœu",
+                    "veut manger les enfants",
+                    "jette des sorts",
+                    "sort d’une lampe"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Ces personnages reviennent d’un conte à l’autre."
+        },
+        {
+            "ref": "fr-merveilleux-etrange-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans les contes, les épreuves vont souvent par…",
+                "choix": [
+                    "deux",
+                    "dix",
+                    "trois"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Trois frères, trois vœux, trois épreuves : le chiffre trois est partout dans les contes."
+        }
+    ]
+}

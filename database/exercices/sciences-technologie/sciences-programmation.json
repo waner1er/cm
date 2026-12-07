@@ -1,0 +1,131 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-programmation-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un robot est sur une case. Programme : « avancer de 2 cases, avancer de 3 cases ». De combien de cases a-t-il avancé ?",
+                "choix": [
+                    "5",
+                    "2",
+                    "3"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "2 + 3 = 5 cases."
+        },
+        {
+            "ref": "sciences-programmation-02",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Programme : « répéter 4 fois : avancer de 3 cases, tourner à droite ». Quelle figure le robot dessine-t-il ?",
+                "choix": [
+                    "un triangle",
+                    "une ligne droite",
+                    "un carré"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "4 côtés égaux et 4 quarts de tour : un carré."
+        },
+        {
+            "ref": "sciences-programmation-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que fait l’instruction « répéter 3 fois : sauter » ?",
+                "choix": [
+                    "Le robot saute une fois.",
+                    "Le robot saute 3 fois.",
+                    "Le robot répète « trois »."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Une boucle répète les instructions qu’elle contient."
+        },
+        {
+            "ref": "sciences-programmation-04",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre le programme pour que le robot sorte de la pièce : il doit aller jusqu’au mur, tourner à gauche, puis passer la porte.",
+                "elements": [
+                    "avancer jusqu’au mur",
+                    "tourner à gauche",
+                    "avancer de 2 cases",
+                    "passer la porte"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Un programme s’exécute dans l’ordre, instruction après instruction."
+        },
+        {
+            "ref": "sciences-programmation-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un robot fait exactement ce que dit son programme, même s’il y a une erreur."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Le robot ne devine pas : si le programme est faux, il faut le corriger (déboguer)."
+        },
+        {
+            "ref": "sciences-programmation-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Programme : « si le capteur voit un obstacle, alors tourner à droite, sinon avancer ». Le robot ne voit rien devant lui. Que fait-il ?",
+                "choix": [
+                    "Il tourne à droite.",
+                    "Il s’arrête.",
+                    "Il avance."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "La condition n’est pas remplie : il fait ce qui est après « sinon »."
+        },
+        {
+            "ref": "sciences-programmation-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le robot regarde vers le nord. Il tourne à droite, puis encore à droite. Vers où regarde-t-il ?",
+                "choix": [
+                    "vers l’est",
+                    "vers le sud",
+                    "vers le nord"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Deux quarts de tour = un demi-tour."
+        }
+    ]
+}

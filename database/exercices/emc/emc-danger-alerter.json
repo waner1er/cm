@@ -1,0 +1,185 @@
+{
+    "exercices": [
+        {
+            "ref": "emc-danger-alerter-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque numéro d’urgence au service qu’il appelle.",
+                "gauche": [
+                    "15",
+                    "17",
+                    "18",
+                    "112"
+                ],
+                "droite": [
+                    "le SAMU (urgence médicale)",
+                    "la police ou la gendarmerie",
+                    "les pompiers",
+                    "le numéro d’urgence européen"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Ces numéros sont gratuits et fonctionnent même sans crédit sur le téléphone."
+        },
+        {
+            "ref": "emc-danger-alerter-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel numéro appelles-tu pour joindre les pompiers ?"
+            },
+            "solution": {
+                "reponses": [
+                    "18"
+                ]
+            },
+            "explication": "Le 18 : les pompiers."
+        },
+        {
+            "ref": "emc-danger-alerter-03",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre ce qu’il faut faire quand on découvre une personne blessée.",
+                "elements": [
+                    "Je me protège et je protège les autres du danger.",
+                    "J’observe la situation.",
+                    "J’alerte les secours.",
+                    "Je reste près de la victime en attendant."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Protéger, alerter, secourir : d’abord éviter un nouvel accident, puis appeler, puis rester avec la victime."
+        },
+        {
+            "ref": "emc-danger-alerter-04",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Que dois-tu dire au téléphone aux secours ?",
+                "elements": [
+                    "mon nom",
+                    "ma couleur préférée",
+                    "l’adresse précise",
+                    "le nom de mon école de danse",
+                    "ce qui s’est passé",
+                    "l’état de la victime"
+                ],
+                "categories": [
+                    "À dire",
+                    "Inutile"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "explication": "Les secours ont besoin de savoir qui appelle, où, quoi et dans quel état est la personne."
+        },
+        {
+            "ref": "emc-danger-alerter-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Quand on appelle les secours, on raccroche dès qu’on a donné l’adresse."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "On attend que les secours disent qu’on peut raccrocher : ils ont parfois des questions ou des conseils."
+        },
+        {
+            "ref": "emc-danger-alerter-06",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "De la fumée sort de la cuisine de ton voisin. Que fais-tu ?",
+                "choix": [
+                    "J’entre pour voir ce qui brûle.",
+                    "Je m’éloigne et je préviens un adulte ou j’appelle le 18.",
+                    "Je ne dis rien, ce n’est pas chez moi."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On ne se met jamais en danger : on s’éloigne et on alerte."
+        },
+        {
+            "ref": "emc-danger-alerter-07",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lequel de ces objets est dangereux à la maison pour un petit frère ?",
+                "choix": [
+                    "les produits ménagers",
+                    "un livre en tissu",
+                    "un ballon en mousse"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les produits ménagers peuvent empoisonner : ils se rangent en hauteur ou sous clé."
+        },
+        {
+            "ref": "emc-danger-alerter-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Appeler les secours pour faire une blague est interdit et peut empêcher d’aider quelqu’un en danger."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Pendant ce temps, la ligne est occupée et une vraie victime attend."
+        },
+        {
+            "ref": "emc-danger-alerter-09",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le numéro 114 permet de…",
+                "choix": [
+                    "joindre les secours par SMS si on ne peut pas parler.",
+                    "commander une pizza.",
+                    "connaître la météo."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le 114 sert aux personnes sourdes ou malentendantes, ou à quelqu’un qui ne peut pas parler."
+        }
+    ]
+}

@@ -1,0 +1,151 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-besoins-des-vegetaux-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Une plante verte a-t-elle besoin de ces éléments pour vivre et grandir ?",
+                "elements": [
+                    "la lumière",
+                    "du sucre en poudre",
+                    "l’eau",
+                    "de la musique",
+                    "les sels minéraux du sol",
+                    "l’air"
+                ],
+                "categories": [
+                    "Elle en a besoin",
+                    "Elle n’en a pas besoin"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "explication": "Avec la lumière, l’eau, l’air et les sels minéraux, la plante fabrique sa propre matière."
+        },
+        {
+            "ref": "sciences-besoins-des-vegetaux-02",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "L’expérience des haricots",
+                "texte": "Lou fait germer des haricots dans deux pots identiques, avec la même terre et la même quantité d’eau.\n\nElle met le pot A près de la fenêtre et le pot B dans un placard fermé.\n\nAu bout de deux semaines, les plants du pot A sont verts et bien droits. Ceux du pot B sont jaunes, longs et fragiles.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Quelle est la seule différence entre les deux pots ?",
+                        "choix": [
+                            "la lumière",
+                            "l’eau",
+                            "la terre"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Quelle hypothèse Lou testait-elle ?",
+                        "choix": [
+                            "Les plantes ont besoin de terre.",
+                            "Les plantes ont besoin de musique.",
+                            "Les plantes ont besoin de lumière pour bien pousser."
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "L’expérience montre que la lumière est nécessaire à la plante pour rester verte et solide."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 0
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "valeur": true
+                    }
+                ]
+            },
+            "explication": "Pour tester un facteur, on ne change qu’une seule chose entre les deux expériences."
+        },
+        {
+            "ref": "sciences-besoins-des-vegetaux-03",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Les plantes fabriquent leur propre matière grâce à la lumière."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Contrairement aux animaux, elles n’ont pas besoin de manger d’autres êtres vivants."
+        },
+        {
+            "ref": "sciences-besoins-des-vegetaux-04",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pour savoir si une plante a besoin d’eau, quelle expérience faire ?",
+                "choix": [
+                    "Deux plantes identiques à la lumière, l’une arrosée, l’autre non.",
+                    "Une plante arrosée à la lumière et une plante sèche dans le noir.",
+                    "Une seule plante qu’on arrose beaucoup."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On ne fait varier qu’un seul facteur à la fois."
+        },
+        {
+            "ref": "sciences-besoins-des-vegetaux-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Par où la plante absorbe-t-elle l’eau du sol ?",
+                "choix": [
+                    "par ses racines",
+                    "par ses fleurs",
+                    "par ses fruits"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les racines puisent l’eau et les sels minéraux."
+        },
+        {
+            "ref": "sciences-besoins-des-vegetaux-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce qu’une hypothèse ?",
+                "choix": [
+                    "un résultat certain",
+                    "un instrument de mesure",
+                    "une idée qu’on veut vérifier par une expérience"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "On teste l’hypothèse, puis on conclut."
+        }
+    ]
+}

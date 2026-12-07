@@ -1,0 +1,149 @@
+{
+    "exercices": [
+        {
+            "ref": "emc-civisme-numerique-01",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "En ligne, on peut dire des choses blessantes parce qu’on ne voit pas la personne."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Les règles de respect sont les mêmes en ligne et hors ligne : derrière l’écran, il y a une vraie personne."
+        },
+        {
+            "ref": "emc-civisme-numerique-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un inconnu te demande ton adresse dans un jeu en ligne. Que fais-tu ?",
+                "choix": [
+                    "Je lui donne, il a l’air gentil.",
+                    "Je ne réponds pas et j’en parle à un adulte.",
+                    "Je lui donne seulement le nom de ma ville et de mon école."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On ne donne jamais d’informations personnelles à un inconnu."
+        },
+        {
+            "ref": "emc-civisme-numerique-03",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces informations sont-elles personnelles ? (à garder pour soi en ligne)",
+                "elements": [
+                    "mon adresse",
+                    "mon livre préféré",
+                    "mon mot de passe",
+                    "mon sport favori",
+                    "le nom de mon école",
+                    "mon avis sur un film",
+                    "mon numéro de téléphone"
+                ],
+                "categories": [
+                    "À garder pour moi",
+                    "Je peux en parler"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ]
+            },
+            "explication": "Les informations qui permettent de te retrouver ou d’entrer dans tes comptes doivent rester secrètes."
+        },
+        {
+            "ref": "emc-civisme-numerique-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « vérifier la source » d’une information ?",
+                "choix": [
+                    "Regarder si l’image est jolie.",
+                    "Compter le nombre de « j’aime ».",
+                    "Chercher qui l’a écrite et si on peut lui faire confiance."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Une information sérieuse dit d’où elle vient : un journal, un spécialiste, un site officiel."
+        },
+        {
+            "ref": "emc-civisme-numerique-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une photo très partagée sur Internet est forcément vraie."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Une image peut être retouchée, inventée ou sortie de son contexte, même si des milliers de gens la partagent."
+        },
+        {
+            "ref": "emc-civisme-numerique-06",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Avant de publier une photo d’un ami, que faut-il faire ?",
+                "choix": [
+                    "Rien, c’est mon téléphone.",
+                    "Lui demander son accord.",
+                    "La retoucher pour qu’il soit plus beau."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Chacun a le droit de décider de ce qu’on montre de lui : c’est le droit à l’image."
+        },
+        {
+            "ref": "emc-civisme-numerique-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que la sobriété numérique ?",
+                "choix": [
+                    "Ne jamais utiliser d’ordinateur.",
+                    "Avoir le téléphone le plus récent.",
+                    "Utiliser les écrans et Internet sans excès, car ils consomment de l’énergie."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les vidéos et les serveurs consomment beaucoup d’électricité, même invisibles."
+        },
+        {
+            "ref": "emc-civisme-numerique-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le droit à la déconnexion, c’est pouvoir couper ses écrans et ne pas répondre tout de suite aux messages."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Se déconnecter permet de se reposer, de jouer, de lire et de mieux dormir."
+        }
+    ]
+}

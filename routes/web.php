@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ImageDessinController;
 use Illuminate\Support\Facades\Route;
 
 // Espace enfant : choix du profil puis PIN.
@@ -11,4 +12,8 @@ Route::middleware('enfant')->group(function () {
     Route::livewire('/seances/{practiceSession}', 'pages::seance')->name('enfant.seance');
     Route::livewire('/seances/{practiceSession}/bilan', 'pages::bilan')->name('enfant.bilan');
     Route::livewire('/progression', 'pages::progression')->name('enfant.progression');
+    Route::livewire('/dessins', 'pages::dessins')->name('enfant.dessins');
 });
+
+// Image d'un dessin libre : l'enfant qui l'a dessiné ou son parent (vérifié dans le contrôleur).
+Route::get('/dessins/{drawing}/image', ImageDessinController::class)->name('dessins.image');

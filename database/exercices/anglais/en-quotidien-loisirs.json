@@ -1,0 +1,175 @@
+{
+    "exercices": [
+        {
+            "ref": "en-quotidien-loisirs-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque activité à sa traduction.",
+                "gauche": [
+                    "get up",
+                    "have breakfast",
+                    "go to school",
+                    "brush my teeth",
+                    "go to bed"
+                ],
+                "droite": [
+                    "se lever",
+                    "prendre le petit-déjeuner",
+                    "aller à l’école",
+                    "me brosser les dents",
+                    "aller au lit"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Ce sont des verbes du quotidien : on les utilise pour raconter sa journée."
+        },
+        {
+            "ref": "en-quotidien-loisirs-02",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque loisir à sa traduction.",
+                "gauche": [
+                    "play football",
+                    "swim",
+                    "ride a bike",
+                    "read",
+                    "dance",
+                    "play the piano"
+                ],
+                "droite": [
+                    "jouer au football",
+                    "nager",
+                    "faire du vélo",
+                    "lire",
+                    "danser",
+                    "jouer du piano"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Play + sport (play football), mais play the + instrument (play the piano)."
+        },
+        {
+            "ref": "en-quotidien-loisirs-03",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets la journée de Max dans l’ordre.",
+                "elements": [
+                    "I get up.",
+                    "I have breakfast.",
+                    "I go to school.",
+                    "I have dinner.",
+                    "I go to bed."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Get up le matin, go to bed le soir."
+        },
+        {
+            "ref": "en-quotidien-loisirs-04",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "On Saturday, I play tennis with my dad.",
+                "langue": "en-GB",
+                "question": "Que fait l’enfant le samedi ?",
+                "choix": [
+                    "du tennis",
+                    "du football",
+                    "de la natation"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Play tennis = jouer au tennis."
+        },
+        {
+            "ref": "en-quotidien-loisirs-05",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I go swimming on Wednesday.",
+                "langue": "en-GB",
+                "question": "Quand va-t-il nager ?",
+                "choix": [
+                    "le lundi",
+                    "le mercredi",
+                    "le dimanche"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Wednesday = mercredi."
+        },
+        {
+            "ref": "en-quotidien-loisirs-06",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « I watch TV after school » ?",
+                "choix": [
+                    "Je joue après l’école.",
+                    "Je regarde la télé après l’école.",
+                    "Je lis avant l’école."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Watch = regarder, after = après."
+        },
+        {
+            "ref": "en-quotidien-loisirs-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « Every day, I walk to school » ?",
+                "choix": [
+                    "Parfois, je vais à l’école en bus.",
+                    "Tous les jours, je vais à l’école à pied.",
+                    "Aujourd’hui, je ne vais pas à l’école."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Every day = tous les jours ; walk = marcher."
+        }
+    ]
+}

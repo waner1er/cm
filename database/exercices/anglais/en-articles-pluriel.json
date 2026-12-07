@@ -1,0 +1,177 @@
+{
+    "exercices": [
+        {
+            "ref": "en-articles-pluriel-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Complète : « I’ve got ___ apple. »",
+                "choix": [
+                    "a",
+                    "two",
+                    "an"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "On met an devant un mot qui commence par une voyelle (a, e, i, o, u).",
+            "indice": "Apple commence par une voyelle."
+        },
+        {
+            "ref": "en-articles-pluriel-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Complète : « I’ve got ___ banana. »",
+                "choix": [
+                    "a",
+                    "an",
+                    "three"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Banana commence par une consonne : a."
+        },
+        {
+            "ref": "en-articles-pluriel-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le pluriel de « cat » ?",
+                "choix": [
+                    "cates",
+                    "cats",
+                    "cat"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On ajoute -s : cats."
+        },
+        {
+            "ref": "en-articles-pluriel-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le pluriel de « box » ?",
+                "choix": [
+                    "boxes",
+                    "boxs",
+                    "box"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Après x, s, sh, ch, on ajoute -es : boxes."
+        },
+        {
+            "ref": "en-articles-pluriel-05",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel est le pluriel de « child » ?",
+                "choix": [
+                    "childs",
+                    "childes",
+                    "children"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Child → children est un pluriel irrégulier, comme man → men."
+        },
+        {
+            "ref": "en-articles-pluriel-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Look at ___ bird, over there in the tree!",
+                "consigne": "L’oiseau est loin. Complète.",
+                "choix": [
+                    [
+                        "that",
+                        "this",
+                        "these"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "that"
+                    ]
+                ]
+            },
+            "explication": "This = ce…ci (près), that = ce…là (loin)."
+        },
+        {
+            "ref": "en-articles-pluriel-07",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "___ pencils are mine, here in my hand.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "These",
+                        "This",
+                        "That"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "These"
+                    ]
+                ]
+            },
+            "explication": "These = ces (près, au pluriel) ; those = ces (loin)."
+        },
+        {
+            "ref": "en-articles-pluriel-08",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces mots : singulier ou pluriel ?",
+                "elements": [
+                    "a dog",
+                    "two dogs",
+                    "this book",
+                    "these books",
+                    "one foot",
+                    "feet"
+                ],
+                "categories": [
+                    "Singulier",
+                    "Pluriel"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Foot → feet est un pluriel irrégulier (le pied, les pieds)."
+        }
+    ]
+}

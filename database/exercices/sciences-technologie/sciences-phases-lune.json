@@ -1,0 +1,111 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-phases-lune-01",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets les phases de la Lune dans l’ordre, à partir de la nouvelle lune.",
+                "elements": [
+                    "nouvelle lune",
+                    "premier croissant",
+                    "premier quartier",
+                    "pleine lune",
+                    "dernier quartier",
+                    "dernier croissant"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "La Lune grossit (croissante) jusqu’à la pleine lune, puis diminue (décroissante)."
+        },
+        {
+            "ref": "sciences-phases-lune-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien de temps dure un cycle complet de la Lune (une lunaison) ?",
+                "choix": [
+                    "24 heures",
+                    "environ 29 jours et demi",
+                    "une année"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "C’est à peu près un mois : le mot « mois » vient de la Lune."
+        },
+        {
+            "ref": "sciences-phases-lune-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "La Lune produit sa propre lumière, comme le Soleil."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "La Lune est éclairée par le Soleil ; on voit la partie éclairée qui est tournée vers nous."
+        },
+        {
+            "ref": "sciences-phases-lune-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s’appelle la phase où l’on ne voit pas du tout la Lune ?",
+                "choix": [
+                    "la pleine lune",
+                    "la nouvelle lune",
+                    "le premier quartier"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "À la nouvelle lune, la face éclairée n’est pas tournée vers la Terre."
+        },
+        {
+            "ref": "sciences-phases-lune-05",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "La Lune a la forme d’un C. Est-elle croissante ou décroissante ?",
+                "choix": [
+                    "croissante",
+                    "décroissante"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "En France, « la Lune est menteuse » : un C veut dire qu’elle décroît, un D qu’elle croît."
+        },
+        {
+            "ref": "sciences-phases-lune-06",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "On voit toujours la même face de la Lune depuis la Terre."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "La Lune tourne sur elle-même à la même vitesse qu’elle tourne autour de la Terre."
+        }
+    ]
+}

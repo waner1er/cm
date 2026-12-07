@@ -1,0 +1,165 @@
+{
+    "exercices": [
+        {
+            "ref": "en-phrase-negative-connecteurs-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle phrase est négative ?",
+                "choix": [
+                    "I don’t like milk.",
+                    "I like milk.",
+                    "I love milk."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Don’t (do not) marque la négation."
+        },
+        {
+            "ref": "en-phrase-negative-connecteurs-02",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets à la forme négative : « I am hungry. »",
+                "choix": [
+                    "I don’t hungry.",
+                    "I’m not hungry.",
+                    "I amn’t hungry."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Avec am, is, are, on ajoute not : I’m not."
+        },
+        {
+            "ref": "en-phrase-negative-connecteurs-03",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Mets à la forme négative : « She likes cats. »",
+                "choix": [
+                    "She doesn’t like cats.",
+                    "She don’t likes cats.",
+                    "She not likes cats."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Avec he, she, it, on utilise doesn’t, et like perd son -s."
+        },
+        {
+            "ref": "en-phrase-negative-connecteurs-04",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces phrases : affirmatives ou négatives ?",
+                "elements": [
+                    "I’ve got a cat.",
+                    "I haven’t got a cat.",
+                    "He can swim.",
+                    "He can’t swim.",
+                    "We like pizza.",
+                    "We don’t like pizza."
+                ],
+                "categories": [
+                    "Affirmative",
+                    "Négative"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Not, n’t, don’t, can’t, haven’t marquent la négation."
+        },
+        {
+            "ref": "en-phrase-negative-connecteurs-05",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I like apples ___ bananas.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "and",
+                        "or",
+                        "but"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "and"
+                    ]
+                ]
+            },
+            "explication": "And = et."
+        },
+        {
+            "ref": "en-phrase-negative-connecteurs-06",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Do you want tea ___ milk?",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "or",
+                        "and",
+                        "but"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "or"
+                    ]
+                ]
+            },
+            "explication": "Or = ou : on doit choisir."
+        },
+        {
+            "ref": "en-phrase-negative-connecteurs-07",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I like dogs, ___ I don’t like cats.",
+                "consigne": "Complète.",
+                "choix": [
+                    [
+                        "but",
+                        "and",
+                        "or"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "but"
+                    ]
+                ]
+            },
+            "explication": "But = mais : il introduit une opposition."
+        }
+    ]
+}

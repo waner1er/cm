@@ -55,6 +55,16 @@ class SaisieCourte implements ExerciseType
         return trim((string) ($answer['texte'] ?? '')) !== '';
     }
 
+    public function reglesReponse(): array
+    {
+        return ['texte' => ['nullable', 'string', 'max:200']];
+    }
+
+    public function reponseLisible(array $payload, array $answer): string
+    {
+        return filled($answer['texte'] ?? null) ? (string) $answer['texte'] : '—';
+    }
+
     public function component(): string
     {
         return 'exercices.saisie-courte';

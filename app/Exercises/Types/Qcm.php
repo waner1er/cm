@@ -55,6 +55,16 @@ class Qcm implements ExerciseType
         return isset($answer['index']) && array_key_exists((int) $answer['index'], $payload['choix']);
     }
 
+    public function reglesReponse(): array
+    {
+        return ['index' => ['nullable', 'integer']];
+    }
+
+    public function reponseLisible(array $payload, array $answer): string
+    {
+        return isset($answer['index']) ? (string) ($payload['choix'][(int) $answer['index']] ?? '—') : '—';
+    }
+
     public function component(): string
     {
         return 'exercices.qcm';

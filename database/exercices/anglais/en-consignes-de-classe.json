@@ -1,0 +1,186 @@
+{
+    "exercices": [
+        {
+            "ref": "en-consignes-de-classe-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque consigne à sa traduction.",
+                "gauche": [
+                    "Listen!",
+                    "Look!",
+                    "Sit down!",
+                    "Stand up!",
+                    "Open your book!",
+                    "Be quiet!"
+                ],
+                "droite": [
+                    "Écoute !",
+                    "Regarde !",
+                    "Assieds-toi !",
+                    "Lève-toi !",
+                    "Ouvre ton livre !",
+                    "Silence !"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Ces consignes sont à l’impératif : le verbe est au début, sans sujet."
+        },
+        {
+            "ref": "en-consignes-de-classe-02",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Close your book, please.",
+                "langue": "en-GB",
+                "question": "Que dois-tu faire ?",
+                "choix": [
+                    "Ouvrir mon livre.",
+                    "Fermer mon livre.",
+                    "Lire mon livre."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Close = fermer, book = livre."
+        },
+        {
+            "ref": "en-consignes-de-classe-03",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Stand up!",
+                "langue": "en-GB",
+                "question": "Que dois-tu faire ?",
+                "choix": [
+                    "M’asseoir.",
+                    "Écouter.",
+                    "Me lever."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Stand up = lève-toi."
+        },
+        {
+            "ref": "en-consignes-de-classe-04",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Take your pencil and write your name.",
+                "langue": "en-GB",
+                "question": "Que dois-tu faire ?",
+                "choix": [
+                    "Prendre mon crayon et écrire mon nom.",
+                    "Prendre ma gomme et effacer.",
+                    "Ranger mon crayon."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Take = prendre, pencil = crayon, write = écrire."
+        },
+        {
+            "ref": "en-consignes-de-classe-05",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Tu n’as pas compris. Que dis-tu ?",
+                "choix": [
+                    "Can you repeat, please?",
+                    "I understand.",
+                    "Sit down, please."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Can you repeat, please? = Peux-tu répéter, s’il te plaît ?"
+        },
+        {
+            "ref": "en-consignes-de-classe-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment demander ce que veut dire un mot ?",
+                "choix": [
+                    "How are you?",
+                    "What does it mean?",
+                    "What’s your name?"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "What does it mean? = Qu’est-ce que ça veut dire ?"
+        },
+        {
+            "ref": "en-consignes-de-classe-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « I don’t understand » ?",
+                "choix": [
+                    "Je ne sais pas.",
+                    "Je n’entends pas.",
+                    "Je ne comprends pas."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Understand = comprendre."
+        },
+        {
+            "ref": "en-consignes-de-classe-08",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces consignes : que fais-tu avec ton corps, que fais-tu avec ton livre ?",
+                "elements": [
+                    "Stand up",
+                    "Open your book",
+                    "Sit down",
+                    "Close your book",
+                    "Raise your hand",
+                    "Read page ten"
+                ],
+                "categories": [
+                    "Avec mon corps",
+                    "Avec mon livre"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Raise your hand = lève la main ; read = lis."
+        }
+    ]
+}

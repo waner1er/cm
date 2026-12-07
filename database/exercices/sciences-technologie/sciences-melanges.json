@@ -1,0 +1,152 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-melanges-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces mélanges sont-ils homogènes ou hétérogènes ?",
+                "elements": [
+                    "de l’eau salée",
+                    "de l’eau et du sable",
+                    "du sirop dilué dans l’eau",
+                    "de l’eau et de l’huile",
+                    "du lait",
+                    "de la terre et des cailloux"
+                ],
+                "categories": [
+                    "Homogène (on ne distingue pas les constituants)",
+                    "Hétérogène (on voit plusieurs constituants)"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Dans un mélange homogène, on ne voit qu’une seule chose ; dans un mélange hétérogène, on distingue plusieurs constituants."
+        },
+        {
+            "ref": "sciences-melanges-02",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque mélange à la méthode qui permet de le séparer.",
+                "gauche": [
+                    "du sable et des cailloux",
+                    "de l’eau boueuse qu’on laisse reposer",
+                    "de l’eau et du café moulu"
+                ],
+                "droite": [
+                    "le tamisage",
+                    "la décantation",
+                    "la filtration"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "Le tamis retient les gros grains ; en décantant, les particules tombent au fond ; le filtre retient les petits grains solides."
+        },
+        {
+            "ref": "sciences-melanges-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que fait-on quand on décante de l’eau boueuse ?",
+                "choix": [
+                    "On la laisse reposer : la terre tombe au fond.",
+                    "On la fait bouillir.",
+                    "On la secoue très fort."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les particules plus lourdes se déposent au fond du récipient."
+        },
+        {
+            "ref": "sciences-melanges-04",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Peut-on séparer le sel de l’eau salée avec un filtre ?",
+                "choix": [
+                    "Oui, le filtre retient le sel.",
+                    "Non, le sel dissous passe à travers le filtre.",
+                    "Oui, si on filtre deux fois."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Pour récupérer le sel, il faut faire évaporer l’eau, comme dans les marais salants."
+        },
+        {
+            "ref": "sciences-melanges-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "L’eau et l’huile forment un mélange hétérogène."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "L’huile reste au-dessus de l’eau : on voit les deux liquides."
+        },
+        {
+            "ref": "sciences-melanges-06",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel objet de cuisine sert de tamis ?",
+                "choix": [
+                    "une passoire",
+                    "une cuillère",
+                    "un verre"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La passoire laisse passer l’eau et retient les pâtes."
+        },
+        {
+            "ref": "sciences-melanges-07",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre les étapes pour obtenir de l’eau claire à partir d’eau boueuse avec des cailloux.",
+                "elements": [
+                    "Tamiser pour enlever les cailloux.",
+                    "Laisser reposer (décantation).",
+                    "Filtrer l’eau du dessus."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "On sépare d’abord les plus gros éléments, puis les plus fins."
+        }
+    ]
+}

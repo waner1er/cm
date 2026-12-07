@@ -57,7 +57,7 @@ it('propose de s’entraîner sur une notion de calcul qui a un générateur, m�
     enTantQueEnfant($this->enfant)
         ->test('pages::matiere', ['subject' => $this->matiere])
         ->assertSeeHtml('wire:click="entrainer('.$calcul->id.')"')
-        ->assertSee('Calculs à volonté');
+        ->assertSee('Exercices à volonté');
 });
 
 it('complète par le générateur une séance qui prend au plus la moitié d’exercices rédigés', function () {
@@ -92,15 +92,18 @@ it('déroule une séance complète jusqu’au bilan', function () {
         ->test('pages::seance', ['practiceSession' => $seance])
         ->assertSee('Exercice 1 sur 3')
         ->assertSee('Combien font 6 × 7 ?')
+        ->assertSeeHtml('data-humeur="neutre"')
         ->set('reponse.index', 0)
         ->call('valider')
         ->assertSee('Exact !')
+        ->assertSeeHtml('data-humeur="succes"')
         ->assertSee('6 × 7 = 42.')
         ->call('suivant')
         ->assertSee('Exercice 2 sur 3')
         ->set('reponse.valeur', '0')
         ->call('valider')
         ->assertSee('C’était vrai.')
+        ->assertSeeHtml('data-humeur="erreur"')
         ->assertSee('Le Soleil produit sa propre lumière.')
         ->call('suivant')
         ->call('afficherIndice')
@@ -178,4 +181,126 @@ it('renvoie vers la séance tant qu’elle n’est pas terminée', function () {
     enTantQueEnfant($this->enfant)
         ->test('pages::bilan', ['practiceSession' => $seance])
         ->assertRedirect(route('enfant.seance', $seance));
+});
+
+it('corrige les exercices à glisser-déposer : catégories, ordre et appariement', function () {
+    $categories = Exercise::factory()->classement()->for($this->notion)->create();
+    $ordre = Exercise::factory()->classementOrdre()->for($this->notion)->create();
+    $appariement = Exercise::factory()->appariement()->for($this->notion)->create();
+    $seance = PracticeSession::factory()->for($this->enfant)->for($this->matiere)->create([
+        'exercices' => [$categories->id, $ordre->id, $appariement->id],
+    ]);
+
+    enTantQueEnfant($this->enfant)
+        ->test('pages::seance', ['practiceSession' => $seance])
+        ->assertSeeHtml('x-data="glisserDeposer({ modele: \'reponse\' })"')
+        ->assertSeeHtml('data-cible="categories.1"')
+        ->set('reponse.categories', [[0, 2], [1, 3]])
+        ->call('valider')
+        ->assertSee('Exact !')
+        ->assertDontSeeHtml('glisserDeposer')
+        ->call('suivant')
+        ->assertSeeHtml('data-cible="ordre"')
+        ->set('reponse.ordre', [1, 0, 2])
+        ->call('valider')
+        ->assertSee('Le bon ordre : 1 099 → 1 909 → 9 011.')
+        ->call('suivant')
+        ->assertSeeHtml('data-cible="paires.0"')
+        ->set('reponse.paires', [1, null])
+        ->call('valider')
+        ->assertSee('Réponds avant de valider.')
+        ->set('reponse.paires', [1, 0])
+        ->call('valider')
+        ->assertSee('Exact !');
+
+    $tentatives = $seance->attempts()->orderBy('id')->get();
+    expect($tentatives->pluck('correct')->all())->toBe([true, false, true])
+        ->and($tentatives[0]->reponse)->toBe(['categories' => [[0, 2], [1, 3]]])
+        ->and($tentatives[1]->score)->toBe(0.5)
+        ->and($tentatives[2]->reponseLisible())->toBe('dog → chien · cat → chat');
+});
+
+it('corrige les droites graduées, opérations posées, tableaux, écoutes et lectures', function () {
+    $types = ['droiteGraduee', 'calculPose', 'conjugaisonTableau', 'ecoute', 'lectureComprehension'];
+    $exercices = collect($types)->map(fn (string $etat): Exercise => Exercise::factory()->{$etat}()->for($this->notion)->create());
+    $seance = PracticeSession::factory()->for($this->enfant)->for($this->matiere)->create(['exercices' => $exercices->pluck('id')->all()]);
+
+    enTantQueEnfant($this->enfant)
+        ->test('pages::seance', ['practiceSession' => $seance])
+        ->assertSeeHtml('x-data="droiteGraduee(')
+        ->set('reponse.valeur', 0.75)
+        ->call('valider')
+        ->assertSee('Exact !')
+        ->call('suivant')
+        ->set('reponse.resultat', [1 => '1', 2 => '8', 3 => '0', 4 => '2'])
+        ->call('valider')
+        ->assertSee('3 case(s) juste(s) sur 4. 1 234 + 567 = 1 801.')
+        ->call('suivant')
+        ->set('reponse.formes', ['je suis', 'sommes'])
+        ->call('valider')
+        ->assertSee('Exact !')
+        ->call('suivant')
+        ->assertDontSee('Texte entendu')
+        ->set('reponse.index', 1)
+        ->call('valider')
+        ->assertSee('Texte entendu')
+        ->call('suivant')
+        ->set('reponse.questions.0.index', 1)
+        ->call('valider')
+        ->assertSee('Réponds avant de valider.')
+        ->assertSeeHtml('data-humeur="surprise"')
+        ->set('reponse.questions.1.texte', 'dans le poulailler')
+        ->call('valider')
+        ->assertSee('Exact !');
+
+    expect($seance->attempts()->orderBy('id')->pluck('score')->all())->toBe([1.0, 0.75, 1.0, 1.0, 1.0])
+        ->and($seance->attempts()->latest('id')->first()->reponseLisible())->toBe('1. le renard · 2. dans le poulailler');
+});
+
+it('corrige une figure de géométrie et la redessine avec les lettres des sommets', function () {
+    $exercice = Exercise::factory()->geometrieGuidee()->for($this->notion)->create();
+    $seance = PracticeSession::factory()->for($this->enfant)->for($this->matiere)->create(['exercices' => [$exercice->id]]);
+    $rectangle = [
+        ['type' => 'segment', 'a' => [1, 1], 'b' => [4, 1]],
+        ['type' => 'segment', 'a' => [4, 1], 'b' => [4, 3]],
+        ['type' => 'segment', 'a' => [4, 3], 'b' => [1, 3]],
+        ['type' => 'segment', 'a' => [1, 3], 'b' => [1, 1]],
+    ];
+
+    enTantQueEnfant($this->enfant)
+        ->test('pages::seance', ['practiceSession' => $seance])
+        ->assertSeeHtml('x-data="geometrie(')
+        ->call('valider')
+        ->assertSee('Réponds avant de valider.')
+        ->set('reponse.objets', $rectangle)
+        ->call('valider')
+        ->assertSee('Tes côtés n’ont pas tous la même longueur : AB = 3 carreaux, BC = 2 carreaux')
+        ->assertDontSeeHtml('x-data="geometrie(')
+        ->assertSeeHtml('>C</text>');
+
+    expect($seance->attempts()->sole())
+        ->score->toBe(0.5)
+        ->reponseLisible()->toBe('4 segments');
+});
+
+it('corrige des étiquettes posées sur une carte et montre leur bonne place', function () {
+    $exercice = Exercise::factory()->carteZones()->for($this->notion)->create();
+    $seance = PracticeSession::factory()->for($this->enfant)->for($this->matiere)->create(['exercices' => [$exercice->id]]);
+
+    enTantQueEnfant($this->enfant)
+        ->test('pages::seance', ['practiceSession' => $seance])
+        ->assertSeeHtml('x-data="zonesSvg(')
+        ->assertSeeHtml('data-zone="afrique" tabindex="0" role="button"')
+        ->set('reponse.placements', ['afrique', 'europe', null])
+        ->call('valider')
+        ->assertSee('Réponds avant de valider.')
+        ->set('reponse.placements', ['afrique', 'europe', 'asie'])
+        ->call('valider')
+        ->assertSee('1 sur 3. « Asie » et « Europe » ne sont pas à la bonne place.')
+        ->assertSeeHtml('data-zone="afrique" data-etat="juste"')
+        ->assertSeeHtml('data-zone="asie" data-etat="manque"');
+
+    expect($seance->attempts()->sole())
+        ->score->toEqualWithDelta(1 / 3, 0.001)
+        ->reponseLisible()->toBe('Afrique → l’Afrique · Asie → l’Europe · Europe → l’Asie');
 });

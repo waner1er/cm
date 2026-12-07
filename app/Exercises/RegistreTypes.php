@@ -3,8 +3,19 @@
 namespace App\Exercises;
 
 use App\Exercises\Contracts\ExerciseType;
+use App\Exercises\Types\Appariement;
+use App\Exercises\Types\CalculPose;
+use App\Exercises\Types\CarteZones;
+use App\Exercises\Types\Classement;
+use App\Exercises\Types\ConjugaisonTableau;
+use App\Exercises\Types\DessinLibre;
+use App\Exercises\Types\DroiteGraduee;
+use App\Exercises\Types\Ecoute;
+use App\Exercises\Types\GeometrieGuidee;
+use App\Exercises\Types\LectureComprehension;
 use App\Exercises\Types\Qcm;
 use App\Exercises\Types\SaisieCourte;
+use App\Exercises\Types\SchemaALegender;
 use App\Exercises\Types\TexteATrous;
 use App\Exercises\Types\VraiFaux;
 use Illuminate\Support\Facades\Validator;
@@ -23,6 +34,17 @@ class RegistreTypes
         VraiFaux::class,
         SaisieCourte::class,
         TexteATrous::class,
+        Classement::class,
+        Appariement::class,
+        DroiteGraduee::class,
+        CalculPose::class,
+        ConjugaisonTableau::class,
+        Ecoute::class,
+        LectureComprehension::class,
+        GeometrieGuidee::class,
+        CarteZones::class,
+        SchemaALegender::class,
+        DessinLibre::class,
     ];
 
     /**

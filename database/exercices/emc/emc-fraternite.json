@@ -1,0 +1,134 @@
+{
+    "exercices": [
+        {
+            "ref": "emc-fraternite-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la devise de la République française ?",
+                "choix": [
+                    "Liberté, Égalité, Fraternité",
+                    "Travail, Famille, Patrie",
+                    "Paix, Amour, Joie"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "On peut la lire sur les mairies et les écoles."
+        },
+        {
+            "ref": "emc-fraternite-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « fraternité » ?",
+                "choix": [
+                    "Se sentir solidaire des autres, comme des frères et des sœurs.",
+                    "Avoir beaucoup de frères.",
+                    "Ne penser qu’à soi."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La fraternité, c’est le lien qui pousse à s’entraider."
+        },
+        {
+            "ref": "emc-fraternite-03",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces comportements sont-ils altruistes ou égoïstes ?",
+                "elements": [
+                    "prêter sa gomme",
+                    "garder tous les ballons pour soi",
+                    "aider un camarade à comprendre la leçon",
+                    "refuser de partager son goûter alors qu’un ami n’en a pas",
+                    "consoler quelqu’un qui pleure",
+                    "se servir en premier et prendre la plus grosse part"
+                ],
+                "categories": [
+                    "Altruiste",
+                    "Égoïste"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "L’altruiste pense aux autres ; l’égoïste ne pense qu’à lui."
+        },
+        {
+            "ref": "emc-fraternite-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lequel de ces gestes est un geste de fraternité ?",
+                "choix": [
+                    "Acheter un jouet pour soi.",
+                    "Garder ses vieux jouets dans un carton.",
+                    "Participer à une collecte de jouets pour des enfants qui n’en ont pas."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les associations organisent souvent des collectes : c’est la solidarité."
+        },
+        {
+            "ref": "emc-fraternite-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "La fraternité est écrite dans la devise de la République."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Liberté, Égalité, Fraternité."
+        },
+        {
+            "ref": "emc-fraternite-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « altruiste » ?",
+                "choix": [
+                    "Qui pense surtout à lui.",
+                    "Qui aime le sport.",
+                    "Qui pense aux autres et les aide."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Alter veut dire « autre » en latin."
+        },
+        {
+            "ref": "emc-fraternite-07",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Être fraternel, c’est aider seulement ses amis."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "La fraternité concerne aussi les gens qu’on ne connaît pas."
+        }
+    ]
+}

@@ -120,6 +120,129 @@
                 "index": 0
             },
             "explication": "La corvée est due au seigneur ; la dîme est une part des récoltes donnée à l’Église."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-07",
+            "type": "droite_graduee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Place la fin du Moyen Âge (1492) sur la frise.",
+                "min": 400,
+                "max": 1600,
+                "pas": 100,
+                "etiquettes": [
+                    400,
+                    1000,
+                    1600
+                ],
+                "precision": 4
+            },
+            "solution": {
+                "valeur": 1492,
+                "tolerance": 12
+            },
+            "explication": "Le Moyen Âge va de 476 à 1492, l’année où Christophe Colomb arrive en Amérique."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-08",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque partie du château à son rôle.",
+                "gauche": [
+                    "le donjon",
+                    "les douves",
+                    "le pont-levis",
+                    "les créneaux",
+                    "la basse-cour"
+                ],
+                "droite": [
+                    "la tour la plus haute, dernier refuge",
+                    "un fossé rempli d’eau",
+                    "un pont qu’on relève pour fermer l’entrée",
+                    "les ouvertures en haut des murs pour se protéger en tirant",
+                    "la cour où vivent les serviteurs et les animaux"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Chaque partie du château fort sert à le défendre ou à y vivre."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-09",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces éléments servent-ils à défendre le château ou à y vivre ?",
+                "elements": [
+                    "les douves",
+                    "la grande salle",
+                    "le pont-levis",
+                    "la cuisine",
+                    "les remparts",
+                    "la chapelle",
+                    "les meurtrières",
+                    "le puits"
+                ],
+                "categories": [
+                    "Se défendre",
+                    "Vivre"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Le château est à la fois une forteresse et la maison du seigneur."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-10",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi les châteaux forts sont-ils souvent construits en hauteur ?",
+                "choix": [
+                    "Pour avoir plus de soleil.",
+                    "Pour voir arriver l’ennemi de loin et être plus difficiles à attaquer.",
+                    "Parce que la terre y était moins chère."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Une colline ou un rocher donne un avantage aux défenseurs."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-11",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le château montre la puissance du seigneur à tous les habitants de la seigneurie."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "On le voit de loin : il rappelle qui commande les terres."
         }
     ]
 }

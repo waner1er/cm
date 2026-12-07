@@ -1,0 +1,189 @@
+{
+    "exercices": [
+        {
+            "ref": "en-emotions-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque émotion à sa traduction.",
+                "gauche": [
+                    "happy",
+                    "sad",
+                    "angry",
+                    "scared",
+                    "tired",
+                    "surprised"
+                ],
+                "droite": [
+                    "content",
+                    "triste",
+                    "en colère",
+                    "effrayé",
+                    "fatigué",
+                    "surpris"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Ces mots répondent à la question How are you? ou How do you feel?"
+        },
+        {
+            "ref": "en-emotions-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Tom pleure. Comment se sent-il ?",
+                "choix": [
+                    "He’s happy.",
+                    "He’s hungry.",
+                    "He’s sad."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Sad = triste."
+        },
+        {
+            "ref": "en-emotions-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lucy a gagné le match ! Que dit-elle ?",
+                "choix": [
+                    "I’m sad.",
+                    "I’m happy!",
+                    "I’m tired."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Happy = heureux, content."
+        },
+        {
+            "ref": "en-emotions-04",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Oh no! I’m so angry!",
+                "langue": "en-GB",
+                "question": "Comment se sent la personne ?",
+                "choix": [
+                    "contente",
+                    "en colère",
+                    "fatiguée"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Angry = en colère, et on l’entend à sa voix."
+        },
+        {
+            "ref": "en-emotions-05",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I’m tired. I want to sleep.",
+                "langue": "en-GB",
+                "question": "Comment se sent la personne ?",
+                "choix": [
+                    "fatiguée",
+                    "triste",
+                    "effrayée"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Tired = fatigué ; sleep = dormir."
+        },
+        {
+            "ref": "en-emotions-06",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque onomatopée à ce qu’elle exprime.",
+                "gauche": [
+                    "Wow!",
+                    "Yuck!",
+                    "Ouch!",
+                    "Oops!"
+                ],
+                "droite": [
+                    "l’admiration",
+                    "le dégoût",
+                    "la douleur",
+                    "une petite maladresse"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Les onomatopées anglaises ne sont pas toujours les mêmes qu’en français : ouch = aïe, oops = oups."
+        },
+        {
+            "ref": "en-emotions-07",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "— How are you today?\n— I’m ___, thank you!",
+                "consigne": "Complète la réponse pour dire que tu vas bien.",
+                "choix": [
+                    [
+                        "fine",
+                        "sad",
+                        "angry"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "fine"
+                    ]
+                ]
+            },
+            "explication": "I’m fine / great / good = je vais bien."
+        },
+        {
+            "ref": "en-emotions-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « I’m scared of spiders » ?",
+                "choix": [
+                    "J’adore les araignées.",
+                    "Je déteste les serpents.",
+                    "J’ai peur des araignées."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Scared = effrayé ; spiders = araignées."
+        }
+    ]
+}

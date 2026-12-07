@@ -1,0 +1,119 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-evolution-objets-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces objets pour s’éclairer du plus ancien au plus récent.",
+                "elements": [
+                    "la bougie",
+                    "la lampe à pétrole",
+                    "l’ampoule à filament",
+                    "la lampe LED"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Chaque nouvel objet éclaire mieux ou consomme moins."
+        },
+        {
+            "ref": "sciences-evolution-objets-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces téléphones du plus ancien au plus récent.",
+                "elements": [
+                    "le téléphone fixe à cadran",
+                    "le téléphone fixe à touches",
+                    "le téléphone portable à clapet",
+                    "le smartphone"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Le téléphone est devenu sans fil, puis un petit ordinateur."
+        },
+        {
+            "ref": "sciences-evolution-objets-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi les lampes LED ont-elles remplacé les ampoules à filament ?",
+                "choix": [
+                    "Elles sont plus jolies.",
+                    "Elles consomment beaucoup moins d’électricité.",
+                    "Elles éclairent moins."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le développement durable fait aussi évoluer les objets."
+        },
+        {
+            "ref": "sciences-evolution-objets-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pour écrire, quel objet a précédé le stylo à bille ?",
+                "choix": [
+                    "le clavier d’ordinateur",
+                    "la tablette tactile",
+                    "la plume trempée dans l’encre"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les élèves écrivaient à la plume avec un encrier jusque dans les années 1960."
+        },
+        {
+            "ref": "sciences-evolution-objets-05",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un même besoin (se déplacer, s’éclairer, communiquer) peut avoir des réponses différentes selon les époques et les pays."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "On peut se déplacer à cheval, à vélo, en train, en tuk-tuk…"
+        },
+        {
+            "ref": "sciences-evolution-objets-06",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel besoin satisfont à la fois la charrette, la bicyclette et la voiture ?",
+                "choix": [
+                    "se déplacer ou transporter",
+                    "s’éclairer",
+                    "communiquer"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ce sont des moyens de transport."
+        }
+    ]
+}

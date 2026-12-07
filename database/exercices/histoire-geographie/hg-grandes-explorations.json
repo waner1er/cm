@@ -1,0 +1,164 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-grandes-explorations-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque invention à son usage.",
+                "gauche": [
+                    "la boussole",
+                    "la caravelle",
+                    "l’astrolabe",
+                    "la carte (portulan)"
+                ],
+                "droite": [
+                    "indiquer le nord",
+                    "naviguer en haute mer",
+                    "se repérer grâce aux étoiles",
+                    "dessiner les côtes et les ports"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Ces outils permettent aux marins de s’éloigner des côtes."
+        },
+        {
+            "ref": "hg-grandes-explorations-02",
+            "type": "droite_graduee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Place 1492, l’arrivée de Christophe Colomb en Amérique, sur la frise.",
+                "min": 1400,
+                "max": 1600,
+                "pas": 10,
+                "etiquettes": [
+                    1400,
+                    1500,
+                    1600
+                ],
+                "precision": 1
+            },
+            "solution": {
+                "valeur": 1492,
+                "tolerance": 2
+            },
+            "explication": "En 1492, Christophe Colomb débarque en Amérique."
+        },
+        {
+            "ref": "hg-grandes-explorations-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Où Christophe Colomb pensait-il arriver en 1492 ?",
+                "choix": [
+                    "en Amérique",
+                    "aux Indes, en Asie",
+                    "en Afrique"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Il croyait faire le tour par l’ouest pour rejoindre l’Asie : c’est pour ça qu’il appelle les habitants « Indiens »."
+        },
+        {
+            "ref": "hg-grandes-explorations-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle expédition fait la première le tour du monde, de 1519 à 1522 ?",
+                "choix": [
+                    "celle de Magellan",
+                    "celle de Colomb",
+                    "celle de Vasco de Gama"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Magellan meurt en chemin ; quelques survivants rentrent en Espagne en 1522."
+        },
+        {
+            "ref": "hg-grandes-explorations-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Magellan est rentré en Espagne après son tour du monde."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Magellan meurt en 1521 aux Philippines ; Elcano termine le voyage."
+        },
+        {
+            "ref": "hg-grandes-explorations-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi les Européens partent-ils explorer le monde ?",
+                "choix": [
+                    "Pour trouver de l’or, des épices et de nouvelles routes de commerce.",
+                    "Pour faire du tourisme.",
+                    "Pour fuir une épidémie."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les épices d’Asie (poivre, cannelle) valaient très cher."
+        },
+        {
+            "ref": "hg-grandes-explorations-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qui finance le voyage de Christophe Colomb ?",
+                "choix": [
+                    "le roi de France",
+                    "le pape",
+                    "les rois d’Espagne"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Isabelle de Castille et Ferdinand d’Aragon."
+        },
+        {
+            "ref": "hg-grandes-explorations-08",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces voyages dans l’ordre chronologique.",
+                "elements": [
+                    "Colomb arrive en Amérique (1492)",
+                    "Vasco de Gama atteint l’Inde (1498)",
+                    "Départ de l’expédition de Magellan (1519)"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "1492, 1498, 1519."
+        }
+    ]
+}

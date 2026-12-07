@@ -107,6 +107,14 @@ it('signale un énoncé trop long sans bloquer l’import', function () {
     expect(Exercise::count())->toBe(1);
 });
 
+it('résume en une ligne l’énoncé des types qui n’ont pas de question', function (string $etat, string $enonce) {
+    expect(Exercise::factory()->{$etat}()->make()->enonce())->toBe($enonce);
+})->with([
+    'lecture (le texte n’est pas mesuré)' => ['lectureComprehension', 'Lecture : Le renard'],
+    'opération posée' => ['calculPose', 'Pose et calcule : 1 234 + 567'],
+    'conjugaison' => ['conjugaisonTableau', 'Conjugue « être » au présent'],
+]);
+
 it('n’écrase pas un exercice relu dans l’admin et pas encore exporté, sauf avec --forcer', function () {
     ecrireLot($this->dossier, 'maths-tables', [exerciceDeLot('maths-tables-01')]);
     $this->artisan('exercices:importer', ['chemin' => [$this->dossier]])->assertSuccessful();

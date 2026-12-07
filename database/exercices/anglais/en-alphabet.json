@@ -1,0 +1,162 @@
+{
+    "exercices": [
+        {
+            "ref": "en-alphabet-01",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "B",
+                "langue": "en-GB",
+                "question": "Quelle lettre as-tu entendue ?",
+                "choix": [
+                    "B",
+                    "P",
+                    "V"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La lettre B se prononce « bi »."
+        },
+        {
+            "ref": "en-alphabet-02",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "E",
+                "langue": "en-GB",
+                "question": "Quelle lettre as-tu entendue ?",
+                "choix": [
+                    "E",
+                    "I",
+                    "A"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "En anglais, la lettre E se prononce « i ».",
+            "indice": "Attention, les voyelles ne se prononcent pas comme en français."
+        },
+        {
+            "ref": "en-alphabet-03",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "I",
+                "langue": "en-GB",
+                "question": "Quelle lettre as-tu entendue ?",
+                "choix": [
+                    "E",
+                    "Y",
+                    "I"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "En anglais, la lettre I se prononce « aï »."
+        },
+        {
+            "ref": "en-alphabet-04",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "C, A, T",
+                "langue": "en-GB",
+                "question": "Écris le mot épelé."
+            },
+            "solution": {
+                "reponses": [
+                    "cat"
+                ]
+            },
+            "explication": "C-A-T : cat, le chat."
+        },
+        {
+            "ref": "en-alphabet-05",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "D, O, G",
+                "langue": "en-GB",
+                "question": "Écris le mot épelé."
+            },
+            "solution": {
+                "reponses": [
+                    "dog"
+                ]
+            },
+            "explication": "D-O-G : dog, le chien."
+        },
+        {
+            "ref": "en-alphabet-06",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "R, E, D",
+                "langue": "en-GB",
+                "question": "Écris le mot épelé."
+            },
+            "solution": {
+                "reponses": [
+                    "red"
+                ]
+            },
+            "explication": "R-E-D : red, rouge."
+        },
+        {
+            "ref": "en-alphabet-07",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "J",
+                "langue": "en-GB",
+                "question": "Quelle lettre as-tu entendue ?",
+                "choix": [
+                    "G",
+                    "J",
+                    "Y"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "En anglais, J se prononce « djé » et G se prononce « dji »."
+        },
+        {
+            "ref": "en-alphabet-08",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces lettres dans l’ordre de l’alphabet.",
+                "elements": [
+                    "D",
+                    "H",
+                    "M",
+                    "R",
+                    "W"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "A B C D … H … M … R … W : c’est le même ordre qu’en français."
+        }
+    ]
+}

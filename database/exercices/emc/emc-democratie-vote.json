@@ -1,0 +1,162 @@
+{
+    "exercices": [
+        {
+            "ref": "emc-democratie-vote-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « démocratie » ?",
+                "choix": [
+                    "Le pouvoir du peuple.",
+                    "Le pouvoir d’un roi.",
+                    "Le pouvoir des plus riches."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le mot vient du grec : demos (le peuple) et kratos (le pouvoir)."
+        },
+        {
+            "ref": "emc-democratie-vote-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "En France, à partir de quel âge peut-on voter ?",
+                "choix": [
+                    "12 ans",
+                    "18 ans",
+                    "21 ans"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On devient majeur et électeur à 18 ans."
+        },
+        {
+            "ref": "emc-democratie-vote-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi passe-t-on dans l’isoloir pour voter ?",
+                "choix": [
+                    "Pour que le vote reste secret.",
+                    "Pour se reposer.",
+                    "Pour se faire photographier."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le vote secret permet de choisir librement, sans pression."
+        },
+        {
+            "ref": "emc-democratie-vote-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qui élit le président de la République en France ?",
+                "choix": [
+                    "Les maires.",
+                    "Les députés seulement.",
+                    "Les citoyens, directement."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "C’est un suffrage universel direct : chaque électeur vote pour un candidat."
+        },
+        {
+            "ref": "emc-democratie-vote-05",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre les étapes du vote au bureau de vote.",
+                "elements": [
+                    "Je prends les bulletins et une enveloppe.",
+                    "Je passe dans l’isoloir.",
+                    "Je glisse mon bulletin dans l’urne.",
+                    "Je signe la liste d’émargement."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Isoloir pour le secret, urne pour le dépôt, signature pour prouver qu’on a voté une seule fois."
+        },
+        {
+            "ref": "emc-democratie-vote-06",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "En France, les femmes votent depuis 1944."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Le droit de vote des femmes a été accordé en 1944 ; elles ont voté pour la première fois en 1945."
+        },
+        {
+            "ref": "emc-democratie-vote-07",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "À l’école, comment choisit-on les délégués de classe ?",
+                "choix": [
+                    "L’enseignant tire au sort.",
+                    "Par une élection, chaque élève vote.",
+                    "Le plus grand est choisi."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "L’élection des délégués fonctionne comme une petite démocratie."
+        },
+        {
+            "ref": "emc-democratie-vote-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "L’article 6 de la Déclaration des droits de l’homme et du citoyen dit que la loi est la même pour tous. Qu’est-ce que cela signifie à l’école ?",
+                "choix": [
+                    "Le règlement s’applique à tous les élèves de la même façon.",
+                    "Les délégués n’ont pas à respecter le règlement.",
+                    "Chaque élève écrit son propre règlement."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "C’est l’égalité devant la loi : personne n’est au-dessus de la règle commune."
+        },
+        {
+            "ref": "emc-democratie-vote-09",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans une démocratie, chaque électeur a une voix, qu’il soit riche ou pauvre."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Une personne, une voix : c’est l’égalité des citoyens."
+        }
+    ]
+}

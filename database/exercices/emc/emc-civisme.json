@@ -1,0 +1,151 @@
+{
+    "exercices": [
+        {
+            "ref": "emc-civisme-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce que le civisme ?",
+                "choix": [
+                    "Agir pour le bien de tous en respectant les règles.",
+                    "Faire seulement ce qui nous plaît.",
+                    "Obéir sans réfléchir à n’importe qui."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Être civique, c’est penser à l’intérêt de tous, pas seulement au sien."
+        },
+        {
+            "ref": "emc-civisme-02",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ces comportements sont-ils civiques ?",
+                "elements": [
+                    "ranger le matériel de la classe",
+                    "écrire sur les tables",
+                    "jeter ses papiers à la poubelle",
+                    "gaspiller l’eau des lavabos",
+                    "aider un camarade perdu dans l’école",
+                    "doubler tout le monde à la cantine",
+                    "respecter le code de la route à vélo",
+                    "abîmer un banc du parc"
+                ],
+                "categories": [
+                    "Civique",
+                    "Pas civique"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Un geste civique protège ce qui appartient à tous et respecte les autres."
+        },
+        {
+            "ref": "emc-civisme-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le matériel de l’école appartient à tout le monde : en prendre soin est un geste civique."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Les livres, les tables, les ballons sont payés par la commune pour tous les élèves."
+        },
+        {
+            "ref": "emc-civisme-04",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le civisme ne concerne que les adultes qui votent."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Les enfants aussi peuvent être civiques : à l’école, dans la rue, en ligne, dans la nature."
+        },
+        {
+            "ref": "emc-civisme-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pendant une sortie, Lina voit un papier par terre dans le parc. Quel est le geste civique ?",
+                "choix": [
+                    "Le laisser, ce n’est pas le sien.",
+                    "Le cacher sous un buisson.",
+                    "Le ramasser et le jeter dans une poubelle."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Le parc est un lieu partagé : chacun peut en prendre soin."
+        },
+        {
+            "ref": "emc-civisme-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi y a-t-il des règles dans la classe ?",
+                "choix": [
+                    "Pour bien vivre et travailler ensemble.",
+                    "Pour punir les élèves.",
+                    "Pour faire plaisir à la maîtresse."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les règles protègent chacun et permettent d’apprendre dans le calme."
+        },
+        {
+            "ref": "emc-civisme-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qui décide des règles de vie de la classe ?",
+                "choix": [
+                    "Un seul élève, le plus grand.",
+                    "Personne : il n’y a pas de règles.",
+                    "Les élèves et l’enseignant, ensemble, dans le respect du règlement de l’école."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les règles de vie sont souvent discutées en conseil d’élèves."
+        },
+        {
+            "ref": "emc-civisme-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Respecter une règle même quand personne ne nous regarde, c’est aussi du civisme."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Le civisme ne dépend pas de la peur d’être puni : on respecte la règle parce qu’elle est utile à tous."
+        }
+    ]
+}

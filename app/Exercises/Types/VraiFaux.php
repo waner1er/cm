@@ -51,6 +51,20 @@ class VraiFaux implements ExerciseType
         return filter_var($answer['valeur'] ?? null, FILTER_VALIDATE_BOOLEAN, FILTER_NULL_ON_FAILURE) !== null;
     }
 
+    public function reglesReponse(): array
+    {
+        return ['valeur' => ['nullable']];
+    }
+
+    public function reponseLisible(array $payload, array $answer): string
+    {
+        return match (filter_var($answer['valeur'] ?? null, FILTER_VALIDATE_BOOLEAN, FILTER_NULL_ON_FAILURE)) {
+            true => 'Vrai',
+            false => 'Faux',
+            null => '—',
+        };
+    }
+
     public function component(): string
     {
         return 'exercices.vrai-faux';

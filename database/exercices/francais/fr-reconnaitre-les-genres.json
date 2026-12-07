@@ -1,0 +1,207 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-reconnaitre-les-genres-01",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range chaque indice selon le genre de texte.",
+                "elements": [
+                    "des noms de personnages avant les répliques",
+                    "des vers qui riment",
+                    "des paragraphes",
+                    "des didascalies entre parenthèses",
+                    "des strophes",
+                    "un narrateur qui raconte",
+                    "des scènes et des actes",
+                    "des retours à la ligne voulus"
+                ],
+                "categories": [
+                    "Théâtre",
+                    "Poème",
+                    "Récit"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Chaque genre a sa mise en page : répliques pour le théâtre, vers et strophes pour la poésie, paragraphes et narrateur pour le récit."
+        },
+        {
+            "ref": "fr-reconnaitre-les-genres-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« LOUIS. — Tu as vu l’heure ?\nJEANNE (en baillant). — Encore cinq minutes ! » De quel genre de texte s’agit-il ?",
+                "choix": [
+                    "un poème",
+                    "du théâtre",
+                    "un récit"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les noms en majuscules et les indications entre parenthèses (didascalies) sont propres au théâtre."
+        },
+        {
+            "ref": "fr-reconnaitre-les-genres-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« La lune s’endort sur le toit,\nLe chat la garde, l’œil en émoi. » De quel genre de texte s’agit-il ?",
+                "choix": [
+                    "du théâtre",
+                    "un poème",
+                    "un article"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Des vers courts qui riment (toit / émoi) : c’est un poème."
+        },
+        {
+            "ref": "fr-reconnaitre-les-genres-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Il était une fois un meunier qui n’avait que trois fils. Le plus jeune… » De quel genre de texte s’agit-il ?",
+                "choix": [
+                    "un conte (récit)",
+                    "du théâtre",
+                    "un poème"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« Il était une fois » ouvre un conte, qui est un récit."
+        },
+        {
+            "ref": "fr-reconnaitre-les-genres-05",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque mot à sa définition.",
+                "gauche": [
+                    "un vers",
+                    "une strophe",
+                    "une réplique",
+                    "une didascalie",
+                    "un paragraphe"
+                ],
+                "droite": [
+                    "une ligne d’un poème",
+                    "un groupe de vers",
+                    "ce que dit un personnage au théâtre",
+                    "une indication pour jouer la scène",
+                    "un bloc de texte dans un récit"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Ce sont les mots qui servent à décrire la forme des textes."
+        },
+        {
+            "ref": "fr-reconnaitre-les-genres-06",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans une pièce de théâtre, un narrateur raconte toute l’histoire."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Au théâtre, ce sont les personnages qui parlent ; il n’y a pas de narrateur."
+        },
+        {
+            "ref": "fr-reconnaitre-les-genres-07",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un poème n’est pas obligé de rimer."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Beaucoup de poèmes riment, mais il existe aussi des poèmes en vers libres ou en prose."
+        },
+        {
+            "ref": "fr-reconnaitre-les-genres-08",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans un texte de théâtre, à quoi sert une didascalie ?",
+                "choix": [
+                    "à donner la morale",
+                    "à faire rimer les répliques",
+                    "à indiquer comment jouer (gestes, ton, décor)"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les didascalies, souvent en italique ou entre parenthèses, ne sont pas dites par les acteurs."
+        },
+        {
+            "ref": "fr-reconnaitre-les-genres-09",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces textes selon leur genre.",
+                "elements": [
+                    "un roman d’aventures",
+                    "une comptine",
+                    "une pièce de Molière",
+                    "un conte de fées",
+                    "un haïku",
+                    "un sketch à jouer",
+                    "une fable en prose"
+                ],
+                "categories": [
+                    "Récit",
+                    "Poème",
+                    "Théâtre"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2,
+                    0
+                ]
+            },
+            "explication": "Le roman et le conte racontent ; la comptine et le haïku sont en vers ; la pièce et le sketch sont faits pour être joués."
+        }
+    ]
+}

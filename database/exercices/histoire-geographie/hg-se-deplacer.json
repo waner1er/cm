@@ -1,0 +1,163 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-se-deplacer-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque moyen de transport à son infrastructure.",
+                "gauche": [
+                    "l’avion",
+                    "le bateau",
+                    "le train",
+                    "la voiture",
+                    "le métro",
+                    "le vélo"
+                ],
+                "droite": [
+                    "l’aéroport",
+                    "le port",
+                    "la gare",
+                    "la route",
+                    "la station",
+                    "la piste cyclable"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Chaque transport a besoin d’aménagements."
+        },
+        {
+            "ref": "hg-se-deplacer-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Quel moyen de transport est le plus adapté ?",
+                "elements": [
+                    "à pied",
+                    "en train",
+                    "en avion",
+                    "à vélo",
+                    "en voiture",
+                    "en porte-conteneurs"
+                ],
+                "categories": [
+                    "Moins de 2 km",
+                    "D’une ville à une autre",
+                    "D’un continent à l’autre"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "Le moyen de transport dépend de la distance à parcourir."
+        },
+        {
+            "ref": "hg-se-deplacer-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle est la différence entre distance en kilomètres et distance-temps ?",
+                "choix": [
+                    "La distance-temps dit combien de temps il faut pour aller quelque part.",
+                    "Il n’y a pas de différence.",
+                    "La distance-temps se mesure en kilogrammes."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Paris-Marseille : environ 775 km, mais environ 3 h en TGV."
+        },
+        {
+            "ref": "hg-se-deplacer-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Au Moyen Âge, comment voyageait-on le plus souvent ?",
+                "choix": [
+                    "à pied ou à cheval",
+                    "en train",
+                    "en avion"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Un voyage de Paris à Marseille durait plusieurs semaines."
+        },
+        {
+            "ref": "hg-se-deplacer-05",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un TGV roule environ 300 km en 1 heure. Combien de kilomètres parcourt-il en 2 heures ?",
+                "unite": "km"
+            },
+            "solution": {
+                "reponses": [
+                    "600",
+                    "600 km"
+                ]
+            },
+            "explication": "300 × 2 = 600 km."
+        },
+        {
+            "ref": "hg-se-deplacer-06",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Grâce au TGV et à l’avion, les distances-temps ont beaucoup diminué."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "On met moins de temps pour faire le même nombre de kilomètres."
+        },
+        {
+            "ref": "hg-se-deplacer-07",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces moyens de transport du plus lent au plus rapide.",
+                "elements": [
+                    "à pied",
+                    "à vélo",
+                    "en voiture sur l’autoroute",
+                    "en avion"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Environ 5 km/h, 15 km/h, 130 km/h, 900 km/h."
+        }
+    ]
+}

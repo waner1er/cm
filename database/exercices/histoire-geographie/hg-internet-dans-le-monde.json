@@ -1,0 +1,126 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-internet-dans-le-monde-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment passent la plupart des données d’Internet entre les continents ?",
+                "choix": [
+                    "par des câbles sous-marins",
+                    "par des pigeons voyageurs",
+                    "par la radio"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Des centaines de câbles posés au fond des océans relient les continents."
+        },
+        {
+            "ref": "hg-internet-dans-le-monde-02",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Internet fonctionne aussi grâce à des satellites."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Les satellites servent dans les zones difficiles à relier par câble, mais ils transportent moins de données."
+        },
+        {
+            "ref": "hg-internet-dans-le-monde-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Tous les habitants de la planète ont accès à Internet."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Une grande partie de l’humanité n’a pas encore accès à Internet, surtout dans les pays pauvres."
+        },
+        {
+            "ref": "hg-internet-dans-le-monde-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce qu’une « zone blanche » en France ?",
+                "choix": [
+                    "un endroit mal couvert par Internet ou le téléphone mobile",
+                    "une zone enneigée",
+                    "un parking"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Ce sont souvent des zones rurales ou de montagne."
+        },
+        {
+            "ref": "hg-internet-dans-le-monde-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans quelle région du monde l’accès à Internet est-il le plus faible ?",
+                "choix": [
+                    "en Europe",
+                    "en Afrique subsaharienne",
+                    "en Amérique du Nord"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les réseaux y sont moins développés."
+        },
+        {
+            "ref": "hg-internet-dans-le-monde-06",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre le trajet d’un message envoyé de Paris à New York.",
+                "elements": [
+                    "L’ordinateur envoie le message par la box.",
+                    "Le message passe par des câbles jusqu’à la côte.",
+                    "Il traverse l’océan Atlantique dans un câble sous-marin.",
+                    "Il arrive sur l’ordinateur à New York."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Un message traverse l’océan en une fraction de seconde."
+        },
+        {
+            "ref": "hg-internet-dans-le-monde-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi l’accès à Internet est-il important aujourd’hui ?",
+                "choix": [
+                    "pour regarder seulement des vidéos",
+                    "il n’est pas important",
+                    "pour s’informer, apprendre, travailler et faire des démarches"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Ne pas avoir Internet peut être une inégalité."
+        }
+    ]
+}

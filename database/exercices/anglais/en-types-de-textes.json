@@ -1,0 +1,140 @@
+{
+    "exercices": [
+        {
+            "ref": "en-types-de-textes-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque type de texte à sa traduction.",
+                "gauche": [
+                    "a postcard",
+                    "a comic strip",
+                    "a song",
+                    "a poem",
+                    "an advert"
+                ],
+                "droite": [
+                    "une carte postale",
+                    "une bande dessinée",
+                    "une chanson",
+                    "un poème",
+                    "une publicité"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Advert est le mot britannique, ad est le mot courant aux États-Unis."
+        },
+        {
+            "ref": "en-types-de-textes-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Dear Grandma, I’m in London. It’s sunny! Love, Tom. » Qu’est-ce que c’est ?",
+                "choix": [
+                    "une recette",
+                    "une carte postale",
+                    "une bande dessinée"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Dear… au début, Love… à la fin : c’est un petit courrier."
+        },
+        {
+            "ref": "en-types-de-textes-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un texte avec des bulles et des cases, c’est…",
+                "choix": [
+                    "a poem",
+                    "a comic strip",
+                    "a postcard"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les bulles et les cases font une BD : a comic strip."
+        },
+        {
+            "ref": "en-types-de-textes-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "« Buy the new Super Shoes! Only 20 pounds! » Qu’est-ce que c’est ?",
+                "choix": [
+                    "une chanson",
+                    "une publicité",
+                    "un poème"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Buy = achète : le texte veut nous faire acheter."
+        },
+        {
+            "ref": "en-types-de-textes-05",
+            "type": "texte_a_trous",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "___ Lucy,\nI’m on holiday in Scotland. It’s great!\nLove,\nEmma",
+                "consigne": "Complète le début de la carte postale.",
+                "choix": [
+                    [
+                        "Dear",
+                        "Hello",
+                        "Goodbye"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "Dear"
+                    ]
+                ]
+            },
+            "explication": "Une lettre commence par Dear… (Cher, Chère)."
+        },
+        {
+            "ref": "en-types-de-textes-06",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets les parties de la carte postale dans l’ordre.",
+                "elements": [
+                    "Dear Max,",
+                    "I’m at the seaside. I swim every day!",
+                    "See you soon,",
+                    "Paul"
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "On salue, on raconte, on dit au revoir, puis on signe."
+        }
+    ]
+}

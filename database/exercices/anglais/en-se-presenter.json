@@ -1,0 +1,187 @@
+{
+    "exercices": [
+        {
+            "ref": "en-se-presenter-01",
+            "type": "texte_a_trous",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Hello! My ___ is Sam. I’m ten years ___.",
+                "consigne": "Complète la présentation de Sam.",
+                "choix": [
+                    [
+                        "name",
+                        "age",
+                        "live"
+                    ],
+                    [
+                        "old",
+                        "years",
+                        "name"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "name"
+                    ],
+                    [
+                        "old"
+                    ]
+                ]
+            },
+            "explication": "My name is… = je m’appelle… ; I’m … years old = j’ai … ans."
+        },
+        {
+            "ref": "en-se-presenter-02",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment dit-on « J’ai neuf ans » ?",
+                "choix": [
+                    "I have nine years.",
+                    "My name is nine.",
+                    "I’m nine years old."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "En anglais, on « est » son âge : I am (I’m) nine years old.",
+            "indice": "Attention, on n’utilise pas « have » pour l’âge."
+        },
+        {
+            "ref": "en-se-presenter-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que veut dire « I live in Paris » ?",
+                "choix": [
+                    "J’aime Paris.",
+                    "Je vais à Paris.",
+                    "J’habite à Paris."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "To live = habiter, vivre."
+        },
+        {
+            "ref": "en-se-presenter-04",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque question à sa réponse.",
+                "gauche": [
+                    "What’s your name?",
+                    "How old are you?",
+                    "Where do you live?",
+                    "How are you?"
+                ],
+                "droite": [
+                    "My name is Emma.",
+                    "I’m ten.",
+                    "I live in Lyon.",
+                    "I’m fine, thanks."
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "What = quoi, how old = quel âge, where = où, how = comment."
+        },
+        {
+            "ref": "en-se-presenter-05",
+            "type": "ecoute",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Hi! I’m Jack. I’m eleven years old and I live in London.",
+                "langue": "en-GB",
+                "question": "Quel âge a Jack ?",
+                "choix": [
+                    "7 ans",
+                    "11 ans",
+                    "10 ans"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Eleven = onze."
+        },
+        {
+            "ref": "en-se-presenter-06",
+            "type": "ecoute",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "Hi! I’m Jack. I’m eleven years old and I live in London.",
+                "langue": "en-GB",
+                "question": "Où habite Jack ?",
+                "choix": [
+                    "à Paris",
+                    "à Londres",
+                    "à New York"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "I live in London = j’habite à Londres."
+        },
+        {
+            "ref": "en-se-presenter-07",
+            "type": "ecoute",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "My name is Lily. L, I, L, Y.",
+                "langue": "en-GB",
+                "question": "Écris le prénom que tu as entendu."
+            },
+            "solution": {
+                "reponses": [
+                    "Lily"
+                ]
+            },
+            "explication": "L-I-L-Y : Lily.",
+            "indice": "Le prénom est épelé à la fin : écoute chaque lettre."
+        },
+        {
+            "ref": "en-se-presenter-08",
+            "type": "texte_a_trous",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "texte": "This is my friend. ___ name is Paul. He is ten.",
+                "consigne": "Complète pour présenter ton ami.",
+                "choix": [
+                    [
+                        "His",
+                        "Her",
+                        "My"
+                    ]
+                ]
+            },
+            "solution": {
+                "trous": [
+                    [
+                        "His"
+                    ]
+                ]
+            },
+            "explication": "His = son, sa (à lui). Pour une fille, on dirait her."
+        }
+    ]
+}

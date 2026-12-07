@@ -29,6 +29,26 @@ it('montre l’aperçu d’un exercice tel que l’enfant le voit, avec la bonne
         ->assertMountedActionModalSee(['Conjugue au présent.', 'Nous', 'allons', 'Avec « nous », -ons.', 'Nous allons : verbe aller.']);
 });
 
+it('montre l’aperçu des types interactifs avec la solution en place', function (string $etat, array $attendus) {
+    $exercice = Exercise::factory()->{$etat}()->brouillon()->create();
+
+    livewire(ManageExercises::class)
+        ->mountAction(TestAction::make('apercu')->table($exercice))
+        ->assertMountedActionModalSee($attendus);
+})->with([
+    'classement par catégories' => ['classement', ['Range chaque mot selon sa nature.', 'Noms', 'Verbes', 'courir']],
+    'classement dans l’ordre' => ['classementOrdre', ['le plus petit', '1 099', '9 011']],
+    'appariement' => ['appariement', ['Relie chaque mot anglais', 'dog', 'chien']],
+    'droite graduée' => ['droiteGraduee', ['Place le nombre 3/4', 'fill-green-600']],
+    'frise chronologique' => ['frise', ['Place 1492 sur la frise.', 'Moyen Âge', 'Temps modernes']],
+    'opération posée' => ['calculPose', ['Pose et calcule.', 'text-green-700']],
+    'tableau de conjugaison' => ['conjugaisonTableau', ['être', 'sommes']],
+    'écoute (texte révélé)' => ['ecoute', ['Quelle couleur as-tu entendue ?', 'Texte entendu', 'Blue']],
+    'lecture' => ['lectureComprehension', ['Le renard entra sans bruit', 'Qui entre ?', 'le poulailler']],
+    'géométrie (exemple de solution)' => ['geometrieGuidee', ['Trace un carré de 3 carreaux de côté.', 'Quadrillage de 8 carreaux sur 6']],
+    'carte à zones (étiquettes à leur place)' => ['carteZones', ['Place les continents sur la carte.', '✓ Afrique', '✓ Asie']],
+]);
+
 it('crée un exercice dont le contenu respecte le schéma de son type', function () {
     $notion = Notion::factory()->create();
 

@@ -1,0 +1,129 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-cerveau-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Où se trouve le cerveau ?",
+                "choix": [
+                    "dans le ventre",
+                    "dans la boîte crânienne",
+                    "dans la poitrine"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les os du crâne le protègent."
+        },
+        {
+            "ref": "sciences-cerveau-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Le cerveau fait beaucoup de choses. Range ces actions.",
+                "elements": [
+                    "voir",
+                    "bouger un bras",
+                    "se souvenir",
+                    "entendre",
+                    "parler",
+                    "rêver",
+                    "sentir une odeur",
+                    "courir",
+                    "avoir peur"
+                ],
+                "categories": [
+                    "Percevoir (les sens)",
+                    "Commander (le mouvement, la parole)",
+                    "Penser et ressentir"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "Le cerveau reçoit les informations des sens, commande les muscles, et c’est aussi là que naissent la mémoire, les rêves et les émotions."
+        },
+        {
+            "ref": "sciences-cerveau-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment les messages vont-ils des yeux au cerveau ?",
+                "choix": [
+                    "par le sang",
+                    "par les os",
+                    "par les nerfs"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Les nerfs transportent les messages entre le cerveau et le corps."
+        },
+        {
+            "ref": "sciences-cerveau-04",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une illusion d’optique montre que le cerveau peut se tromper sur ce que voient les yeux."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Le cerveau interprète ce que voient les yeux, et il peut se laisser piéger."
+        },
+        {
+            "ref": "sciences-cerveau-05",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets dans l’ordre ce qui se passe quand tu attrapes un ballon.",
+                "elements": [
+                    "Les yeux voient le ballon arriver.",
+                    "Un message part vers le cerveau.",
+                    "Le cerveau envoie un ordre aux muscles.",
+                    "Les mains attrapent le ballon."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Les sens informent le cerveau, qui commande les muscles."
+        },
+        {
+            "ref": "sciences-cerveau-06",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le cerveau se repose complètement pendant le sommeil."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Pendant le sommeil, le cerveau trie et range ce qu’on a appris, et il fabrique les rêves."
+        }
+    ]
+}

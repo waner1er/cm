@@ -1,0 +1,299 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-lire-des-documents-01",
+            "type": "lecture_comprehension",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Affiche : fête de l’école",
+                "texte": "FÊTE DE L'ÉCOLE JULES-VERNE\nSamedi 14 juin, de 14 h à 18 h, dans la cour\n\nAu programme : spectacle des classes à 14 h 30, tombola, stand de crêpes, jeux en bois.\nEntrée gratuite. Ticket de tombola : 2 €.\nEn cas de pluie, la fête aura lieu dans le gymnase.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Où a lieu la fête s’il pleut ?",
+                        "choix": [
+                            "dans le gymnase",
+                            "dans la cour",
+                            "à la mairie"
+                        ]
+                    },
+                    {
+                        "type": "saisie_courte",
+                        "question": "À quelle heure commence le spectacle ? (par exemple 15 h)"
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Combien coûte l’entrée ?",
+                        "choix": [
+                            "rien, elle est gratuite",
+                            "2 €",
+                            "5 €"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "La fête dure quatre heures."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 0
+                    },
+                    {
+                        "reponses": [
+                            "14 h 30",
+                            "14h30",
+                            "14 h 30 min",
+                            "14:30"
+                        ]
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "valeur": true
+                    }
+                ]
+            },
+            "explication": "Une affiche se lit en cherchant l’information utile : date, heure, lieu, prix. De 14 h à 18 h, cela fait quatre heures."
+        },
+        {
+            "ref": "fr-lire-des-documents-02",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Horaires de la piscine",
+                "texte": "PISCINE MUNICIPALE — HORAIRES\nLundi : fermé\nMardi et jeudi : 12 h – 14 h et 17 h – 20 h\nMercredi : 10 h – 19 h\nSamedi : 9 h – 18 h\nDimanche : 9 h – 13 h\nLe bonnet de bain est obligatoire. Les enfants de moins de 8 ans doivent être accompagnés d'un adulte.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Quel jour la piscine est-elle fermée ?",
+                        "choix": [
+                            "le mercredi",
+                            "le lundi",
+                            "le dimanche"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Lucas, 10 ans, veut nager mercredi à 16 h. Est-ce possible ?",
+                        "choix": [
+                            "non, c’est fermé",
+                            "seulement avec un adulte",
+                            "oui"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Le vendredi, la piscine ouvre à 9 h."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Qu’est-ce qui est obligatoire ?",
+                        "choix": [
+                            "les lunettes",
+                            "le bonnet de bain",
+                            "les palmes"
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "valeur": false
+                    },
+                    {
+                        "index": 1
+                    }
+                ]
+            },
+            "explication": "Le vendredi n’apparaît pas dans le tableau : la piscine n’ouvre donc pas ce jour-là. Lucas a plus de 8 ans, il peut venir seul."
+        },
+        {
+            "ref": "fr-lire-des-documents-03",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le hérisson (article documentaire)",
+                "texte": "Le hérisson est un petit mammifère qui vit dans les haies, les jardins et les bois. Il mesure environ 25 centimètres. Son dos est couvert de 6 000 à 8 000 piquants.\n\nIl se nourrit surtout d'insectes, de vers de terre et d'escargots, ce qui en fait un ami des jardiniers. Il chasse la nuit.\n\nEn hiver, quand la nourriture manque, il hiberne : sa température baisse et son cœur bat très lentement jusqu'au printemps.\n\nSource : brochure d'un parc naturel régional.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Quel genre de document est-ce ?",
+                        "choix": [
+                            "un texte documentaire qui informe",
+                            "un conte",
+                            "une recette"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi le hérisson est-il un ami des jardiniers ?",
+                        "choix": [
+                            "Il arrose les plantes.",
+                            "Il fait fuir les oiseaux.",
+                            "Il mange des insectes et des escargots."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Que veut dire « hiberner » d’après le texte ?",
+                        "choix": [
+                            "changer de pelage",
+                            "passer l’hiver au ralenti, sans manger",
+                            "partir dans un pays chaud"
+                        ]
+                    },
+                    {
+                        "type": "saisie_courte",
+                        "question": "D’où vient ce texte ?"
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 0
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "reponses": [
+                            "une brochure d’un parc naturel régional",
+                            "brochure",
+                            "une brochure",
+                            "d’une brochure d’un parc naturel régional"
+                        ],
+                        "ignorer_accents": true
+                    }
+                ]
+            },
+            "explication": "Un documentaire informe sur le réel ; la source indique d’où vient l’information."
+        },
+        {
+            "ref": "fr-lire-des-documents-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Tu veux savoir comment monter une étagère. Quel document lis-tu ?",
+                "choix": [
+                    "un roman",
+                    "la notice de montage",
+                    "un poème"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Une notice explique, étape par étape, comment faire."
+        },
+        {
+            "ref": "fr-lire-des-documents-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Où trouve-t-on la source d’un article ?",
+                "choix": [
+                    "souvent à la fin ou sous le titre : nom du journal, du site ou de l’auteur",
+                    "dans le premier mot du texte",
+                    "nulle part, un article n’a pas de source"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La source dit qui a écrit ou publié l’information : c’est utile pour savoir si on peut lui faire confiance."
+        },
+        {
+            "ref": "fr-lire-des-documents-06",
+            "type": "lecture_comprehension",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Menu de la cantine",
+                "texte": "SEMAINE DU 3 AU 7 MARS\nLundi : carottes râpées – poisson pané, riz – yaourt\nMardi : potage – poulet rôti, haricots verts – pomme\nMercredi : pas de cantine\nJeudi : salade de tomates – lasagnes – fromage blanc\nVendredi : betteraves – omelette, purée – compote\nPlat végétarien : jeudi et vendredi",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Quel jour y a-t-il des lasagnes ?",
+                        "choix": [
+                            "lundi",
+                            "jeudi",
+                            "vendredi"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Quel jour n’y a-t-il pas de cantine ?",
+                        "choix": [
+                            "mercredi",
+                            "mardi",
+                            "vendredi"
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Le vendredi, le plat principal contient de la viande."
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Quel dessert est servi mardi ?",
+                        "choix": [
+                            "une compote",
+                            "une pomme",
+                            "un yaourt"
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "valeur": false
+                    },
+                    {
+                        "index": 1
+                    }
+                ]
+            },
+            "explication": "Vendredi est un jour végétarien : l’omelette ne contient pas de viande."
+        },
+        {
+            "ref": "fr-lire-des-documents-07",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un document composite mélange texte, images, tableaux ou cartes."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Une page de manuel avec une photo, une carte et une légende est un document composite."
+        }
+    ]
+}

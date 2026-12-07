@@ -1,0 +1,203 @@
+{
+    "exercices": [
+        {
+            "ref": "fr-se-decouvrir-01",
+            "type": "lecture_comprehension",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "La timide",
+                "texte": "Au début de l'année, Rose ne levait jamais la main. Elle connaissait souvent la réponse, mais sa voix restait coincée dans sa gorge.\n\nEn janvier, la maîtresse annonça une pièce de théâtre. Rose voulait seulement peindre les décors. Pourtant, le jour de la répétition, l'élève qui jouait la reine fut malade. Rose connaissait tout le texte par cœur. Les mains moites, elle monta sur la scène.\n\nLe soir du spectacle, quand le public applaudit, Rose comprit qu'elle avait changé.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Quel est le problème de Rose au début ?",
+                        "choix": [
+                            "Elle ne sait pas lire.",
+                            "Elle est très timide.",
+                            "Elle est souvent malade."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Qu’est-ce qui l’oblige à monter sur scène ?",
+                        "choix": [
+                            "L’élève qui jouait la reine est malade.",
+                            "La maîtresse la punit.",
+                            "Elle a perdu un pari."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Comment Rose a-t-elle évolué ?",
+                        "choix": [
+                            "Elle est devenue méchante.",
+                            "Elle a pris confiance en elle.",
+                            "Elle ne parle plus du tout."
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Rose connaissait le texte parce qu’elle l’avait écouté à chaque répétition."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 0
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "valeur": true
+                    }
+                ]
+            },
+            "explication": "Le personnage grandit grâce à une épreuve : c’est ce qu’on appelle son évolution ou son cheminement."
+        },
+        {
+            "ref": "fr-se-decouvrir-02",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans un roman, le « cheminement » d’un personnage, c’est…",
+                "choix": [
+                    "la route qu’il prend pour aller à l’école",
+                    "la façon dont il change au fil de l’histoire",
+                    "le nombre de pages du livre"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "On compare souvent le personnage du début et celui de la fin."
+        },
+        {
+            "ref": "fr-se-decouvrir-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une bande dessinée se lit grâce à…",
+                "choix": [
+                    "des cases, des bulles et des dessins",
+                    "des vers et des rimes",
+                    "des didascalies"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les bulles contiennent les paroles, les cases découpent l’action."
+        },
+        {
+            "ref": "fr-se-decouvrir-04",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque élément de bande dessinée à son rôle.",
+                "gauche": [
+                    "la bulle",
+                    "la case",
+                    "l’onomatopée",
+                    "le récitatif"
+                ],
+                "droite": [
+                    "contient les paroles d’un personnage",
+                    "montre un moment de l’action",
+                    "imite un bruit (BOUM, PAF)",
+                    "encadré où parle le narrateur"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Ces éléments permettent de raconter une histoire en images."
+        },
+        {
+            "ref": "fr-se-decouvrir-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un personnage peut se tromper, puis changer d’avis grâce à une rencontre."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Les rencontres sont souvent le moteur du changement d’un personnage."
+        },
+        {
+            "ref": "fr-se-decouvrir-06",
+            "type": "lecture_comprehension",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "titre": "Le pari de Tom",
+                "texte": "Tom avait parié avec ses copains qu'il oserait sonner chez la vieille dame du bout de la rue, celle que tout le monde appelait « la sorcière ».\n\nIl appuya sur la sonnette et voulut s'enfuir. Mais la porte s'ouvrit trop vite. La vieille dame tenait un plateau de biscuits. « Tu tombes bien, dit-elle, je n'ai personne pour goûter ma nouvelle recette. »\n\nTom resta une heure. Elle avait été pilote d'avion et lui montra des photos du monde entier. En partant, il se sentit un peu honteux d'avoir cru les rumeurs.",
+                "questions": [
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi Tom sonne-t-il chez la vieille dame ?",
+                        "choix": [
+                            "pour vendre des biscuits",
+                            "à cause d’un pari",
+                            "parce qu’il est perdu"
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Qu’apprend Tom sur la vieille dame ?",
+                        "choix": [
+                            "C’est vraiment une sorcière.",
+                            "Elle a été pilote d’avion.",
+                            "Elle est sa grand-tante."
+                        ]
+                    },
+                    {
+                        "type": "qcm",
+                        "question": "Pourquoi Tom se sent-il honteux ?",
+                        "choix": [
+                            "Il a mangé tous les biscuits.",
+                            "Il a perdu le pari.",
+                            "Il a cru des rumeurs sans la connaître."
+                        ]
+                    },
+                    {
+                        "type": "vrai_faux",
+                        "affirmation": "Le texte montre qu’il faut parfois se méfier des préjugés."
+                    }
+                ]
+            },
+            "solution": {
+                "questions": [
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 1
+                    },
+                    {
+                        "index": 2
+                    },
+                    {
+                        "valeur": true
+                    }
+                ]
+            },
+            "explication": "La rencontre fait changer Tom : il découvre la vraie personne derrière la rumeur."
+        }
+    ]
+}

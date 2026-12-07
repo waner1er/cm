@@ -5,6 +5,10 @@ namespace App\Exercises;
 use App\Exercises\Generators\AdditionSoustractionPosees;
 use App\Exercises\Generators\AstucesCalculMental;
 use App\Exercises\Generators\CalculMentalNumeration;
+use App\Exercises\Generators\ConjugaisonFutur;
+use App\Exercises\Generators\ConjugaisonImparfait;
+use App\Exercises\Generators\ConjugaisonPasseCompose;
+use App\Exercises\Generators\ConjugaisonPresent;
 use App\Exercises\Generators\DivisionEuclidienne;
 use App\Exercises\Generators\EgalitesATrous;
 use App\Exercises\Generators\EstimerParentheses;
@@ -12,6 +16,7 @@ use App\Exercises\Generators\ExerciceGenere;
 use App\Exercises\Generators\FaitsNumeriques;
 use App\Exercises\Generators\Generateur;
 use App\Exercises\Generators\MultiplicationPosee;
+use App\Exercises\Generators\VerbesPremierGroupeParticuliers;
 use App\Models\Exercise;
 use App\Models\Notion;
 use Illuminate\Database\Eloquent\Collection;
@@ -35,6 +40,11 @@ class RegistreGenerateurs
         MultiplicationPosee::class,
         DivisionEuclidienne::class,
         EgalitesATrous::class,
+        ConjugaisonPresent::class,
+        ConjugaisonImparfait::class,
+        ConjugaisonFutur::class,
+        ConjugaisonPasseCompose::class,
+        VerbesPremierGroupeParticuliers::class,
     ];
 
     /**

@@ -1,0 +1,150 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-societe-trois-ordres-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque ordre à son rôle.",
+                "gauche": [
+                    "le clergé",
+                    "la noblesse",
+                    "le tiers état"
+                ],
+                "droite": [
+                    "prier",
+                    "combattre et protéger",
+                    "travailler"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "Les trois ordres : ceux qui prient, ceux qui combattent, ceux qui travaillent."
+        },
+        {
+            "ref": "hg-societe-trois-ordres-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Dans quel ordre se trouve chaque personne ?",
+                "elements": [
+                    "un évêque",
+                    "un duc",
+                    "un paysan",
+                    "un moine",
+                    "un chevalier",
+                    "un artisan",
+                    "un curé",
+                    "une comtesse",
+                    "un marchand"
+                ],
+                "categories": [
+                    "Clergé",
+                    "Noblesse",
+                    "Tiers état"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "Le tiers état rassemble tous ceux qui ne sont ni nobles ni religieux."
+        },
+        {
+            "ref": "hg-societe-trois-ordres-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel ordre est le plus nombreux ?",
+                "choix": [
+                    "le clergé",
+                    "la noblesse",
+                    "le tiers état"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Plus de 9 Français sur 10 font partie du tiers état, surtout des paysans."
+        },
+        {
+            "ref": "hg-societe-trois-ordres-04",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le clergé et la noblesse ont des privilèges, par exemple ne pas payer certains impôts."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Les privilèges sont des avantages réservés à certains : c’est une société inégalitaire."
+        },
+        {
+            "ref": "hg-societe-trois-ordres-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans la société d’ordres, tout le monde a les mêmes droits."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Les droits dépendent de l’ordre auquel on appartient."
+        },
+        {
+            "ref": "hg-societe-trois-ordres-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans le tiers état, qui sont les plus nombreux ?",
+                "choix": [
+                    "les paysans",
+                    "les bourgeois",
+                    "les artisans"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La France est un pays de paysans."
+        },
+        {
+            "ref": "hg-societe-trois-ordres-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qui paie la plus grande partie des impôts dans la société d’ordres ?",
+                "choix": [
+                    "la noblesse",
+                    "le clergé",
+                    "le tiers état"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "C’est l’une des injustices dénoncées en 1789."
+        }
+    ]
+}

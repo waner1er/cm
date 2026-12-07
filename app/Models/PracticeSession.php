@@ -121,7 +121,7 @@ class PracticeSession extends Model
     }
 
     /**
-     * Clôt la séance (score moyen des tentatives) et met à jour la maîtrise des notions travaillées.
+     * Clôt la séance (score moyen des tentatives corrigées) et met à jour la maîtrise des notions travaillées.
      */
     public function terminer(): void
     {
@@ -131,7 +131,7 @@ class PracticeSession extends Model
 
         $this->update([
             'fin' => now(),
-            'score' => round((float) $this->attempts()->avg('score'), 3),
+            'score' => round((float) $this->attempts()->corrigees()->avg('score'), 3),
         ]);
 
         app(SuiviProgression::class)->enregistrerSeance($this);

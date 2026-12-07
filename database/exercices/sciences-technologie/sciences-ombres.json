@@ -1,0 +1,129 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-ombres-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Que faut-il pour obtenir une ombre ?",
+                "choix": [
+                    "seulement un objet transparent",
+                    "de l’eau et du soleil",
+                    "une source de lumière et un objet opaque"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "L’objet opaque arrête la lumière : derrière lui se forme l’ombre."
+        },
+        {
+            "ref": "sciences-ombres-02",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque mot à sa définition.",
+                "gauche": [
+                    "l’ombre propre",
+                    "l’ombre portée",
+                    "la source lumineuse"
+                ],
+                "droite": [
+                    "la partie de l’objet qui n’est pas éclairée",
+                    "l’ombre que l’objet dessine sur le sol ou un mur",
+                    "ce qui produit la lumière"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "L’ombre propre est sur l’objet, l’ombre portée est derrière lui."
+        },
+        {
+            "ref": "sciences-ombres-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "On approche la lampe de l’objet. Que devient son ombre portée sur le mur ?",
+                "choix": [
+                    "Elle rapetisse.",
+                    "Elle grandit.",
+                    "Elle disparaît."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Plus la source est proche de l’objet, plus l’ombre portée est grande."
+        },
+        {
+            "ref": "sciences-ombres-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "À quel moment de la journée l’ombre d’un bâton planté au sol est-elle la plus courte ?",
+                "choix": [
+                    "vers midi",
+                    "le matin tôt",
+                    "le soir"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "À midi, le Soleil est le plus haut dans le ciel."
+        },
+        {
+            "ref": "sciences-ombres-05",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le matin, le Soleil est à l’est. De quel côté est l’ombre du bâton ?",
+                "choix": [
+                    "à l’ouest",
+                    "à l’est",
+                    "au sud"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "L’ombre est toujours du côté opposé à la source de lumière."
+        },
+        {
+            "ref": "sciences-ombres-06",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "L’ombre d’un arbre change de place au cours de la journée."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Le Soleil semble se déplacer dans le ciel : l’ombre tourne."
+        },
+        {
+            "ref": "sciences-ombres-07",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "C’est le Soleil qui tourne autour de la Terre en une journée."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "C’est la Terre qui tourne sur elle-même : le mouvement du Soleil n’est qu’apparent."
+        }
+    ]
+}

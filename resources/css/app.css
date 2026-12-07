@@ -7,3 +7,97 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+/*
+ * Fonds SVG à zones : voir App\Exercises\FondsSvg et <x-exercices.zones-svg>.
+ * Cartes (teintes « terre » et « eau ») : toutes les zones d'une même couleur, peinte ici.
+ * Schémas (teinte « naturel ») : chaque pièce garde ses couleurs ; un état (choisi, juste…) la recouvre.
+ * Les `[data-cible]` sont des zones de toucher transparentes, jamais peintes.
+ */
+.fond-svg {
+    --zone: #d9e8c4;
+    --fond: #eef2e6;
+    --trait: #ffffff;
+}
+
+.fond-svg[data-teinte='eau'] {
+    --zone: #bfdbfe;
+    --fond: #e7e5e4;
+}
+
+.fond-svg [data-fond] {
+    pointer-events: none;
+}
+
+.fond-svg:not([data-teinte='naturel']) [data-fond] {
+    fill: var(--fond);
+    stroke: var(--trait);
+    stroke-width: 0.6;
+}
+
+.fond-svg:not([data-teinte='naturel']) [data-zone] {
+    fill: var(--zone);
+    stroke: var(--trait);
+    stroke-width: 0.8;
+    transition: fill 150ms;
+}
+
+.fond-svg [data-zone] {
+    --etat: initial;
+    outline: none;
+}
+
+.fond-svg [data-zone][role='button'] {
+    cursor: pointer;
+}
+
+.fond-svg:not([data-teinte='naturel']) [data-zone][role='button']:hover,
+.fond-svg:not([data-teinte='naturel']) [data-zone][role='button']:focus-visible {
+    fill: #fde68a;
+}
+
+.fond-svg[data-teinte='naturel'] [data-zone][role='button']:hover,
+.fond-svg[data-teinte='naturel'] [data-zone][role='button']:focus-visible {
+    filter: drop-shadow(0 0 4px #f59e0b);
+}
+
+.fond-svg [data-zone][data-etat='inactif'] {
+    pointer-events: none;
+}
+
+.fond-svg:not([data-teinte='naturel']) [data-zone][data-etat='inactif'] {
+    fill: #e5e7eb;
+}
+
+.fond-svg[data-teinte='naturel'] [data-zone][data-etat='inactif'] {
+    opacity: 0.45;
+}
+
+.fond-svg [data-zone][data-etat='choisi'] {
+    --etat: #fbbf24;
+}
+
+.fond-svg [data-zone][data-etat='juste'] {
+    --etat: #4ade80;
+}
+
+.fond-svg [data-zone][data-etat='manque'] {
+    --etat: #bbf7d0;
+}
+
+.fond-svg [data-zone][data-etat='faux'] {
+    --etat: #fca5a5;
+}
+
+.fond-svg:not([data-teinte='naturel']) [data-zone]:is([data-etat='choisi'], [data-etat='juste'], [data-etat='manque'], [data-etat='faux']) {
+    fill: var(--etat);
+}
+
+.fond-svg[data-teinte='naturel'] [data-zone]:is([data-etat='choisi'], [data-etat='juste'], [data-etat='manque'], [data-etat='faux']) :is(path, rect, circle, ellipse, polygon, line):not([data-cible]) {
+    fill: var(--etat);
+}
+
+.fond-svg[data-teinte='naturel'] [data-zone]:is([data-etat='choisi'], [data-etat='juste'], [data-etat='manque'], [data-etat='faux']) :is(path, line)[fill='none']:not([data-cible]) {
+    fill: none;
+    stroke: var(--etat);
+}

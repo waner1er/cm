@@ -1,0 +1,163 @@
+{
+    "exercices": [
+        {
+            "ref": "hg-aires-regionales-planisphere-01",
+            "type": "appariement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque pays à sa grande région du monde.",
+                "gauche": [
+                    "le Maroc",
+                    "le Sénégal",
+                    "le Canada",
+                    "le Brésil",
+                    "la Chine",
+                    "le Vietnam",
+                    "l’Australie"
+                ],
+                "droite": [
+                    "Maghreb",
+                    "Afrique subsaharienne",
+                    "Amérique du Nord",
+                    "Amérique du Sud",
+                    "Asie de l’Est",
+                    "Asie du Sud-Est",
+                    "Océanie"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ]
+            },
+            "explication": "Une aire régionale regroupe des pays voisins."
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces pays dans leur région.",
+                "elements": [
+                    "l’Allemagne",
+                    "le Japon",
+                    "l’Argentine",
+                    "l’Espagne",
+                    "la Corée du Sud",
+                    "le Pérou",
+                    "la Pologne"
+                ],
+                "categories": [
+                    "Europe",
+                    "Asie de l’Est",
+                    "Amérique du Sud"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2,
+                    0
+                ]
+            },
+            "explication": "Le Japon et la Corée sont voisins de la Chine."
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quels pays forment le Maghreb ?",
+                "choix": [
+                    "l’Égypte, le Kenya et le Mali",
+                    "le Maroc, l’Algérie et la Tunisie",
+                    "l’Espagne, l’Italie et la Grèce"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le Maghreb est au nord-ouest de l’Afrique."
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-04",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans quelle région se trouve l’Indonésie ?",
+                "choix": [
+                    "Asie du Sud-Est",
+                    "Océanie",
+                    "Asie de l’Est"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "L’Indonésie est un pays fait de milliers d’îles."
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-05",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "L’Afrique subsaharienne est située au sud du désert du Sahara."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "« Sub » veut dire « sous » : sous le Sahara."
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-06",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel océan sépare l’Europe de l’Amérique du Nord ?",
+                "choix": [
+                    "l’océan Pacifique",
+                    "l’océan Atlantique",
+                    "l’océan Indien"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Christophe Colomb a traversé l’Atlantique."
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans quelle région se trouve la Nouvelle-Zélande ?",
+                "choix": [
+                    "Asie du Sud-Est",
+                    "Océanie",
+                    "Amérique du Sud"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "L’Océanie regroupe l’Australie, la Nouvelle-Zélande et des îles du Pacifique."
+        }
+    ]
+}

@@ -1,0 +1,138 @@
+{
+    "exercices": [
+        {
+            "ref": "emc-politesse-incivilites-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces comportements.",
+                "elements": [
+                    "dire bonjour en arrivant",
+                    "couper la parole",
+                    "tenir la porte",
+                    "bousculer sans s’excuser",
+                    "dire merci",
+                    "jeter son chewing-gum par terre",
+                    "attendre son tour pour parler",
+                    "crier dans le bus"
+                ],
+                "categories": [
+                    "Politesse",
+                    "Incivilité"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Les incivilités ne sont pas toujours graves, mais elles rendent la vie commune désagréable."
+        },
+        {
+            "ref": "emc-politesse-incivilites-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce qu’une incivilité ?",
+                "choix": [
+                    "Un comportement qui ne respecte pas les règles de la vie en commun.",
+                    "Une règle de politesse.",
+                    "Un jeu de cour de récréation."
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Un tag, un déchet par terre, une insulte sont des incivilités."
+        },
+        {
+            "ref": "emc-politesse-incivilites-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans le bus, une personne âgée n’a pas de place assise. Que fais-tu ?",
+                "choix": [
+                    "Je fais semblant de ne pas la voir.",
+                    "Je pose mon sac sur le siège d’à côté.",
+                    "Je lui propose ma place."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "Céder sa place est une marque de respect et d’attention aux autres."
+        },
+        {
+            "ref": "emc-politesse-incivilites-04",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dire « s’il te plaît » et « merci » montre qu’on respecte l’autre."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Ces mots montrent qu’on ne considère pas que tout nous est dû."
+        },
+        {
+            "ref": "emc-politesse-incivilites-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une incivilité ne gêne personne, puisque ce n’est pas interdit par la loi."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Certaines incivilités sont même punies par la loi (tags, déchets), et toutes gênent la vie commune."
+        },
+        {
+            "ref": "emc-politesse-incivilites-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi les incivilités nuisent-elles à tout le monde ?",
+                "choix": [
+                    "Elles ne nuisent qu’à celui qui les commet.",
+                    "Elles abîment les lieux partagés et la confiance entre les gens.",
+                    "Elles rendent les gens plus polis."
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Quand chacun fait ce qu’il veut, plus personne ne se sent bien dans les lieux communs."
+        },
+        {
+            "ref": "emc-politesse-incivilites-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "À la cantine, Hugo renverse son verre sur la table d’un camarade. Quelle est la réaction polie ?",
+                "choix": [
+                    "Rire et partir.",
+                    "Dire que c’est la faute du camarade.",
+                    "S’excuser et aider à essuyer."
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "S’excuser, c’est reconnaître sa maladresse ; aider, c’est la réparer."
+        }
+    ]
+}

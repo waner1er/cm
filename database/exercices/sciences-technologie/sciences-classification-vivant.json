@@ -1,0 +1,139 @@
+{
+    "exercices": [
+        {
+            "ref": "sciences-classification-vivant-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Qu’est-ce qu’une espèce ?",
+                "choix": [
+                    "tous les animaux d’un même pays",
+                    "un groupe d’êtres vivants qui peuvent se reproduire entre eux et avoir des petits eux-mêmes féconds",
+                    "les animaux de la même couleur"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Un chat et un chien ne peuvent pas avoir de petits ensemble : ce sont deux espèces."
+        },
+        {
+            "ref": "sciences-classification-vivant-02",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces animaux selon ce qu’ils possèdent.",
+                "elements": [
+                    "le chat",
+                    "le pigeon",
+                    "le serpent",
+                    "la chauve-souris",
+                    "le manchot",
+                    "le lézard",
+                    "le lapin",
+                    "l’autruche"
+                ],
+                "categories": [
+                    "Poils",
+                    "Plumes",
+                    "Écailles"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    2,
+                    0,
+                    1
+                ]
+            },
+            "explication": "On classe les êtres vivants selon ce qu’ils ont, pas selon où ils vivent ou ce qu’ils savent faire : la chauve-souris vole, mais elle a des poils."
+        },
+        {
+            "ref": "sciences-classification-vivant-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "On classe les êtres vivants selon les attributs qu’ils possèdent, et non selon l’endroit où ils vivent."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Le dauphin vit dans l’eau, mais il est plus proche du chat que du requin."
+        },
+        {
+            "ref": "sciences-classification-vivant-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le chat a des poils, le chien a des poils, le pigeon a des plumes. Qui sont les plus proches parents ?",
+                "choix": [
+                    "le chat et le pigeon",
+                    "le chat et le chien",
+                    "le chien et le pigeon"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Plus deux espèces partagent d’attributs, plus elles sont proches parentes."
+        },
+        {
+            "ref": "sciences-classification-vivant-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "La chauve-souris est un oiseau parce qu’elle vole."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Elle a des poils et allaite ses petits : c’est un mammifère."
+        },
+        {
+            "ref": "sciences-classification-vivant-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel attribut partagent le chat, le pigeon, le lézard et la truite ?",
+                "choix": [
+                    "des plumes",
+                    "un squelette intérieur avec une colonne vertébrale",
+                    "quatre pattes"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Ce sont tous des vertébrés."
+        },
+        {
+            "ref": "sciences-classification-vivant-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "La baleine respire avec…",
+                "choix": [
+                    "des branchies",
+                    "sa peau",
+                    "des poumons"
+                ]
+            },
+            "solution": {
+                "index": 2
+            },
+            "explication": "La baleine remonte à la surface pour respirer : c’est un mammifère."
+        }
+    ]
+}
