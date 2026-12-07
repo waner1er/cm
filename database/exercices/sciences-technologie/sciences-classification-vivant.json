@@ -134,6 +134,50 @@
                 "index": 2
             },
             "explication": "La baleine remonte à la surface pour respirer : c’est un mammifère."
+        },
+        {
+            "ref": "sciences-classification-vivant-08",
+            "type": "schema_a_legender",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "L’être humain est un vertébré : son squelette a une colonne vertébrale. Touche-la.",
+                "schema": "squelette",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "colonne-vertebrale"
+            },
+            "explication": "Les poissons, les amphibiens, les reptiles, les oiseaux et les mammifères ont tous une colonne vertébrale."
+        },
+        {
+            "ref": "sciences-classification-vivant-09",
+            "type": "schema_a_legender",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pose chaque étiquette sur le squelette de ce vertébré.",
+                "schema": "squelette",
+                "mode": "etiquettes",
+                "etiquettes": [
+                    "le crâne",
+                    "les côtes",
+                    "la colonne vertébrale",
+                    "le bassin",
+                    "le fémur",
+                    "l’humérus"
+                ]
+            },
+            "solution": {
+                "zones": [
+                    "crane",
+                    "cotes",
+                    "colonne-vertebrale",
+                    "bassin",
+                    "femur",
+                    "humerus"
+                ]
+            }
         }
     ]
 }

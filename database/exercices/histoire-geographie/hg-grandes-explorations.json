@@ -159,6 +159,81 @@
                 ]
             },
             "explication": "1492, 1498, 1519."
+        },
+        {
+            "ref": "hg-grandes-explorations-09",
+            "type": "carte_zones",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "En 1492, Christophe Colomb part d’Espagne et navigue vers l’ouest pour atteindre les Indes. Touche l’océan qu’il traverse.",
+                "carte": "monde-oceans",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "atlantique"
+            },
+            "explication": "Il traverse l’océan Atlantique et arrive en Amérique, un continent que les Européens ne connaissaient pas."
+        },
+        {
+            "ref": "hg-grandes-explorations-10",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pour atteindre l’Inde par la mer, Vasco de Gama fait le tour d’un continent par le sud en 1497-1498. Touche ce continent.",
+                "carte": "monde-continents",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "afrique"
+            },
+            "explication": "Il contourne l’Afrique par le cap de Bonne-Espérance."
+        },
+        {
+            "ref": "hg-grandes-explorations-11",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Après le cap de Bonne-Espérance, Vasco de Gama traverse un océan pour arriver en Inde. Touche-le.",
+                "carte": "monde-oceans",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "indien"
+            },
+            "explication": "L’océan Indien porte le nom de l’Inde."
+        },
+        {
+            "ref": "hg-grandes-explorations-12",
+            "type": "carte_zones",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "L’expédition de Magellan (1519-1522) traverse un immense océan qu’elle trouve calme et nomme « Pacifique ». Touche-le.",
+                "carte": "monde-oceans",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "pacifique"
+            },
+            "explication": "C’est le plus grand océan du monde. L’expédition fait le premier tour du monde."
+        },
+        {
+            "ref": "hg-grandes-explorations-13",
+            "type": "carte_zones",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "À partir de 1534, Jacques Cartier explore le Canada pour le roi François Ier. Touche ce continent.",
+                "carte": "monde-continents",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "amerique-du-nord"
+            },
+            "explication": "Le Canada est en Amérique du Nord."
         }
     ]
 }

@@ -158,6 +158,35 @@
                 ]
             },
             "explication": "Environ 5 km/h, 15 km/h, 130 km/h, 900 km/h."
+        },
+        {
+            "ref": "hg-se-deplacer-08",
+            "type": "carte_zones",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Presque toutes les lignes de TGV partent de Paris. Touche la région de Paris, l’Île-de-France.",
+                "carte": "france-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "ile-de-france"
+            }
+        },
+        {
+            "ref": "hg-se-deplacer-09",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pour aller en Corse depuis le continent, il faut prendre le bateau ou l’avion. Touche la Corse.",
+                "carte": "france-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "corse"
+            },
+            "explication": "La Corse est une île de la mer Méditerranée."
         }
     ]
 }

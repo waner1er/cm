@@ -1,0 +1,143 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-presenter-une-oeuvre-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Où peut-on voir des œuvres d’art exposées ?",
+                "choix": [
+                    "dans un musée",
+                    "seulement chez l’artiste",
+                    "nulle part"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Mais aussi dans une galerie, dans la rue, dans un parc ou une église."
+        },
+        {
+            "ref": "arts-presenter-une-oeuvre-02",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Dans un musée, on peut toucher toutes les œuvres."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Les mains déposent de la graisse et de la poussière qui abîment les œuvres."
+        },
+        {
+            "ref": "arts-presenter-une-oeuvre-03",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque élément de présentation à son rôle.",
+                "gauche": [
+                    "le cadre",
+                    "le socle",
+                    "la vitrine",
+                    "le cartel"
+                ],
+                "droite": [
+                    "il entoure un tableau accroché au mur",
+                    "il porte une sculpture et la surélève",
+                    "elle protège un objet fragile derrière une vitre",
+                    "la petite étiquette avec le titre, l’artiste et la date"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
+        },
+        {
+            "ref": "arts-presenter-une-oeuvre-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une œuvre créée pour un lieu précis, en plein air ou dans un bâtiment, est dite…",
+                "choix": [
+                    "in situ",
+                    "en vitrine",
+                    "encadrée"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "« In situ » veut dire « sur place » en latin."
+        },
+        {
+            "ref": "arts-presenter-une-oeuvre-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le même tableau peut faire un effet différent selon la lumière et le mur où il est accroché."
+            },
+            "solution": {
+                "valeur": true
+            }
+        },
+        {
+            "ref": "arts-presenter-une-oeuvre-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Comment s’appelle la personne qui organise une exposition et choisit les œuvres ?",
+                "choix": [
+                    "le commissaire d’exposition",
+                    "le gardien de salle",
+                    "le restaurateur"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-presenter-une-oeuvre-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pourquoi accroche-t-on souvent les tableaux à hauteur des yeux ?",
+                "choix": [
+                    "pour que le spectateur les regarde facilement",
+                    "pour les protéger de la pluie",
+                    "parce qu’ils sont trop lourds"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-presenter-une-oeuvre-08",
+            "type": "dessin_libre",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Tu organises une exposition de tes dessins. Dessine le mur de la salle : place les œuvres et leurs cartels.",
+                "criteres": [
+                    "Plusieurs œuvres sur le mur",
+                    "On voit au moins un cartel ou un titre",
+                    "Les œuvres sont bien espacées"
+                ]
+            },
+            "solution": {}
+        }
+    ]
+}

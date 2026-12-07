@@ -1,0 +1,193 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-volume-materiaux-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une sculpture est une œuvre…",
+                "choix": [
+                    "en volume, qu’on peut regarder sous plusieurs angles",
+                    "toujours peinte sur une toile",
+                    "faite seulement de mots"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-volume-materiaux-02",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces gestes : modeler ou assembler ?",
+                "elements": [
+                    "façonner une boule d’argile",
+                    "coller des boîtes en carton entre elles",
+                    "creuser la pâte à modeler avec un ébauchoir",
+                    "attacher des bouchons avec du fil de fer",
+                    "pétrir de la terre pour faire un bol",
+                    "visser des morceaux de bois"
+                ],
+                "categories": [
+                    "Modeler",
+                    "Assembler"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "ref": "arts-volume-materiaux-03",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque technique à sa définition.",
+                "gauche": [
+                    "le modelage",
+                    "la taille",
+                    "l’assemblage",
+                    "le moulage"
+                ],
+                "droite": [
+                    "donner forme à une matière molle (argile, pâte)",
+                    "enlever de la matière dans un bloc (pierre, bois)",
+                    "réunir plusieurs objets ou morceaux",
+                    "couler une matière liquide dans un moule"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
+        },
+        {
+            "ref": "arts-volume-materiaux-04",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un artiste peut réemployer des objets de récupération pour créer une sculpture."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Pablo Picasso a fait une tête de taureau avec une selle et un guidon de vélo."
+        },
+        {
+            "ref": "arts-volume-materiaux-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Lequel de ces matériaux est biodégradable ?",
+                "choix": [
+                    "des feuilles mortes",
+                    "une bouteille en plastique",
+                    "une canette en aluminium"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les feuilles se décomposent dans la nature en quelques mois."
+        },
+        {
+            "ref": "arts-volume-materiaux-06",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces matériaux : naturels ou fabriqués par l’être humain ?",
+                "elements": [
+                    "l’argile",
+                    "le plastique",
+                    "le bois",
+                    "le verre",
+                    "la pierre",
+                    "le papier"
+                ],
+                "categories": [
+                    "Naturel",
+                    "Fabriqué"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "explication": "Le verre est fabriqué avec du sable, le papier avec du bois : ils sont transformés par l’être humain."
+        },
+        {
+            "ref": "arts-volume-materiaux-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une installation, c’est une œuvre…",
+                "choix": [
+                    "qui occupe tout un espace, où le spectateur peut parfois entrer",
+                    "accrochée dans un petit cadre",
+                    "rangée dans un livre"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-volume-materiaux-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quel outil sert à travailler l’argile ?",
+                "choix": [
+                    "un ébauchoir",
+                    "un compas",
+                    "une équerre"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-volume-materiaux-09",
+            "type": "dessin_libre",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Imagine une sculpture faite uniquement d’objets de récupération. Dessine-la et montre de quels objets elle est faite.",
+                "criteres": [
+                    "On reconnaît plusieurs objets de récupération",
+                    "La sculpture tient debout (socle, équilibre…)",
+                    "Le dessin est soigné"
+                ]
+            },
+            "solution": {}
+        }
+    ]
+}

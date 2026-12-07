@@ -1,0 +1,158 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-categories-images-01",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces images : artistiques, ou faites pour informer ?",
+                "elements": [
+                    "un tableau de Van Gogh",
+                    "le schéma du squelette humain",
+                    "une sculpture dans un musée",
+                    "une carte de France",
+                    "une photo d’artiste exposée dans une galerie",
+                    "la radiographie d’une main"
+                ],
+                "categories": [
+                    "Image artistique",
+                    "Image pour informer"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "ref": "arts-categories-images-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle image sert d’abord à informer ?",
+                "choix": [
+                    "une photo de presse dans un journal",
+                    "un tableau abstrait",
+                    "une sculpture"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-categories-images-03",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une bande dessinée raconte une histoire avec…",
+                "choix": [
+                    "des images dans des cases et des bulles",
+                    "seulement du texte",
+                    "des photos de vacances"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-categories-images-04",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque sorte d’image à la façon dont elle est faite.",
+                "gauche": [
+                    "une image dessinée",
+                    "une image peinte",
+                    "une image photographiée",
+                    "une image filmée"
+                ],
+                "droite": [
+                    "au crayon, au feutre ou au fusain",
+                    "au pinceau, avec de la couleur",
+                    "avec un appareil photo",
+                    "avec une caméra : des images qui défilent et donnent le mouvement"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
+        },
+        {
+            "ref": "arts-categories-images-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "On peut transformer une image existante, par exemple en la découpant pour faire un collage."
+            },
+            "solution": {
+                "valeur": true
+            }
+        },
+        {
+            "ref": "arts-categories-images-06",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un photomontage, c’est…",
+                "choix": [
+                    "une seule image faite de morceaux de plusieurs photos",
+                    "une photo prise en montagne",
+                    "une photo très ancienne"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-categories-images-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un dessin animé, c’est…",
+                "choix": [
+                    "une suite de dessins qui défilent très vite et donnent l’illusion du mouvement",
+                    "un dessin qui bouge tout seul sur le papier",
+                    "une photo en couleur"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Au cinéma, on montre en général 24 images par seconde."
+        },
+        {
+            "ref": "arts-categories-images-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une photographie montre toujours exactement la réalité."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Le photographe choisit le cadrage, le moment, la lumière, et l’image peut être retouchée."
+        }
+    ]
+}

@@ -156,6 +156,58 @@
                 "index": 0
             },
             "explication": "Il est aboli une première fois en 1794, rétabli en 1802, puis aboli définitivement en 1848."
+        },
+        {
+            "ref": "hg-empires-coloniaux-traite-08",
+            "type": "carte_zones",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Les navires négriers partaient de ports d’Europe, comme Nantes ou Bordeaux, vers un autre continent pour y acheter des captifs. Touche ce continent.",
+                "carte": "monde-continents",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "afrique"
+            },
+            "explication": "Des millions d’Africains ont été capturés, vendus et déportés."
+        },
+        {
+            "ref": "hg-empires-coloniaux-traite-09",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Les captifs africains étaient déportés vers l’Amérique, entassés dans les cales des navires. Touche l’océan qu’ils traversaient.",
+                "carte": "monde-oceans",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "atlantique"
+            },
+            "explication": "Cette traversée de l’Atlantique, très meurtrière, durait souvent un à deux mois."
+        },
+        {
+            "ref": "hg-empires-coloniaux-traite-10",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Le commerce triangulaire relie trois continents. Pose chaque étiquette sur le bon continent.",
+                "carte": "monde-continents",
+                "mode": "etiquettes",
+                "etiquettes": [
+                    "Départ des navires (Nantes, Bordeaux)",
+                    "Achat des captifs"
+                ]
+            },
+            "solution": {
+                "zones": [
+                    "europe",
+                    "afrique"
+                ]
+            },
+            "explication": "Les navires partaient d’Europe avec des marchandises, les échangeaient en Afrique contre des captifs, puis les déportaient en Amérique."
         }
     ]
 }

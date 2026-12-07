@@ -16,7 +16,7 @@
 | 3 — Banques d'exercices       | ✅ terminée |
 | 4 — Progression               | ✅ terminée |
 | 5 — Types interactifs         | ✅ terminée |
-| 6 — Dessin                    | 🟡 en cours (banques géométrie et arts plastiques) |
+| 6 — Dessin                    | ✅ terminée |
 | 7 — Ludification              | ⬜          |
 | 8 — Relectures d'Erwan        | ⬜          |
 | 9 — Mise en ligne             | ⬜          |
@@ -589,7 +589,7 @@ resources/svg/schemas/         (schémas à légender)
 - [x] File de relecture Filament (brouillons par défaut, aperçu, valider / rejeter avec motif, validation groupée)
 - [x] Générateurs procéduraux maths (calcul) — 8 notions, `exercices:generer`, séances mixtes rédigés + générés, réponses recalculées par un test indépendant (135 tests au total)
 - [x] Banque rédigée (brouillons) : français — 29 notions de vocabulaire, grammaire, orthographe, conjugaison et écriture, 371 exercices (dont les 6 de démo). Les 11 notions de lecture attendent le type `lecture_comprehension` (phase 5)
-- [x] Banque rédigée (brouillons) : maths — 30 notions, 301 exercices ; réponses des problèmes calculées par le script de rédaction, calculs simples revérifiés par `VerificateurCalcul`. Les 8 notions de calcul ont leurs générateurs. Attendent un type visuel (phases 5-6) : aires, construire des figures, symétrie axiale, patrons du cube, repérage, tableaux et diagrammes, fractions sur la droite graduée
+- [x] Banque rédigée (brouillons) : maths — 30 notions, 301 exercices ; réponses des problèmes calculées par le script de rédaction, calculs simples revérifiés par `VerificateurCalcul`. Les 8 notions de calcul ont leurs générateurs. Les notions visuelles ont été rédigées en phase 6, sauf les patrons du cube et les tableaux et diagrammes (aucun type ne dessine de patron ni de diagramme)
 - [x] Test de contenu : toutes les banques du dépôt s'importent sans erreur (schéma, cohérence, calculs, doublons) — 94 tests au total
 
 ### Phase 4 — Progression (2 à 3 jours)
@@ -637,8 +637,8 @@ resources/svg/schemas/         (schémas à légender)
 - [x] Type `dessin_libre` avec grille de critères — 1 à 6 critères ; `correct` à null tant que le parent n'a pas corrigé (portée `Attempt::corrigees()` : séance, bilan, maîtrise, notions en difficulté l'ignorent) ; après correction, score = part des critères cochés et maîtrise recalculée
 - [x] Écran parent « Dessins à corriger » (grille, note, commentaire) — ressource Filament du panel parent, badge du nombre en attente ; note en étoiles (1 à 3)
 - [x] Écran enfant « Mes dessins » — `/dessins`, lien depuis l'accueil : dessin, étoiles, critères remplis, commentaire du parent
-- [ ] Banque rédigée (brouillons) : géométrie (`geometrie_guidee`, cartes, schémas à légender)
-- [ ] Banque rédigée (brouillons) : arts plastiques (`dessin_libre`)
+- [x] Banque rédigée (brouillons) : géométrie, cartes et schémas — 105 exercices. Maths : 5 nouveaux lots (aires, reproduire et construire des figures, symétrie axiale, fractions sur la droite graduée, repérage et déplacements) et 14 tracés ajoutés au périmètre, aux angles, aux perpendiculaires et parallèles, au cercle. Histoire-géographie : 27 `carte_zones` (grandes régions, explorations, traite, aliments des régions de France…). Sciences : 17 `schema_a_legender` (plante, circuit, cycle de l’eau, squelette). Le schéma de l’appareil digestif n’a pas de notion au programme de CM1. Chaque exemple de figure est vérifié par ses contraintes à l’import
+- [x] Banque rédigée (brouillons) : arts plastiques — 7 notions, 62 exercices dans `database/exercices/arts/`, dont 7 `dessin_libre`. L’éducation musicale et l’histoire des arts n’ont pas encore de lot (voir §15)
 - [x] Test Livewire : envoi d'un dessin — `tests/Feature/Enfant/DessinLibreTest.php` (envoi, PNG refusé, progression après correction, accès à l'image, « Mes dessins ») et `tests/Feature/Parent/DessinsACorrigerTest.php`
 
 ### Phase 7 — Ludification (3 à 4 jours)
@@ -668,8 +668,8 @@ Toutes les relectures de contenu, faites par Erwan avant la mise en ligne : seul
 - [ ] Banque d'EMC : 77 brouillons ; faits à revérifier en priorité (numéros d'urgence, vote, lois)
 - [ ] Banque d'histoire-géographie : 117 brouillons
 - [ ] Banque de sciences et technologie : 125 brouillons
-- [ ] Banque de géométrie (phase 6)
-- [ ] Banque d'arts plastiques (phase 6)
+- [ ] Banque de géométrie, cartes et schémas (phase 6) : 105 brouillons ; vérifier les tracés dans l’aperçu de l’admin
+- [ ] Banque d’arts plastiques (phase 6) : 62 brouillons
 - [ ] Répliques des personnages (phase 7)
 - [ ] Essai d'une vraie séance avec Lise (types interactifs, hamster, dessin)
 
@@ -704,5 +704,5 @@ Toutes les relectures de contenu, faites par Erwan avant la mise en ligne : seul
 - **Hébergement** : o2switch comme tes autres projets, ou uniquement en local à la maison ?
 - **Lecture audio** : la voix du navigateur suffit-elle pour l'anglais, ou faut-il prévoir de vraies voix plus tard ?
 - **Temps d'écran** : veux-tu une limite par jour réglable depuis l'espace parent ?
-- **Arts et musique** : jusqu'où aller (reconnaissance d'instruments à l'écoute, rythmes, histoire des arts) ?
+- **Arts et musique** : jusqu'où aller (reconnaissance d'instruments à l'écoute, rythmes, histoire des arts) ? Les arts plastiques sont rédigés (phase 6). L'éducation musicale demande de vrais extraits sonores (la voix du navigateur ne joue pas de musique) : fichiers audio libres de droits à trouver, ou exercices sans écoute.
 - **Thèmes proposés au choix** : on en prépare 3 ou 4 au départ ; ta fille pourra en suggérer d'autres.

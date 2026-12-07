@@ -1,0 +1,471 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-aires-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "L’aire d’une figure, c’est…",
+                "choix": [
+                    "la longueur de son contour",
+                    "la mesure de sa surface",
+                    "le nombre de ses côtés"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "La longueur du contour, c’est le périmètre. L’aire mesure la surface, par exemple en carreaux."
+        },
+        {
+            "ref": "maths-aires-02",
+            "type": "saisie_courte",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un rectangle mesure 4 carreaux de long et 3 carreaux de large. Combien de carreaux recouvre-t-il ?",
+                "unite": "carreaux"
+            },
+            "solution": {
+                "reponses": [
+                    "12"
+                ]
+            },
+            "explication": "3 rangées de 4 carreaux : 3 × 4 = 12 carreaux."
+        },
+        {
+            "ref": "maths-aires-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle unité sert à mesurer une aire ?",
+                "choix": [
+                    "le centimètre (cm)",
+                    "le centimètre carré (cm²)",
+                    "le kilogramme (kg)"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Un centimètre carré, c’est l’aire d’un carré de 1 cm de côté."
+        },
+        {
+            "ref": "maths-aires-04",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Deux figures qui ont la même aire ont forcément le même périmètre."
+            },
+            "solution": {
+                "valeur": false
+            },
+            "explication": "Un rectangle de 4 carreaux sur 1 et un carré de 2 carreaux sur 2 ont la même aire (4 carreaux) mais pas le même périmètre (10 et 8 carreaux)."
+        },
+        {
+            "ref": "maths-aires-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un rectangle mesure 6 cm de long et 2 cm de large. Quelle est son aire ?",
+                "choix": [
+                    "8 cm²",
+                    "12 cm²",
+                    "16 cm²"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "2 rangées de 6 carrés de 1 cm de côté : 12 cm². Attention, 16 cm est son périmètre."
+        },
+        {
+            "ref": "maths-aires-06",
+            "type": "saisie_courte",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un carré a une aire de 25 carreaux. Combien de carreaux mesure son côté ?",
+                "unite": "carreaux"
+            },
+            "solution": {
+                "reponses": [
+                    "5"
+                ]
+            },
+            "explication": "5 × 5 = 25 : le côté mesure 5 carreaux."
+        },
+        {
+            "ref": "maths-aires-07",
+            "type": "geometrie_guidee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un carré qui recouvre exactement 4 carreaux.",
+                "grille": {
+                    "largeur": 10,
+                    "hauteur": 8
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "cotes_egaux": true,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            2,
+                            2,
+                            2,
+                            2
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            4,
+                            2
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            2
+                        ],
+                        "b": [
+                            4,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            4
+                        ],
+                        "b": [
+                            2,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            4
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "Un carré de 2 carreaux de côté recouvre 2 × 2 = 4 carreaux."
+        },
+        {
+            "ref": "maths-aires-08",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un carré d’aire 16 carreaux.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 9
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "cotes_egaux": true,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            4,
+                            4,
+                            4,
+                            4
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            6,
+                            2
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            6,
+                            2
+                        ],
+                        "b": [
+                            6,
+                            6
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            6,
+                            6
+                        ],
+                        "b": [
+                            2,
+                            6
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            6
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "4 × 4 = 16 : le côté mesure 4 carreaux."
+        },
+        {
+            "ref": "maths-aires-09",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un rectangle d’aire 10 carreaux dont un côté mesure 2 carreaux.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 9
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            5,
+                            2,
+                            5,
+                            2
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            7,
+                            2
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            2
+                        ],
+                        "b": [
+                            7,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            4
+                        ],
+                        "b": [
+                            2,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            4
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "2 rangées de 5 carreaux : 2 × 5 = 10 carreaux."
+        },
+        {
+            "ref": "maths-aires-10",
+            "type": "geometrie_guidee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ce carré recouvre 9 carreaux. Trace un rectangle qui n’est pas un carré et qui a la même aire.",
+                "grille": {
+                    "largeur": 16,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            1
+                        ],
+                        "b": [
+                            4,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            1
+                        ],
+                        "b": [
+                            4,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            4
+                        ],
+                        "b": [
+                            1,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            4
+                        ],
+                        "b": [
+                            1,
+                            1
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            9,
+                            1,
+                            9,
+                            1
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            6
+                        ],
+                        "b": [
+                            11,
+                            6
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            11,
+                            6
+                        ],
+                        "b": [
+                            11,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            11,
+                            7
+                        ],
+                        "b": [
+                            2,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            7
+                        ],
+                        "b": [
+                            2,
+                            6
+                        ]
+                    }
+                ]
+            },
+            "explication": "Sur le quadrillage, le seul rectangle de 9 carreaux qui n’est pas un carré mesure 9 carreaux sur 1."
+        }
+    ]
+}

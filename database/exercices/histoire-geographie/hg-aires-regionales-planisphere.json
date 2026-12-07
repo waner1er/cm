@@ -158,6 +158,148 @@
                 "index": 1
             },
             "explication": "L’Océanie regroupe l’Australie, la Nouvelle-Zélande et des îles du Pacifique."
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-08",
+            "type": "carte_zones",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche l’Europe, la grande région du monde où se trouve la France.",
+                "carte": "monde-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "europe"
+            }
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-09",
+            "type": "carte_zones",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche le Maghreb, au nord-ouest de l’Afrique (Maroc, Algérie, Tunisie).",
+                "carte": "monde-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "maghreb"
+            }
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-10",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche l’Afrique subsaharienne, la région au sud du désert du Sahara.",
+                "carte": "monde-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "afrique-subsaharienne"
+            }
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-11",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche l’Asie de l’Est, où se trouvent la Chine et le Japon.",
+                "carte": "monde-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "asie-de-l-est"
+            }
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-12",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche l’Asie du Sud-Est (Viêt Nam, Thaïlande, Indonésie…).",
+                "carte": "monde-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "asie-du-sud-est"
+            }
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-13",
+            "type": "carte_zones",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche l’Océanie, la grande région de l’Australie et de nombreuses îles.",
+                "carte": "monde-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "oceanie"
+            }
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-14",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pose chaque étiquette sur sa grande région.",
+                "carte": "monde-regions",
+                "mode": "etiquettes",
+                "etiquettes": [
+                    "Europe",
+                    "Amérique du Nord",
+                    "Amérique du Sud",
+                    "Afrique subsaharienne"
+                ]
+            },
+            "solution": {
+                "zones": [
+                    "europe",
+                    "amerique-du-nord",
+                    "amerique-du-sud",
+                    "afrique-subsaharienne"
+                ]
+            }
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-15",
+            "type": "carte_zones",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pose les 8 étiquettes sur les grandes régions du monde.",
+                "carte": "monde-regions",
+                "mode": "etiquettes",
+                "etiquettes": [
+                    "Europe",
+                    "Maghreb",
+                    "Afrique subsaharienne",
+                    "Amérique du Nord",
+                    "Amérique du Sud",
+                    "Asie de l’Est",
+                    "Asie du Sud-Est",
+                    "Océanie"
+                ]
+            },
+            "solution": {
+                "zones": [
+                    "europe",
+                    "maghreb",
+                    "afrique-subsaharienne",
+                    "amerique-du-nord",
+                    "amerique-du-sud",
+                    "asie-de-l-est",
+                    "asie-du-sud-est",
+                    "oceanie"
+                ]
+            }
         }
     ]
 }

@@ -1,0 +1,189 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-couleurs-matieres-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle couleur obtient-on en mélangeant du jaune et du bleu ?",
+                "choix": [
+                    "du vert",
+                    "du violet",
+                    "de l’orange"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-couleurs-matieres-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle couleur obtient-on en mélangeant du rouge et du jaune ?",
+                "choix": [
+                    "du vert",
+                    "de l’orange",
+                    "du marron"
+                ]
+            },
+            "solution": {
+                "index": 1
+            }
+        },
+        {
+            "ref": "arts-couleurs-matieres-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle couleur obtient-on en mélangeant du bleu et du rouge ?",
+                "choix": [
+                    "du vert",
+                    "de l’orange",
+                    "du violet"
+                ]
+            },
+            "solution": {
+                "index": 2
+            }
+        },
+        {
+            "ref": "arts-couleurs-matieres-04",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "En peinture, quelles sont les trois couleurs primaires ?",
+                "choix": [
+                    "le rouge, le jaune et le bleu",
+                    "le vert, l’orange et le violet",
+                    "le noir, le blanc et le gris"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Avec ces trois couleurs, on peut fabriquer presque toutes les autres."
+        },
+        {
+            "ref": "arts-couleurs-matieres-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Pour éclaircir une couleur, on peut lui ajouter du blanc."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Et pour la foncer, un peu de noir ou de sa couleur complémentaire."
+        },
+        {
+            "ref": "arts-couleurs-matieres-06",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque outil ou matériau à l’effet qu’il donne.",
+                "gauche": [
+                    "la craie grasse",
+                    "l’aquarelle",
+                    "la gouache",
+                    "le fusain"
+                ],
+                "droite": [
+                    "un trait épais et gras",
+                    "une peinture légère et transparente",
+                    "une peinture épaisse qui couvre bien",
+                    "un trait noir qu’on peut estomper au doigt"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
+        },
+        {
+            "ref": "arts-couleurs-matieres-07",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces matières : lisses ou rugueuses ?",
+                "elements": [
+                    "du papier de verre",
+                    "une vitre",
+                    "une écorce d’arbre",
+                    "un galet poli",
+                    "du carton ondulé",
+                    "du papier glacé"
+                ],
+                "categories": [
+                    "Lisse",
+                    "Rugueux"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    1,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                ]
+            }
+        },
+        {
+            "ref": "arts-couleurs-matieres-08",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le vert est la couleur complémentaire du rouge."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Placées côte à côte, deux couleurs complémentaires se renforcent : le rouge paraît plus rouge à côté du vert."
+        },
+        {
+            "ref": "arts-couleurs-matieres-09",
+            "type": "dessin_libre",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Dessine un paysage avec seulement des couleurs chaudes : rouge, orange, jaune…",
+                "criteres": [
+                    "On reconnaît un paysage",
+                    "Seulement des couleurs chaudes",
+                    "Toute l’ardoise est utilisée"
+                ]
+            },
+            "solution": {}
+        },
+        {
+            "ref": "arts-couleurs-matieres-10",
+            "type": "dessin_libre",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Partage l’ardoise en zones et remplis chacune d’un motif différent : rayures, points, vagues, quadrillage…",
+                "criteres": [
+                    "Au moins 4 motifs différents",
+                    "Les zones sont bien séparées",
+                    "Le travail est soigné"
+                ]
+            },
+            "solution": {}
+        }
+    ]
+}

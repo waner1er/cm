@@ -146,6 +146,89 @@
                 "index": 2
             },
             "explication": "On teste l’hypothèse, puis on conclut."
+        },
+        {
+            "ref": "sciences-besoins-des-vegetaux-07",
+            "type": "schema_a_legender",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pose chaque étiquette sur la bonne partie de la plante.",
+                "schema": "plante",
+                "mode": "etiquettes",
+                "etiquettes": [
+                    "les racines",
+                    "la tige",
+                    "une feuille",
+                    "la fleur"
+                ]
+            },
+            "solution": {
+                "zones": [
+                    "racines",
+                    "tige",
+                    "feuille",
+                    "fleur"
+                ]
+            }
+        },
+        {
+            "ref": "sciences-besoins-des-vegetaux-08",
+            "type": "schema_a_legender",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Par quelle partie la plante puise-t-elle l’eau et les sels minéraux du sol ? Touche-la.",
+                "schema": "plante",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "racines"
+            }
+        },
+        {
+            "ref": "sciences-besoins-des-vegetaux-09",
+            "type": "schema_a_legender",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Quelle partie de la plante capte la lumière du soleil pour fabriquer sa propre matière ? Touche-la.",
+                "schema": "plante",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "feuille"
+            },
+            "explication": "Les feuilles ont besoin de lumière : une plante dans le noir jaunit et meurt."
+        },
+        {
+            "ref": "sciences-besoins-des-vegetaux-10",
+            "type": "schema_a_legender",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Par quelle partie l’eau monte-t-elle des racines jusqu’aux feuilles ? Touche-la.",
+                "schema": "plante",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "tige"
+            }
+        },
+        {
+            "ref": "sciences-besoins-des-vegetaux-11",
+            "type": "schema_a_legender",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Quelle partie de la plante donnera les fruits et les graines ? Touche-la.",
+                "schema": "plante",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "fleur"
+            },
+            "explication": "Après la pollinisation, la fleur se transforme en fruit qui contient les graines."
         }
     ]
 }

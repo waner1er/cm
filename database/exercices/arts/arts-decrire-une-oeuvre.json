@@ -1,0 +1,178 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-decrire-une-oeuvre-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un tableau qui représente des fruits, des fleurs ou des objets posés sur une table s’appelle…",
+                "choix": [
+                    "un portrait",
+                    "un paysage",
+                    "une nature morte"
+                ]
+            },
+            "solution": {
+                "index": 2
+            }
+        },
+        {
+            "ref": "arts-decrire-une-oeuvre-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un tableau qui représente une personne s’appelle…",
+                "choix": [
+                    "une nature morte",
+                    "un portrait",
+                    "une marine"
+                ]
+            },
+            "solution": {
+                "index": 1
+            }
+        },
+        {
+            "ref": "arts-decrire-une-oeuvre-03",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Pour décrire une œuvre, on peut dire ce que l’on voit, puis ce que l’on ressent."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Décrire d’abord (sujet, couleurs, formes), puis donner son avis et ses émotions."
+        },
+        {
+            "ref": "arts-decrire-une-oeuvre-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quand un peintre se représente lui-même, il fait…",
+                "choix": [
+                    "un autoportrait",
+                    "un paysage",
+                    "une caricature"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Vincent Van Gogh a peint plus de trente autoportraits."
+        },
+        {
+            "ref": "arts-decrire-une-oeuvre-05",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque mot à sa définition.",
+                "gauche": [
+                    "le premier plan",
+                    "l’arrière-plan",
+                    "le cadrage",
+                    "le format"
+                ],
+                "droite": [
+                    "ce qui paraît le plus près de nous dans l’image",
+                    "ce qui paraît le plus loin, au fond de l’image",
+                    "ce que l’artiste choisit de montrer ou de laisser hors de l’image",
+                    "la forme et la taille du support"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
+        },
+        {
+            "ref": "arts-decrire-une-oeuvre-06",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le rouge, l’orange et le jaune sont des couleurs chaudes."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Elles font penser au feu et au soleil. Le bleu et le vert sont des couleurs froides."
+        },
+        {
+            "ref": "arts-decrire-une-oeuvre-07",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « La Joconde » de Léonard de Vinci, que voit-on derrière la femme, à l’arrière-plan ?",
+                "choix": [
+                    "un paysage",
+                    "un mur sans décor",
+                    "une foule"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Un paysage de montagnes, de routes et d’eau, comme dans un brouillard."
+        },
+        {
+            "ref": "arts-decrire-une-oeuvre-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans « La Nuit étoilée », Vincent Van Gogh peint un ciel…",
+                "choix": [
+                    "vide et immobile",
+                    "qui tourbillonne, plein d’étoiles",
+                    "gris de pluie"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les grandes spirales donnent l’impression que le ciel bouge."
+        },
+        {
+            "ref": "arts-decrire-une-oeuvre-09",
+            "type": "classement",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces couleurs : chaudes ou froides ?",
+                "elements": [
+                    "rouge",
+                    "bleu",
+                    "orange",
+                    "vert",
+                    "jaune",
+                    "violet"
+                ],
+                "categories": [
+                    "Couleurs chaudes",
+                    "Couleurs froides"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            }
+        }
+    ]
+}

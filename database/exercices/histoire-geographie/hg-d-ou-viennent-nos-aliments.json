@@ -162,6 +162,88 @@
                 "index": 0
             },
             "explication": "Les porte-conteneurs transportent d’énormes quantités."
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-08",
+            "type": "carte_zones",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "La Bretagne élève plus de la moitié des porcs de France. Touche cette région.",
+                "carte": "france-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "bretagne"
+            }
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-09",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Le camembert est un fromage de Normandie, au bord de la Manche. Touche cette région.",
+                "carte": "france-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "normandie"
+            }
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-10",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "La Beauce, grande plaine où l’on cultive le blé, se trouve surtout dans le Centre-Val de Loire. Touche cette région.",
+                "carte": "france-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "centre-val-de-loire"
+            }
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-11",
+            "type": "carte_zones",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Le comté est un fromage du Jura, en Bourgogne-Franche-Comté. Touche cette région.",
+                "carte": "france-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "bourgogne-franche-comte"
+            }
+        },
+        {
+            "ref": "hg-d-ou-viennent-nos-aliments-12",
+            "type": "carte_zones",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pose chaque produit sur sa région.",
+                "carte": "france-regions",
+                "mode": "etiquettes",
+                "etiquettes": [
+                    "le camembert",
+                    "le champagne",
+                    "le comté",
+                    "le vin de Bordeaux"
+                ]
+            },
+            "solution": {
+                "zones": [
+                    "normandie",
+                    "grand-est",
+                    "bourgogne-franche-comte",
+                    "nouvelle-aquitaine"
+                ]
+            },
+            "explication": "Le champagne vient de la Champagne, dans le Grand Est ; le vin de Bordeaux, de la Gironde, en Nouvelle-Aquitaine."
         }
     ]
 }

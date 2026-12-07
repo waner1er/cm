@@ -1,0 +1,162 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-ressemblance-ecart-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une caricature, c’est un portrait qui…",
+                "choix": [
+                    "exagère certains traits pour faire sourire",
+                    "ressemble exactement à une photo",
+                    "ne montre que le décor"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-ressemblance-ecart-02",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une copie est une œuvre refaite à l’identique d’après un original."
+            },
+            "solution": {
+                "valeur": true
+            }
+        },
+        {
+            "ref": "arts-ressemblance-ecart-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Une œuvre qui ne représente rien de reconnaissable, seulement des formes et des couleurs, est dite…",
+                "choix": [
+                    "abstraite",
+                    "réaliste",
+                    "ressemblante"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Wassily Kandinsky a peint parmi les premières œuvres abstraites."
+        },
+        {
+            "ref": "arts-ressemblance-ecart-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Un artiste qui dessine un objet exactement comme il le voit cherche…",
+                "choix": [
+                    "la ressemblance",
+                    "l’abstraction",
+                    "la caricature"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-ressemblance-ecart-05",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces images : ressemblent-elles au réel ou s’en éloignent-elles ?",
+                "elements": [
+                    "une photo d’identité",
+                    "une caricature",
+                    "le dessin d’observation d’une pomme",
+                    "un arbre bleu aux feuilles rouges",
+                    "la maquette d’une maison",
+                    "un visage fait de fruits et de légumes"
+                ],
+                "categories": [
+                    "Ressemble au réel",
+                    "S’éloigne du réel"
+                ]
+            },
+            "solution": {
+                "affectation": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "ref": "arts-ressemblance-ecart-06",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Giuseppe Arcimboldo a peint des visages composés…",
+                "choix": [
+                    "de fruits, de légumes ou de fleurs",
+                    "de lettres de l’alphabet",
+                    "de petits carrés de couleur"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "De loin, on voit un visage ; de près, on reconnaît les fruits et les légumes."
+        },
+        {
+            "ref": "arts-ressemblance-ecart-07",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Une série, c’est plusieurs œuvres sur le même sujet, avec des variations."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Claude Monet a peint une série de meules de foin à différents moments de la journée et de l’année."
+        },
+        {
+            "ref": "arts-ressemblance-ecart-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Claude Monet a peint plusieurs fois les mêmes meules de foin. Qu’est-ce qui change d’un tableau à l’autre ?",
+                "choix": [
+                    "la lumière et la saison",
+                    "le sujet",
+                    "le nombre de meules"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-ressemblance-ecart-09",
+            "type": "dessin_libre",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Dessine deux fois le même animal : une fois le plus ressemblant possible, une fois en exagérant ce qui le caractérise.",
+                "criteres": [
+                    "Deux dessins du même animal",
+                    "Le premier cherche à ressembler",
+                    "Le second exagère un détail (oreilles, cou, dents…)"
+                ]
+            },
+            "solution": {}
+        }
+    ]
+}

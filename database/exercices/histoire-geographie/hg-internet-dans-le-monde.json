@@ -121,6 +121,21 @@
                 "index": 2
             },
             "explication": "Ne pas avoir Internet peut être une inégalité."
+        },
+        {
+            "ref": "hg-internet-dans-le-monde-08",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche la grande région du monde où la part des habitants qui utilisent Internet est la plus faible.",
+                "carte": "monde-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "afrique-subsaharienne"
+            },
+            "explication": "Dans beaucoup de pays d’Afrique subsaharienne, moins de la moitié des habitants utilisent Internet."
         }
     ]
 }

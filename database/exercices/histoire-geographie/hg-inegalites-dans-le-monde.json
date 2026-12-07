@@ -124,6 +124,36 @@
                 "index": 2
             },
             "explication": "Beaucoup de pays d’Afrique subsaharienne ont un niveau de vie faible, même si la situation progresse."
+        },
+        {
+            "ref": "hg-inegalites-dans-le-monde-08",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche la grande région du monde où la part des habitants qui souffrent de la faim est la plus forte.",
+                "carte": "monde-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "afrique-subsaharienne"
+            },
+            "explication": "En Afrique subsaharienne, environ une personne sur cinq ne mange pas à sa faim."
+        },
+        {
+            "ref": "hg-inegalites-dans-le-monde-09",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche l’Amérique du Nord, une des régions où les habitants ont en moyenne les revenus les plus élevés.",
+                "carte": "monde-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "amerique-du-nord"
+            },
+            "explication": "Les États-Unis et le Canada font partie des pays les plus riches du monde."
         }
     ]
 }

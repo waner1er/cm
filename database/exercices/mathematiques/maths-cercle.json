@@ -160,6 +160,185 @@
                 "valeur": false
             },
             "explication": "Il est à l'intérieur : seuls les points à 5 cm du centre sont sur le cercle."
+        },
+        {
+            "ref": "maths-cercle-11",
+            "type": "geometrie_guidee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un cercle de centre O et de rayon 3 carreaux.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "cercle",
+                    "regle"
+                ],
+                "figure": [
+                    {
+                        "type": "point",
+                        "x": 6,
+                        "y": 5,
+                        "nom": "O"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "cercle",
+                        "centre": [
+                            6,
+                            5
+                        ],
+                        "rayon": 3
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "cercle",
+                        "centre": [
+                            6,
+                            5
+                        ],
+                        "point": [
+                            9,
+                            5
+                        ]
+                    }
+                ]
+            },
+            "explication": "Écarte le compas de 3 carreaux, pique la pointe sur O et tourne."
+        },
+        {
+            "ref": "maths-cercle-12",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace le cercle de centre O qui passe par le point A.",
+                "grille": {
+                    "largeur": 14,
+                    "hauteur": 12
+                },
+                "outils": [
+                    "cercle",
+                    "regle"
+                ],
+                "figure": [
+                    {
+                        "type": "point",
+                        "x": 7,
+                        "y": 6,
+                        "nom": "O"
+                    },
+                    {
+                        "type": "point",
+                        "x": 10,
+                        "y": 10,
+                        "nom": "A"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "cercle",
+                        "centre": [
+                            7,
+                            6
+                        ],
+                        "rayon": 5,
+                        "libelle": "le cercle de centre O qui passe par A"
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "cercle",
+                        "centre": [
+                            7,
+                            6
+                        ],
+                        "point": [
+                            10,
+                            10
+                        ]
+                    }
+                ]
+            },
+            "explication": "Pique la pointe du compas sur O et place la mine sur A : l’écartement est le rayon."
+        },
+        {
+            "ref": "maths-cercle-13",
+            "type": "geometrie_guidee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Le segment [AB] est un diamètre d’un cercle. Trace ce cercle.",
+                "grille": {
+                    "largeur": 14,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "cercle",
+                    "point",
+                    "regle"
+                ],
+                "figure": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            3,
+                            5
+                        ],
+                        "b": [
+                            11,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "point",
+                        "x": 3,
+                        "y": 5,
+                        "nom": "A"
+                    },
+                    {
+                        "type": "point",
+                        "x": 11,
+                        "y": 5,
+                        "nom": "B"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "cercle",
+                        "centre": [
+                            7,
+                            5
+                        ],
+                        "rayon": 4,
+                        "libelle": "le cercle de diamètre [AB]"
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "cercle",
+                        "centre": [
+                            7,
+                            5
+                        ],
+                        "point": [
+                            11,
+                            5
+                        ]
+                    }
+                ]
+            },
+            "explication": "Le centre est le milieu de [AB] : 4 carreaux de chaque côté. Le rayon vaut la moitié du diamètre, 4 carreaux."
         }
     ]
 }

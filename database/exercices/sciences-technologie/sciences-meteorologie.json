@@ -160,6 +160,90 @@
                 "index": 1
             },
             "explication": "Il fait plus frais le matin que l’après-midi : il faut comparer ce qui est comparable."
+        },
+        {
+            "ref": "sciences-meteorologie-09",
+            "type": "schema_a_legender",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pose chaque étape du cycle de l’eau à sa place.",
+                "schema": "cycle-de-l-eau",
+                "mode": "etiquettes",
+                "etiquettes": [
+                    "évaporation",
+                    "condensation",
+                    "précipitations",
+                    "ruissellement",
+                    "infiltration"
+                ]
+            },
+            "solution": {
+                "zones": [
+                    "evaporation",
+                    "condensation",
+                    "precipitations",
+                    "ruissellement",
+                    "infiltration"
+                ]
+            }
+        },
+        {
+            "ref": "sciences-meteorologie-10",
+            "type": "schema_a_legender",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Avec la chaleur du soleil, l’eau de la mer se transforme en vapeur. Touche cette étape.",
+                "schema": "cycle-de-l-eau",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "evaporation"
+            }
+        },
+        {
+            "ref": "sciences-meteorologie-11",
+            "type": "schema_a_legender",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "En altitude, la vapeur d’eau se refroidit et forme de fines gouttelettes : les nuages. Touche cette étape.",
+                "schema": "cycle-de-l-eau",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "condensation"
+            }
+        },
+        {
+            "ref": "sciences-meteorologie-12",
+            "type": "schema_a_legender",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche l’étape où la pluie ou la neige tombe des nuages.",
+                "schema": "cycle-de-l-eau",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "precipitations"
+            }
+        },
+        {
+            "ref": "sciences-meteorologie-13",
+            "type": "schema_a_legender",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche l’étape où l’eau de pluie s’enfonce dans le sol et rejoint les nappes souterraines.",
+                "schema": "cycle-de-l-eau",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "infiltration"
+            },
+            "explication": "L’eau qui coule à la surface du sol, elle, ruisselle jusqu’aux rivières."
         }
     ]
 }

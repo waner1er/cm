@@ -159,6 +159,374 @@
                 ]
             },
             "explication": "Ses 3 côtés sont égaux : 27 : 3 = 9 cm."
+        },
+        {
+            "ref": "maths-perimetre-11",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un carré dont le périmètre mesure 12 carreaux.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 9
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "cotes_egaux": true,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            3,
+                            3,
+                            3,
+                            3
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            5,
+                            2
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            5,
+                            2
+                        ],
+                        "b": [
+                            5,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            5,
+                            5
+                        ],
+                        "b": [
+                            2,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            5
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "Les 4 côtés d’un carré sont égaux : 12 ÷ 4 = 3 carreaux par côté."
+        },
+        {
+            "ref": "maths-perimetre-12",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un rectangle de périmètre 14 carreaux dont la longueur mesure 5 carreaux.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 9
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            5,
+                            2,
+                            5,
+                            2
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            7,
+                            2
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            2
+                        ],
+                        "b": [
+                            7,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            4
+                        ],
+                        "b": [
+                            2,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            4
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "Deux longueurs : 5 + 5 = 10 carreaux. Il reste 14 − 10 = 4 carreaux pour les deux largeurs, donc 2 carreaux chacune."
+        },
+        {
+            "ref": "maths-perimetre-13",
+            "type": "geometrie_guidee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un rectangle de périmètre 16 carreaux dont la largeur mesure 3 carreaux.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 9
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            5,
+                            3,
+                            5,
+                            3
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            7,
+                            2
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            2
+                        ],
+                        "b": [
+                            7,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            5
+                        ],
+                        "b": [
+                            2,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            5
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "Deux largeurs : 3 + 3 = 6 carreaux. Il reste 16 − 6 = 10 carreaux pour les deux longueurs, donc 5 carreaux chacune."
+        },
+        {
+            "ref": "maths-perimetre-14",
+            "type": "geometrie_guidee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ce rectangle mesure 6 carreaux sur 2. Trace un carré qui a le même périmètre.",
+                "grille": {
+                    "largeur": 16,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            1
+                        ],
+                        "b": [
+                            7,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            1
+                        ],
+                        "b": [
+                            7,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            3
+                        ],
+                        "b": [
+                            1,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            3
+                        ],
+                        "b": [
+                            1,
+                            1
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "cotes_egaux": true,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            4,
+                            4,
+                            4,
+                            4
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            9,
+                            4
+                        ],
+                        "b": [
+                            13,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            13,
+                            4
+                        ],
+                        "b": [
+                            13,
+                            8
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            13,
+                            8
+                        ],
+                        "b": [
+                            9,
+                            8
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            9,
+                            8
+                        ],
+                        "b": [
+                            9,
+                            4
+                        ]
+                    }
+                ]
+            },
+            "explication": "Périmètre du rectangle : 6 + 2 + 6 + 2 = 16 carreaux. Le carré a 4 côtés égaux : 16 ÷ 4 = 4 carreaux."
         }
     ]
 }

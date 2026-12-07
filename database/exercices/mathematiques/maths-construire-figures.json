@@ -1,0 +1,1378 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-construire-figures-01",
+            "type": "geometrie_guidee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Reproduis ce triangle à droite du quadrillage.",
+                "grille": {
+                    "largeur": 16,
+                    "hauteur": 7
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            1
+                        ],
+                        "b": [
+                            1,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            5
+                        ],
+                        "b": [
+                            5,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            5,
+                            5
+                        ],
+                        "b": [
+                            1,
+                            1
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "reproduction",
+                        "segments": [
+                            [
+                                [
+                                    1,
+                                    1
+                                ],
+                                [
+                                    1,
+                                    5
+                                ]
+                            ],
+                            [
+                                [
+                                    1,
+                                    5
+                                ],
+                                [
+                                    5,
+                                    5
+                                ]
+                            ],
+                            [
+                                [
+                                    5,
+                                    5
+                                ],
+                                [
+                                    1,
+                                    1
+                                ]
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            10,
+                            1
+                        ],
+                        "b": [
+                            10,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            10,
+                            5
+                        ],
+                        "b": [
+                            14,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            14,
+                            5
+                        ],
+                        "b": [
+                            10,
+                            1
+                        ]
+                    }
+                ]
+            },
+            "explication": "Compte les carreaux de chaque côté : 4 vers le bas, 4 vers la droite, puis la diagonale."
+        },
+        {
+            "ref": "maths-construire-figures-02",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Reproduis cette maison à droite du quadrillage.",
+                "grille": {
+                    "largeur": 16,
+                    "hauteur": 8
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            3
+                        ],
+                        "b": [
+                            5,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            5,
+                            3
+                        ],
+                        "b": [
+                            5,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            5,
+                            7
+                        ],
+                        "b": [
+                            1,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            7
+                        ],
+                        "b": [
+                            1,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            3
+                        ],
+                        "b": [
+                            3,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            3,
+                            1
+                        ],
+                        "b": [
+                            5,
+                            3
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "reproduction",
+                        "segments": [
+                            [
+                                [
+                                    1,
+                                    3
+                                ],
+                                [
+                                    5,
+                                    3
+                                ]
+                            ],
+                            [
+                                [
+                                    5,
+                                    3
+                                ],
+                                [
+                                    5,
+                                    7
+                                ]
+                            ],
+                            [
+                                [
+                                    5,
+                                    7
+                                ],
+                                [
+                                    1,
+                                    7
+                                ]
+                            ],
+                            [
+                                [
+                                    1,
+                                    7
+                                ],
+                                [
+                                    1,
+                                    3
+                                ]
+                            ],
+                            [
+                                [
+                                    1,
+                                    3
+                                ],
+                                [
+                                    3,
+                                    1
+                                ]
+                            ],
+                            [
+                                [
+                                    3,
+                                    1
+                                ],
+                                [
+                                    5,
+                                    3
+                                ]
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            10,
+                            3
+                        ],
+                        "b": [
+                            14,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            14,
+                            3
+                        ],
+                        "b": [
+                            14,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            14,
+                            7
+                        ],
+                        "b": [
+                            10,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            10,
+                            7
+                        ],
+                        "b": [
+                            10,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            10,
+                            3
+                        ],
+                        "b": [
+                            12,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            12,
+                            1
+                        ],
+                        "b": [
+                            14,
+                            3
+                        ]
+                    }
+                ]
+            },
+            "explication": "Commence par le carré de 4 carreaux, puis le toit : 2 carreaux en haut et 2 carreaux de côté."
+        },
+        {
+            "ref": "maths-construire-figures-03",
+            "type": "geometrie_guidee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Reproduis cette figure à droite du quadrillage : un rectangle et un losange.",
+                "grille": {
+                    "largeur": 18,
+                    "hauteur": 7
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            1
+                        ],
+                        "b": [
+                            7,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            1
+                        ],
+                        "b": [
+                            7,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            5
+                        ],
+                        "b": [
+                            1,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            5
+                        ],
+                        "b": [
+                            1,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            1
+                        ],
+                        "b": [
+                            7,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            3
+                        ],
+                        "b": [
+                            4,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            5
+                        ],
+                        "b": [
+                            1,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            3
+                        ],
+                        "b": [
+                            4,
+                            1
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "reproduction",
+                        "segments": [
+                            [
+                                [
+                                    1,
+                                    1
+                                ],
+                                [
+                                    7,
+                                    1
+                                ]
+                            ],
+                            [
+                                [
+                                    7,
+                                    1
+                                ],
+                                [
+                                    7,
+                                    5
+                                ]
+                            ],
+                            [
+                                [
+                                    7,
+                                    5
+                                ],
+                                [
+                                    1,
+                                    5
+                                ]
+                            ],
+                            [
+                                [
+                                    1,
+                                    5
+                                ],
+                                [
+                                    1,
+                                    1
+                                ]
+                            ],
+                            [
+                                [
+                                    4,
+                                    1
+                                ],
+                                [
+                                    7,
+                                    3
+                                ]
+                            ],
+                            [
+                                [
+                                    7,
+                                    3
+                                ],
+                                [
+                                    4,
+                                    5
+                                ]
+                            ],
+                            [
+                                [
+                                    4,
+                                    5
+                                ],
+                                [
+                                    1,
+                                    3
+                                ]
+                            ],
+                            [
+                                [
+                                    1,
+                                    3
+                                ],
+                                [
+                                    4,
+                                    1
+                                ]
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            11,
+                            1
+                        ],
+                        "b": [
+                            17,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            17,
+                            1
+                        ],
+                        "b": [
+                            17,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            17,
+                            5
+                        ],
+                        "b": [
+                            11,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            11,
+                            5
+                        ],
+                        "b": [
+                            11,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            14,
+                            1
+                        ],
+                        "b": [
+                            17,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            17,
+                            3
+                        ],
+                        "b": [
+                            14,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            14,
+                            5
+                        ],
+                        "b": [
+                            11,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            11,
+                            3
+                        ],
+                        "b": [
+                            14,
+                            1
+                        ]
+                    }
+                ]
+            },
+            "explication": "Les sommets du losange sont au milieu des côtés du rectangle."
+        },
+        {
+            "ref": "maths-construire-figures-04",
+            "type": "geometrie_guidee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Reproduis ce bateau sur le papier pointé, à droite.",
+                "grille": {
+                    "largeur": 20,
+                    "hauteur": 8
+                },
+                "fond": "pointe",
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            5
+                        ],
+                        "b": [
+                            9,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            9,
+                            5
+                        ],
+                        "b": [
+                            7,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            7
+                        ],
+                        "b": [
+                            3,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            3,
+                            7
+                        ],
+                        "b": [
+                            1,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            5,
+                            5
+                        ],
+                        "b": [
+                            5,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            5,
+                            1
+                        ],
+                        "b": [
+                            8,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            8,
+                            4
+                        ],
+                        "b": [
+                            5,
+                            4
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "reproduction",
+                        "segments": [
+                            [
+                                [
+                                    1,
+                                    5
+                                ],
+                                [
+                                    9,
+                                    5
+                                ]
+                            ],
+                            [
+                                [
+                                    9,
+                                    5
+                                ],
+                                [
+                                    7,
+                                    7
+                                ]
+                            ],
+                            [
+                                [
+                                    7,
+                                    7
+                                ],
+                                [
+                                    3,
+                                    7
+                                ]
+                            ],
+                            [
+                                [
+                                    3,
+                                    7
+                                ],
+                                [
+                                    1,
+                                    5
+                                ]
+                            ],
+                            [
+                                [
+                                    5,
+                                    5
+                                ],
+                                [
+                                    5,
+                                    1
+                                ]
+                            ],
+                            [
+                                [
+                                    5,
+                                    1
+                                ],
+                                [
+                                    8,
+                                    4
+                                ]
+                            ],
+                            [
+                                [
+                                    8,
+                                    4
+                                ],
+                                [
+                                    5,
+                                    4
+                                ]
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            11,
+                            5
+                        ],
+                        "b": [
+                            19,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            19,
+                            5
+                        ],
+                        "b": [
+                            17,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            17,
+                            7
+                        ],
+                        "b": [
+                            13,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            13,
+                            7
+                        ],
+                        "b": [
+                            11,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            15,
+                            5
+                        ],
+                        "b": [
+                            15,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            15,
+                            1
+                        ],
+                        "b": [
+                            18,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            18,
+                            4
+                        ],
+                        "b": [
+                            15,
+                            4
+                        ]
+                    }
+                ]
+            },
+            "explication": "Repère chaque sommet en comptant les points depuis le bas du mât."
+        },
+        {
+            "ref": "maths-construire-figures-05",
+            "type": "geometrie_guidee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un carré de 5 carreaux de côté.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 9
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "cotes_egaux": true,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            5,
+                            5,
+                            5,
+                            5
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            7,
+                            2
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            2
+                        ],
+                        "b": [
+                            7,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            7
+                        ],
+                        "b": [
+                            2,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            7
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "Un carré a 4 côtés égaux et 4 angles droits."
+        },
+        {
+            "ref": "maths-construire-figures-06",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un rectangle de 6 carreaux de long et 3 carreaux de large.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 9
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            6,
+                            3,
+                            6,
+                            3
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            8,
+                            2
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            8,
+                            2
+                        ],
+                        "b": [
+                            8,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            8,
+                            5
+                        ],
+                        "b": [
+                            2,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            5
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "Un rectangle a 4 angles droits et ses côtés opposés ont la même longueur."
+        },
+        {
+            "ref": "maths-construire-figures-07",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Les points A et B sont placés. Trace le carré ABCD.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "point",
+                        "x": 3,
+                        "y": 7,
+                        "nom": "A"
+                    },
+                    {
+                        "type": "point",
+                        "x": 7,
+                        "y": 7,
+                        "nom": "B"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "cotes_egaux": true,
+                        "angles_droits": "tous",
+                        "passe_par": [
+                            [
+                                3,
+                                7
+                            ],
+                            [
+                                7,
+                                7
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            3,
+                            7
+                        ],
+                        "b": [
+                            7,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            7
+                        ],
+                        "b": [
+                            7,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            3
+                        ],
+                        "b": [
+                            3,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            3,
+                            3
+                        ],
+                        "b": [
+                            3,
+                            7
+                        ]
+                    }
+                ]
+            },
+            "explication": "[AB] mesure 4 carreaux : les autres côtés aussi, avec un angle droit à chaque sommet."
+        },
+        {
+            "ref": "maths-construire-figures-08",
+            "type": "geometrie_guidee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Les points A et C sont placés. Trace un losange ABCD.",
+                "grille": {
+                    "largeur": 10,
+                    "hauteur": 11
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "point",
+                        "x": 4,
+                        "y": 1,
+                        "nom": "A"
+                    },
+                    {
+                        "type": "point",
+                        "x": 4,
+                        "y": 9,
+                        "nom": "C"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "cotes_egaux": true,
+                        "passe_par": [
+                            [
+                                4,
+                                1
+                            ],
+                            [
+                                4,
+                                9
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            1
+                        ],
+                        "b": [
+                            7,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            5
+                        ],
+                        "b": [
+                            4,
+                            9
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            9
+                        ],
+                        "b": [
+                            1,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            1,
+                            5
+                        ],
+                        "b": [
+                            4,
+                            1
+                        ]
+                    }
+                ]
+            },
+            "explication": "Un losange a 4 côtés égaux. B et D sont à la même distance de A et de C, de part et d’autre."
+        },
+        {
+            "ref": "maths-construire-figures-09",
+            "type": "geometrie_guidee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Programme de construction : trace un cercle de centre O et de rayon 2 carreaux, puis un carré de 4 carreaux de côté qui l’entoure.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "cercle",
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "point",
+                        "x": 6,
+                        "y": 5,
+                        "nom": "O"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "cercle",
+                        "centre": [
+                            6,
+                            5
+                        ],
+                        "rayon": 2
+                    },
+                    {
+                        "type": "polygone",
+                        "sommets": 4,
+                        "cotes_egaux": true,
+                        "angles_droits": "tous",
+                        "longueurs": [
+                            4,
+                            4,
+                            4,
+                            4
+                        ],
+                        "passe_par": [
+                            [
+                                4,
+                                3
+                            ],
+                            [
+                                8,
+                                7
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "cercle",
+                        "centre": [
+                            6,
+                            5
+                        ],
+                        "point": [
+                            8,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            3
+                        ],
+                        "b": [
+                            8,
+                            3
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            8,
+                            3
+                        ],
+                        "b": [
+                            8,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            8,
+                            7
+                        ],
+                        "b": [
+                            4,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            7
+                        ],
+                        "b": [
+                            4,
+                            3
+                        ]
+                    }
+                ]
+            },
+            "explication": "Le carré touche le cercle au milieu de chaque côté : ses sommets sont à 2 carreaux de O dans chaque direction."
+        }
+    ]
+}

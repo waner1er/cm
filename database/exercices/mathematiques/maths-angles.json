@@ -155,6 +155,208 @@
                 "index": 1
             },
             "explication": "À 3 h, une aiguille vers le 12, l'autre vers le 3 : un quart de tour, un angle droit."
+        },
+        {
+            "ref": "maths-angles-10",
+            "type": "geometrie_guidee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un segment qui part du point A et qui forme un angle droit avec le segment déjà tracé.",
+                "grille": {
+                    "largeur": 14,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            3,
+                            8
+                        ],
+                        "b": [
+                            11,
+                            8
+                        ]
+                    },
+                    {
+                        "type": "point",
+                        "x": 3,
+                        "y": 8,
+                        "nom": "A"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "perpendiculaire",
+                        "a": [
+                            3,
+                            8
+                        ],
+                        "b": [
+                            11,
+                            8
+                        ],
+                        "passant_par": [
+                            3,
+                            8
+                        ],
+                        "libelle": "de segment qui forme un angle droit en A"
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            3,
+                            8
+                        ],
+                        "b": [
+                            3,
+                            3
+                        ]
+                    }
+                ]
+            },
+            "explication": "Pose l’équerre le long du segment, avec son angle droit sur le point A."
+        },
+        {
+            "ref": "maths-angles-11",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un triangle qui a un angle droit.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 9
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 3,
+                        "angles_droits": 1
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            2,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            7
+                        ],
+                        "b": [
+                            8,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            8,
+                            7
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "C’est un triangle rectangle. Sur le quadrillage, un trait horizontal et un trait vertical forment un angle droit."
+        },
+        {
+            "ref": "maths-angles-12",
+            "type": "geometrie_guidee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace un triangle rectangle dont les deux côtés de l’angle droit mesurent 3 et 4 carreaux.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 9
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "polygone",
+                        "sommets": 3,
+                        "angles_droits": 1,
+                        "longueurs": [
+                            3,
+                            4,
+                            5
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            2,
+                            6
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            6
+                        ],
+                        "b": [
+                            5,
+                            6
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            5,
+                            6
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "Trace d’abord l’angle droit avec ses côtés de 3 et 4 carreaux, puis relie leurs extrémités : ce côté mesure 5 carreaux."
         }
     ]
 }

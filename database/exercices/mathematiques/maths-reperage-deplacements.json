@@ -1,0 +1,249 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-reperage-deplacements-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Sur un plan quadrillé, où se trouve la case B3 ?",
+                "choix": [
+                    "dans la colonne B et la ligne 3",
+                    "dans la colonne 3 et la ligne 3",
+                    "dans la colonne B et la ligne B"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "La lettre donne la colonne, le nombre donne la ligne."
+        },
+        {
+            "ref": "maths-reperage-deplacements-02",
+            "type": "saisie_courte",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Je pars de la case C2 et j’avance de 2 cases vers la droite. Sur quelle case j’arrive ?"
+            },
+            "solution": {
+                "reponses": [
+                    "E2"
+                ]
+            },
+            "explication": "Vers la droite, on change de colonne : C, D, E. La ligne reste 2."
+        },
+        {
+            "ref": "maths-reperage-deplacements-03",
+            "type": "geometrie_guidee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pars du point D. Avance de 3 carreaux vers la droite, puis de 2 carreaux vers le haut. Place un point où tu arrives.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "point"
+                ],
+                "figure": [
+                    {
+                        "type": "point",
+                        "x": 2,
+                        "y": 6,
+                        "nom": "D"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "point",
+                        "position": [
+                            5,
+                            4
+                        ],
+                        "libelle": "le point d’arrivée"
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "point",
+                        "x": 5,
+                        "y": 4
+                    }
+                ]
+            },
+            "explication": "3 carreaux vers la droite, puis 2 vers le haut."
+        },
+        {
+            "ref": "maths-reperage-deplacements-04",
+            "type": "geometrie_guidee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pars du point D. Avance de 4 carreaux vers le bas, puis de 5 carreaux vers la droite. Place un point où tu arrives.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "point"
+                ],
+                "figure": [
+                    {
+                        "type": "point",
+                        "x": 3,
+                        "y": 2,
+                        "nom": "D"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "point",
+                        "position": [
+                            8,
+                            6
+                        ],
+                        "libelle": "le point d’arrivée"
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "point",
+                        "x": 8,
+                        "y": 6
+                    }
+                ]
+            },
+            "explication": "Compte bien les carreaux, pas les traits."
+        },
+        {
+            "ref": "maths-reperage-deplacements-05",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pars du point D et suis ce code : ↑ ↑ ↑ → → → → ↓. Chaque flèche fait avancer d’un carreau. Place un point où tu arrives.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "point"
+                ],
+                "figure": [
+                    {
+                        "type": "point",
+                        "x": 1,
+                        "y": 8,
+                        "nom": "D"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "point",
+                        "position": [
+                            5,
+                            6
+                        ],
+                        "libelle": "le point d’arrivée"
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "point",
+                        "x": 5,
+                        "y": 6
+                    }
+                ]
+            },
+            "explication": "3 vers le haut, 4 vers la droite, puis 1 vers le bas."
+        },
+        {
+            "ref": "maths-reperage-deplacements-06",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pars du point D et suis ce code : → → ↑ ↑ ↑ ↑ → → → ↓ ↓. Place un point où tu arrives.",
+                "grille": {
+                    "largeur": 12,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "point"
+                ],
+                "figure": [
+                    {
+                        "type": "point",
+                        "x": 2,
+                        "y": 9,
+                        "nom": "D"
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "point",
+                        "position": [
+                            7,
+                            7
+                        ],
+                        "libelle": "le point d’arrivée"
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "point",
+                        "x": 7,
+                        "y": 7
+                    }
+                ]
+            },
+            "explication": "Regroupe les flèches : 2 à droite, 4 en haut, 3 à droite, 2 en bas."
+        },
+        {
+            "ref": "maths-reperage-deplacements-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pour aller du point D au point A, il faut avancer de 4 carreaux vers la droite et de 3 carreaux vers le haut. Un robot suit le code → → → → ↑ ↑. Quelle flèche manque-t-il ?",
+                "choix": [
+                    "↑",
+                    "↓",
+                    "→"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Le robot est monté de 2 carreaux seulement : il en manque un vers le haut."
+        },
+        {
+            "ref": "maths-reperage-deplacements-08",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Le code → → ↓ ↓ ← ← ↑ ↑ ramène le robot…",
+                "choix": [
+                    "à son point de départ",
+                    "4 carreaux plus à droite",
+                    "4 carreaux plus bas"
+                ]
+            },
+            "solution": {
+                "index": 0
+            },
+            "explication": "Les déplacements vers la droite et vers la gauche s’annulent, comme ceux vers le bas et vers le haut : le robot a fait le tour d’un carré."
+        }
+    ]
+}

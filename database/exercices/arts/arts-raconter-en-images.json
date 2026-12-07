@@ -1,0 +1,173 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-raconter-en-images-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Dans une bande dessinée, chaque image s’appelle…",
+                "choix": [
+                    "une case (ou vignette)",
+                    "une bulle",
+                    "une planche"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-raconter-en-images-02",
+            "type": "classement",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Range ces images dans l’ordre pour raconter l’histoire.",
+                "elements": [
+                    "Une graine est plantée dans la terre.",
+                    "Une petite pousse sort de terre.",
+                    "La plante grandit et fait des feuilles.",
+                    "Une fleur s’ouvre."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
+        },
+        {
+            "ref": "arts-raconter-en-images-03",
+            "type": "appariement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Relie chaque mot de la bande dessinée à sa définition.",
+                "gauche": [
+                    "une bulle",
+                    "une case",
+                    "une planche",
+                    "un récitatif"
+                ],
+                "droite": [
+                    "ce que dit un personnage",
+                    "une image de la bande dessinée",
+                    "une page entière de bande dessinée",
+                    "un encadré où le narrateur raconte"
+                ]
+            },
+            "solution": {
+                "paires": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
+        },
+        {
+            "ref": "arts-raconter-en-images-04",
+            "type": "classement",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Remets les images de ce roman-photo dans l’ordre.",
+                "elements": [
+                    "Léo prépare son sac.",
+                    "Il attend le bus sous la pluie.",
+                    "Le bus arrive, Léo monte.",
+                    "Il arrive à l’école, trempé."
+                ]
+            },
+            "solution": {
+                "ordre": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
+        },
+        {
+            "ref": "arts-raconter-en-images-05",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Pour montrer qu’un personnage court très vite dans une bande dessinée, on peut dessiner…",
+                "choix": [
+                    "des traits de vitesse derrière lui",
+                    "une bulle vide",
+                    "un ciel bleu"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-raconter-en-images-06",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un story-board est une suite de dessins qui prépare le tournage d’un film."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Chaque dessin montre un plan : ce que la caméra filmera."
+        },
+        {
+            "ref": "arts-raconter-en-images-07",
+            "type": "qcm",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Au cinéma, le ralenti sert souvent à…",
+                "choix": [
+                    "faire durer un moment important",
+                    "raconter l’histoire plus vite",
+                    "supprimer le son"
+                ]
+            },
+            "solution": {
+                "index": 0
+            }
+        },
+        {
+            "ref": "arts-raconter-en-images-08",
+            "type": "dessin_libre",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Raconte une petite histoire en 3 cases : un début, un problème, une fin.",
+                "criteres": [
+                    "Trois cases bien séparées",
+                    "On comprend l’ordre de l’histoire",
+                    "Il se passe quelque chose de différent dans chaque case"
+                ]
+            },
+            "solution": {}
+        },
+        {
+            "ref": "arts-raconter-en-images-09",
+            "type": "dessin_libre",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Dessine une case de bande dessinée où un personnage parle et un autre réfléchit.",
+                "criteres": [
+                    "Deux personnages",
+                    "Une bulle de parole avec une pointe vers celui qui parle",
+                    "Une bulle de pensée (reliée par des petits ronds)"
+                ]
+            },
+            "solution": {}
+        }
+    ]
+}

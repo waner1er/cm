@@ -4,6 +4,27 @@
 
 ---
 
+## 2026-12-07 — Relectures regroupées, phase 6 terminée (banques visuelles et arts plastiques)
+
+**Fait**
+- Plan réorganisé à la demande d’Erwan, qui ne comprenait pas pourquoi des cases restaient vides à chaque phase : les sous-cases « relue par Erwan » sont regroupées dans une nouvelle **phase 8 — Relectures d’Erwan**, placée avant la mise en ligne (devenue phase 9), puisque seuls les exercices `valide` sont proposés aux enfants. Les phases 3 et 5 passent en ✅.
+- Phases 5 et 6 commitées (`afd7a6a`).
+- 167 exercices en brouillon : 105 de géométrie, cartes et schémas, 62 d’arts plastiques (voir la phase 6 du plan). 5 nouveaux lots de maths, 7 lots d’arts dans `database/exercices/arts/`. Tous importés et rendus sans erreur dans l’aperçu de l’admin ; 390 tests au vert.
+
+**Décisions**
+- Une phase de rédaction se coche quand le contenu est écrit en brouillon et passe les tests ; chaque relecture devient une ligne de la phase 8.
+- Symétrie : axes horizontaux et verticaux seulement, comme le demande le programme de CM1.
+- Restent sans exercice adapté : patrons du cube, tableaux et diagrammes (aucun type ne les dessine), appareil digestif (pas au programme de CM1), éducation musicale et histoire des arts (question ouverte au §15 : il faudrait de vrais extraits sonores).
+
+**Pièges**
+- La figure donnée (`payload.figure`) ne compte pas dans la réponse : un polygone doit être tracé en entier par l’enfant. Donner des points (A, B) plutôt qu’un côté déjà tracé.
+- Une contrainte `polygone` avec un seul point dans `passe_par` accepte aussi la figure tracée de l’autre côté de ce point : en fixer deux, en diagonale, quand la position compte.
+- La figure donnée est grise et une droite n’affiche pas de nom : l’étiquette « d » est un point nommé posé sur une extrémité de la droite.
+
+**Prochaine étape** — phase 7 (ludification) : `ThemeManager` et thèmes de départ.
+
+---
+
 ## 2026-12-05 (nuit) — Phase 6 : géométrie, cartes, frises et schémas
 
 **Fait**

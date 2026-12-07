@@ -124,6 +124,20 @@
                 "valeur": false
             },
             "explication": "Pendant le sommeil, le cerveau trie et range ce qu’on a appris, et il fabrique les rêves."
+        },
+        {
+            "ref": "sciences-cerveau-07",
+            "type": "schema_a_legender",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Quel os protège le cerveau ? Touche-le.",
+                "schema": "squelette",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "crane"
+            }
         }
     ]
 }

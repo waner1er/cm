@@ -1,0 +1,717 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-symetrie-axiale-01",
+            "type": "vrai_faux",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Si on plie la feuille le long de l’axe de symétrie, une figure et son symétrique se superposent."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "C’est le principe du pliage : les deux moitiés coïncident."
+        },
+        {
+            "ref": "maths-symetrie-axiale-02",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Quelle lettre a un axe de symétrie vertical ?",
+                "choix": [
+                    "F",
+                    "A",
+                    "G"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Le A a ses deux moitiés identiques de part et d’autre d’un trait vertical."
+        },
+        {
+            "ref": "maths-symetrie-axiale-03",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien d’axes de symétrie a un carré ?",
+                "choix": [
+                    "2",
+                    "4",
+                    "1"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "2 axes qui passent par le milieu des côtés et 2 axes qui sont ses diagonales."
+        },
+        {
+            "ref": "maths-symetrie-axiale-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Combien d’axes de symétrie a un rectangle qui n’est pas un carré ?",
+                "choix": [
+                    "1",
+                    "2",
+                    "4"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "Les deux axes passent par le milieu des côtés. Les diagonales ne sont pas des axes de symétrie du rectangle."
+        },
+        {
+            "ref": "maths-symetrie-axiale-05",
+            "type": "vrai_faux",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Un point placé sur l’axe de symétrie est son propre symétrique."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "Il ne bouge pas quand on plie la feuille le long de l’axe."
+        },
+        {
+            "ref": "maths-symetrie-axiale-06",
+            "type": "vrai_faux",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "affirmation": "Le symétrique d’un segment de 3 carreaux mesure aussi 3 carreaux."
+            },
+            "solution": {
+                "valeur": true
+            },
+            "explication": "La symétrie ne change ni les longueurs ni les angles, seulement la position."
+        },
+        {
+            "ref": "maths-symetrie-axiale-07",
+            "type": "geometrie_guidee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Complète le sapin pour qu’il soit symétrique par rapport à la droite d.",
+                "grille": {
+                    "largeur": 16,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "droite",
+                        "a": [
+                            8,
+                            0
+                        ],
+                        "b": [
+                            8,
+                            10
+                        ]
+                    },
+                    {
+                        "type": "point",
+                        "x": 8,
+                        "y": 10,
+                        "nom": "d"
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            8,
+                            1
+                        ],
+                        "b": [
+                            4,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            4,
+                            5
+                        ],
+                        "b": [
+                            6,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            6,
+                            5
+                        ],
+                        "b": [
+                            6,
+                            8
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            6,
+                            8
+                        ],
+                        "b": [
+                            8,
+                            8
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "symetrique",
+                        "axe": [
+                            [
+                                8,
+                                0
+                            ],
+                            [
+                                8,
+                                10
+                            ]
+                        ],
+                        "segments": [
+                            [
+                                [
+                                    8,
+                                    1
+                                ],
+                                [
+                                    4,
+                                    5
+                                ]
+                            ],
+                            [
+                                [
+                                    4,
+                                    5
+                                ],
+                                [
+                                    6,
+                                    5
+                                ]
+                            ],
+                            [
+                                [
+                                    6,
+                                    5
+                                ],
+                                [
+                                    6,
+                                    8
+                                ]
+                            ],
+                            [
+                                [
+                                    6,
+                                    8
+                                ],
+                                [
+                                    8,
+                                    8
+                                ]
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            8,
+                            1
+                        ],
+                        "b": [
+                            12,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            12,
+                            5
+                        ],
+                        "b": [
+                            10,
+                            5
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            10,
+                            5
+                        ],
+                        "b": [
+                            10,
+                            8
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            10,
+                            8
+                        ],
+                        "b": [
+                            8,
+                            8
+                        ]
+                    }
+                ]
+            },
+            "explication": "Chaque point est à la même distance de l’axe que son symétrique, de l’autre côté."
+        },
+        {
+            "ref": "maths-symetrie-axiale-08",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace le symétrique du triangle par rapport à la droite d.",
+                "grille": {
+                    "largeur": 16,
+                    "hauteur": 12
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "droite",
+                        "a": [
+                            0,
+                            6
+                        ],
+                        "b": [
+                            16,
+                            6
+                        ]
+                    },
+                    {
+                        "type": "point",
+                        "x": 16,
+                        "y": 6,
+                        "nom": "d"
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            3,
+                            1
+                        ],
+                        "b": [
+                            7,
+                            1
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            1
+                        ],
+                        "b": [
+                            5,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            5,
+                            4
+                        ],
+                        "b": [
+                            3,
+                            1
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "symetrique",
+                        "axe": [
+                            [
+                                0,
+                                6
+                            ],
+                            [
+                                16,
+                                6
+                            ]
+                        ],
+                        "segments": [
+                            [
+                                [
+                                    3,
+                                    1
+                                ],
+                                [
+                                    7,
+                                    1
+                                ]
+                            ],
+                            [
+                                [
+                                    7,
+                                    1
+                                ],
+                                [
+                                    5,
+                                    4
+                                ]
+                            ],
+                            [
+                                [
+                                    5,
+                                    4
+                                ],
+                                [
+                                    3,
+                                    1
+                                ]
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            3,
+                            11
+                        ],
+                        "b": [
+                            7,
+                            11
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            7,
+                            11
+                        ],
+                        "b": [
+                            5,
+                            8
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            5,
+                            8
+                        ],
+                        "b": [
+                            3,
+                            11
+                        ]
+                    }
+                ]
+            },
+            "explication": "L’axe est horizontal : un point à 5 carreaux au-dessus de l’axe a son symétrique à 5 carreaux en dessous."
+        },
+        {
+            "ref": "maths-symetrie-axiale-09",
+            "type": "geometrie_guidee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace le symétrique de la figure par rapport à la droite d.",
+                "grille": {
+                    "largeur": 14,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "droite",
+                        "a": [
+                            7,
+                            0
+                        ],
+                        "b": [
+                            7,
+                            10
+                        ]
+                    },
+                    {
+                        "type": "point",
+                        "x": 7,
+                        "y": 10,
+                        "nom": "d"
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            2,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            7
+                        ],
+                        "b": [
+                            5,
+                            7
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "symetrique",
+                        "axe": [
+                            [
+                                7,
+                                0
+                            ],
+                            [
+                                7,
+                                10
+                            ]
+                        ],
+                        "segments": [
+                            [
+                                [
+                                    2,
+                                    2
+                                ],
+                                [
+                                    2,
+                                    7
+                                ]
+                            ],
+                            [
+                                [
+                                    2,
+                                    7
+                                ],
+                                [
+                                    5,
+                                    7
+                                ]
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            12,
+                            2
+                        ],
+                        "b": [
+                            12,
+                            7
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            12,
+                            7
+                        ],
+                        "b": [
+                            9,
+                            7
+                        ]
+                    }
+                ]
+            },
+            "explication": "Compte les carreaux entre chaque point et l’axe, puis reporte-les de l’autre côté."
+        },
+        {
+            "ref": "maths-symetrie-axiale-10",
+            "type": "geometrie_guidee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Trace le symétrique du triangle par rapport à la droite d.",
+                "grille": {
+                    "largeur": 16,
+                    "hauteur": 10
+                },
+                "outils": [
+                    "segment",
+                    "regle",
+                    "equerre"
+                ],
+                "figure": [
+                    {
+                        "type": "droite",
+                        "a": [
+                            8,
+                            0
+                        ],
+                        "b": [
+                            8,
+                            10
+                        ]
+                    },
+                    {
+                        "type": "point",
+                        "x": 8,
+                        "y": 10,
+                        "nom": "d"
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            2,
+                            2
+                        ],
+                        "b": [
+                            6,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            6,
+                            4
+                        ],
+                        "b": [
+                            3,
+                            8
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            3,
+                            8
+                        ],
+                        "b": [
+                            2,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "contraintes": [
+                    {
+                        "type": "symetrique",
+                        "axe": [
+                            [
+                                8,
+                                0
+                            ],
+                            [
+                                8,
+                                10
+                            ]
+                        ],
+                        "segments": [
+                            [
+                                [
+                                    2,
+                                    2
+                                ],
+                                [
+                                    6,
+                                    4
+                                ]
+                            ],
+                            [
+                                [
+                                    6,
+                                    4
+                                ],
+                                [
+                                    3,
+                                    8
+                                ]
+                            ],
+                            [
+                                [
+                                    3,
+                                    8
+                                ],
+                                [
+                                    2,
+                                    2
+                                ]
+                            ]
+                        ]
+                    }
+                ],
+                "exemple": [
+                    {
+                        "type": "segment",
+                        "a": [
+                            14,
+                            2
+                        ],
+                        "b": [
+                            10,
+                            4
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            10,
+                            4
+                        ],
+                        "b": [
+                            13,
+                            8
+                        ]
+                    },
+                    {
+                        "type": "segment",
+                        "a": [
+                            13,
+                            8
+                        ],
+                        "b": [
+                            14,
+                            2
+                        ]
+                    }
+                ]
+            },
+            "explication": "Place d’abord les symétriques des trois sommets, puis relie-les."
+        }
+    ]
+}

@@ -125,6 +125,21 @@
                 "index": 2
             },
             "explication": "Les famines touchent les régions fragiles."
+        },
+        {
+            "ref": "hg-se-nourrir-dans-le-monde-08",
+            "type": "carte_zones",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Le riz est à la base des repas dans cette région où se trouvent la Chine et le Japon. Touche-la.",
+                "carte": "monde-regions",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "asie-de-l-est"
+            },
+            "explication": "L’Asie de l’Est produit et mange une grande partie du riz du monde."
         }
     ]
 }

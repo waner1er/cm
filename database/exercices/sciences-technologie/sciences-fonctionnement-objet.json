@@ -130,6 +130,74 @@
                 "index": 2
             },
             "explication": "Le bois et le plastique conduisent mal la chaleur, contrairement au métal."
+        },
+        {
+            "ref": "sciences-fonctionnement-objet-06",
+            "type": "schema_a_legender",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Pose chaque étiquette sur le bon élément du circuit.",
+                "schema": "circuit-electrique",
+                "mode": "etiquettes",
+                "etiquettes": [
+                    "la pile",
+                    "l’ampoule",
+                    "l’interrupteur",
+                    "les fils"
+                ]
+            },
+            "solution": {
+                "zones": [
+                    "pile",
+                    "ampoule",
+                    "interrupteur",
+                    "fils"
+                ]
+            }
+        },
+        {
+            "ref": "sciences-fonctionnement-objet-07",
+            "type": "schema_a_legender",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Quel élément fournit l’énergie électrique au circuit ? Touche-le.",
+                "schema": "circuit-electrique",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "pile"
+            }
+        },
+        {
+            "ref": "sciences-fonctionnement-objet-08",
+            "type": "schema_a_legender",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Quel élément permet d’ouvrir ou de fermer le circuit ? Touche-le.",
+                "schema": "circuit-electrique",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "interrupteur"
+            },
+            "explication": "Interrupteur ouvert : le courant ne passe plus et l’ampoule s’éteint."
+        },
+        {
+            "ref": "sciences-fonctionnement-objet-09",
+            "type": "schema_a_legender",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Quel élément transforme l’énergie électrique en lumière ? Touche-le.",
+                "schema": "circuit-electrique",
+                "mode": "cliquer"
+            },
+            "solution": {
+                "zone": "ampoule"
+            }
         }
     ]
 }

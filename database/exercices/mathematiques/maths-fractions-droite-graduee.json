@@ -1,0 +1,225 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-fractions-droite-graduee-01",
+            "type": "qcm",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Sur une droite graduée en quarts, combien de petits intervalles y a-t-il entre 0 et 1 ?",
+                "choix": [
+                    "2",
+                    "4",
+                    "10"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "L’unité est partagée en 4 parts égales : 1/4, 2/4, 3/4, 4/4."
+        },
+        {
+            "ref": "maths-fractions-droite-graduee-02",
+            "type": "droite_graduee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "L’unité est partagée en quarts. Place 3/4.",
+                "min": 0,
+                "max": 2,
+                "pas": 0.25,
+                "etiquettes": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "solution": {
+                "valeur": 0.75,
+                "texte": "3/4"
+            },
+            "explication": "Compte 3 quarts à partir de 0 : 3/4 est avant 1."
+        },
+        {
+            "ref": "maths-fractions-droite-graduee-03",
+            "type": "droite_graduee",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "L’unité est partagée en demis. Place 3/2.",
+                "min": 0,
+                "max": 3,
+                "pas": 0.5,
+                "etiquettes": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "solution": {
+                "valeur": 1.5,
+                "texte": "3/2"
+            },
+            "explication": "3/2 = 2/2 + 1/2 = 1 + 1/2 : au milieu entre 1 et 2."
+        },
+        {
+            "ref": "maths-fractions-droite-graduee-04",
+            "type": "qcm",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "question": "Entre quels nombres entiers se trouve 7/4 ?",
+                "choix": [
+                    "entre 0 et 1",
+                    "entre 1 et 2",
+                    "entre 2 et 3"
+                ]
+            },
+            "solution": {
+                "index": 1
+            },
+            "explication": "7/4 = 4/4 + 3/4 = 1 + 3/4 : entre 1 et 2."
+        },
+        {
+            "ref": "maths-fractions-droite-graduee-05",
+            "type": "droite_graduee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "L’unité est partagée en cinquièmes. Place 7/5.",
+                "min": 0,
+                "max": 2,
+                "pas": 0.2,
+                "etiquettes": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "solution": {
+                "valeur": 1.4,
+                "texte": "7/5"
+            },
+            "explication": "7/5 = 5/5 + 2/5 = 1 + 2/5."
+        },
+        {
+            "ref": "maths-fractions-droite-graduee-06",
+            "type": "droite_graduee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "L’unité est partagée en quarts. Place 2 + 1/4.",
+                "min": 0,
+                "max": 3,
+                "pas": 0.25,
+                "etiquettes": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "solution": {
+                "valeur": 2.25,
+                "texte": "2 + 1/4"
+            },
+            "explication": "Va jusqu’à 2, puis avance encore d’un quart."
+        },
+        {
+            "ref": "maths-fractions-droite-graduee-07",
+            "type": "droite_graduee",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "L’unité est partagée en quarts. Quelle fraction repère le point ?",
+                "min": 0,
+                "max": 2,
+                "pas": 0.25,
+                "etiquettes": [
+                    0,
+                    1,
+                    2
+                ],
+                "mode": "lire",
+                "point": 1.25
+            },
+            "solution": {
+                "reponses": [
+                    "5/4",
+                    "1 + 1/4"
+                ]
+            },
+            "explication": "Le point est à 5 quarts de 0 : 5/4, c’est-à-dire 1 + 1/4."
+        },
+        {
+            "ref": "maths-fractions-droite-graduee-08",
+            "type": "droite_graduee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "L’unité est partagée en dixièmes. Quelle fraction repère le point ?",
+                "min": 0,
+                "max": 1,
+                "pas": 0.1,
+                "etiquettes": [
+                    0,
+                    1
+                ],
+                "mode": "lire",
+                "point": 0.7
+            },
+            "solution": {
+                "reponses": [
+                    "7/10"
+                ]
+            },
+            "explication": "Le point est à 7 dixièmes de 0 : 7/10."
+        },
+        {
+            "ref": "maths-fractions-droite-graduee-09",
+            "type": "droite_graduee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "L’unité est partagée en dixièmes. Place 12/10.",
+                "min": 0,
+                "max": 2,
+                "pas": 0.1,
+                "etiquettes": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "solution": {
+                "valeur": 1.2,
+                "texte": "12/10"
+            },
+            "explication": "12/10 = 10/10 + 2/10 = 1 + 2/10."
+        },
+        {
+            "ref": "maths-fractions-droite-graduee-10",
+            "type": "droite_graduee",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "L’unité est partagée en quarts. Place 9/4.",
+                "min": 0,
+                "max": 3,
+                "pas": 0.25,
+                "etiquettes": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "solution": {
+                "valeur": 2.25,
+                "texte": "9/4"
+            },
+            "explication": "9/4 = 8/4 + 1/4 = 2 + 1/4."
+        }
+    ]
+}
