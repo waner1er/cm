@@ -77,80 +77,80 @@ new class extends Component
 };
 ?>
 
-<div class="space-y-6">
-    <a href="{{ route('enfant.accueil') }}" wire:navigate class="text-sm text-slate-600 underline">← Accueil</a>
+@php
+    $univers = \App\Support\Univers::courant(request());
+@endphp
 
-    <nav class="flex gap-2 overflow-x-auto pb-1" aria-label="Matières">
+<div class="flex flex-col gap-8" @if ($subject->code()) data-matiere="{{ $subject->code() }}" @endif>
+    <x-enfant.entete />
+
+    <nav class="nav" aria-label="Matières">
         @foreach ($this->matieres as $onglet)
             <a
                 href="{{ route('enfant.matiere', $onglet) }}"
                 wire:navigate
                 wire:key="onglet-{{ $onglet->id }}"
-                @class([
-                    'shrink-0 rounded-full px-4 py-2 text-sm font-medium whitespace-nowrap',
-                    "{$onglet->classeCouleur()} text-white" => $onglet->is($subject),
-                    'border border-slate-200 bg-white text-slate-700 hover:border-slate-400' => ! $onglet->is($subject),
-                ])
+                class="nav-lien"
+                @if ($onglet->code()) data-matiere="{{ $onglet->code() }}" @endif
                 @if ($onglet->is($subject)) aria-current="page" @endif
             >
-                {{ $onglet->icone }} {{ $onglet->nom }}
+                <span class="avatar-matiere" aria-hidden="true">{{ $onglet->abreviation() }}</span>
+                {{ $onglet->nom }}
             </a>
         @endforeach
     </nav>
 
-    <h1 class="text-2xl font-bold">{{ $subject->icone }} {{ $subject->nom }}</h1>
+    <h1 class="flex items-center gap-4 text-3xl md:text-4xl">
+        <x-enfant.avatar-matiere :matiere="$subject" class="size-14! text-lg!" />
+        {{ $subject->nom }}
+    </h1>
 
-    <x-hamster-bulle>Ouvre une notion, puis appuie sur « S'entraîner ».</x-hamster-bulle>
+    <x-hamster-bulle humeur="encouragement">Ouvre une {{ $univers->mot('notion') }}, puis appuie sur « S'entraîner ».</x-hamster-bulle>
 
     @forelse ($subject->domains as $domaine)
-        <section wire:key="domaine-{{ $domaine->id }}" class="space-y-3">
-            <h2 class="text-lg font-semibold">{{ $domaine->nom }}</h2>
+        <section wire:key="domaine-{{ $domaine->id }}" class="flex flex-col gap-4">
+            <h2 class="etiquette">{{ $domaine->nom }}</h2>
 
-            <ul class="space-y-2">
+            <ul class="grid gap-4 lg:grid-cols-2">
                 @foreach ($domaine->notions as $notion)
-                    @php($entrainable = $notion->exercices_valides_count > 0 || in_array($notion->slug, $this->notionsAVolonte, true))
+                    @php
+                        $aVolonte = in_array($notion->slug, $this->notionsAVolonte, true);
+                        $entrainable = $notion->exercices_valides_count > 0 || $aVolonte;
+                        $details = array_filter([
+                            $aVolonte ? 'Exercices à volonté' : ($notion->exercices_valides_count > 0 ? $notion->exercices_valides_count.' exercice'.($notion->exercices_valides_count > 1 ? 's' : '') : 'Bientôt des exercices'),
+                            $notion->periode ? 'Période '.ltrim($notion->periode, 'P') : null,
+                        ]);
+                    @endphp
                     <li wire:key="notion-{{ $notion->id }}">
-                        <details class="group rounded-xl border border-slate-200 bg-white p-4">
-                            <summary class="flex cursor-pointer list-none items-center justify-between gap-3">
-                                <span class="font-medium">{{ $notion->titre }}</span>
-                                <span class="flex shrink-0 items-center gap-2">
-                                    @if ($palier = $this->maitrises->get($notion->id)?->palier())
-                                        <span class="rounded-full px-2 py-0.5 text-xs font-medium {{ $palier->classeCouleur() }}">{{ $palier->libelle() }}</span>
-                                    @endif
-                                    @if (in_array($notion->slug, $this->notionsAVolonte, true))
-                                        <span class="rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-800">Exercices à volonté</span>
-                                    @elseif ($notion->exercices_valides_count > 0)
-                                        <span class="rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-800">{{ $notion->exercices_valides_count }} exercice{{ $notion->exercices_valides_count > 1 ? 's' : '' }}</span>
-                                    @endif
-                                    @if ($notion->periode)
-                                        <span class="rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-600">{{ $notion->periode }}</span>
-                                    @endif
+                        <details class="group">
+                            <summary class="carte-notion cursor-pointer list-none">
+                                <x-enfant.avatar-matiere :matiere="$subject" />
+                                <span>
+                                    <span class="carte-notion-nom">{{ $notion->titre }}</span>
+                                    <span class="carte-notion-detail">{{ implode(' · ', $details) }}</span>
                                 </span>
+                                <x-enfant.palier :palier="$this->maitrises->get($notion->id)?->palier()" />
                             </summary>
 
-                            <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-600">
-                                @foreach ($notion->objectifs as $objectif)
-                                    <li>{{ $objectif }}</li>
-                                @endforeach
-                            </ul>
+                            <div class="cadre mt-3 flex flex-col gap-4 p-5">
+                                <ul class="flex list-disc flex-col gap-1 pl-5">
+                                    @foreach ($notion->objectifs as $objectif)
+                                        <li>{{ $objectif }}</li>
+                                    @endforeach
+                                </ul>
 
-                            @if ($entrainable)
-                                <button
-                                    type="button"
-                                    wire:click="entrainer({{ $notion->id }})"
-                                    class="mt-4 rounded-xl px-5 py-2 font-semibold text-white {{ $subject->classeCouleur() }}"
-                                >
-                                    S'entraîner
-                                </button>
-                            @endif
+                                @if ($entrainable)
+                                    <button type="button" wire:click="entrainer({{ $notion->id }})" class="bouton bouton--principal self-start">
+                                        S'entraîner
+                                    </button>
+                                @endif
+                            </div>
                         </details>
                     </li>
                 @endforeach
             </ul>
         </section>
     @empty
-        <p class="rounded-xl border border-dashed border-slate-300 bg-white p-6 text-slate-600">
-            Rien ici pour l'instant.
-        </p>
+        <p class="cadre p-6">Rien ici pour l'instant.</p>
     @endforelse
 </div>

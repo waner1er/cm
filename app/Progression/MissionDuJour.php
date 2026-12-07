@@ -32,7 +32,7 @@ class MissionDuJour
         $revisions = $enfant->notionMasteries()
             ->whereDate('prochaine_revision', '<=', $aujourdhui)
             ->whereHas('notion', fn (Builder $notions) => $notions->entrainables())
-            ->with('notion')
+            ->with('notion.domain.subject')
             ->orderBy('prochaine_revision')
             ->limit(self::REVISIONS_MAX)
             ->get()
@@ -123,7 +123,7 @@ class MissionDuJour
             ->where('score', '<', Palier::SEUIL_ACQUIS)
             ->whereNotIn('notion_id', $revisions->modelKeys())
             ->whereHas('notion', fn (Builder $notions) => $notions->entrainables())
-            ->with('notion')
+            ->with('notion.domain.subject')
             ->latest('derniere_activite')
             ->first()
             ?->notion;

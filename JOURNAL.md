@@ -4,6 +4,31 @@
 
 ---
 
+## 2026-12-07 (soir) — Intégration de la maquette Claude Design
+
+**Fait**
+- Thème de l'espace enfant repris de la maquette (`espace-enfant/`) : `resources/css/theme.css`, polices auto-hébergées, 4 univers pilotés par `data-univers` sur `<body>`.
+- Choix de l'univers par l'enfant : enum `App\Support\Univers`, vocabulaire `lang/fr/univers.php`, page `/univers` (au premier lancement après le PIN, puis via « Mon univers »).
+- Tous les écrans enfant repris : profils et pavé du PIN, accueil (séance du jour, tuiles de matières), matière, séance, bilan, progression, dessins.
+- Les 15 types d'exercices passent aux composants du thème (`.option`, `.trou`, `.case`, `.etiquette-mobile`, `.depot`) avec les états juste / à moitié / pas encore / correction, une marque de forme et un libellé pour lecteur d'écran (`<x-enfant.etat>`). Plus de rouge ni de croix.
+- Panels Filament parent et admin en vert `#1E5A46` et Atkinson Hyperlegible ; l'aperçu admin des exercices s'affiche dans l'univers Explorateurs.
+- Vérifié dans Chrome à 390, 820 et 1 912 px dans les 4 univers. 396 tests au vert.
+
+**Décisions**
+- Pas de `ThemeManager` ni de `config/themes/` : un enum et un fichier de langue suffisent (§9.1 du plan mis à jour).
+- `theme.css` est importé tel quel par le thème admin pour l'aperçu des exercices ; l'échelle de texte et les règles de base (body, titres) restent dans `app.css` pour ne pas toucher Filament.
+- Noms courts sur les tuiles de matières (`Subject::nomCourt()` : Maths, Histoire-géo, Sciences) : le thème a été dessiné pour des noms courts.
+- Le choix d'une option (QCM, vrai/faux) s'affiche sans aller-retour serveur : `.option:has(> input:checked)` reprend l'état « sélectionné ».
+
+**Pièges**
+- Lancer une mission plantait sous MySQL : `abs(difficulte - ?)` déborde, `difficulte` étant non signée. Les tests tournent sous SQLite et ne le voyaient pas. Remplacé par un `case when` (`PracticeSession::tirerExercices`).
+- Les zones des cartes SVG utilisaient des variables locales `--fond` et `--trait`, homonymes de celles du thème : renommées `--carte-*`.
+- Dans Chrome piloté par l'extension, les clics physiques n'arrivaient plus à la page (aucun événement reçu) : les vérifications ont été faites avec des clics JavaScript. À revoir sur un vrai appareil.
+
+**Prochaine étape** — phase 7 : personnages par matière et leurs répliques, puis XP, badges et série de jours.
+
+---
+
 ## 2026-12-07 — Relectures regroupées, phase 6 terminée (banques visuelles et arts plastiques)
 
 **Fait**

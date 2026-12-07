@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Progression\Palier;
+use App\Support\Univers;
 use Database\Factories\ChildFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Hidden;
@@ -97,6 +98,19 @@ class Child extends Model
     public function initiale(): string
     {
         return mb_strtoupper(mb_substr($this->prenom, 0, 1));
+    }
+
+    /**
+     * Couleur de l'avatar dans le thème de l'espace enfant (mêmes teintes que les matières).
+     */
+    public function codeAvatar(): ?string
+    {
+        return Subject::codeTheme($this->avatar);
+    }
+
+    public function univers(): Univers
+    {
+        return Univers::pour($this);
     }
 
     /**

@@ -114,7 +114,7 @@ it('montre à l’enfant ses dessins et le retour de son parent', function () {
     Livewire::withCookie(AppareilDeConfiance::COOKIE, (string) $this->enfant->user_id)
         ->test('pages::dessins')
         ->assertSee('Corrigé')
-        ->assertSee('« Il manque les légendes. »')
+        ->assertSee("«\u{00A0}Il manque les légendes.\u{00A0}»")
         ->assertSee('2 étoiles sur 3')
         ->assertSeeHtml(route('dessins.image', $dessin))
         ->assertDontSeeHtml(route('dessins.image', $autre));

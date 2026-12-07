@@ -19,14 +19,14 @@
         '#92400e' => 'marron',
     ];
     $epaisseurs = [4 => 'fin', 9 => 'moyen', 18 => 'épais'];
-    $classesBouton = 'flex items-center gap-1 rounded-lg border px-3 py-2 text-sm font-medium';
+    $classesBouton = 'bouton min-h-11! px-3! text-base!';
 @endphp
 
-<div class="space-y-4">
-    <p class="text-xl font-semibold">{{ $payload['consigne'] }}</p>
+<div class="flex flex-col gap-4">
+    <p class="text-xl font-bold">{{ $payload['consigne'] }}</p>
 
-    <div class="rounded-xl bg-violet-50 p-4 text-violet-950">
-        <p class="font-semibold">{{ $modele === null ? 'Grille de critères (cochée par le parent)' : 'Ton dessin doit montrer :' }}</p>
+    <div class="rounded-cadre bg-surface-2 p-4">
+        <p class="etiquette">{{ $modele === null ? 'Grille de critères (cochée par le parent)' : 'Ton dessin doit montrer :' }}</p>
         <ul class="mt-1 list-inside list-disc">
             @foreach ($payload['criteres'] as $critere)
                 <li>{{ $critere }}</li>
@@ -39,7 +39,7 @@
             wire:ignore
             wire:key="dessin-saisie"
             x-data="dessinLibre({ modele: @js($modele), largeur: {{ $type::LARGEUR }}, hauteur: {{ $type::HAUTEUR }} })"
-            class="space-y-3"
+            class="flex flex-col gap-3"
         >
             <div class="flex flex-wrap items-center gap-2" role="toolbar" aria-label="Outils de dessin">
                 <div class="flex flex-wrap gap-1.5" role="group" aria-label="Couleurs">
@@ -48,8 +48,8 @@
                             type="button"
                             x-on:click="choisirCouleur('{{ $code }}')"
                             :aria-pressed="! gomme && couleur === '{{ $code }}'"
-                            :class="! gomme && couleur === '{{ $code }}' ? 'ring-2 ring-sky-600 ring-offset-2' : ''"
-                            class="size-9 rounded-full border-2 border-white shadow"
+                            :class="! gomme && couleur === '{{ $code }}' ? 'outline-3 outline-offset-2 outline-encre' : ''"
+                            class="size-10 rounded-full border-2 border-surface shadow-bouton"
                             style="background-color: {{ $code }}"
                             aria-label="Crayon {{ $nom }}"
                         ></button>
@@ -62,11 +62,10 @@
                             type="button"
                             x-on:click="epaisseur = {{ $taille }}"
                             :aria-pressed="epaisseur === {{ $taille }}"
-                            :class="epaisseur === {{ $taille }} ? 'border-sky-600 bg-sky-50' : 'border-slate-300 bg-white'"
-                            class="flex size-10 items-center justify-center rounded-lg border"
+                            class="{{ $classesBouton }} size-11 p-0!"
                             aria-label="Trait {{ $nom }}"
                         >
-                            <span class="rounded-full bg-slate-800" style="width: {{ $taille / 1.5 + 2 }}px; height: {{ $taille / 1.5 + 2 }}px"></span>
+                            <span class="rounded-full bg-current" style="width: {{ $taille / 1.5 + 2 }}px; height: {{ $taille / 1.5 + 2 }}px"></span>
                         </button>
                     @endforeach
                 </div>
@@ -75,11 +74,10 @@
                     type="button"
                     x-on:click="gomme = ! gomme"
                     :aria-pressed="gomme"
-                    :class="gomme ? 'border-sky-600 bg-sky-50 text-sky-800' : 'border-slate-300 bg-white text-slate-700'"
                     class="{{ $classesBouton }}"
-                ><span aria-hidden="true">🧽</span> Gomme</button>
-                <button type="button" x-on:click="annuler()" :disabled="nombreTraits === 0" class="{{ $classesBouton }} border-slate-300 bg-white text-slate-700 disabled:opacity-40">↶ Annuler</button>
-                <button type="button" x-on:click="toutEffacer()" :disabled="nombreTraits === 0" class="{{ $classesBouton }} border-slate-300 bg-white text-slate-500 disabled:opacity-40">Tout effacer</button>
+                >Gomme</button>
+                <button type="button" x-on:click="annuler()" :disabled="nombreTraits === 0" class="{{ $classesBouton }} bouton--calme disabled:opacity-40">↶ Annuler</button>
+                <button type="button" x-on:click="toutEffacer()" :disabled="nombreTraits === 0" class="{{ $classesBouton }} bouton--calme disabled:opacity-40">Tout effacer</button>
             </div>
 
             <canvas
@@ -90,12 +88,12 @@
                 x-on:pointermove="mouvement($event)"
                 x-on:pointerup="relache()"
                 x-on:pointercancel="relache()"
-                class="block h-auto w-full max-w-3xl cursor-crosshair touch-none rounded-xl border-2 border-slate-300 bg-white"
+                class="block h-auto w-full max-w-3xl cursor-crosshair touch-none rounded-cadre border-2 border-trait bg-white"
                 role="img"
                 aria-label="Ardoise de dessin"
             ></canvas>
         </div>
     @elseif (filled($reponse['dessin'] ?? null))
-        <img src="{{ $reponse['dessin'] }}" alt="Ton dessin" class="block h-auto w-full max-w-3xl rounded-xl border-2 border-slate-300 bg-white">
+        <img src="{{ $reponse['dessin'] }}" alt="Ton dessin" class="block h-auto w-full max-w-3xl rounded-cadre border-2 border-trait bg-white">
     @endif
 </div>

@@ -1,7 +1,7 @@
 {{--
     Classement par glisser-déposer : dans des catégories, ou dans le bon ordre. Mêmes props que <x-exercices.qcm>.
     Pendant la saisie, SortableJS déplace les éléments (zone ignorée par Livewire) ;
-    après correction (ou en aperçu), rendu fixe coloré à partir de la réponse ou de la solution.
+    après correction (ou en aperçu), rendu fixe : chaque étiquette est juste ou « pas encore ».
 --}}
 @props(['payload', 'modele' => null, 'solution' => null, 'reponse' => []])
 
@@ -13,66 +13,68 @@
     $melange = Melangeur::ordre(count($payload['elements']), $payload);
     $saisie = $modele !== null && $solution === null;
     $apercu = $modele === null && $solution !== null;
-    $classesElement = 'select-none rounded-lg border-2 bg-white px-3 py-2 text-lg shadow-sm';
+    $classesVide = 'before:text-sm before:text-encre-douce before:content-[attr(data-vide)] has-[[data-element]]:before:hidden';
+    $classesCategorie = 'rounded-cadre bg-surface-2 p-3';
     $colonnes = match (count($payload['categories'] ?? [])) {
         3 => 'sm:grid-cols-3',
         4 => 'sm:grid-cols-2 lg:grid-cols-4',
         default => 'sm:grid-cols-2',
     };
+    $etat = fn (?bool $juste): ?string => match ($juste) {
+        null => null,
+        true => $apercu ? 'correction' : 'juste',
+        false => 'pasencore',
+    };
 @endphp
 
-<div class="space-y-4">
-    <p class="text-xl font-semibold">{{ $payload['consigne'] }}</p>
+<div class="flex flex-col gap-4">
+    <p class="text-xl font-bold">{{ $payload['consigne'] }}</p>
 
     @if ($saisie)
-        <div wire:ignore wire:key="classement-saisie" x-data="glisserDeposer({ modele: @js($modele) })" class="space-y-4">
+        <div wire:ignore wire:key="classement-saisie" x-data="glisserDeposer({ modele: @js($modele) })" class="flex flex-col gap-4">
             @if ($parCategories)
-                <div
-                    data-zone
-                    data-vide="Tout est rangé !"
-                    class="flex min-h-16 flex-wrap content-start gap-2 rounded-xl border-2 border-dashed border-slate-300 p-3 before:text-slate-400 before:content-[attr(data-vide)] has-[[data-element]]:before:hidden"
-                >
+                <div data-zone data-vide="Tout est rangé !" class="depot flex flex-wrap content-start gap-3 {{ $classesVide }}">
                     @foreach ($melange as $element)
-                        <div data-element="{{ $element }}" class="{{ $classesElement }} cursor-grab border-slate-300">{{ $payload['elements'][$element] }}</div>
+                        <div data-element="{{ $element }}" class="etiquette-mobile select-none">{{ $payload['elements'][$element] }}</div>
                     @endforeach
                 </div>
 
                 <div class="grid gap-3 {{ $colonnes }}">
                     @foreach ($payload['categories'] as $categorie => $libelle)
-                        <div class="rounded-xl border-2 border-sky-200 bg-sky-50 p-3">
-                            <p class="mb-2 font-semibold text-sky-900">{{ $libelle }}</p>
+                        <div class="{{ $classesCategorie }}">
+                            <p class="etiquette mb-2">{{ $libelle }}</p>
                             <div
                                 data-zone
                                 data-cible="categories.{{ $categorie }}"
                                 data-vide="Dépose ici"
-                                class="flex min-h-24 flex-col gap-2 before:text-sm before:text-slate-400 before:content-[attr(data-vide)] has-[[data-element]]:before:hidden"
+                                class="depot flex min-h-24 flex-col items-start gap-2 bg-surface {{ $classesVide }}"
                             ></div>
                         </div>
                     @endforeach
                 </div>
             @else
                 @if (! empty($payload['debut']))
-                    <p class="text-sm font-medium text-slate-600">↑ {{ $payload['debut'] }}</p>
+                    <p class="etiquette">↑ {{ $payload['debut'] }}</p>
                 @endif
 
-                <ol data-zone data-cible="ordre" class="space-y-2">
+                <ol data-zone data-cible="ordre" class="flex flex-col items-stretch gap-2">
                     @foreach ($melange as $element)
-                        <li data-element="{{ $element }}" class="{{ $classesElement }} flex cursor-grab items-center gap-3 border-slate-300">
-                            <span aria-hidden="true" class="text-slate-400">⠿</span>
+                        <li data-element="{{ $element }}" class="etiquette-mobile select-none">
+                            <span aria-hidden="true" class="text-encre-douce">⠿</span>
                             {{ $payload['elements'][$element] }}
                         </li>
                     @endforeach
                 </ol>
 
                 @if (! empty($payload['fin']))
-                    <p class="text-sm font-medium text-slate-600">↓ {{ $payload['fin'] }}</p>
+                    <p class="etiquette">↓ {{ $payload['fin'] }}</p>
                 @endif
             @endif
 
-            <p class="text-sm text-slate-500">Fais glisser les étiquettes avec la souris ou le doigt.</p>
+            <p class="text-sm text-encre-douce">Fais glisser les étiquettes avec la souris ou le doigt.</p>
         </div>
     @else
-        <div wire:key="classement-corrige" class="space-y-4">
+        <div wire:key="classement-corrige" class="flex flex-col gap-4">
             @if ($parCategories)
                 @php
                     $placement = $apercu
@@ -82,20 +84,18 @@
 
                 <div class="grid gap-3 {{ $colonnes }}">
                     @foreach ($payload['categories'] as $categorie => $libelle)
-                        <div class="rounded-xl border-2 border-sky-200 bg-sky-50 p-3">
-                            <p class="mb-2 font-semibold text-sky-900">{{ $libelle }}</p>
-                            <div class="flex flex-col gap-2">
+                        <div class="{{ $classesCategorie }}">
+                            <p class="etiquette mb-2">{{ $libelle }}</p>
+                            <div class="flex flex-col items-start gap-2">
                                 @foreach ($melange as $element)
                                     @continue(($placement[$element] ?? null) !== $categorie)
                                     @php
-                                        $juste = $solution === null ? null : (int) $solution['affectation'][$element] === $categorie;
+                                        $etatElement = $etat($solution === null ? null : (int) $solution['affectation'][$element] === $categorie);
                                     @endphp
-                                    <div @class([
-                                        $classesElement,
-                                        'border-slate-300' => $juste === null,
-                                        'border-green-600 bg-green-50' => $juste === true,
-                                        'border-red-500 bg-red-50 line-through' => $juste === false,
-                                    ])>{{ $payload['elements'][$element] }}</div>
+                                    <div class="etiquette-mobile cursor-default" @if ($etatElement) data-etat="{{ $etatElement }}" @endif>
+                                        {{ $payload['elements'][$element] }}
+                                        <x-enfant.etat :etat="$etatElement" />
+                                    </div>
                                 @endforeach
                             </div>
                         </div>
@@ -109,25 +109,23 @@
                 @endphp
 
                 @if (! empty($payload['debut']))
-                    <p class="text-sm font-medium text-slate-600">↑ {{ $payload['debut'] }}</p>
+                    <p class="etiquette">↑ {{ $payload['debut'] }}</p>
                 @endif
 
-                <ol class="space-y-2">
+                <ol class="flex flex-col items-stretch gap-2">
                     @foreach ($affiche as $position => $element)
                         @php
-                            $juste = $solution === null ? null : (int) ($solution['ordre'][$position] ?? -1) === $element;
+                            $etatElement = $etat($solution === null ? null : (int) ($solution['ordre'][$position] ?? -1) === $element);
                         @endphp
-                        <li @class([
-                            $classesElement,
-                            'border-slate-300' => $juste === null,
-                            'border-green-600 bg-green-50' => $juste === true,
-                            'border-amber-500 bg-amber-50' => $juste === false,
-                        ])>{{ $payload['elements'][$element] ?? '?' }}</li>
+                        <li class="etiquette-mobile cursor-default" @if ($etatElement) data-etat="{{ $etatElement }}" @endif>
+                            <span class="flex-1">{{ $payload['elements'][$element] ?? '?' }}</span>
+                            <x-enfant.etat :etat="$etatElement" />
+                        </li>
                     @endforeach
                 </ol>
 
                 @if (! empty($payload['fin']))
-                    <p class="text-sm font-medium text-slate-600">↓ {{ $payload['fin'] }}</p>
+                    <p class="etiquette">↓ {{ $payload['fin'] }}</p>
                 @endif
             @endif
         </div>

@@ -112,35 +112,32 @@ new #[Title('Qui es-tu ?')] class extends Component
         RateLimiter::clear($cle);
         SessionEnfant::connecter($enfant);
 
-        $this->redirectRoute('enfant.accueil');
+        // Premier lancement : l'enfant choisit d'abord son univers.
+        $this->redirectRoute($enfant->theme_slug === null ? 'enfant.univers' : 'enfant.accueil');
     }
 };
 ?>
 
-<div class="space-y-8">
+<div class="flex flex-col items-center gap-8">
     @if ($this->parent === null)
-        <x-hamster-bulle humeur="attente" :attentif="false" class="justify-center">
+        <x-hamster-bulle humeur="attente" :attentif="false">
             Zzz… Je dors tant qu’un parent n’a pas allumé cet appareil.
         </x-hamster-bulle>
 
-        <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
-            <h1 class="text-2xl font-bold">Bienvenue !</h1>
-            <p class="mt-3 text-slate-600">
-                Cet appareil n’est pas encore reconnu. Un parent doit s’y connecter une première fois.
-            </p>
-            <a href="{{ url('/parent/login') }}" class="mt-5 inline-block rounded-lg bg-slate-900 px-4 py-2 font-medium text-white">
-                Connexion parent
-            </a>
+        <div class="cadre flex max-w-xl flex-col items-center gap-4 p-6 text-center md:p-8">
+            <h1 class="text-3xl">Bienvenue !</h1>
+            <p>Cet appareil n’est pas encore reconnu. Un parent doit s’y connecter une première fois.</p>
+            <a href="{{ url('/parent/login') }}" class="bouton bouton--principal">Connexion parent</a>
         </div>
     @elseif ($this->enfant === null)
-        <x-hamster-bulle :humeur="$this->enfants->isEmpty() ? 'reflexion' : 'neutre'" class="justify-center">
+        <x-hamster-bulle :humeur="$this->enfants->isEmpty() ? 'reflexion' : 'neutre'">
             {{ $this->enfants->isEmpty() ? 'Il n’y a encore personne avec qui jouer…' : 'Coucou ! Qui vient travailler avec moi ?' }}
         </x-hamster-bulle>
 
-        <h1 class="text-center text-3xl font-bold">Qui es-tu ?</h1>
+        <h1 class="text-3xl md:text-4xl">Qui es-tu ?</h1>
 
         @if ($this->enfants->isEmpty())
-            <p class="text-center text-slate-600">
+            <p class="cadre max-w-xl p-6 text-center">
                 Aucun profil pour l’instant. Un parent peut en créer un depuis
                 <a href="{{ url('/parent') }}" class="underline">l’espace parent</a>.
             </p>
@@ -151,53 +148,47 @@ new #[Title('Qui es-tu ?')] class extends Component
                         type="button"
                         wire:key="profil-{{ $profil->id }}"
                         wire:click="choisir({{ $profil->id }})"
-                        class="flex w-32 flex-col items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 hover:border-slate-400"
+                        class="cadre flex w-40 cursor-pointer flex-col items-center gap-3 p-5"
                     >
-                        <span class="flex size-20 items-center justify-center rounded-full text-3xl font-bold text-white {{ $profil->couleurAvatar() }}">
+                        <span class="avatar-matiere size-20! text-2xl!" @if ($profil->codeAvatar()) data-matiere="{{ $profil->codeAvatar() }}" @endif aria-hidden="true">
                             {{ $profil->initiale() }}
                         </span>
-                        <span class="font-medium">{{ $profil->prenom }}</span>
+                        <span class="text-lg font-bold">{{ $profil->prenom }}</span>
                     </button>
                 @endforeach
             </div>
         @endif
     @else
-        <x-hamster-bulle :humeur="$erreur ? 'surprise' : 'neutre'" :attentif="false" class="justify-center" wire:key="bulle-pin-{{ $erreur ? 'erreur' : 'ok' }}">
+        <x-hamster-bulle :humeur="$erreur ? 'surprise' : 'neutre'" :attentif="false" wire:key="bulle-pin-{{ $erreur ? 'erreur' : 'ok' }}">
             {{ $erreur ? 'Oups ! Essaie encore, je cache mes yeux.' : 'Tape ton code secret, je cache mes yeux !' }}
         </x-hamster-bulle>
 
-        <div class="mx-auto max-w-xs space-y-6 text-center">
-            <span class="mx-auto flex size-20 items-center justify-center rounded-full text-3xl font-bold text-white {{ $this->enfant->couleurAvatar() }}">
+        <div class="flex flex-col items-center gap-5 text-center">
+            <span class="avatar-matiere size-20! text-2xl!" @if ($this->enfant->codeAvatar()) data-matiere="{{ $this->enfant->codeAvatar() }}" @endif aria-hidden="true">
                 {{ $this->enfant->initiale() }}
             </span>
-            <h1 class="text-2xl font-bold">Salut {{ $this->enfant->prenom }} !</h1>
-            <p class="text-slate-600">Tape ton code secret.</p>
+            <h1 class="text-3xl">Salut {{ $this->enfant->prenom }} !</h1>
+            <p>Tape ton code secret.</p>
 
-            <div class="flex justify-center gap-3" aria-label="Code saisi">
+            <div class="pin" role="img" aria-label="{{ strlen($pin) }} chiffre{{ strlen($pin) > 1 ? 's' : '' }} sur 4 saisi{{ strlen($pin) > 1 ? 's' : '' }}">
                 @for ($i = 0; $i < 4; $i++)
-                    <span class="size-4 rounded-full {{ $i < strlen($pin) ? 'bg-slate-900' : 'border-2 border-slate-300' }}"></span>
+                    <span class="pin-point" @if ($i < strlen($pin)) data-rempli @endif></span>
                 @endfor
             </div>
 
             @if ($erreur)
-                <p class="font-medium text-red-600" role="alert">{{ $erreur }}</p>
+                <p class="font-bold" role="alert">{{ $erreur }}</p>
             @endif
 
-            <div class="grid grid-cols-3 gap-3">
-                @foreach (['1', '2', '3', '4', '5', '6', '7', '8', '9'] as $chiffre)
-                    <button type="button" wire:key="touche-{{ $chiffre }}" wire:click="taper('{{ $chiffre }}')" class="rounded-xl border border-slate-200 bg-white py-4 text-2xl font-bold hover:bg-slate-100">
-                        {{ $chiffre }}
-                    </button>
+            <div class="pave" role="group" aria-label="Pavé numérique">
+                @foreach (['7', '8', '9', '4', '5', '6', '1', '2', '3'] as $chiffre)
+                    <button type="button" wire:key="touche-{{ $chiffre }}" wire:click="taper('{{ $chiffre }}')" class="touche">{{ $chiffre }}</button>
                 @endforeach
-                <button type="button" wire:click="retour" class="rounded-xl py-4 text-sm text-slate-600 hover:bg-slate-100">
-                    Retour
+                <button type="button" wire:click="effacer" class="touche touche--effacer" aria-label="Effacer">
+                    <svg aria-hidden="true" width="30" height="22" viewBox="0 0 30 22"><path d="M9 2 H27 V20 H9 L2 11 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 7 L21 15 M21 7 L14 15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
                 </button>
-                <button type="button" wire:click="taper('0')" class="rounded-xl border border-slate-200 bg-white py-4 text-2xl font-bold hover:bg-slate-100">
-                    0
-                </button>
-                <button type="button" wire:click="effacer" class="rounded-xl py-4 text-sm text-slate-600 hover:bg-slate-100" aria-label="Effacer">
-                    ⌫
-                </button>
+                <button type="button" wire:click="taper('0')" class="touche">0</button>
+                <button type="button" wire:click="retour" class="touche touche--effacer text-base!" aria-label="Retour au choix du profil">Retour</button>
             </div>
         </div>
     @endif

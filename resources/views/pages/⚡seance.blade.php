@@ -175,83 +175,93 @@ new class extends Component
 @php
     $avancement = $position + ($correction ? 1 : 0);
     $humeur = $this->humeur();
+    $univers = $seance->child?->univers() ?? \App\Support\Univers::defaut();
+    $matiere = $seance->subject;
+    $rang = 'Exercice '.($position + 1).' sur '.$this->total();
+    $etatRetour = match (true) {
+        $correction === null, $correction['correct'] === null => null,
+        $correction['correct'] => 'juste',
+        $correction['score'] > 0 => 'moitie',
+        default => 'pasencore',
+    };
+    $peutDemanderIndice = ! $correction && ! $indiceAffiche && filled($this->exercice->indice);
 @endphp
 
-<div class="space-y-6">
-    <div class="flex items-center justify-between gap-4">
-        <a href="{{ $seance->subject ? route('enfant.matiere', $seance->subject) : route('enfant.accueil') }}" wire:navigate class="text-sm text-slate-600 underline">← Arrêter</a>
-        <span class="text-sm font-medium text-slate-600">Exercice {{ $position + 1 }} sur {{ $this->total() }}</span>
-    </div>
+<div class="flex flex-col gap-6" @if ($matiere?->code()) data-matiere="{{ $matiere->code() }}" @endif>
+    <header class="flex flex-wrap items-center gap-x-6 gap-y-3">
+        <a href="{{ $matiere ? route('enfant.matiere', $matiere) : route('enfant.accueil') }}" wire:navigate class="bouton bouton--calme">{{ $univers->mot('quitter') }}</a>
 
-    <div class="h-3 overflow-hidden rounded-full bg-slate-200" role="progressbar" aria-valuemin="0" aria-valuemax="{{ $this->total() }}" aria-valuenow="{{ $avancement }}">
-        <div class="h-full rounded-full bg-sky-600 transition-all" style="width: {{ round($avancement / $this->total() * 100) }}%"></div>
-    </div>
+        <div class="flex min-w-56 flex-1 flex-col gap-2">
+            <p class="etiquette flex flex-wrap justify-between gap-x-4">
+                <span>{{ $seance->mode === 'mission' ? $univers->mot('seance_du_jour') : ($seance->notion?->titre ?? $matiere?->nom) }}</span>
+                <span>{{ $rang }}</span>
+            </p>
+            <x-enfant.progression :valeur="$avancement" :max="$this->total()" :libelle="$rang" />
+        </div>
+    </header>
 
-    <form wire:submit="{{ $correction ? 'suivant' : 'valider' }}" wire:key="exercice-{{ $position }}" class="space-y-6 rounded-2xl border border-slate-200 bg-white p-6">
-        <x-hamster :humeur="$humeur" :attentif="! $correction" wire:key="hamster-{{ $position }}-{{ $humeur->value }}-{{ $correction ? 'corrige' : 'question' }}" class="-mt-2" />
+    <form wire:submit="{{ $correction ? 'suivant' : 'valider' }}" wire:key="exercice-{{ $position }}" class="flex flex-col gap-6">
+        <div class="cadre flex flex-col gap-6 p-5 md:p-8">
+            <x-dynamic-component
+                :component="$this->type->component()"
+                :payload="$this->exercice->payload"
+                modele="reponse"
+                :solution="$correction ? $this->exercice->solution : null"
+                :reponse="$reponse"
+            />
 
-        <x-dynamic-component
-            :component="$this->type->component()"
-            :payload="$this->exercice->payload"
-            modele="reponse"
-            :solution="$correction ? $this->exercice->solution : null"
-            :reponse="$reponse"
-        />
+            @error('reponse')
+                <p class="font-bold" role="alert">{{ $message }}</p>
+            @enderror
+        </div>
 
-        @error('reponse')
-            <p class="text-sm font-medium text-red-600">{{ $message }}</p>
-        @enderror
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end">
+            <x-hamster :humeur="$humeur" :attentif="! $correction" wire:key="hamster-{{ $position }}-{{ $humeur->value }}-{{ $correction ? 'corrige' : 'question' }}" />
 
-        @if ($indiceAffiche)
-            <p class="rounded-xl bg-amber-50 p-4 text-amber-900"><span class="font-semibold">Indice :</span> {{ $this->exercice->indice }}</p>
-        @endif
-
-        @if ($correction)
-            <div @class([
-                'space-y-2 rounded-xl p-4',
-                'bg-sky-50 text-sky-900' => $correction['correct'] === null,
-                'bg-green-50 text-green-900' => $correction['correct'] === true,
-                'bg-amber-50 text-amber-900' => $correction['correct'] === false && $correction['score'] > 0,
-                'bg-red-50 text-red-900' => $correction['correct'] === false && $correction['score'] == 0,
-            ])>
-                <p class="text-lg font-semibold">
-                    @if ($correction['correct'] === null)
-                        Bien reçu !
-                    @elseif ($correction['correct'])
-                        Exact !
-                    @elseif ($correction['score'] > 0)
-                        Presque.
-                    @else
-                        Raté, mais maintenant tu sais.
-                    @endif
-                </p>
-                @if ($correction['feedback'])
-                    <p>{{ $correction['feedback'] }}</p>
-                @endif
-                @if (filled($this->exercice->explication))
-                    <p class="text-slate-700">{{ $this->exercice->explication }}</p>
-                @endif
-            </div>
-        @endif
-
-        <div class="flex flex-wrap items-center justify-between gap-3">
-            @if (! $correction && ! $indiceAffiche && filled($this->exercice->indice))
-                <button type="button" wire:click="afficherIndice" class="text-sm text-slate-600 underline">
-                    Voir un indice (−{{ \App\Models\Attempt::COUT_INDICE }} points)
-                </button>
+            @if ($correction)
+                <div class="retour flex-1" role="status" @if ($etatRetour) data-etat="{{ $etatRetour }}" @endif>
+                    <span class="marque" aria-hidden="true"></span>
+                    <div>
+                        <p class="retour-titre">
+                            @if ($correction['correct'] === null)
+                                Bien reçu !
+                            @elseif ($correction['correct'])
+                                Exact !
+                            @elseif ($correction['score'] > 0)
+                                Presque.
+                            @else
+                                Raté, mais maintenant tu sais.
+                            @endif
+                        </p>
+                        @if ($correction['feedback'])
+                            <p class="retour-texte">{{ $correction['feedback'] }}</p>
+                        @endif
+                        @if (filled($this->exercice->explication))
+                            <p class="retour-texte">{{ $this->exercice->explication }}</p>
+                        @endif
+                    </div>
+                    <button type="submit" class="bouton bouton--principal">
+                        {{ $position + 1 >= $this->total() ? 'Voir le bilan' : 'Suivant →' }}
+                    </button>
+                </div>
             @else
-                <span></span>
-            @endif
+                <div class="flex flex-1 flex-wrap items-end justify-between gap-4">
+                    @if ($indiceAffiche)
+                        <aside class="indice" aria-label="Indice">
+                            <p class="indice-titre">Indice</p>
+                            <p class="m-0">{{ $this->exercice->indice }}</p>
+                        </aside>
+                    @elseif ($peutDemanderIndice)
+                        <button type="button" wire:click="afficherIndice" class="bouton bouton--calme">
+                            Voir un indice (−{{ \App\Models\Attempt::COUT_INDICE }} points)
+                        </button>
+                    @else
+                        <span></span>
+                    @endif
 
-            <button type="submit" class="rounded-xl bg-sky-600 px-6 py-3 text-lg font-semibold text-white hover:bg-sky-700">
-                @if (! $correction)
-                    Valider
-                @elseif ($position + 1 >= $this->total())
-                    Voir le bilan
-                @else
-                    Suivant →
-                @endif
-            </button>
+                    <button type="submit" class="bouton bouton--principal">Valider</button>
+                </div>
+            @endif
         </div>
     </form>
 </div>

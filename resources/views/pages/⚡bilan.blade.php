@@ -71,89 +71,100 @@ new class extends Component
 ?>
 
 @php
+    $univers = \App\Support\Univers::courant(request());
     $tentatives = $seance->attempts->sortBy('id');
     $corrigees = $tentatives->reject(fn (Attempt $tentative): bool => $tentative->estEnAttente());
     $justes = $corrigees->where('correct', true)->count();
     $dessinsEnvoyes = $tentatives->count() - $corrigees->count();
+    $humeur = $corrigees->isEmpty() ? Humeur::Succes : Humeur::pourBilan($justes, $corrigees->count());
+    $message = match ($humeur) {
+        Humeur::Celebration => 'Sans faute ! On fait la fête !',
+        Humeur::Succes => 'Super séance, bravo !',
+        Humeur::Encouragement => 'Pas mal du tout ! En rejouant, tu vas encore progresser.',
+        default => 'C’était difficile, et c’est comme ça qu’on apprend. On réessaie tranquillement ?',
+    };
 @endphp
 
-<div class="space-y-6">
-    @php
-        $humeur = $corrigees->isEmpty() ? Humeur::Succes : Humeur::pourBilan($justes, $corrigees->count());
-        $message = match ($humeur) {
-            Humeur::Celebration => 'Sans faute ! On fait la fête !',
-            Humeur::Succes => 'Super séance, bravo !',
-            Humeur::Encouragement => 'Pas mal du tout ! En rejouant, tu vas encore progresser.',
-            default => 'C’était difficile, et c’est comme ça qu’on apprend. On réessaie tranquillement ?',
-        };
-    @endphp
+<div class="flex flex-col gap-8" @if ($seance->subject?->code()) data-matiere="{{ $seance->subject->code() }}" @endif>
+    <x-enfant.entete />
 
-    <x-hamster-bulle :humeur="$humeur" :attentif="false" class="justify-center">{{ $message }}</x-hamster-bulle>
+    <x-hamster-bulle :humeur="$humeur" :attentif="false">{{ $message }}</x-hamster-bulle>
 
-    <div class="space-y-2 rounded-2xl border border-slate-200 bg-white p-6 text-center">
-        <p class="text-sm font-medium text-slate-600">{{ $seance->mode === 'mission' ? 'Mission du jour' : $seance->notion?->titre }}</p>
-        @if ($corrigees->isNotEmpty())
-            <h1 class="text-3xl font-bold">{{ $justes }} réponse{{ $justes > 1 ? 's' : '' }} juste{{ $justes > 1 ? 's' : '' }} sur {{ $corrigees->count() }}</h1>
-        @endif
-        @if ($dessinsEnvoyes > 0)
-            <p @class(['font-semibold text-sky-800', 'text-3xl' => $corrigees->isEmpty()])>
-                {{ $dessinsEnvoyes }} dessin{{ $dessinsEnvoyes > 1 ? 's' : '' }} envoyé{{ $dessinsEnvoyes > 1 ? 's' : '' }} : ton parent va {{ $dessinsEnvoyes > 1 ? 'les' : 'le' }} regarder.
-            </p>
-        @endif
-        <p class="text-xl font-semibold text-sky-700">+{{ $seance->points() }} points</p>
-    </div>
+    <section class="cadre cadre--scotch flex flex-col gap-4 p-6 md:flex-row md:items-center md:justify-between md:p-8">
+        <div class="flex flex-col gap-2">
+            <p class="etiquette">{{ $seance->mode === 'mission' ? $univers->mot('seance_du_jour') : $seance->notion?->titre }}</p>
+            @if ($corrigees->isNotEmpty())
+                <h1 class="text-3xl">{{ $justes }} réponse{{ $justes > 1 ? 's' : '' }} juste{{ $justes > 1 ? 's' : '' }} sur {{ $corrigees->count() }}</h1>
+            @endif
+            @if ($dessinsEnvoyes > 0)
+                <p @class(['font-bold', 'text-2xl' => $corrigees->isEmpty()])>
+                    {{ $dessinsEnvoyes }} dessin{{ $dessinsEnvoyes > 1 ? 's' : '' }} envoyé{{ $dessinsEnvoyes > 1 ? 's' : '' }} : ton parent va {{ $dessinsEnvoyes > 1 ? 'les' : 'le' }} regarder.
+                </p>
+            @endif
+        </div>
+        <p class="stat">
+            <span class="stat-valeur text-encre!">+{{ $seance->points() }} points</span>
+            <span class="stat-libelle text-encre-douce!">gagnés</span>
+        </p>
+    </section>
 
-    <ul class="space-y-2" aria-label="Notions travaillées">
-        @foreach ($this->notionsTravaillees as $notion)
-            <li wire:key="notion-{{ $loop->index }}" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                <span class="font-medium">{{ $notion['titre'] }}</span>
-                <span class="flex shrink-0 items-center gap-2">
-                    @if ($notion['progresse'])
-                        <span class="text-sm font-semibold text-green-700">Ça progresse !</span>
-                    @endif
-                    <span class="rounded-full px-2 py-0.5 text-xs font-medium {{ $notion['palier']->classeCouleur() }}">{{ $notion['palier']->libelle() }}</span>
-                </span>
-            </li>
-        @endforeach
-    </ul>
+    @if (! empty($this->notionsTravaillees))
+        <section class="flex flex-col gap-4" aria-labelledby="notions">
+            <h2 id="notions" class="etiquette">{{ Str::ucfirst($univers->mot('notions')) }} travaillées</h2>
+            <ul class="grid gap-4 lg:grid-cols-2" aria-label="Notions travaillées">
+                @foreach ($this->notionsTravaillees as $notion)
+                    <li wire:key="notion-{{ $loop->index }}" class="carte-notion">
+                        <span class="avatar-matiere" aria-hidden="true">{{ $notion['progresse'] ? '↑' : '·' }}</span>
+                        <span>
+                            <span class="carte-notion-nom">{{ $notion['titre'] }}</span>
+                            @if ($notion['progresse'])
+                                <span class="carte-notion-detail">Ça progresse !</span>
+                            @endif
+                        </span>
+                        <x-enfant.palier :palier="$notion['palier']" />
+                    </li>
+                @endforeach
+            </ul>
+        </section>
+    @endif
 
-    <ol class="space-y-2">
-        @foreach ($tentatives as $tentative)
-            <li wire:key="tentative-{{ $tentative->id }}" class="flex items-start gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                <span @class([
-                    'mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white',
-                    'bg-sky-500' => $tentative->estEnAttente(),
-                    'bg-green-600' => $tentative->correct === true,
-                    'bg-amber-500' => $tentative->correct === false && $tentative->score > 0,
-                    'bg-red-500' => $tentative->correct === false && $tentative->score == 0,
-                ])>
-                    {{ $tentative->estEnAttente() ? '✎' : ($tentative->correct ? '✓' : ($tentative->score > 0 ? '~' : '✗')) }}
-                </span>
-                <span class="flex-1">{{ $tentative->exercise->enonce() }}</span>
-                <span class="shrink-0 text-sm text-slate-600">
-                    {{ $tentative->estEnAttente() ? 'à corriger' : $tentative->points().' pts' }}
-                    @if ($tentative->indice_utilise)
-                        · indice
-                    @endif
-                </span>
-            </li>
-        @endforeach
-    </ol>
+    <section class="flex flex-col gap-4" aria-labelledby="reponses">
+        <h2 id="reponses" class="etiquette">Tes réponses</h2>
+        <ol class="flex flex-col gap-3">
+            @foreach ($tentatives as $tentative)
+                @php
+                    $etat = match (true) {
+                        $tentative->estEnAttente() => null,
+                        $tentative->correct === true => 'juste',
+                        $tentative->score > 0 => 'moitie',
+                        default => 'pasencore',
+                    };
+                @endphp
+                <li wire:key="tentative-{{ $tentative->id }}" class="retour" @if ($etat) data-etat="{{ $etat }}" @endif>
+                    <span class="marque" aria-hidden="true"></span>
+                    <div>
+                        <p class="retour-texte">{{ $tentative->exercise->enonce() }}</p>
+                    </div>
+                    <span class="text-sm font-bold">
+                        <span class="sr-only">{{ match ($etat) { 'juste' => 'Juste', 'moitie' => 'À moitié juste', 'pasencore' => 'Pas encore', default => '' } }}</span>
+                        {{ $tentative->estEnAttente() ? 'à corriger' : $tentative->points().' pts' }}
+                        @if ($tentative->indice_utilise)
+                            · indice
+                        @endif
+                    </span>
+                </li>
+            @endforeach
+        </ol>
+    </section>
 
-    <div class="flex flex-wrap justify-center gap-3">
+    <div class="flex flex-wrap gap-4">
         @if ($seance->notion)
-            <button type="button" wire:click="rejouer" class="rounded-xl bg-sky-600 px-6 py-3 font-semibold text-white hover:bg-sky-700">
-                Rejouer
-            </button>
+            <button type="button" wire:click="rejouer" class="bouton bouton--principal">Rejouer</button>
         @endif
         @if ($seance->subject)
-            <a href="{{ route('enfant.matiere', $seance->subject) }}" wire:navigate class="rounded-xl border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-700">
-                Retour à {{ $seance->subject->nom }}
-            </a>
+            <a href="{{ route('enfant.matiere', $seance->subject) }}" wire:navigate class="bouton">Retour à {{ $seance->subject->nom }}</a>
         @else
-            <a href="{{ route('enfant.accueil') }}" wire:navigate class="rounded-xl border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-700">
-                Retour à l’accueil
-            </a>
+            <a href="{{ route('enfant.accueil') }}" wire:navigate class="bouton">Retour à l’accueil</a>
         @endif
     </div>
 </div>

@@ -43,54 +43,50 @@ new #[Title('Mes dessins')] class extends Component
     };
 @endphp
 
-<div class="space-y-8">
-    <a href="{{ route('enfant.accueil') }}" wire:navigate class="text-sm text-slate-600 underline">← Accueil</a>
+<div class="flex flex-col gap-8">
+    <x-enfant.entete actif="dessins" />
 
-    <h1 class="text-2xl font-bold">Mes dessins</h1>
+    <h1 class="text-3xl md:text-4xl">Mes dessins</h1>
 
     <x-hamster-bulle :humeur="$humeur" :attentif="false">{{ $message }}</x-hamster-bulle>
 
-    <ul class="space-y-6">
+    <ul class="grid gap-8 lg:grid-cols-2">
         @foreach ($this->dessins as $dessin)
             @php
                 $payload = $dessin->attempt->exercise->payload;
                 $corrige = $dessin->statut === StatutDessin::Corrige;
             @endphp
-            <li wire:key="dessin-{{ $dessin->id }}" class="space-y-4 rounded-2xl border border-slate-200 bg-white p-6">
+            <li wire:key="dessin-{{ $dessin->id }}" class="cadre cadre--scotch flex flex-col gap-4 p-5 md:p-6">
                 <div class="flex flex-wrap items-start justify-between gap-3">
-                    <p class="text-lg font-semibold">{{ $payload['consigne'] }}</p>
-                    <span @class([
-                        'shrink-0 rounded-full px-3 py-1 text-sm font-medium',
-                        'bg-amber-100 text-amber-900' => ! $corrige,
-                        'bg-green-100 text-green-900' => $corrige,
-                    ])>{{ $corrige ? 'Corrigé' : 'Pas encore regardé' }}</span>
+                    <p class="text-lg font-bold">{{ $payload['consigne'] }}</p>
+                    <span class="etiquette">{{ $corrige ? 'Corrigé' : 'Pas encore regardé' }}</span>
                 </div>
 
-                <img src="{{ route('dessins.image', $dessin) }}" alt="Ton dessin" loading="lazy" class="block h-auto w-full max-w-xl rounded-xl border-2 border-slate-200 bg-white">
+                <img src="{{ route('dessins.image', $dessin) }}" alt="Ton dessin" loading="lazy" class="block h-auto w-full rounded-cadre border-2 border-trait bg-white">
 
-                <p class="text-sm text-slate-500">Envoyé le {{ $dessin->created_at->translatedFormat('j F Y') }}</p>
+                <p class="text-sm text-encre-douce">Envoyé le {{ $dessin->created_at->translatedFormat('j F Y') }}</p>
 
                 @if ($corrige)
-                    <div class="space-y-2 rounded-xl bg-violet-50 p-4 text-violet-950">
-                        @if ($dessin->note_parent)
-                            <p class="text-2xl text-amber-500" aria-label="{{ $dessin->note_parent }} étoile{{ $dessin->note_parent > 1 ? 's' : '' }} sur {{ Drawing::NOTE_MAX }}">
-                                {{ str_repeat('★', $dessin->note_parent) }}<span class="text-slate-300">{{ str_repeat('★', Drawing::NOTE_MAX - $dessin->note_parent) }}</span>
-                            </p>
-                        @endif
-                        <ul class="space-y-1">
-                            @foreach ($payload['criteres'] as $rang => $critere)
-                                @php
-                                    $rempli = in_array($rang, $dessin->criteres ?? [], true);
-                                @endphp
-                                <li class="flex gap-2">
-                                    <span @class(['font-bold', 'text-green-700' => $rempli, 'text-slate-400' => ! $rempli])>{{ $rempli ? '✓' : '○' }}</span>
-                                    <span @class(['text-slate-500' => ! $rempli])>{{ $critere }}</span>
-                                </li>
-                            @endforeach
-                        </ul>
-                        @if ($dessin->commentaire_parent)
-                            <p class="border-t border-violet-200 pt-2 italic">« {{ $dessin->commentaire_parent }} »</p>
-                        @endif
+                    <div class="retour" data-etat="juste">
+                        <div class="flex flex-col gap-2">
+                            @if ($dessin->note_parent)
+                                <p class="text-2xl tracking-widest" aria-label="{{ $dessin->note_parent }} étoile{{ $dessin->note_parent > 1 ? 's' : '' }} sur {{ Drawing::NOTE_MAX }}">
+                                    {{ str_repeat('★', $dessin->note_parent) }}<span class="opacity-30">{{ str_repeat('★', Drawing::NOTE_MAX - $dessin->note_parent) }}</span>
+                                </p>
+                            @endif
+                            <ul class="flex flex-col gap-1">
+                                @foreach ($payload['criteres'] as $rang => $critere)
+                                    @php($rempli = in_array($rang, $dessin->criteres ?? [], true))
+                                    <li class="flex gap-2">
+                                        <span class="font-bold" aria-hidden="true">{{ $rempli ? '✓' : '○' }}</span>
+                                        <span @class(['opacity-60' => ! $rempli])>{{ $critere }}<span class="sr-only">{{ $rempli ? ' (réussi)' : ' (pas encore)' }}</span></span>
+                                    </li>
+                                @endforeach
+                            </ul>
+                            @if ($dessin->commentaire_parent)
+                                <p class="border-t-2 border-dashed border-current pt-2 italic">« {{ $dessin->commentaire_parent }} »</p>
+                            @endif
+                        </div>
                     </div>
                 @endif
             </li>

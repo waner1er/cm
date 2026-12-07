@@ -62,7 +62,7 @@ it('montre les séances de la semaine et les notions qui ont progressé', functi
 
     $page = pageEnfant($enfant, 'pages::progression');
 
-    $page->assertSee('1 séance cette semaine')
+    $page->assertSee('expédition cette semaine')
         ->assertSee('vendredi 4 décembre')
         ->assertSee('Ça progresse');
     expect($page->instance()->notionsQuiOntProgresse->pluck('notion.titre')->all())->toBe(['Le passé composé']);
@@ -76,7 +76,7 @@ it('n’annonce pas de progrès quand le palier n’a pas changé', function () 
     $this->travelTo('2026-12-05 10:00');
 
     pageEnfant($enfant, 'pages::progression')
-        ->assertSee('1 séance cette semaine')
+        ->assertSee('expédition cette semaine')
         ->assertDontSee('Ça progresse');
 });
 
@@ -97,7 +97,8 @@ it('dresse le bilan d’une mission avec le palier de chaque notion', function (
     $mission->terminer();
 
     pageEnfant($enfant, 'pages::bilan', ['practiceSession' => $mission])
-        ->assertSee('Mission du jour')
+        ->assertSee('Expédition du jour')
+        ->assertSee('Îles travaillées')
         ->assertSee('Les déterminants')
         ->assertSee('En cours')
         ->assertSee('Ça progresse !')

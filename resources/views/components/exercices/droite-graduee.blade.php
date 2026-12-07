@@ -22,7 +22,7 @@
     $precision = (float) ($payload['precision'] ?? $payload['pas']);
     $periodes = $payload['periodes'] ?? [];
     $hauteur = $periodes === [] ? 90 : 126;
-    $couleursPeriodes = ['fill-amber-200', 'fill-sky-200', 'fill-emerald-200', 'fill-rose-200', 'fill-violet-200', 'fill-lime-200'];
+    $couleursPeriodes = ['fill-hg/30', 'fill-ma/30', 'fill-sc/30', 'fill-fr/30', 'fill-an/30', 'fill-emc/30'];
 
     $placee = is_numeric($reponse['valeur'] ?? null) ? (float) $reponse['valeur'] : null;
     $attendue = ! $lire && $solution !== null ? (float) $solution['valeur'] : null;
@@ -31,8 +31,8 @@
         : null;
 @endphp
 
-<div class="space-y-4">
-    <p class="text-xl font-semibold">{{ $payload['consigne'] }}</p>
+<div class="flex flex-col gap-4">
+    <p class="text-xl font-bold">{{ $payload['consigne'] }}</p>
 
     @php
         $graduationsSvg = collect(DroiteGraduee::graduations($payload))->map(function (float $valeur) use ($abscisse, $estEtiquetee): string {
@@ -62,12 +62,12 @@
             wire:ignore
             wire:key="droite-saisie"
             x-data="droiteGraduee({ modele: @js($modele), min: {{ $min }}, max: {{ $max }}, precision: {{ $precision }}, x0: {{ $x0 }}, x1: {{ $x1 }} })"
-            class="space-y-2"
+            class="flex flex-col gap-2"
         >
             <svg
                 x-ref="svg"
                 viewBox="0 0 600 {{ $hauteur }}"
-                class="w-full cursor-pointer touch-none select-none rounded-xl text-slate-700 focus:outline-2 focus:outline-sky-600"
+                class="w-full cursor-pointer touch-none select-none rounded-cadre bg-surface text-encre focus-visible:outline-3 focus-visible:outline-accent"
                 tabindex="0"
                 role="slider"
                 aria-label="Position du point sur la droite"
@@ -86,41 +86,42 @@
                 <g @if ($periodes !== []) transform="translate(0 36)" @endif>
                     <line x1="{{ $x0 - 15 }}" x2="{{ $x1 + 15 }}" y1="45" y2="45" stroke="currentColor" stroke-width="2.5" />
                     {!! $graduationsSvg !!}
-                    <circle x-show="valeur !== null" :cx="x" cy="45" r="9" class="fill-sky-600 stroke-white" stroke-width="3" />
+                    <circle x-show="valeur !== null" :cx="x" cy="45" r="10" class="fill-accent stroke-surface" stroke-width="3" />
                 </g>
             </svg>
-            <p class="text-sm text-slate-500">Clique ou appuie sur la droite pour placer le point (les flèches du clavier le déplacent).</p>
+            <p class="text-sm text-encre-douce">Clique ou appuie sur la droite pour placer le point (les flèches du clavier le déplacent).</p>
         </div>
     @else
-        <svg viewBox="0 0 600 {{ $hauteur }}" class="w-full select-none text-slate-700" role="img" aria-label="{{ $periodes === [] ? 'Droite graduée' : 'Frise chronologique' }}">
+        <svg viewBox="0 0 600 {{ $hauteur }}" class="w-full select-none rounded-cadre bg-surface text-encre" role="img" aria-label="{{ $periodes === [] ? 'Droite graduée' : 'Frise chronologique' }}">
             {!! $periodesSvg !!}
             <g @if ($periodes !== []) transform="translate(0 36)" @endif>
                 <line x1="{{ $x0 - 15 }}" x2="{{ $x1 + 15 }}" y1="45" y2="45" stroke="currentColor" stroke-width="2.5" />
                 {!! $graduationsSvg !!}
 
                 @if ($lire)
-                    <circle cx="{{ $abscisse((float) $payload['point']) }}" cy="45" r="9" class="fill-sky-600 stroke-white" stroke-width="3" />
-                    <text x="{{ $abscisse((float) $payload['point']) }}" y="22" text-anchor="middle" font-size="18" font-weight="700" class="fill-sky-700">?</text>
+                    <circle cx="{{ $abscisse((float) $payload['point']) }}" cy="45" r="10" class="fill-accent stroke-surface" stroke-width="3" />
+                    <text x="{{ $abscisse((float) $payload['point']) }}" y="22" text-anchor="middle" font-size="18" font-weight="700" class="fill-accent">?</text>
                 @else
                     @if ($attendue !== null && ($apercu || $juste === false))
-                        <circle cx="{{ $abscisse($attendue) }}" cy="45" r="9" class="fill-green-600 stroke-white" stroke-width="3" />
+                        <circle cx="{{ $abscisse($attendue) }}" cy="45" r="10" class="fill-juste stroke-surface" stroke-width="3"><title>Bonne place</title></circle>
                     @endif
                     @if ($placee !== null && ! $apercu)
-                        <circle cx="{{ $abscisse($placee) }}" cy="45" r="9" @class(['stroke-white', 'fill-green-600' => $juste !== false, 'fill-red-500' => $juste === false]) stroke-width="3" />
+                        <circle cx="{{ $abscisse($placee) }}" cy="45" r="10" @class(['fill-juste stroke-surface' => $juste !== false, 'fill-pasencore-fond stroke-pasencore' => $juste === false]) stroke-width="3" @if ($juste === false) stroke-dasharray="4 3" @endif><title>{{ $juste === false ? 'Ton point' : 'Ton point, à la bonne place' }}</title></circle>
                     @endif
                 @endif
             </g>
         </svg>
 
         @if ($lire)
-            <div class="flex items-center gap-3">
-                <label for="droite-{{ $modele ?? 'apercu' }}" class="text-lg">Le point est à</label>
+            <div class="flex flex-wrap items-center gap-3 text-lg">
+                <label for="droite-{{ $modele ?? 'apercu' }}">Le point est à</label>
                 <input
                     id="droite-{{ $modele ?? 'apercu' }}"
                     type="text"
                     inputmode="decimal"
                     autocomplete="off"
-                    class="w-32 rounded-xl border-2 border-slate-300 bg-white px-4 py-2 text-lg focus:border-sky-600 focus:outline-none disabled:bg-slate-100"
+                    class="trou"
+                    style="--lettres: 7"
                     @if ($modele) wire:model="{{ $modele }}.texte" @endif
                     @disabled($solution !== null)
                     @if ($apercu) value="{{ $solution['reponses'][0] }}" @endif

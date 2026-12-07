@@ -49,6 +49,58 @@ class Subject extends Model
     /**
      * Classe Tailwind du fond de l'onglet de la matière.
      */
+    /**
+     * Code de la couleur dans le thème de l'espace enfant (attribut `data-matiere`), déduit de la couleur du programme.
+     */
+    public static function codeTheme(?string $couleur): ?string
+    {
+        return match ($couleur) {
+            'rouge' => 'fr',
+            'bleu' => 'ma',
+            'violet' => 'an',
+            'orange' => 'hg',
+            'vert' => 'sc',
+            'jaune' => 'emc',
+            'rose' => 'ar',
+            default => null,
+        };
+    }
+
+    public function code(): ?string
+    {
+        return self::codeTheme($this->couleur);
+    }
+
+    /**
+     * Abréviation affichée dans l'avatar de la matière (« Fr », « Ma », « HG »…).
+     */
+    public function abreviation(): string
+    {
+        return match ($this->slug) {
+            'francais' => 'Fr',
+            'mathematiques' => 'Ma',
+            'anglais' => 'An',
+            'histoire-geographie' => 'HG',
+            'sciences-technologie' => 'Sc',
+            'emc' => 'EMC',
+            'arts' => 'Ar',
+            default => mb_convert_case(mb_substr($this->nom, 0, 2), MB_CASE_TITLE),
+        };
+    }
+
+    /**
+     * Nom court pour les étiquettes de l'espace enfant (tuiles de matières), où le nom complet déborde.
+     */
+    public function nomCourt(): string
+    {
+        return match ($this->slug) {
+            'mathematiques' => 'Maths',
+            'histoire-geographie' => 'Histoire-géo',
+            'sciences-technologie' => 'Sciences',
+            default => $this->nom,
+        };
+    }
+
     public function classeCouleur(): string
     {
         return match ($this->couleur) {

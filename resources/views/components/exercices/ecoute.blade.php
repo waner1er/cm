@@ -11,9 +11,9 @@
     $question = Ecoute::question($payload);
 @endphp
 
-<div class="space-y-6">
+<div class="flex flex-col gap-6">
     @if (! empty($payload['consigne']))
-        <p class="text-xl font-semibold">{{ $payload['consigne'] }}</p>
+        <p class="text-xl font-bold">{{ $payload['consigne'] }}</p>
     @endif
 
     <div
@@ -23,21 +23,22 @@
     >
         <template x-if="disponible">
             <div class="flex flex-wrap gap-3">
-                <button type="button" x-on:click="lire(1)" class="rounded-xl bg-violet-600 px-5 py-3 text-lg font-semibold text-white hover:bg-violet-700" :class="enCours && 'animate-pulse'">
-                    🔊 Écouter
+                <button type="button" x-on:click="lire(1)" class="bouton bouton--principal" :class="enCours && 'animate-pulse'">
+                    <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9 H8 L13 5 V19 L8 15 H4 Z" fill="currentColor"/><path d="M16.5 8.5 C18 10 18 14 16.5 15.5 M19 6 C22 9 22 15 19 18"/></svg>
+                    Écouter
                 </button>
-                <button type="button" x-on:click="lire(0.6)" class="rounded-xl border-2 border-violet-300 bg-white px-5 py-3 text-lg font-semibold text-violet-800 hover:bg-violet-50">
-                    🐢 Plus lentement
+                <button type="button" x-on:click="lire(0.6)" class="bouton">
+                    Plus lentement
                 </button>
             </div>
         </template>
         <template x-if="! disponible">
-            <p class="rounded-xl bg-amber-50 p-4 text-amber-900">Ce navigateur ne sait pas lire à voix haute. Demande à un adulte de te lire : « {{ $payload['texte'] }} »</p>
+            <p class="rounded-cadre bg-surface-2 p-4">Ce navigateur ne sait pas lire à voix haute. Demande à un adulte de te lire : « {{ $payload['texte'] }} »</p>
         </template>
     </div>
 
     @if ($solution !== null)
-        <p class="rounded-xl bg-violet-50 p-4 text-violet-900"><span class="font-semibold">Texte entendu :</span> {{ $payload['texte'] }}</p>
+        <p class="rounded-cadre bg-surface-2 p-4"><span class="font-bold">Texte entendu :</span> {{ $payload['texte'] }}</p>
     @endif
 
     @if (Ecoute::avecChoix($payload))

@@ -39,14 +39,14 @@ it('montre l’aperçu des types interactifs avec la solution en place', functio
     'classement par catégories' => ['classement', ['Range chaque mot selon sa nature.', 'Noms', 'Verbes', 'courir']],
     'classement dans l’ordre' => ['classementOrdre', ['le plus petit', '1 099', '9 011']],
     'appariement' => ['appariement', ['Relie chaque mot anglais', 'dog', 'chien']],
-    'droite graduée' => ['droiteGraduee', ['Place le nombre 3/4', 'fill-green-600']],
+    'droite graduée' => ['droiteGraduee', ['Place le nombre 3/4', 'fill-juste']],
     'frise chronologique' => ['frise', ['Place 1492 sur la frise.', 'Moyen Âge', 'Temps modernes']],
-    'opération posée' => ['calculPose', ['Pose et calcule.', 'text-green-700']],
+    'opération posée' => ['calculPose', ['Pose et calcule.', 'case inline-flex']],
     'tableau de conjugaison' => ['conjugaisonTableau', ['être', 'sommes']],
     'écoute (texte révélé)' => ['ecoute', ['Quelle couleur as-tu entendue ?', 'Texte entendu', 'Blue']],
     'lecture' => ['lectureComprehension', ['Le renard entra sans bruit', 'Qui entre ?', 'le poulailler']],
     'géométrie (exemple de solution)' => ['geometrieGuidee', ['Trace un carré de 3 carreaux de côté.', 'Quadrillage de 8 carreaux sur 6']],
-    'carte à zones (étiquettes à leur place)' => ['carteZones', ['Place les continents sur la carte.', '✓ Afrique', '✓ Asie']],
+    'carte à zones (étiquettes à leur place)' => ['carteZones', ['Place les continents sur la carte.', 'Afrique', 'Asie', 'Bonne réponse']],
 ]);
 
 it('crée un exercice dont le contenu respecte le schéma de son type', function () {

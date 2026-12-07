@@ -1,3 +1,6 @@
+@php
+    $univers = \App\Support\Univers::courant(request());
+@endphp
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
     <head>
@@ -6,13 +9,15 @@
 
         <title>{{ $title ?? config('app.name') }}</title>
         <link rel="icon" type="image/png" href="{{ asset('images/hamster/favicon.png') }}">
+        <link rel="preload" href="{{ asset('fonts/'.$univers->policeTexte()) }}" as="font" type="font/woff2" crossorigin>
 
         @vite(['resources/css/app.css', 'resources/js/app.js'])
 
         @livewireStyles
     </head>
-    <body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
-        <main class="mx-auto max-w-3xl px-4 py-10">
+    {{-- L'univers est posé sur <body> (et non <html>) : wire:navigate remplace le body, donc l'univers suit un changement de profil. --}}
+    <body class="antialiased" data-univers="{{ $univers->value }}">
+        <main class="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 py-6 md:px-10 md:py-10">
             {{ $slot }}
         </main>
 

@@ -13,6 +13,7 @@ Route::middleware('enfant')->group(function () {
     Route::livewire('/seances/{practiceSession}/bilan', 'pages::bilan')->name('enfant.bilan');
     Route::livewire('/progression', 'pages::progression')->name('enfant.progression');
     Route::livewire('/dessins', 'pages::dessins')->name('enfant.dessins');
+    Route::livewire('/univers', 'pages::univers')->name('enfant.univers');
 });
 
 // Image d'un dessin libre : l'enfant qui l'a dessiné ou son parent (vérifié dans le contrôleur).

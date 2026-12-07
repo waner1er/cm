@@ -25,14 +25,14 @@
         'segment' => ['⟋', 'Segment'],
         'droite' => ['⟷', 'Droite'],
         'cercle' => ['◯', 'Compas'],
-        'regle' => ['📏', 'Règle'],
-        'equerre' => ['📐', 'Équerre'],
+        'regle' => ['', 'Règle'],
+        'equerre' => ['∟', 'Équerre'],
     ];
-    $classesBouton = 'flex items-center gap-1 rounded-lg border px-3 py-2 text-sm font-medium';
+    $classesBouton = 'bouton min-h-11! px-3! text-base!';
 @endphp
 
-<div class="space-y-4">
-    <p class="text-xl font-semibold">{{ $payload['consigne'] }}</p>
+<div class="flex flex-col gap-4">
+    <p class="text-xl font-bold">{{ $payload['consigne'] }}</p>
 
     <div
         wire:key="geometrie-{{ $saisie ? 'saisie' : 'trace' }}"
@@ -40,7 +40,7 @@
             wire:ignore
             x-data="geometrie({ modele: @js($modele), largeur: {{ $largeur }}, hauteur: {{ $hauteur }}, objets: @js($type::objetsValides($objets)), figure: @js($type::objetsValides($figure)), outils: @js($outils) })"
         @endif
-        class="space-y-3"
+        class="flex flex-col gap-3"
     >
         @if ($saisie)
             <div class="flex flex-wrap gap-2" role="toolbar" aria-label="Outils de géométrie">
@@ -48,24 +48,25 @@
                     <button
                         type="button"
                         x-on:click="choisir('{{ $outil }}')"
-                        :class="outil === '{{ $outil }}' ? 'border-sky-600 bg-sky-50 text-sky-800' : 'border-slate-300 bg-white text-slate-700'"
                         :aria-pressed="outil === '{{ $outil }}'"
                         class="{{ $classesBouton }}"
                     >
-                        <span aria-hidden="true">{{ $outil === 'gomme' ? '🧽' : $nomsOutils[$outil][0] }}</span>
+                        @if ($outil !== 'gomme' && $nomsOutils[$outil][0] !== '')
+                            <span aria-hidden="true">{{ $nomsOutils[$outil][0] }}</span>
+                        @endif
                         {{ $outil === 'gomme' ? 'Gomme' : $nomsOutils[$outil][1] }}
                     </button>
                 @endforeach
-                <button type="button" x-on:click="annuler()" class="{{ $classesBouton }} border-slate-300 bg-white text-slate-700">↶ Annuler</button>
-                <button type="button" x-on:click="toutEffacer()" class="{{ $classesBouton }} border-slate-300 bg-white text-slate-500">Tout effacer</button>
+                <button type="button" x-on:click="annuler()" class="{{ $classesBouton }} bouton--calme">↶ Annuler</button>
+                <button type="button" x-on:click="toutEffacer()" class="{{ $classesBouton }} bouton--calme">Tout effacer</button>
             </div>
 
-            <p class="text-sm text-slate-600" x-text="aide" aria-live="polite"></p>
+            <p class="text-sm text-encre-douce" x-text="aide" aria-live="polite"></p>
         @endif
 
         <svg
             viewBox="0 0 {{ $largeur * $taille + 2 * $marge }} {{ $hauteur * $taille + 2 * $marge }}"
-            class="w-full max-w-2xl rounded-xl border border-slate-200 bg-white {{ $saisie ? 'cursor-crosshair touch-none select-none' : '' }}"
+            class="w-full max-w-2xl rounded-cadre border-2 border-trait bg-white {{ $saisie ? 'cursor-crosshair touch-none select-none' : '' }}"
             role="img"
             aria-label="Quadrillage de {{ $largeur }} carreaux sur {{ $hauteur }}"
             @if ($saisie)

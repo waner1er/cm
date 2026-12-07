@@ -1,11 +1,96 @@
 @import 'tailwindcss';
+@import './theme.css';
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 
+/*
+ * Espace enfant : échelle de texte, largeurs et base de page du thème (voir theme.css).
+ * Ces règles restent ici pour ne pas toucher au panel admin, qui importe aussi theme.css.
+ */
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+  /* Échelle de texte : le texte courant fait 19 px, jamais moins de 18 px. */
+  --text-xs: 0.875rem;   --text-xs--line-height: 1.3;    /* 14 px, méta uniquement */
+  --text-sm: 1rem;       --text-sm--line-height: 1.35;   /* 16 px, étiquettes */
+  --text-base: 1.1875rem; --text-base--line-height: 1.45; /* 19 px */
+  --text-lg: 1.375rem;   --text-lg--line-height: 1.35;   /* 22 px */
+  --text-xl: 1.625rem;   --text-xl--line-height: 1.2;    /* 26 px */
+  --text-2xl: 2.125rem;  --text-2xl--line-height: 1.1;   /* 34 px */
+  --text-3xl: 2.75rem;   --text-3xl--line-height: 1.05;  /* 44 px */
+  --text-4xl: 4rem;      --text-4xl--line-height: 0.95;  /* 64 px */
+
+  /* Largeurs : téléphone 390, tablette 820-1024, ordinateur 1440. */
+  --breakpoint-md: 48rem;     /* 768 : tablette portrait */
+  --breakpoint-lg: 64rem;     /* 1024 : tablette paysage */
+  --breakpoint-xl: 90rem;     /* 1440 : ordinateur */
+
+  /* Cible tactile minimale : min-h-cible / min-w-cible = 48 px. */
+  --spacing-cible: 3rem;
+
+  --animate-hamster: hamster 1.4s steps(12) infinite;
+}
+
+
+/* --------------------------------------------------------------------------
+   3. Base
+   -------------------------------------------------------------------------- */
+
+@layer base {
+  html {
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+    hyphens: manual;             /* pas de césure dans le texte courant (lecteurs de 9 ans) */
+    overflow-wrap: break-word;   /* mais un mot long ne déborde jamais */
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--fond);
+    background-image: var(--fond-texture);
+    background-size: var(--fond-texture-taille);
+    color: var(--sur-fond);
+    font-family: var(--police-texte);
+    font-size: var(--text-base);
+    line-height: 1.45;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--police-titre);
+    font-weight: var(--titre-graisse);
+    text-transform: var(--titre-casse);
+    letter-spacing: var(--titre-espacement);
+    line-height: 1.05;
+    hyphens: manual;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Le hamster est animé par Alpine (resources/js/exercices.js) : pas d'animation CSS en plus. */
+.hamster-sprite--pilote {
+    animation: none;
+}
+
+/* Options à choix (QCM, vrai/faux) : le bouton radio est masqué, le focus clavier se voit sur l'option. */
+.option:has(> input:focus-visible) {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.option:has(> input:disabled) {
+    cursor: default;
 }
 
 /*
@@ -13,16 +98,18 @@
  * Cartes (teintes « terre » et « eau ») : toutes les zones d'une même couleur, peinte ici.
  * Schémas (teinte « naturel ») : chaque pièce garde ses couleurs ; un état (choisi, juste…) la recouvre.
  * Les `[data-cible]` sont des zones de toucher transparentes, jamais peintes.
+ * États : choisi (sélection en cours), juste, manque (bonne zone non trouvée), faux (zone touchée à tort).
+ * Comme ailleurs, chaque état a sa couleur et sa forme de trait : pas de rouge.
  */
 .fond-svg {
-    --zone: #d9e8c4;
-    --fond: #eef2e6;
-    --trait: #ffffff;
+    --carte-zone: #d9e8c4;
+    --carte-fond: #eef2e6;
+    --carte-trait: #ffffff;
 }
 
 .fond-svg[data-teinte='eau'] {
-    --zone: #bfdbfe;
-    --fond: #e7e5e4;
+    --carte-zone: #bfdbfe;
+    --carte-fond: #e7e5e4;
 }
 
 .fond-svg [data-fond] {
@@ -30,14 +117,14 @@
 }
 
 .fond-svg:not([data-teinte='naturel']) [data-fond] {
-    fill: var(--fond);
-    stroke: var(--trait);
+    fill: var(--carte-fond);
+    stroke: var(--carte-trait);
     stroke-width: 0.6;
 }
 
 .fond-svg:not([data-teinte='naturel']) [data-zone] {
-    fill: var(--zone);
-    stroke: var(--trait);
+    fill: var(--carte-zone);
+    stroke: var(--carte-trait);
     stroke-width: 0.8;
     transition: fill 150ms;
 }
@@ -53,12 +140,12 @@
 
 .fond-svg:not([data-teinte='naturel']) [data-zone][role='button']:hover,
 .fond-svg:not([data-teinte='naturel']) [data-zone][role='button']:focus-visible {
-    fill: #fde68a;
+    fill: var(--accent-doux);
 }
 
 .fond-svg[data-teinte='naturel'] [data-zone][role='button']:hover,
 .fond-svg[data-teinte='naturel'] [data-zone][role='button']:focus-visible {
-    filter: drop-shadow(0 0 4px #f59e0b);
+    filter: drop-shadow(0 0 4px var(--accent));
 }
 
 .fond-svg [data-zone][data-etat='inactif'] {
@@ -74,23 +161,29 @@
 }
 
 .fond-svg [data-zone][data-etat='choisi'] {
-    --etat: #fbbf24;
+    --etat: var(--accent);
 }
 
 .fond-svg [data-zone][data-etat='juste'] {
-    --etat: #4ade80;
+    --etat: var(--juste);
 }
 
 .fond-svg [data-zone][data-etat='manque'] {
-    --etat: #bbf7d0;
+    --etat: var(--correction);
 }
 
 .fond-svg [data-zone][data-etat='faux'] {
-    --etat: #fca5a5;
+    --etat: var(--pasencore-fond);
 }
 
 .fond-svg:not([data-teinte='naturel']) [data-zone]:is([data-etat='choisi'], [data-etat='juste'], [data-etat='manque'], [data-etat='faux']) {
     fill: var(--etat);
+}
+
+.fond-svg:not([data-teinte='naturel']) [data-zone]:is([data-etat='manque'], [data-etat='faux']) {
+    stroke: var(--encre);
+    stroke-width: 1.5;
+    stroke-dasharray: 4 3;
 }
 
 .fond-svg[data-teinte='naturel'] [data-zone]:is([data-etat='choisi'], [data-etat='juste'], [data-etat='manque'], [data-etat='faux']) :is(path, rect, circle, ellipse, polygon, line):not([data-cible]) {
@@ -100,4 +193,25 @@
 .fond-svg[data-teinte='naturel'] [data-zone]:is([data-etat='choisi'], [data-etat='juste'], [data-etat='manque'], [data-etat='faux']) :is(path, line)[fill='none']:not([data-cible]) {
     fill: none;
     stroke: var(--etat);
+}
+
+/* Noms de matières : le thème les prévoit courts ; on autorise quand même le retour à la ligne. */
+.matiere-nom {
+    overflow-wrap: anywhere;
+}
+
+[data-univers='station'] .matiere-nom {
+    white-space: normal;
+    text-align: center;
+}
+
+/* Inventeurs : avec 7 matières, le dernier tiroir comble la case vide de la grille (2 ou 4 colonnes). */
+[data-univers='inventeurs'] .matiere:last-child:nth-child(odd) {
+    grid-column: span 2;
+}
+
+@media (width >= 64rem) {
+    [data-univers='inventeurs'] .matiere:last-child:nth-child(odd) {
+        grid-column: auto;
+    }
 }

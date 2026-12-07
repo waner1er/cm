@@ -1,37 +1,48 @@
 {{--
     QCM. `modele` : préfixe wire:model de la réponse (null = aperçu sans saisie).
-    `solution` : fournie après correction (ou en aperçu) pour colorer les choix.
+    `solution` : fournie après correction (ou en aperçu) pour marquer les choix :
+    choix juste (juste), mauvais choix (pas encore), bonne réponse non choisie (correction).
 --}}
 @props(['payload', 'modele' => null, 'solution' => null, 'reponse' => []])
 
 @php
-    $bonne = $solution['index'] ?? null;
+    $bonne = isset($solution['index']) ? (int) $solution['index'] : null;
     $choisie = isset($reponse['index']) ? (int) $reponse['index'] : null;
+    $nom = $modele ? "{$modele}-index" : 'apercu-'.md5(json_encode($payload));
 @endphp
 
-<fieldset class="space-y-4">
-    <legend class="text-xl font-semibold">{{ $payload['question'] }}</legend>
+<fieldset>
+    <legend class="mb-5 text-xl font-bold">{{ $payload['question'] }}</legend>
 
     <div class="grid gap-3 sm:grid-cols-2">
         @foreach ($payload['choix'] as $index => $choix)
-            <label
-                wire:key="choix-{{ $index }}"
-                @class([
-                    'flex cursor-pointer items-center gap-3 rounded-xl border-2 bg-white p-4 text-lg has-checked:border-sky-600 has-checked:bg-sky-50',
-                    'border-slate-200' => $bonne === null || ($index !== $bonne && $index !== $choisie),
-                    'border-green-600! bg-green-50!' => $bonne !== null && $index === $bonne,
-                    'border-red-500! bg-red-50!' => $bonne !== null && $index === $choisie && $index !== $bonne,
-                ])
-            >
+            @php
+                $etat = match (true) {
+                    $bonne === null => null,
+                    $index === $bonne => $choisie === $index ? 'juste' : 'correction',
+                    $index === $choisie => 'pasencore',
+                    default => null,
+                };
+            @endphp
+            <label wire:key="choix-{{ $index }}" class="option" @if ($etat) data-etat="{{ $etat }}" @endif>
                 <input
                     type="radio"
                     value="{{ $index }}"
-                    class="size-5 accent-sky-600"
-                    @if ($modele) wire:model="{{ $modele }}.index" name="{{ $modele }}-index" @else name="apercu-{{ md5(json_encode($payload)) }}" @endif
+                    name="{{ $nom }}"
+                    class="sr-only"
+                    @if ($modele) wire:model="{{ $modele }}.index" @endif
                     @disabled($solution !== null)
                     @checked($choisie === $index)
                 >
-                <span>{{ $choix }}</span>
+                <span class="option-lettre" aria-hidden="true">{{ chr(65 + $index) }}</span>
+                <span class="flex-1">
+                    @if ($etat === 'correction')
+                        <span class="surligne">{{ $choix }}</span>
+                    @else
+                        {{ $choix }}
+                    @endif
+                </span>
+                <x-enfant.etat :etat="$etat" />
             </label>
         @endforeach
     </div>

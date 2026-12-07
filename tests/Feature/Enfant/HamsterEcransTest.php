@@ -71,7 +71,7 @@ it('accompagne l’enfant sur l’accueil, la page matière et la progression', 
 
     surAppareilDeLEnfant($this->enfant)->test('pages::matiere', ['subject' => $this->matiere])
         ->assertSee('data-hamster-bulle', false)
-        ->assertSee('Ouvre une notion');
+        ->assertSee('Ouvre une île');
 
     surAppareilDeLEnfant($this->enfant)->test('pages::progression')
         ->assertSee('data-humeur="attente"', false)

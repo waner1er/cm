@@ -2,8 +2,8 @@
     Fond SVG à zones (carte_zones, schema_a_legender) : toucher une zone, ou poser des étiquettes sur les zones
     (toucher une étiquette, puis sa zone ; composant Alpine `zonesSvg`). Les étiquettes posées sont des puces HTML
     placées en % au-dessus du SVG, au point (data-x, data-y) de la zone.
-    Après la correction, les étiquettes sont montrées à leur bonne place : vertes si l'enfant les avait bien posées,
-    orangées sinon. Mêmes props que <x-exercices.qcm>.
+    Après la correction, les étiquettes sont montrées à leur bonne place : justes si l'enfant les avait bien posées,
+    surlignées (correction) sinon. Mêmes props que <x-exercices.qcm>.
 --}}
 @props(['payload', 'modele' => null, 'solution' => null, 'reponse' => []])
 
@@ -43,11 +43,11 @@
         }
     }
 
-    $classesEtiquette = 'rounded-lg border-2 px-2 py-1 text-sm font-semibold shadow-sm sm:text-base';
+    $classesEtiquette = 'etiquette-mobile min-h-9! px-2! text-sm sm:text-base';
 @endphp
 
-<div class="space-y-4">
-    <p class="text-xl font-semibold">{{ $payload['consigne'] }}</p>
+<div class="flex flex-col gap-4">
+    <p class="text-xl font-bold">{{ $payload['consigne'] }}</p>
 
     @if ($saisie)
         <div
@@ -62,25 +62,25 @@
                 positions: @js(array_map(fn (array $zone): array => [round($zone['x'] / $fond['largeur'] * 100, 2), round($zone['y'] / $fond['hauteur'] * 100, 2)], $fond['zones'])),
                 noms: @js(array_map(fn (array $zone): string => $zone['nom'], $fond['zones'])),
             })"
-            class="space-y-3"
+            class="flex flex-col gap-3"
         >
             @unless ($cliquer)
-                <div class="flex min-h-12 flex-wrap gap-2" aria-label="Étiquettes à placer">
+                <div class="depot flex flex-wrap gap-2" aria-label="Étiquettes à placer">
                     <template x-for="rang in reserve" :key="rang">
                         <button
                             type="button"
                             x-on:click="choisir(rang)"
                             :aria-pressed="choisie === rang"
-                            :class="choisie === rang ? 'border-amber-500 bg-amber-100 ring-2 ring-amber-300' : 'border-slate-300 bg-white'"
-                            class="{{ $classesEtiquette }} text-slate-800"
+                            :data-etat="choisie === rang ? 'selectionne' : null"
+                            class="{{ $classesEtiquette }}"
                             x-text="etiquettes[rang]"
                         ></button>
                     </template>
-                    <p x-show="reserve.length === 0" class="py-1 text-sm text-slate-500">Toutes les étiquettes sont posées. Touche une étiquette sur le dessin pour la reprendre.</p>
+                    <p x-show="reserve.length === 0" class="py-1 text-sm text-encre-douce">Toutes les étiquettes sont posées. Touche une étiquette sur le dessin pour la reprendre.</p>
                 </div>
             @endunless
 
-            <p class="text-sm text-slate-600" x-text="aide" aria-live="polite"></p>
+            <p class="text-sm text-encre-douce" x-text="aide" aria-live="polite"></p>
 
             <div class="relative w-full max-w-3xl">
                 <div
@@ -88,7 +88,7 @@
                     x-on:click="toucher($event)"
                     x-on:keydown.enter.prevent="toucher($event)"
                     x-on:keydown.space.prevent="toucher($event)"
-                    class="overflow-hidden rounded-xl border border-slate-200 bg-white"
+                    class="overflow-hidden rounded-cadre border-2 border-trait bg-white"
                 >
                     {!! \App\Exercises\FondsSvg::rendre($type::dossier(), $payload[$type::cle()], $etats, interactif: true, classes: 'block h-auto w-full') !!}
                 </div>
@@ -101,7 +101,7 @@
                             x-on:click="reprendre(rang)"
                             :style="zone !== null ? `left: ${positions[zone][0]}%; top: ${positions[zone][1]}%` : ''"
                             :aria-label="`Reprendre l’étiquette ${etiquettes[rang]}`"
-                            class="{{ $classesEtiquette }} absolute -translate-x-1/2 -translate-y-1/2 border-sky-600 bg-white/95 whitespace-nowrap text-sky-900"
+                            class="{{ $classesEtiquette }} absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap"
                             x-text="etiquettes[rang]"
                         ></button>
                     </template>
@@ -110,20 +110,17 @@
         </div>
     @else
         <div wire:key="zones-corrige" class="relative w-full max-w-3xl">
-            <div class="overflow-hidden rounded-xl border border-slate-200 bg-white">
+            <div class="overflow-hidden rounded-cadre border-2 border-trait bg-white">
                 {!! \App\Exercises\FondsSvg::rendre($type::dossier(), $payload[$type::cle()], $etats, classes: 'block h-auto w-full') !!}
             </div>
 
             @foreach ($corrigees as $etiquette)
+                @php($etat = $etiquette['juste'] && ! $apercu ? 'juste' : 'correction')
                 <span
                     style="{{ $position($etiquette['zone']) }}"
-                    @class([
-                        $classesEtiquette,
-                        'absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap',
-                        'border-green-600 bg-green-50 text-green-900' => $etiquette['juste'],
-                        'border-amber-500 bg-amber-50 text-amber-900' => ! $etiquette['juste'],
-                    ])
-                >{{ $etiquette['juste'] ? '✓ ' : '' }}{{ $etiquette['texte'] }}</span>
+                    class="{{ $classesEtiquette }} absolute -translate-x-1/2 -translate-y-1/2 cursor-default whitespace-nowrap"
+                    data-etat="{{ $etat }}"
+                >{{ $etiquette['texte'] }}<x-enfant.etat :etat="$etat" /></span>
             @endforeach
         </div>
     @endif

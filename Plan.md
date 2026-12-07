@@ -17,9 +17,9 @@
 | 4 — Progression               | ✅ terminée |
 | 5 — Types interactifs         | ✅ terminée |
 | 6 — Dessin                    | ✅ terminée |
-| 7 — Ludification              | ⬜          |
+| 7 — Ludification              | 🟡 en cours |
 | 8 — Relectures d'Erwan        | ⬜          |
-| 9 — Mise en ligne             | ⬜          |
+| 9 — Design                    | 🟡 en cours |
 
 Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-route).
 
@@ -376,15 +376,13 @@ Décisions phase 4 (code dans `app/Progression/`) :
 
 ### 9.1 Système de thèmes
 
-L'univers est **choisi par l'enfant** au premier lancement, et modifiable ensuite. Un thème est un fichier de configuration :
+L'univers est **choisi par l'enfant** au premier lancement (après le PIN, page `/univers`), et modifiable ensuite (« Mon univers »). Il est rangé dans `children.theme_slug`.
 
-```
-config/themes/
-├── explorateurs.php
-├── enqueteurs.php
-├── station-spatiale.php
-└── ...
-```
+Décision du 07/12/2026 (intégration de la maquette) : pas de `ThemeManager` ni de `config/themes/`. Un univers, c'est :
+
+- l'enum `App\Support\Univers` (explorateurs, enqueteurs, station, inventeurs ; Explorateurs par défaut) ;
+- son vocabulaire dans `lang/fr/univers.php` (nom, accroche, séance, notion, départ, retour…) ;
+- son esthétique dans `resources/css/theme.css`, pilotée par l'attribut `data-univers` posé sur `<body>`.
 
 Chaque thème définit :
 
@@ -481,11 +479,11 @@ app/
 │   ├── MasteryCalculator.php
 │   ├── LeitnerScheduler.php
 │   └── RewardEngine.php
-├── Themes/ThemeManager.php
+├── Support/Univers.php
 ├── Filament/Parent/...
 ├── Filament/Admin/...
 └── Models/...
-config/themes/
+lang/fr/univers.php
 database/programme/*.yaml
 database/exercices/{matiere}/{notion}.json
 resources/views/pages/         (pages Livewire ⚡*.blade.php)
@@ -643,10 +641,10 @@ resources/svg/schemas/         (schémas à légender)
 
 ### Phase 7 — Ludification (3 à 4 jours)
 
-- [ ] `ThemeManager` + format `config/themes/*.php`
-- [ ] 3 ou 4 thèmes de départ
-- [ ] Choix de l'univers par l'enfant (premier lancement + changement)
-- [ ] Vocabulaire du thème appliqué partout (séance, notion…)
+- [x] Univers : enum `App\Support\Univers` + vocabulaire `lang/fr/univers.php` (remplace `ThemeManager` et `config/themes/`, voir §9.1)
+- [x] 4 thèmes (explorateurs, enquêteurs, station spatiale, inventeurs), pas d'autres à proposer — esthétique et vocabulaire ; les personnages restent à faire
+- [x] Choix de l'univers par l'enfant (premier lancement + changement) — `/univers`, `tests/Feature/Enfant/UniversTest.php`
+- [x] Vocabulaire du thème appliqué partout (séance, notion…) — accueil, matière, séance, bilan, progression
 - [ ] Personnage par matière dans les onglets
 - [ ] Rédaction des répliques des personnages
 - [ ] XP et niveaux
@@ -658,7 +656,7 @@ resources/svg/schemas/         (schémas à légender)
 
 ### Phase 8 — Relectures d'Erwan
 
-Toutes les relectures de contenu, faites par Erwan avant la mise en ligne : seuls les exercices `valide` sont proposés aux enfants. Après chaque séance de relecture : `exercices:exporter`, puis commit.
+Toutes les relectures de contenu, faites par Erwan avant que Lise utilise vraiment le site : seuls les exercices `valide` sont proposés aux enfants. Après chaque séance de relecture : `exercices:exporter`, puis commit.
 
 - [ ] Exemples des générateurs de calcul : `php artisan exercices:generer {notion}` (niveau, vocabulaire, méthodes de la classe)
 - [ ] Exemples des générateurs de conjugaison : `php artisan exercices:generer fr-present` (et `fr-imparfait`, `fr-futur`, `fr-passe-compose`, `fr-verbes-1er-groupe-particuliers`)
@@ -671,17 +669,22 @@ Toutes les relectures de contenu, faites par Erwan avant la mise en ligne : seul
 - [ ] Banque de géométrie, cartes et schémas (phase 6) : 105 brouillons ; vérifier les tracés dans l’aperçu de l’admin
 - [ ] Banque d’arts plastiques (phase 6) : 62 brouillons
 - [ ] Répliques des personnages (phase 7)
-- [ ] Essai d'une vraie séance avec Lise (types interactifs, hamster, dessin)
+- [ ] Essai d'une vraie séance avec Lise, sur tablette et sur ordinateur (types interactifs, hamster, dessin)
 
-### Phase 9 — Mise en ligne (1 à 2 jours)
+### Phase 9 — Design
 
-- [ ] Déploiement o2switch avec `composer install --no-dev`
-- [ ] Cron `schedule:run` + `queue:work --stop-when-empty`
-- [ ] Sauvegardes base + dessins
-- [ ] Import du contenu en prod
-- [ ] Test complet sur tablette
+Maquette faite par Erwan dans Claude Design à partir d'un prompt préparé le 07/12/2026, puis intégrée ici. Identité visuelle propre, responsive sur téléphone, tablette et ordinateur.
+
+- [x] Maquette reçue (jetons de design, composants, écrans enfant, 4 univers) — `espace-enfant/`, hors dépôt
+- [x] Jetons et composants dans `resources/css/theme.css` (importé par `app.css` et par le thème admin), polices auto-hébergées dans `public/fonts/`
+- [x] Écrans enfant repris (profils, accueil, matière, séance et 15 types d'exercices, bilan, progression, dessins) — états juste / à moitié / pas encore / correction partout, sans rouge
+- [x] Panels Filament parent et admin aux couleurs du projet (`#1E5A46`, Atkinson Hyperlegible auto-hébergée) ; aperçu admin des exercices dans l'univers Explorateurs
+- [x] Vérifié dans Chrome à 390, 820 et 1 912 px de large, dans les 4 univers (accueil, séance avec correction, progression, aperçu admin)
+- [ ] Essai sur un vrai téléphone et une vraie tablette (gestes tactiles : glisser-déposer, droite graduée, géométrie, dessin)
 
 ### Plus tard
+
+- [ ] Mise en ligne (reportée le 07/12/2026 : pas d'hébergement pour l'instant) : déploiement o2switch avec `composer install --no-dev`, cron `schedule:run` + `queue:work --stop-when-empty`, sauvegardes base + dessins, import du contenu
 
 - [ ] Design et illustrations des personnages
 - [ ] Voix des personnages (synthèse vocale)
@@ -698,11 +701,13 @@ Toutes les relectures de contenu, faites par Erwan avant la mise en ligne : seul
 
 ---
 
-## 15. Questions encore ouvertes
+## 15. Réponses d'Erwan (07/12/2026)
 
-- **Appareil principal** : ordinateur, tablette ou les deux ? Ça change la priorité sur le tactile pour le dessin et le glisser-déposer.
-- **Hébergement** : o2switch comme tes autres projets, ou uniquement en local à la maison ?
-- **Lecture audio** : la voix du navigateur suffit-elle pour l'anglais, ou faut-il prévoir de vraies voix plus tard ?
-- **Temps d'écran** : veux-tu une limite par jour réglable depuis l'espace parent ?
-- **Arts et musique** : jusqu'où aller (reconnaissance d'instruments à l'écoute, rythmes, histoire des arts) ? Les arts plastiques sont rédigés (phase 6). L'éducation musicale demande de vrais extraits sonores (la voix du navigateur ne joue pas de musique) : fichiers audio libres de droits à trouver, ou exercices sans écoute.
-- **Thèmes proposés au choix** : on en prépare 3 ou 4 au départ ; ta fille pourra en suggérer d'autres.
+- **Appareils** : tous. L'application doit être responsive sur téléphone, tablette et ordinateur (tactile, souris, stylet).
+- **Hébergement** : aucun pour l'instant, le site tourne en local. La mise en ligne passe dans « Plus tard ».
+- **Voix** : de vraies voix, compréhensibles et totalement gratuites. Le moyen reste à choisir (voir ci-dessous).
+- **Temps d'écran** : pas de limite.
+- **Arts et musique** : une partie peut rester inaboutie, ce n'est pas grave. Les arts plastiques sont rédigés (phase 6) ; l'éducation musicale demanderait de vrais extraits sonores.
+- **Thèmes** : 4 univers rédigés, pas d'autres à proposer.
+
+**Encore ouvert — les voix.** Pistes gratuites : (1) mieux choisir la voix du navigateur (voix « naturelles » d'Edge, voix Google de Chrome et d'Android, voix « améliorées » d'iPad), sans rien changer à la règle « aucune IA » ; (2) fichiers audio enregistrés (par Erwan, ou enregistrements libres comme Lingua Libre pour des mots isolés) ; (3) fichiers audio générés une fois en développement par une synthèse vocale libre hors ligne (Piper), ce qui demande un accord explicite d'Erwan car c'est un modèle de synthèse, même s'il ne tourne jamais dans le logiciel.

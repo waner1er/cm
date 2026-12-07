@@ -106,7 +106,8 @@ class PracticeSession extends Model
         $avecGenerateur = $generateurs->pour($notion->slug) !== null;
 
         $exercices = $notion->exercises()->valides()->rediges()
-            ->orderByRaw('abs(difficulte - ?)', [$difficulte])
+            // Écart sans soustraction : `difficulte` est non signée sous MySQL (difficulte - 2 y déborde).
+            ->orderByRaw('case when difficulte >= ? then difficulte - ? else ? - difficulte end', [$difficulte, $difficulte, $difficulte])
             ->inRandomOrder()
             ->limit($avecGenerateur ? intdiv($nombre, 2) : $nombre)
             ->pluck('id');

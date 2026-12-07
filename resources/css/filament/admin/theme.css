@@ -1,5 +1,8 @@
 @import '../../../../vendor/filament/filament/resources/css/theme.css';
 
+/* Composants et univers de l'espace enfant, pour l'aperçu des exercices. */
+@import '../../theme.css';
+
 @source '../../../../app/Filament/**/*';
 @source '../../../../resources/views/filament/**/*';
-@source '../../../../resources/views/components/exercices/**/*';
+@source '../../../../resources/views/components/**/*';

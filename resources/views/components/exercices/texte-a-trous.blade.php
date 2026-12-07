@@ -1,33 +1,47 @@
 {{--
     Texte à trous : un champ (ou une liste déroulante si `choix` est donné) par marqueur ___.
+    Après correction, chaque trou est juste ou « pas encore », avec la réponse attendue surlignée à côté.
     Mêmes props que <x-exercices.qcm>.
 --}}
 @props(['payload', 'modele' => null, 'solution' => null, 'reponse' => []])
 
 @php
+    use App\Exercises\Normaliseur;
+
     $morceaux = \App\Exercises\Types\TexteATrous::morceaux($payload['texte']);
-    $classesChamp = 'mx-1 inline-block rounded-lg border-2 border-slate-300 bg-white px-2 py-1 text-lg focus:border-sky-600 focus:outline-none disabled:bg-slate-100';
+    $ignorerAccents = (bool) ($solution['ignorer_accents'] ?? false);
+    $corrige = $modele !== null && $solution !== null;
 @endphp
 
-<div class="space-y-4">
+<div class="flex flex-col gap-4">
     @if (! empty($payload['consigne']))
-        <p class="text-xl font-semibold">{{ $payload['consigne'] }}</p>
+        <p class="text-xl font-bold">{{ $payload['consigne'] }}</p>
     @endif
 
-    <p class="text-lg leading-loose">
+    <p class="text-lg leading-[2.4]">
         @foreach ($morceaux as $position => $morceau)
             {!! nl2br(e($morceau), false) !!}
             @if (! $loop->last)
                 @php
                     $choix = $payload['choix'][$position] ?? null;
-                    $attendu = ! $modele && $solution !== null ? ($solution['trous'][$position][0] ?? '') : null;
+                    $acceptees = $solution['trous'][$position] ?? [];
+                    $attendu = ! $modele && $solution !== null ? ($acceptees[0] ?? '') : null;
+                    $juste = $corrige ? Normaliseur::correspond((string) ($reponse['trous'][$position] ?? ''), $acceptees, $ignorerAccents) : null;
+                    $etat = match ($juste) {
+                        true => 'juste',
+                        false => 'pasencore',
+                        null => $attendu !== null ? 'correction' : null,
+                    };
+                    $lettres = max(4, min(18, max([mb_strlen((string) ($acceptees[0] ?? '')) + 2, ...array_map(fn (string $option): int => mb_strlen($option) + 3, $choix ?? [])])));
                 @endphp
 
                 @if ($choix)
                     <select
                         wire:key="trou-{{ $position }}"
                         aria-label="Trou {{ $position + 1 }}"
-                        class="{{ $classesChamp }}"
+                        class="trou"
+                        style="--lettres: {{ $lettres }}"
+                        @if ($etat) data-etat="{{ $etat }}" @endif
                         @if ($modele) wire:model="{{ $modele }}.trous.{{ $position }}" @endif
                         @disabled($solution !== null)
                     >
@@ -40,16 +54,21 @@
                     <input
                         wire:key="trou-{{ $position }}"
                         type="text"
-                        size="8"
                         autocomplete="off"
                         autocapitalize="off"
                         spellcheck="false"
                         aria-label="Trou {{ $position + 1 }}"
-                        class="{{ $classesChamp }}"
+                        class="trou"
+                        style="--lettres: {{ $lettres }}"
+                        @if ($etat) data-etat="{{ $etat }}" @endif
                         @if ($modele) wire:model="{{ $modele }}.trous.{{ $position }}" @endif
                         @disabled($solution !== null)
                         @if ($attendu !== null) value="{{ $attendu }}" @endif
                     >
+                @endif
+                @if ($juste === false)
+                    <span class="sr-only">Réponse attendue :</span>
+                    <span class="surligne font-bold">{{ $acceptees[0] }}</span>
                 @endif
             @endif
         @endforeach

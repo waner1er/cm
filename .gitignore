@@ -29,3 +29,7 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 /.claude/settings.local.json
+
+# Maquette Claude Design (référence, déjà intégrée)
+/espace-enfant/
+/espace-enfant-theme.zip*

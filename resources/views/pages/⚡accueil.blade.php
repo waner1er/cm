@@ -66,86 +66,92 @@ new #[Title('Accueil')] class extends Component
 };
 ?>
 
-<div class="space-y-6">
-    <div class="flex items-center justify-between">
-        <div class="flex items-center gap-4">
-            <span class="flex size-14 items-center justify-center rounded-full text-2xl font-bold text-white {{ $this->enfant?->couleurAvatar() }}">
-                {{ $this->enfant?->initiale() }}
-            </span>
-            <h1 class="text-2xl font-bold">Bonjour {{ $this->enfant?->prenom }} !</h1>
-        </div>
+@php
+    $univers = $this->enfant?->univers() ?? \App\Support\Univers::defaut();
+    $missionPossible = $this->programmeMission['revisions']->isNotEmpty() || $this->programmeMission['en_cours'];
+    [$humeur, $message] = match (true) {
+        (bool) $this->mission?->estTerminee() => ['celebration', 'Mission accomplie ! Tu peux encore t’entraîner si tu veux.'],
+        $this->mission !== null => ['encouragement', 'On termine ta mission ensemble ?'],
+        (bool) $missionPossible => ['neutre', 'Bonjour '.$this->enfant?->prenom.' ! Ta '.$univers->mot('seance').' du jour t’attend. On y va ?'],
+        default => ['neutre', 'Bonjour '.$this->enfant?->prenom.' ! Choisis une matière, je te suis.'],
+    };
+@endphp
 
-        <button type="button" wire:click="changerDeProfil" class="text-sm text-slate-600 underline">
-            Changer de profil
-        </button>
-    </div>
+<div class="flex flex-col gap-8">
+    <x-enfant.entete actif="accueil" />
 
-    @php
-        $missionPossible = $this->programmeMission['revisions']->isNotEmpty() || $this->programmeMission['en_cours'];
-        [$humeur, $message] = match (true) {
-            (bool) $this->mission?->estTerminee() => ['celebration', 'Mission accomplie ! Tu peux encore t’entraîner si tu veux.'],
-            $this->mission !== null => ['encouragement', 'On termine ta mission ensemble ?'],
-            (bool) $missionPossible => ['neutre', 'Ta mission du jour t’attend. On y va ?'],
-            default => ['neutre', 'Choisis une matière, je te suis !'],
-        };
-    @endphp
+    <h1 class="sr-only">Bonjour {{ $this->enfant?->prenom }} !</h1>
 
     <x-hamster-bulle :humeur="$humeur">{{ $message }}</x-hamster-bulle>
 
-    <section class="space-y-3 rounded-2xl border border-sky-200 bg-sky-50 p-6" aria-labelledby="mission">
-        <h2 id="mission" class="text-xl font-bold">Mission du jour</h2>
+    <article class="cadre cadre--mission cadre--scotch flex flex-col gap-5 p-6 md:flex-row md:items-center md:p-8" aria-labelledby="mission">
+        <div class="flex flex-1 flex-col gap-3">
+            <p class="etiquette">{{ $univers->mot('seance_du_jour') }}</p>
+
+            @if ($this->mission?->estTerminee())
+                <h2 id="mission" class="text-3xl">Mission accomplie !</h2>
+                <p>La prochaine t’attend demain.</p>
+            @elseif ($this->mission)
+                <h2 id="mission" class="text-3xl">C’est commencé</h2>
+                <p>Ta {{ $univers->mot('seance') }} t’attend là où tu l’as laissée.</p>
+            @elseif ($missionPossible)
+                <h2 id="mission" class="text-3xl">Au programme</h2>
+                <ol class="flex flex-wrap gap-x-6 gap-y-2">
+                    @foreach ($this->programmeMission['revisions'] as $revision)
+                        <li wire:key="revision-{{ $revision->id }}" class="flex items-center gap-2">
+                            <x-enfant.avatar-matiere :matiere="$revision->domain?->subject" />
+                            À réviser : {{ $revision->titre }}
+                        </li>
+                    @endforeach
+                    @if ($enCours = $this->programmeMission['en_cours'])
+                        <li class="flex items-center gap-2">
+                            <x-enfant.avatar-matiere :matiere="$enCours->domain?->subject" />
+                            Notion du jour : {{ $enCours->titre }}
+                        </li>
+                    @endif
+                </ol>
+            @else
+                <h2 id="mission" class="text-3xl">Quartier libre</h2>
+                <p>Pas de mission aujourd’hui : choisis une matière ci-dessous.</p>
+            @endif
+        </div>
 
         @if ($this->mission?->estTerminee())
-            <p class="text-slate-700">Mission accomplie ! La prochaine t’attend demain.</p>
-            <a href="{{ route('enfant.bilan', $this->mission) }}" wire:navigate class="inline-block text-sm text-sky-800 underline">Revoir le bilan</a>
+            <a href="{{ route('enfant.bilan', $this->mission) }}" wire:navigate class="bouton">Revoir le bilan</a>
         @elseif ($this->mission)
-            <p class="text-slate-700">Ta mission est commencée.</p>
-            <button type="button" wire:click="lancerMission" class="rounded-xl bg-sky-600 px-5 py-2 font-semibold text-white hover:bg-sky-700">
-                Reprendre la mission
-            </button>
+            <button type="button" wire:click="lancerMission" class="bouton bouton--principal">Reprendre</button>
         @elseif ($missionPossible)
-            <ul class="space-y-1 text-slate-700">
-                @foreach ($this->programmeMission['revisions'] as $revision)
-                    <li wire:key="revision-{{ $revision->id }}">🔁 À réviser : {{ $revision->titre }}</li>
-                @endforeach
-                @if ($this->programmeMission['en_cours'])
-                    <li>🎯 Notion du jour : {{ $this->programmeMission['en_cours']->titre }}</li>
-                @endif
-            </ul>
-            <button type="button" wire:click="lancerMission" class="rounded-xl bg-sky-600 px-5 py-2 font-semibold text-white hover:bg-sky-700">
-                Commencer la mission
-            </button>
+            <button type="button" wire:click="lancerMission" class="bouton bouton--principal">{{ $univers->mot('depart') }}</button>
+        @endif
+    </article>
+
+    <section class="flex flex-col gap-5" aria-labelledby="matieres">
+        <h2 id="matieres" class="etiquette">Entraînement libre</h2>
+
+        @if ($this->matieres->isEmpty())
+            <p class="cadre p-6">Les matières arrivent bientôt.</p>
         @else
-            <p class="text-slate-700">Pas de mission aujourd’hui : choisis une matière ci-dessous.</p>
+            <nav class="matieres" aria-label="Matières">
+                @foreach ($this->matieres as $matiere)
+                    <a
+                        href="{{ route('enfant.matiere', $matiere) }}"
+                        wire:navigate
+                        wire:key="matiere-{{ $matiere->id }}"
+                        class="matiere"
+                        @if ($matiere->code()) data-matiere="{{ $matiere->code() }}" @endif
+                    >
+                        <span class="matiere-etiquette">
+                            <span class="avatar-matiere" aria-hidden="true">{{ $matiere->abreviation() }}</span>
+                            <span class="matiere-nom" title="{{ $matiere->nom }}">{{ $matiere->nomCourt() }}</span>
+                        </span>
+                        <span class="matiere-avancee">{{ $matiere->notions_count }} {{ $matiere->notions_count > 1 ? $univers->mot('notions') : $univers->mot('notion') }}</span>
+                    </a>
+                @endforeach
+            </nav>
         @endif
     </section>
 
-    <div class="flex items-center justify-between gap-4">
-        <h2 class="text-xl font-bold">Entraînement libre</h2>
-        <span class="flex gap-4">
-            <a href="{{ route('enfant.dessins') }}" wire:navigate class="text-sm font-medium text-sky-800 underline">Mes dessins</a>
-            <a href="{{ route('enfant.progression') }}" wire:navigate class="text-sm font-medium text-sky-800 underline">Ma progression</a>
-        </span>
+    <div>
+        <button type="button" wire:click="changerDeProfil" class="bouton bouton--calme">Changer de profil</button>
     </div>
-
-    @if ($this->matieres->isEmpty())
-        <p class="rounded-xl border border-dashed border-slate-300 bg-white p-6 text-slate-600">
-            Les matières arrivent bientôt.
-        </p>
-    @else
-        <div class="grid grid-cols-2 gap-4 sm:grid-cols-3">
-            @foreach ($this->matieres as $matiere)
-                <a
-                    href="{{ route('enfant.matiere', $matiere) }}"
-                    wire:navigate
-                    wire:key="matiere-{{ $matiere->id }}"
-                    class="flex flex-col items-center gap-2 rounded-xl border border-slate-200 bg-white p-5 text-center hover:border-slate-400"
-                >
-                    <span class="flex size-14 items-center justify-center rounded-full text-3xl {{ $matiere->classeCouleur() }}">{{ $matiere->icone }}</span>
-                    <span class="font-semibold">{{ $matiere->nom }}</span>
-                    <span class="text-sm text-slate-500">{{ $matiere->notions_count }} notions</span>
-                </a>
-            @endforeach
-        </div>
-    @endif
 </div>

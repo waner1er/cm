@@ -1,10 +1,14 @@
-{{-- Aperçu admin d'un exercice : le composant de l'enfant, avec la bonne réponse affichée. --}}
+{{--
+    Aperçu admin d'un exercice : le composant de l'enfant, avec la bonne réponse affichée,
+    dans l'univers par défaut (les composants tirent leurs couleurs et leurs états du thème enfant).
+--}}
 @php
     $type = app(\App\Exercises\RegistreTypes::class)->get($exercice->type);
+    $univers = \App\Support\Univers::defaut();
 @endphp
 
-<div class="space-y-4">
-    <div class="rounded-2xl border border-slate-200 bg-white p-6 text-slate-900">
+<div data-univers="{{ $univers->value }}" class="flex flex-col gap-4 rounded-cadre bg-fond p-4 font-texte text-encre">
+    <div class="cadre flex flex-col gap-6 p-6">
         <x-dynamic-component
             :component="$type->component()"
             :payload="$exercice->payload"
@@ -13,10 +17,13 @@
     </div>
 
     @if (filled($exercice->indice))
-        <p class="rounded-xl bg-amber-50 p-4 text-amber-900"><span class="font-semibold">Indice :</span> {{ $exercice->indice }}</p>
+        <aside class="indice max-w-none!" aria-label="Indice">
+            <p class="indice-titre">Indice</p>
+            <p class="m-0">{{ $exercice->indice }}</p>
+        </aside>
     @endif
 
     @if (filled($exercice->explication))
-        <p class="rounded-xl bg-green-50 p-4 text-green-900"><span class="font-semibold">Explication :</span> {{ $exercice->explication }}</p>
+        <p class="retour"><span><span class="font-bold">Explication :</span> {{ $exercice->explication }}</span></p>
     @endif
 </div>

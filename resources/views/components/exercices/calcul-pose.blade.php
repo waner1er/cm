@@ -15,9 +15,8 @@
     $virguleAPlacer = ! empty($payload['virgule_a_placer']);
     $virguleDonnee = isset($reponse['virgule']) ? (int) $reponse['virgule'] : null;
     $avecRetenues = $saisie && $payload['operation'] !== 'soustraction';
-    $grille = 'grid-template-columns: repeat('.($largeur + 1).', minmax(0, 2.75rem))';
-    $classesCase = 'relative flex h-12 items-center justify-center text-2xl font-semibold tabular-nums';
-    $classesChamp = 'size-11 rounded-lg border-2 bg-white text-center text-2xl font-semibold tabular-nums focus:border-sky-600 focus:outline-none disabled:opacity-100';
+    $grille = 'grid-template-columns: repeat('.($largeur + 1).', minmax(0, 3.75rem))';
+    $classesCase = 'relative flex h-[4.5rem] items-center justify-center font-chiffres text-4xl';
 
     // Cases à corriger d'une ligne de produit partiel : les zéros de décalage sont écrits d'avance.
     $decales = fn (array $produit): array => array_map(
@@ -26,19 +25,19 @@
     );
 @endphp
 
-<div class="space-y-4">
-    <p class="text-xl font-semibold">{{ $payload['consigne'] ?? 'Pose et calcule.' }}</p>
+<div class="flex flex-col gap-4">
+    <p class="text-xl font-bold">{{ $payload['consigne'] ?? 'Pose et calcule.' }}</p>
 
     <div
         x-data="calculPose({ modele: @js($modele), virgule: @js($virguleDonnee) })"
-        class="inline-block rounded-2xl border border-slate-200 bg-slate-50 p-4"
+        class="max-w-full self-start overflow-x-auto rounded-cadre bg-surface-2 p-3 sm:p-5"
     >
         @if ($avecRetenues)
             <div class="grid" style="{{ $grille }}" aria-label="Retenues (brouillon)">
                 <span></span>
                 @for ($colonne = 0; $colonne < $largeur; $colonne++)
-                    <div class="flex h-8 items-end justify-center">
-                        <input type="text" maxlength="1" inputmode="numeric" aria-label="Retenue colonne {{ $colonne + 1 }}" class="size-6 rounded border border-dashed border-red-300 bg-transparent text-center text-sm text-red-600 focus:outline-none">
+                    <div class="flex h-10 items-end justify-center">
+                        <input type="text" maxlength="1" inputmode="numeric" aria-label="Retenue colonne {{ $colonne + 1 }}" class="case case--retenue w-8! border-dashed bg-transparent">
                     </div>
                 @endfor
             </div>
@@ -46,7 +45,7 @@
 
         @foreach ($disposition['operandes'] as $rang => $operande)
             <div class="grid" style="{{ $grille }}">
-                <div class="{{ $classesCase }} text-sky-700">{{ $rang === 1 ? $disposition['signe'] : '' }}</div>
+                <div class="{{ $classesCase }} text-accent">{{ $rang === 1 ? $disposition['signe'] : '' }}</div>
                 @foreach ($operande['cases'] as $colonne => $chiffre)
                     <div class="{{ $classesCase }}">
                         {{ $chiffre }}
@@ -68,18 +67,23 @@
                 $traitAuDessus = $loop->first || $estResultat;
             @endphp
 
-            <div data-ligne @class(['grid', 'mt-1 border-t-2 border-slate-800 pt-1' => $traitAuDessus]) style="{{ $grille }}">
+            <div data-ligne @class(['grid', 'mt-1 border-t-[3px] border-encre pt-1' => $traitAuDessus]) style="{{ $grille }}">
                 <span></span>
                 @foreach ($attendues as $colonne => $attendue)
                     @php
                         $donnee = trim((string) ($donnees[$colonne] ?? ''));
                         $juste = $corrige ? $donnee === (string) $attendue : null;
+                        $etat = match (true) {
+                            $juste === null || ($attendue === null && $donnee === '') => null,
+                            $juste => 'juste',
+                            default => 'pasencore',
+                        };
                     @endphp
                     <div class="{{ $classesCase }}">
                         @if ($fixes[$colonne])
-                            <span class="text-slate-400">0</span>
+                            <span class="text-encre-douce">0</span>
                         @elseif ($apercu)
-                            <span class="text-green-700">{{ $attendue }}</span>
+                            @if ($attendue !== null)<span class="case inline-flex items-center justify-center" data-etat="correction">{{ $attendue }}</span>@endif
                         @else
                             <input
                                 data-case
@@ -91,12 +95,8 @@
                                 x-on:input="suivante($event)"
                                 wire:model="{{ $chemin }}.{{ $colonne }}"
                                 @disabled($corrige)
-                                @class([
-                                    $classesChamp,
-                                    'border-slate-300' => $juste === null || ($attendue === null && $donnee === ''),
-                                    'border-green-600 bg-green-50' => $juste === true && $donnee !== '',
-                                    'border-red-500 bg-red-50' => $juste === false,
-                                ])
+                                class="case"
+                                @if ($etat) data-etat="{{ $etat }}" @endif
                             >
                         @endif
 
@@ -107,14 +107,14 @@
                                 <button
                                     type="button"
                                     x-on:click="placerVirgule({{ $colonne }})"
-                                    :class="virgule === {{ $colonne }} ? 'text-slate-900' : 'text-slate-300 hover:text-sky-600'"
-                                    class="absolute -right-2 bottom-0 z-10 h-6 w-4 text-2xl leading-none"
+                                    :class="virgule === {{ $colonne }} ? 'text-encre' : 'text-encre-douce/40 hover:text-accent'"
+                                    class="absolute -right-2.5 bottom-0 z-10 h-8 w-5 text-4xl leading-none"
                                     aria-label="Placer la virgule après la colonne {{ $colonne + 1 }}"
                                 >,</button>
                             @elseif (($apercu ? $disposition['resultat']['virgule'] : $virguleDonnee) === $colonne)
                                 <span @class([
                                     'absolute -right-1 bottom-1 text-2xl',
-                                    'text-red-600' => $corrige && $virguleDonnee !== $disposition['resultat']['virgule'],
+                                    'text-encre-douce line-through' => $corrige && $virguleDonnee !== $disposition['resultat']['virgule'],
                                 ])>,</span>
                             @endif
                         @endif
@@ -130,11 +130,11 @@
                 );
             @endphp
             @unless ($toutJuste)
-                <div class="mt-2 grid text-green-700" style="{{ $grille }}" aria-label="Résultat attendu">
-                    <span class="{{ $classesCase }} text-base">✓</span>
+                <div class="mt-2 grid" style="{{ $grille }}" aria-label="Résultat attendu">
+                    <span class="flex items-center text-sm font-bold">Réponse</span>
                     @foreach ($disposition['resultat']['cases'] as $colonne => $attendue)
                         <div class="{{ $classesCase }}">
-                            {{ $attendue }}
+                            @if ($attendue !== null)<span class="case inline-flex items-center justify-center" data-etat="correction">{{ $attendue }}</span>@endif
                             @if ($disposition['resultat']['virgule'] === $colonne)
                                 <span class="absolute -right-1 bottom-1 text-2xl">,</span>
                             @endif
@@ -146,6 +146,6 @@
     </div>
 
     @if ($virguleAPlacer && $saisie)
-        <p class="text-sm text-slate-500">Touche l'espace entre deux cases du résultat pour placer la virgule.</p>
+        <p class="text-sm text-encre-douce">Touche l'espace entre deux cases du résultat pour placer la virgule.</p>
     @endif
 </div>

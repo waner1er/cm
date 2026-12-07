@@ -38,13 +38,21 @@ it('affiche uniquement les profils du parent de l’appareil', function () {
 });
 
 it('connecte l’enfant avec le bon PIN', function () {
-    $enfant = Child::factory()->create(['pin_hash' => '4821']);
+    $enfant = Child::factory()->create(['pin_hash' => '4821', 'theme_slug' => 'station']);
 
     $composant = surAppareilDe($enfant->user)->call('choisir', $enfant->id);
 
     taperPin($composant, '4821')->assertRedirect(route('enfant.accueil'));
 
     expect(session(SessionEnfant::CLE))->toBe($enfant->id);
+});
+
+it('fait choisir son univers à l’enfant à sa première connexion', function () {
+    $enfant = Child::factory()->create(['pin_hash' => '4821', 'theme_slug' => null]);
+
+    $composant = surAppareilDe($enfant->user)->call('choisir', $enfant->id);
+
+    taperPin($composant, '4821')->assertRedirect(route('enfant.univers'));
 });
 
 it('refuse un mauvais PIN', function () {

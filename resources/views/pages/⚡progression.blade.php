@@ -94,94 +94,98 @@ new #[Title('Ma progression')] class extends Component
 };
 ?>
 
-<div class="space-y-8">
-    <a href="{{ route('enfant.accueil') }}" wire:navigate class="text-sm text-slate-600 underline">← Accueil</a>
+@php
+    $univers = \App\Support\Univers::courant(request());
+    $humeur = Humeur::pourProgression($this->seancesDeLaSemaine->count(), $this->notionsQuiOntProgresse->count());
+    $message = match ($humeur) {
+        Humeur::Celebration => 'Regarde tout ce qui a progressé cette semaine !',
+        Humeur::Encouragement => 'Continue comme ça, les progrès arrivent !',
+        default => 'Zzz… Pas encore de séance cette semaine. On s’y met ?',
+    };
+    $nombre = $this->seancesDeLaSemaine->count();
+@endphp
 
-    <h1 class="text-2xl font-bold">Ma progression</h1>
+<div class="flex flex-col gap-8">
+    <x-enfant.entete actif="progression" />
 
-    @php
-        $humeur = Humeur::pourProgression($this->seancesDeLaSemaine->count(), $this->notionsQuiOntProgresse->count());
-        $message = match ($humeur) {
-            Humeur::Celebration => 'Regarde tout ce qui a progressé cette semaine !',
-            Humeur::Encouragement => 'Continue comme ça, les progrès arrivent !',
-            default => 'Zzz… Pas encore de séance cette semaine. On s’y met ?',
-        };
-    @endphp
+    <h1 class="text-3xl md:text-4xl">Ma progression</h1>
 
     <x-hamster-bulle :humeur="$humeur" :attentif="false">{{ $message }}</x-hamster-bulle>
 
-    <section class="space-y-3" aria-labelledby="semaine">
-        <h2 id="semaine" class="text-lg font-semibold">Cette semaine</h2>
+    <section class="flex flex-col gap-4" aria-labelledby="semaine">
+        <h2 id="semaine" class="etiquette">Cette semaine</h2>
 
         @if ($this->seancesDeLaSemaine->isEmpty())
-            <p class="rounded-xl border border-dashed border-slate-300 bg-white p-4 text-slate-600">
-                Pas encore de séance cette semaine.
-            </p>
+            <p class="cadre p-5">Pas encore de séance cette semaine.</p>
         @else
-            <p class="text-slate-700">
-                {{ $this->seancesDeLaSemaine->count() }} séance{{ $this->seancesDeLaSemaine->count() > 1 ? 's' : '' }} cette semaine.
-            </p>
+            <div class="stats flex gap-6">
+                <p class="stat">
+                    <span class="stat-valeur">{{ $nombre }}</span>
+                    <span class="stat-libelle">{{ $nombre > 1 ? $univers->mot('seances') : $univers->mot('seance') }} cette semaine</span>
+                </p>
+                <p class="stat">
+                    <span class="stat-valeur">{{ $this->notionsQuiOntProgresse->count() }}</span>
+                    <span class="stat-libelle">{{ $univers->mot('notions') }} en progrès</span>
+                </p>
+            </div>
 
             @if ($this->notionsQuiOntProgresse->isNotEmpty())
-                <div class="rounded-xl border border-green-200 bg-green-50 p-4">
-                    <p class="font-semibold text-green-800">Ça progresse :</p>
-                    <ul class="mt-1 space-y-1">
-                        @foreach ($this->notionsQuiOntProgresse as $maitrise)
-                            <li wire:key="progres-{{ $maitrise->id }}" class="flex items-center justify-between gap-3">
-                                <span>{{ $maitrise->notion->titre }}</span>
-                                <span class="rounded-full px-2 py-0.5 text-xs font-medium {{ $maitrise->palier()->classeCouleur() }}">{{ $maitrise->palier()->libelle() }}</span>
-                            </li>
-                        @endforeach
-                    </ul>
+                <div class="retour" data-etat="juste">
+                    <span class="marque" aria-hidden="true"></span>
+                    <div>
+                        <p class="retour-titre">Ça progresse</p>
+                        <ul class="mt-2 flex flex-col gap-2">
+                            @foreach ($this->notionsQuiOntProgresse as $maitrise)
+                                <li wire:key="progres-{{ $maitrise->id }}" class="flex flex-wrap items-center justify-between gap-3">
+                                    <span>{{ $maitrise->notion->titre }}</span>
+                                    <x-enfant.palier :palier="$maitrise->palier()" />
+                                </li>
+                            @endforeach
+                        </ul>
+                    </div>
                 </div>
             @endif
 
-            <ul class="space-y-2">
+            <ul class="grid gap-3 md:grid-cols-2">
                 @foreach ($this->seancesDeLaSemaine as $seance)
-                    <li wire:key="seance-{{ $seance->id }}" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-3">
+                    <li wire:key="seance-{{ $seance->id }}" class="cadre flex items-center justify-between gap-3 p-4">
                         <span>
-                            <span class="text-sm text-slate-500">{{ $seance->debut->translatedFormat('l j F') }}</span>
-                            <span class="block font-medium">{{ $seance->mode === 'mission' ? 'Mission du jour' : $seance->notion?->titre }}</span>
+                            <span class="block text-sm text-encre-douce">{{ $seance->debut->translatedFormat('l j F') }}</span>
+                            <span class="block font-bold">{{ $seance->mode === 'mission' ? $univers->mot('seance_du_jour') : $seance->notion?->titre }}</span>
                         </span>
-                        <span class="shrink-0 text-sm text-slate-600">{{ $seance->justes_count }} / {{ $seance->attempts_count }}</span>
+                        <span class="shrink-0 font-chiffres">{{ $seance->justes_count }} / {{ $seance->attempts_count }}</span>
                     </li>
                 @endforeach
             </ul>
         @endif
     </section>
 
-    <section class="space-y-4" aria-labelledby="matieres">
-        <h2 id="matieres" class="text-lg font-semibold">Mes matières</h2>
+    <section class="flex flex-col gap-4" aria-labelledby="matieres">
+        <h2 id="matieres" class="etiquette">Mes matières</h2>
 
         @foreach ($this->matieres as $matiere)
             @php($pourcentage = $this->pourcentages[$matiere->id] ?? 0)
-            <details wire:key="matiere-{{ $matiere->id }}" class="rounded-xl border border-slate-200 bg-white p-4">
-                <summary class="cursor-pointer list-none space-y-2">
+            <details wire:key="matiere-{{ $matiere->id }}" class="cadre p-5" @if ($matiere->code()) data-matiere="{{ $matiere->code() }}" @endif>
+                <summary class="flex cursor-pointer list-none flex-col gap-3">
                     <span class="flex items-center justify-between gap-3">
-                        <span class="font-semibold">{{ $matiere->icone }} {{ $matiere->nom }}</span>
-                        <span class="text-sm font-medium text-slate-600">{{ $pourcentage }} %</span>
+                        <span class="flex items-center gap-3 text-lg font-bold">
+                            <x-enfant.avatar-matiere :matiere="$matiere" />
+                            {{ $matiere->nom }}
+                        </span>
+                        <span class="font-chiffres font-bold">{{ $pourcentage }} %</span>
                     </span>
-                    <span class="block h-2 overflow-hidden rounded-full bg-slate-200" role="progressbar" aria-label="{{ $matiere->nom }}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ $pourcentage }}">
-                        <span class="block h-full rounded-full {{ $matiere->classeCouleur() }}" style="width: {{ $pourcentage }}%"></span>
-                    </span>
+                    <x-enfant.progression :valeur="$pourcentage" :max="100" :libelle="$matiere->nom" />
                 </summary>
 
-                <div class="mt-4 space-y-3">
+                <div class="mt-5 flex flex-col gap-5">
                     @foreach ($matiere->domains as $domaine)
-                        <div wire:key="domaine-{{ $domaine->id }}">
-                            <h3 class="text-sm font-semibold text-slate-700">{{ $domaine->nom }}</h3>
-                            <ul class="mt-2 flex flex-wrap gap-2">
+                        <div wire:key="domaine-{{ $domaine->id }}" class="flex flex-col gap-2">
+                            <h3 class="etiquette">{{ $domaine->nom }}</h3>
+                            <ul class="grid gap-x-6 gap-y-2 md:grid-cols-2">
                                 @foreach ($domaine->notions as $notion)
-                                    @php($palier = $this->maitrises->get($notion->id)?->palier())
-                                    <li
-                                        wire:key="notion-{{ $notion->id }}"
-                                        @class([
-                                            'rounded-full px-3 py-1 text-xs font-medium',
-                                            $palier?->classeCouleur() ?? 'bg-slate-100 text-slate-500',
-                                        ])
-                                        title="{{ $palier?->libelle() ?? 'Pas encore travaillée' }}"
-                                    >
-                                        {{ $notion->titre }}
+                                    <li wire:key="notion-{{ $notion->id }}" class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-trait/30 pb-2">
+                                        <span>{{ $notion->titre }}</span>
+                                        <x-enfant.palier :palier="$this->maitrises->get($notion->id)?->palier()" />
                                     </li>
                                 @endforeach
                             </ul>
@@ -190,12 +194,5 @@ new #[Title('Ma progression')] class extends Component
                 </div>
             </details>
         @endforeach
-
-        <p class="flex flex-wrap gap-2 text-xs text-slate-600" aria-label="Légende">
-            <span class="rounded-full bg-slate-100 px-2 py-0.5 text-slate-500">Pas encore travaillée</span>
-            @foreach (Palier::cases() as $palier)
-                <span class="rounded-full px-2 py-0.5 {{ $palier->classeCouleur() }}">{{ $palier->libelle() }}</span>
-            @endforeach
-        </p>
     </section>
 </div>
