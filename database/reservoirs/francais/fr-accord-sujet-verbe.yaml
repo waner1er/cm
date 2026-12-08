@@ -1,0 +1,13 @@
+bulles:
+- consigne: Touche les sujets qui vont avec « … chantent dans la chorale ».
+  bonnes: [Les enfants, Mes sœurs, Elles, Les filles]
+  pieges: [Le maître, Il, Ma voisine, 'On']
+  explication: '« chantent » se termine par -ent : le sujet est à la 3e personne du pluriel.'
+- consigne: Touche les phrases où le verbe est bien accordé.
+  bonnes: [Les chats dorment., Tu finis ton dessin., Nous avons faim., Les feuilles tombent.]
+  pieges: [Les chats dort., Tu finit ton dessin., Nous avont faim., Le vent soufflent.]
+  explication: 'Le verbe s’accorde avec son sujet : on cherche qui fait l’action.'
+- consigne: Touche les sujets qui vont avec « … finissons nos devoirs ».
+  bonnes: [Nous, Toi et moi, Mon frère et moi]
+  pieges: [Vous, Les élèves, Je, Elle]
+  explication: « finissons » va avec « nous », ou un sujet qui veut dire « nous » (toi et moi).

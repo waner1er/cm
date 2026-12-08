@@ -4,6 +4,80 @@
 
 ---
 
+## 2026-12-08 (matin) — Scènes de jeu animées et sprites en pixel art
+
+**Fait**
+- Scènes à la Calcul@TICE qui habillent les types existants : fusée et planètes, voilier et bouées, oiseau et nuages (QCM) ; ballon et paniers (vrai ou faux) ; vaisseau et astéroïdes, grenouille et mouches (bulles) ; météore (réponse courte). La correction ne change pas.
+- Cinq jeux de plus (tables, ordre de grandeur, compléments, doubles et moitiés, pluie de météores) et quatre générateurs.
+- Page « Jeux » : bandeau des matières, sans barre de défilement.
+- Générateur de pixel art `outils/pixels/sprites.py` : 16 sprites, 23 séquences de 6 à 8 images (Erwan : « minimum 6 »). Chorégraphies en JS : le ballon va jusque dans le filet, la grenouille saute et gobe la mouche avec sa langue, l'astéroïde explose.
+- Vérifié dans Chrome sur ordinateur et à 390 px.
+
+**Décisions**
+- Le JS écoute `change` sur le plateau au lieu du clic sur l'étiquette : un seul événement par choix, au doigt comme au clavier. Un clic sur une étiquette en déclenchait deux, ce qui faisait tirer quand on relâchait une cible.
+- Une séquence de sprite est une bande d'images que le CSS fait glisser par `steps()`.
+
+**Pièges**
+- Une animation par image (avec des délais décalés) se désynchronisait : le sprite disparaissait par moments. D'où les bandes.
+- Le liseré en `filter: drop-shadow` fait peindre le sprite par-dessus le texte et les marques : il faut un `z-index` sur le texte et la marque.
+- Couper la bande avec l'`overflow` du SVG ne suffit pas : le cadre est plus grand que l'image (fusée, grenouille dans une boîte carrée), on voyait des bouts des images voisines, et chez Erwan les bandes entières (5 grenouilles, 6 vaisseaux). Correction : chaque bande est dans une fenêtre (SVG imbriqué) de la taille exacte d'une image. `<x-scenes.pixel>` ne décore plus que la première balise `<svg` (`Str::replaceFirst`).
+
+**Prochaine étape**
+- Relecture par Erwan (planche des sprites à régénérer depuis le script), publication de la démo (`npm run build` puis `php artisan demo:exporter`), essai sur un vrai téléphone.
+
+---
+
+## 2026-12-08 (fin de nuit) — Imagier dans les jeux et les questionnaires
+
+**Fait**
+- Remarque d'Erwan : aucun élément graphique dans les jeux ni les questionnaires. Choix d'Erwan : illustrer le contenu, avec un imagier commun aux quatre univers.
+- `outils/imagier/dessiner.py` écrit 185 dessins SVG originaux (style trait foncé et aplats, 64 × 64) et l'index `resources/imagier/mots.json` (971 mots français et anglais).
+- `App\Support\Imagier` : mot reconnu avec ou sans article, couleurs en pastilles. Branché sur bulles, classement, ordre, QCM, écoute, appariement et memory (un seul dessin par paire, pour qu'il reste à retrouver le mot).
+- Planche de contrôle relue dans Chrome ; partie « grand tri des sciences » jouée : toutes les étiquettes de la mare sont illustrées.
+
+**Pièges**
+- « sur / devant / derrière » : l'ordre de dessin balle-carton était inversé, la balle « devant » était cachée.
+- « rose » retiré de la fleur pour rester une couleur.
+- Couverture mesurée sur toutes les étiquettes courtes enregistrées : environ un mot sur cinq. Le reste est surtout grammatical ou abstrait (pronoms, temps, titres d'œuvres, règles de vie) et n'a pas à être dessiné.
+
+**Prochaine étape**
+- Relecture par Erwan des réservoirs et des dessins (`resources/imagier`, planche à générer depuis le script).
+- Publication de la démo (GitHub Pages à activer), puis essai sur un vrai téléphone et une vraie tablette.
+
+---
+
+## 2026-12-08 (nuit) — Jeux par matière, moitié jeux / moitié questions
+
+**Fait**
+- Mode « jeu » à la Calcul@TICE : catalogue de 53 jeux écrits en PHP (`App\Jeux\Catalogue`), parties de 5 à 20 manches, 3 niveaux (le suivant s'ouvre à 8 sur 10), chrono par manche vérifié côté serveur, étoiles, record (`App\Jeux\Palmares`), bilan avec « Niveau suivant ».
+- Page « Jeux » (`/jeux`, lien dans l'en-tête), rangée par matière.
+- Séances « S'entraîner » : autant de jeux que de questionnaires, mélangés au hasard (`RegistreTypes::QUESTIONNAIRES`).
+- Réservoirs : nouvelles sections `ordre`, `categories`, `ecoute` (tirée des paires d’anglais avec `langue: en`). 58 notions de plus (mesure : 5 jeux sur 10 en moyenne par séance dans chaque matière), dont les 23 de français qui n'avaient que des questionnaires. Frises chronologiques en histoire.
+- 14 générateurs de maths de plus : ranger des entiers, décimaux, fractions ; funambule sur droite graduée ; bulles (compléments, divisions, suites, fractions, écritures décimales) ; memory des décompositions et des fractions décimales.
+- Scripts des décors gardés dans `outils/decors/` (validé par Erwan).
+
+**Décisions**
+- Erwan : la page d'une matière ne montre pas les jeux en haut. Elle liste les notions ; « S'entraîner » mélange jeux et questions. Les parties à niveaux sont sur la page « Jeux ».
+- Grille de 100 remplacée par « Attrape les multiples » ; défi chrono = 20 calculs à 8, 6 puis 4 s (même moteur que les autres jeux).
+- Les jeux de banque (`type`, ex. carte éclair) acceptent eux aussi des motifs de notions (`hg-*`).
+
+**Pièges**
+- Une notion qui gagne un réservoir n'est plus « sans générateur » : deux tests visaient `fr-poesie`, ils visent maintenant `arts-musee-patrimoine`.
+- Les bulles « touche le sujet » n'ont qu'une bonne bulle : c'est permis (au moins 3 bulles en tout, au moins une bonne).
+
+**Essai dans Chrome (une partie par matière, jusqu'au bilan)**
+- Tout s'enchaîne : manches, chrono (« Temps écoulé ! »), correction, bilan, étoiles, niveau 2 ouvert après un sans-faute.
+- Corrigé : la frise s'affichait parfois déjà rangée (le générateur mélangeait, puis l'affichage re-mélangeait et pouvait retomber sur la solution). Les listes et les lettres générées sont maintenant enregistrées dans le bon ordre, comme les exercices rédigés ; `Melangeur::ordre()` compare aussi les lettres (« elle »).
+- Corrigé : mots répétés dans « Lettres en vrac » (2 mots courts seulement) → 12 mots courts ajoutés, 8 instruments ajoutés, « Instruments en vrac » en 6 manches.
+- Corrigé : curseur placé dans le champ à chaque manche, « Suivant » reçoit le focus (défi chrono jouable au clavier seul) ; points du bilan illisibles dans l'univers inventeurs ; « .. » en fin d'explication.
+- Remarque d'Erwan : aucun élément graphique (animaux, personnages, objets) dans les jeux ni les questionnaires → à proposer.
+
+**Prochaine étape**
+- Illustrer les exercices (proposition à valider par Erwan) ; réexporter la démo (`npm run build` puis `php artisan demo:exporter`).
+- Relecture des nouveaux réservoirs par Erwan (phase 8).
+
+---
+
 ## 2026-12-08 (soir) — Décors des quatre univers
 
 **Fait**

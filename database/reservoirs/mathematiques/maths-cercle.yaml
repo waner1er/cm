@@ -1,0 +1,8 @@
+paires:
+- consigne: Retrouve chaque mot du cercle et sa définition.
+  paires: [[le centre, le point au milieu], [le rayon, du centre au cercle], [le diamètre, traverse en passant par le centre], [le compas, l’outil pour tracer], [le disque, la surface dans le cercle], [une corde, relie deux points du cercle]]
+bulles:
+- consigne: Le rayon d’un cercle mesure 4 cm. Touche les phrases vraies.
+  bonnes: [Le diamètre mesure 8 cm., J’écarte le compas de 4 cm., Tous les rayons font 4 cm.]
+  pieges: [Le diamètre mesure 2 cm., J’écarte le compas de 8 cm., Le rayon double le diamètre.]
+  explication: Le diamètre est deux fois plus long que le rayon.

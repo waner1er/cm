@@ -1,0 +1,32 @@
+paires:
+- consigne: Retrouve chaque problème et sa réponse.
+  paires:
+  - - '3 hauts et 2 pantalons : tenues ?'
+    - '6'
+  - - '4 parfums et 2 cornets : glaces ?'
+    - '8'
+  - - '3 entrées et 3 plats : menus ?'
+    - '9'
+  - - '5 hauts et 2 jupes : tenues ?'
+    - '10'
+  - - '20 œufs en boîtes de 6 : boîtes ?'
+    - '4'
+  - - '18 élèves, bancs de 4 : bancs ?'
+    - '5'
+bulles:
+- consigne: T-shirts rouge, bleu, vert ; shorts noir, blanc. Touche les tenues possibles.
+  bonnes:
+  - rouge et noir
+  - bleu et blanc
+  - vert et noir
+  - rouge et blanc
+  - bleu et noir
+  - vert et blanc
+  pieges:
+  - rouge et bleu
+  - noir et blanc
+  - vert et bleu
+  - rouge et vert
+  - jaune et noir
+  - bleu et rose
+  explication: 'Une tenue, c’est un T-shirt avec un short : 3 T-shirts × 2 shorts = 6 tenues.'

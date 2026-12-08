@@ -12,3 +12,13 @@ vrai_faux:
   - ["Le 14 juillet est aujourd’hui la fête nationale.", vrai, "On la célèbre en souvenir de 1789 et de la fête de la Fédération de 1790."]
   - ["La Déclaration des droits de l’homme dit que les hommes naissent libres et égaux en droits.", vrai, "C’est son premier article."]
   - ["La Révolution a commencé en 1515.", faux, "1515 est la bataille de Marignan ; la Révolution commence en 1789."]
+ordre:
+  - consigne: 'Frise express : range les événements de 1789 du plus ancien au plus récent.'
+    debut: le plus ancien
+    fin: le plus récent
+    elements:
+      - 'Les états généraux se réunissent (mai)'
+      - 'Le serment du Jeu de paume (20 juin)'
+      - 'La prise de la Bastille (14 juillet)'
+      - 'L’abolition des privilèges (4 août)'
+      - 'La Déclaration des droits de l’homme (26 août)'

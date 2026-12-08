@@ -1,3 +1,4 @@
+langue: en
 paires:
   - consigne: Memory de la nourriture — retrouve chaque aliment et sa traduction.
     question: Que veut dire « {a} » ?

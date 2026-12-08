@@ -35,6 +35,14 @@ abstract class GenerateurCalcul implements Generateur
     }
 
     /**
+     * Vrai ou faux : une affirmation et sa valeur.
+     */
+    protected function vraiFaux(int $difficulte, string $affirmation, bool $vraie, string $explication, ?string $indice = null): ExerciceGenere
+    {
+        return new ExerciceGenere('vrai_faux', $difficulte, ['affirmation' => $affirmation], ['valeur' => $vraie], $explication, $indice);
+    }
+
+    /**
      * Opération à poser en colonnes, corrigée case par case (`calcul_pose`).
      */
     protected function pose(int $difficulte, string $operation, string $a, string $b, string $resultat, string $explication, string $indice, bool $virguleAPlacer = false): ExerciceGenere

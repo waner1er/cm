@@ -5,3 +5,9 @@ vrai_faux:
   - ["Les aiguilles d’une horloge à 3 h forment un angle droit.", vrai, "Un quart de tour : c’est un angle droit."]
   - ["Les aiguilles d’une horloge à 1 h forment un angle obtus.", faux, "À 1 h, l’angle est petit : il est aigu."]
   - ["La longueur des côtés change la mesure d’un angle.", faux, "Seule l’ouverture compte, pas la longueur des côtés."]
+categories:
+- consigne: 'Range chaque angle : aigu, droit ou obtus ?'
+  categories:
+    Angle aigu: [les aiguilles à 1 h, la pointe d’une part de pizza, un angle plus petit que l’équerre]
+    Angle droit: [les aiguilles à 3 h, le coin d’une feuille, le coin d’une porte]
+    Angle obtus: [les aiguilles à 5 h, les aiguilles à 4 h, un angle plus grand que l’équerre]

@@ -1,0 +1,5 @@
+categories:
+- consigne: Pour résoudre chaque problème, faut-il multiplier ou diviser ?
+  categories:
+    On multiplie: ['6 paquets de 8 biscuits : combien de biscuits ?', 'Un ticket coûte 3 €. Prix de 9 tickets ?', '4 rangées de 7 chaises : combien de chaises ?', 'Le double de 25 ?']
+    On divise: ['24 bonbons pour 6 enfants : combien chacun ?', '36 œufs en boîtes de 6 : combien de boîtes ?', 'La moitié de 50 ?', '40 € pour 8 livres au même prix : prix d’un livre ?']

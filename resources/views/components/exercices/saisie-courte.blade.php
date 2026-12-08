@@ -32,7 +32,7 @@
             style="--lettres: {{ $lettres }}"
             @if ($etat) data-etat="{{ $etat }}" @endif
             @if ($modele) wire:model="{{ $modele }}.texte" @endif
-            @if ($solution === null && $modele && $autofocus) autofocus @endif
+            @if ($solution === null && $modele && $autofocus) autofocus x-data x-init="$nextTick(() => $el.focus())" @endif
             @disabled($solution !== null)
             @if (! $modele && $solution !== null) value="{{ $attendue }}" @elseif ($solution !== null) value="{{ $reponse['texte'] ?? '' }}" @endif
         >

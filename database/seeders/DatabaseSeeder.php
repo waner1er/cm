@@ -23,7 +23,7 @@ class DatabaseSeeder extends Seeder
         ]);
 
         $parent->children()->create([
-            'prenom' => 'Camille',
+            'prenom' => 'Lise',
             'avatar' => 'violet',
             'pin_hash' => '1234',
             'niveau' => 'CM1',

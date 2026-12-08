@@ -1,6 +1,7 @@
 @import 'tailwindcss';
 @import './theme.css';
 @import './decors.css';
+@import './scenes.css';
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
@@ -559,6 +560,41 @@ button.bloc:not(:disabled):active {
 .carte-memory[data-visible='true']:not([data-etat]) {
     transform: rotate(-1.5deg) scale(1.03);
     border-color: var(--accent);
+}
+
+/*
+ * Imagier (App\Support\Imagier, dessins de outils/imagier/dessiner.py) : un petit dessin à côté du texte
+ * des étiquettes, bulles, cartes de memory et choix de QCM ; au-dessus du texte dans les bulles et les cartes.
+ */
+.imagier {
+    flex: none;
+    width: 2.25rem;
+    height: 2.25rem;
+}
+
+.bulle-jeu:has(> .imagier) {
+    flex-direction: column;
+    gap: 0.25rem;
+    padding-block: 0.625rem;
+    border-radius: 2rem;
+}
+
+.bulle-jeu > .imagier,
+.option > .imagier {
+    width: 2.75rem;
+    height: 2.75rem;
+}
+
+.carte-memory-face {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.carte-memory-face .imagier {
+    width: 3rem;
+    height: 3rem;
 }
 
 /*

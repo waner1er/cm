@@ -1,0 +1,10 @@
+ordre:
+- consigne: Range du plus lent au plus rapide.
+  debut: le plus lent
+  fin: le plus rapide
+  elements: [un escargot, une personne qui marche, un cycliste, une voiture en ville, un TGV, un avion de ligne]
+bulles:
+- consigne: Léo fait 2 km en 30 minutes à vélo. Touche les phrases vraies.
+  bonnes: ['En 1 heure, il fait 4 km.', 'En 15 minutes, il fait 1 km.', Il roule à 4 km par heure.]
+  pieges: ['En 1 heure, il fait 2 km.', 'En 15 minutes, il fait 2 km.', Il roule à 30 km par heure.]
+  explication: À vitesse constante, deux fois plus de temps, c’est deux fois plus de distance.

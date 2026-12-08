@@ -1,0 +1,15 @@
+categories:
+- consigne: 'Range chaque complément circonstanciel : lieu, temps ou manière ?'
+  categories:
+    Lieu (où ?): [dans le jardin, sous la table, à la piscine, près de la rivière, en Bretagne, derrière l’école]
+    Temps (quand ?): [hier soir, pendant les vacances, à midi, le lundi, demain matin, en hiver]
+    Manière (comment ?): [avec soin, rapidement, en silence, à toute vitesse, avec courage, doucement]
+bulles:
+- consigne: Dans « Ce matin, Hugo a couru vite dans le parc », touche les compléments circonstanciels.
+  bonnes: [Ce matin, vite, dans le parc]
+  pieges: [Hugo, a couru]
+  explication: Quand ? Ce matin. Comment ? Vite. Où ? Dans le parc.
+- consigne: Dans « En automne, les feuilles tombent doucement », touche les compléments circonstanciels.
+  bonnes: [En automne, doucement]
+  pieges: [les feuilles, tombent]
+  explication: Quand ? En automne. Comment ? Doucement. On peut les déplacer ou les supprimer.

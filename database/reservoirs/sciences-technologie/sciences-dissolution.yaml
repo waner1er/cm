@@ -1,0 +1,5 @@
+categories:
+- consigne: 'Dans l’eau : se dissout ou ne se dissout pas ?'
+  categories:
+    Se dissout: [le sucre, le sel, le sirop, le café soluble, le chocolat en poudre]
+    Ne se dissout pas: [le sable, l’huile, le riz, les cailloux, la farine]

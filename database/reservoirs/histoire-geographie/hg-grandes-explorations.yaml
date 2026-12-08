@@ -11,3 +11,13 @@ bulles:
   - consigne: Touche ce que les explorateurs ramenaient d’Amérique ou d’Asie.
     bonnes: [pomme de terre, tomate, maïs, cacao, épices, soie, dinde, haricot]
     pieges: [blé, vigne, pomme, mouton, vache, chou, olive]
+ordre:
+  - consigne: 'Frise express : range ces voyages du plus ancien au plus récent.'
+    debut: le plus ancien
+    fin: le plus récent
+    elements:
+      - 'Marco Polo part pour la Chine (1271)'
+      - 'Christophe Colomb atteint l’Amérique (1492)'
+      - 'Vasco de Gama arrive en Inde (1498)'
+      - 'Magellan part faire le tour du monde (1519)'
+      - 'Jacques Cartier explore le Canada (1534)'

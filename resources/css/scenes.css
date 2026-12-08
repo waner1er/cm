@@ -1,0 +1,402 @@
+/*
+ * Scènes de jeu animées (voir App\Jeux\Scenes et resources/views/components/scenes) : un plateau dessiné,
+ * des cibles qui portent les réponses, un acteur qui file vers la cible touchée. Communes aux quatre univers.
+ * Les animations sont décoratives et s'arrêtent si l'enfant réduit les animations.
+ */
+
+.scene-plateau {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    min-height: 20rem;
+    max-height: 58vh;
+    width: 100%;
+    border: 3px solid var(--encre);
+    border-radius: 1.25rem;
+    background: #bfe6f7;
+    isolation: isolate;
+}
+
+@media (width >= 30rem) {
+    .scene-plateau { aspect-ratio: 4 / 3; }
+}
+
+@media (width >= 48rem) {
+    .scene-plateau { aspect-ratio: 16 / 9; }
+}
+
+.scene-fond {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* ---------- Cibles ---------- */
+
+.scene-cible {
+    --teinte: #f6c945;
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    translate: -50% -50%;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.15rem;
+    min-width: 4.75rem;
+    max-width: 30%;
+    min-height: 4.75rem;
+    padding: 0.6rem 0.8rem;
+    font-weight: 700;
+    font-size: var(--text-base);
+    line-height: 1.15;
+    text-align: center;
+    color: var(--encre);
+    cursor: pointer;
+    animation: scene-flotte 3.4s ease-in-out calc(var(--rang, 0) * -0.8s) infinite;
+    transition: scale 0.2s ease, opacity 0.2s ease;
+}
+
+@media (width >= 48rem) {
+    .scene-cible { min-width: 6rem; min-height: 6rem; font-size: var(--text-lg); }
+    [data-decor='fusee'] .scene-cible { font-size: var(--text-xl); }
+}
+
+.scene-cible:nth-of-type(4n + 2) { --teinte: #f4a6b8; }
+.scene-cible:nth-of-type(4n + 3) { --teinte: #8fd0f0; }
+.scene-cible:nth-of-type(4n + 4) { --teinte: #b9dc8a; }
+
+.scene-cible-forme {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--surface);
+    border: 3px solid var(--encre);
+    border-radius: 1rem;
+}
+
+.scene-cible-texte {
+    position: relative;
+    z-index: 1;
+    overflow-wrap: anywhere;
+}
+
+.scene-cible .imagier {
+    width: 2rem;
+    height: 2rem;
+}
+
+.scene-cible:hover { scale: 1.06; }
+
+.scene-cible:has(> input:focus-visible) {
+    outline: 4px solid var(--focus);
+    outline-offset: 4px;
+}
+
+.scene-cible:not([data-etat]):has(> input:checked) {
+    scale: 1.12;
+    animation-play-state: paused;
+}
+
+.scene-cible:not([data-etat]):has(> input:checked) .scene-cible-forme {
+    border-color: var(--accent-fonce, var(--encre));
+    box-shadow: 0 0 0 4px var(--accent), 0 0 1.25rem 0.25rem rgb(255 255 255 / 0.7);
+}
+
+.scene-cible[data-etat] {
+    animation: none;
+}
+
+.scene-cible[data-etat] .scene-cible-forme {
+    box-shadow: 0 0 0 5px var(--etat-trait);
+}
+
+.scene-cible[data-etat='pasencore'] { opacity: 0.8; }
+
+.scene-cible[data-etat='juste'] { scale: 1.12; }
+
+.scene-cible > .marque {
+    position: absolute;
+    z-index: 2;
+    top: -0.6rem;
+    right: -0.6rem;
+}
+
+/*
+ * Cibles en pixel art (resources/pixels) : le sprite tient lieu de forme, le texte est posé dessus dans une pastille.
+ * Un liseré de pixels (ombres sans flou) marque la cible choisie, juste ou à revoir.
+ */
+.scene-cible-forme:has(> .pixel) {
+    inset: -16%;
+    background: none;
+    border: 0;
+    border-radius: 0;
+}
+.scene-cible-forme > .pixel { width: 100%; height: 100%; }
+
+:is([data-decor='fusee'], [data-decor='bateau'], [data-decor='tir']) .scene-cible-texte {
+    padding: 0.1rem 0.5rem;
+    background: rgb(255 255 255 / 0.92);
+    border: 2px solid var(--encre);
+    border-radius: 0.5rem;
+}
+
+.scene-cible { --lisere: transparent; }
+.scene-cible:not([data-etat]):has(> input:checked) { --lisere: var(--accent); }
+.scene-cible[data-etat] { --lisere: var(--etat-trait); }
+.scene-cible :is(.scene-cible-forme > .pixel, .pixel-panier) {
+    filter: drop-shadow(3px 0 0 var(--lisere)) drop-shadow(-3px 0 0 var(--lisere)) drop-shadow(0 3px 0 var(--lisere)) drop-shadow(0 -3px 0 var(--lisere));
+}
+.scene-cible:is([data-etat], :has(> input:checked)) .scene-cible-forme:has(> .pixel) { box-shadow: none; }
+.scene-cible:is([data-etat], :not([data-etat]):has(> input:checked)) .scene-cible-forme:has(> .pixel) ~ .scene-cible-texte {
+    box-shadow: 0 0 0 3px var(--lisere);
+}
+
+/* Planètes */
+[data-decor='fusee'] .scene-cible { aspect-ratio: 1; min-width: 6rem; }
+[data-decor='fusee'] .scene-cible-forme { inset: -32%; }
+@media (width >= 48rem) { [data-decor='fusee'] .scene-cible { min-width: 7.5rem; } }
+
+/* Bouées */
+[data-decor='bateau'] .scene-cible { aspect-ratio: 1; }
+[data-decor='bateau'] .scene-cible-forme { inset: -22%; }
+
+/* Nuages (étirés) */
+[data-decor='oiseau'] .scene-cible { min-width: 7.5rem; min-height: 4rem; padding: 0.9rem 1.5rem 0.6rem; }
+[data-decor='oiseau'] .scene-cible-forme { inset: -14% -10%; }
+
+/* Astéroïdes à viser : ils éclatent quand le tir les touche. */
+[data-decor='tir'] .scene-cible { aspect-ratio: 1; }
+[data-decor='tir'] .scene-cible-forme { inset: -20%; }
+
+/* Mouches à gober : la mouche vole au-dessus de sa réponse, puis disparaît dans la bouche de la grenouille. */
+[data-decor='glouton'] .scene-cible-forme { border-radius: 1.5rem; border-color: #2b2d42; }
+[data-decor='glouton'] .scene-cible .pixel-mouche { width: 2.75rem; margin-top: -1.9rem; margin-bottom: 0.1rem; }
+[data-decor='glouton'] .scene-cible:has(> input:checked) { scale: 1; }
+[data-decor='glouton'] .scene-cible.gobee { opacity: 0.75; }
+[data-decor='glouton'] .scene-cible.gobee .scene-cible-forme { background: #e3f2d9; }
+[data-decor='glouton'] .scene-cible.gobee .pixel-mouche { visibility: hidden; }
+
+/* Paniers : le libellé est écrit sur la planche, au-dessus du carré rouge. */
+.scene-panier {
+    display: grid;
+    width: clamp(7rem, 22%, 10rem);
+    max-width: none;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    gap: 0;
+    animation: none;
+}
+.scene-panier > :is(.pixel-panier, .scene-cible-texte) { grid-area: 1 / 1; }
+.scene-panier > .pixel-panier { width: 100%; height: auto; }
+.scene-panier .scene-cible-texte {
+    align-self: start;
+    margin-top: 9%;
+    padding: 0 0.4rem;
+    font-size: var(--text-xl);
+    border-radius: 0.4rem;
+}
+@media (width >= 48rem) { .scene-panier .scene-cible-texte { font-size: var(--text-2xl); } }
+.scene-panier:is([data-etat], :not([data-etat]):has(> input:checked)) .scene-cible-texte { box-shadow: 0 0 0 3px var(--lisere); }
+.scene-panier:not([data-etat]):has(> input:checked) { scale: 1; }
+
+/*
+ * Téléphone : les cibles se rangent en lignes au lieu d'être placées au pourcentage près
+ * (l'acteur vise leur position mesurée à l'écran).
+ */
+@media (width < 40rem) {
+    .scene-plateau:has(.scene-cible:not(.scene-panier)) {
+        aspect-ratio: auto;
+        max-height: none;
+        min-height: 24rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-content: flex-start;
+        gap: 1.25rem 0.75rem;
+        padding: 1.5rem 0.75rem 7.5rem;
+    }
+
+    [data-decor='oiseau'] .scene-plateau { padding-top: 5.5rem; }
+    [data-decor='glouton'] .scene-plateau { padding-bottom: 9rem; }
+    :is([data-acteur='glouton'], [data-acteur='tir']) { top: auto; bottom: 0.75rem; translate: -50% 0; }
+    [data-decor='bateau'] .scene-plateau { padding-top: 11rem; padding-bottom: 6rem; }
+
+    .scene-cible:not(.scene-panier) {
+        position: relative;
+        left: auto;
+        top: auto;
+        translate: none;
+        max-width: 46%;
+        animation-name: scene-flotte-ligne;
+    }
+}
+
+@keyframes scene-flotte-ligne { 0%, 100% { translate: 0 0; } 50% { translate: 0 -0.35rem; } }
+
+/* ---------- Acteur ---------- */
+
+.scene-acteur {
+    position: absolute;
+    left: var(--ax);
+    top: var(--ay);
+    translate: -50% -50%;
+    z-index: 3;
+    width: clamp(4rem, 13%, 6.5rem);
+    aspect-ratio: 1;
+    pointer-events: none;
+    transition: left 0.65s ease-in-out, top 0.65s ease-in-out;
+}
+
+.scene-acteur > svg { width: 100%; height: 100%; }
+
+/* Le ballon vole par une animation calculée en JS (resources/js/scenes.js), pas par une transition. */
+[data-acteur='paniers'] { width: clamp(2.5rem, 7%, 3.5rem); transition: none; }
+[data-acteur='paniers'][data-parti='oui'] { scale: 0.75; }
+[data-acteur='tir'] { transition: left 0.25s ease-out; }
+[data-acteur='glouton'] { width: clamp(5.5rem, 18%, 8.5rem); }
+/* La fusée pointe vers sa planète ; l'oiseau et le voilier regardent où ils vont. */
+[data-acteur='fusee'] > .pixel { rotate: var(--cap, 40deg); transition: rotate 0.25s ease-out; }
+:is([data-acteur='oiseau'], [data-acteur='bateau']) > .pixel { scale: var(--sens, 1) 1; }
+/* À l'arrivée, l'acteur se pose à côté de la cible sans cacher sa réponse. */
+[data-acteur='oiseau'][data-parti='oui'] { translate: -50% -125%; }
+[data-acteur='fusee'][data-parti='oui'] { translate: -135% -25%; }
+[data-acteur='bateau'][data-parti='oui'] { translate: -140% -45%; }
+
+/* Tir du vaisseau, langue de la grenouille */
+.scene-trait {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+.scene-trait line { stroke: transparent; stroke-linecap: round; }
+[data-decor='tir'] .scene-trait line.tire { stroke: #ff7a59; stroke-width: 5; animation: scene-trait 0.4s ease-out forwards; }
+[data-decor='glouton'] .scene-trait line.langue { stroke: #f08aa3; stroke-width: 7; }
+
+/* ---------- Météores ---------- */
+
+.scene-meteore {
+    position: absolute;
+    left: 50%;
+    top: -6%;
+    translate: -50% 0;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: clamp(8.5rem, 28%, 12.5rem);
+    aspect-ratio: 34 / 42;
+    animation: scene-chute-arret var(--duree) linear forwards;
+}
+.scene-meteore[data-avec-chrono='oui'] { animation-name: scene-chute; }
+.scene-meteore > svg { grid-area: 1 / 1; width: 100%; height: 100%; }
+.scene-meteore-texte {
+    grid-area: 1 / 1;
+    position: relative;
+    top: 17%;
+    max-width: 72%;
+    font-size: var(--text-2xl);
+    font-weight: 800;
+    line-height: 1.1;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 2px 0 #2b2d42, 0 0 6px #2b2d42;
+}
+.scene-meteore > .marque { position: absolute; top: 40%; right: 4%; }
+.scene-meteore[data-etat] { animation: none; top: 22%; }
+.scene-meteore[data-etat='juste']::before {
+    content: '';
+    position: absolute;
+    inset: 30% 0 0;
+    border-radius: 50%;
+    background: radial-gradient(circle, #fff3b0 0 20%, #f6c945 40%, transparent 70%);
+    animation: scene-eclat 0.8s ease-out forwards;
+}
+.scene-meteore[data-etat='pasencore'] { top: 50%; rotate: -8deg; }
+
+.scene-poste {
+    position: absolute;
+    left: 50%;
+    bottom: 5%;
+    translate: -50% 0;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    font-size: var(--text-lg);
+    font-weight: 700;
+    background: var(--surface);
+    border: 3px solid var(--encre);
+    border-radius: 1rem;
+}
+
+/* ---------- Sprites en pixel art, image par image ---------- */
+
+/*
+ * Un sprite (outils/pixels/sprites.py) range chaque séquence en bande `.bande` (`data-seq`) : ses `--n` images
+ * côte à côte, chacune large de `--l`. Seule la bande nommée par `data-image` s'affiche ; elle glisse d'une image
+ * à la fois (`steps`) en `--duree`. La fenêtre (SVG imbriqué, taille d'une image) cache les images voisines. Une bande `une-fois` se joue une fois et s'arrête sur sa dernière image.
+ * Une seule animation par séquence : les images ne peuvent pas se désynchroniser.
+ */
+.pixel { display: block; }
+.pixel .fenetre { overflow: hidden; }
+.pixel .bande { display: none; }
+
+:is(
+    .pixel[data-image='repos'] [data-seq='repos'],
+    .pixel[data-image='vol'] [data-seq='vol'],
+    .pixel[data-image='saut'] [data-seq='saut'],
+    .pixel[data-image='ouverte'] [data-seq='ouverte'],
+    .pixel[data-image='avale'] [data-seq='avale'],
+    .pixel[data-image='bouge'] [data-seq='bouge'],
+    .pixel[data-image='eclat'] [data-seq='eclat']
+) {
+    display: inline;
+    animation: pixel-boucle var(--duree) steps(var(--n), end) infinite;
+
+    &.une-fois { animation: pixel-une-fois var(--duree) steps(calc(var(--n) - 1), end) forwards; }
+}
+
+@keyframes pixel-boucle { from { translate: 0 0; } to { translate: calc(var(--l) * var(--n) * -1) 0; } }
+@keyframes pixel-une-fois { from { translate: 0 0; } to { translate: calc(var(--l) * (var(--n) - 1) * -1) 0; } }
+
+/* ---------- Décor ---------- */
+
+.scene-etoile { animation: scene-scintille 2.6s ease-in-out calc(var(--rang) * -0.4s) infinite; }
+.scene-vagues { animation: scene-vagues 5s linear infinite; }
+.scene-nuage-fond { animation: scene-derive 14s ease-in-out calc(var(--rang, 0) * -3s) infinite alternate; }
+.scene-herbe { animation: scene-herbe 3s ease-in-out calc(var(--rang) * -0.5s) infinite alternate; transform-origin: 50% 100%; transform-box: fill-box; }
+
+@keyframes scene-flotte { 0%, 100% { translate: -50% -50%; } 50% { translate: -50% calc(-50% - 0.45rem); } }
+@keyframes scene-trait { 0% { opacity: 0; } 20% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes scene-chute { from { top: -6%; } to { top: 52%; } }
+@keyframes scene-chute-arret { from { top: -6%; } to { top: 30%; } }
+@keyframes scene-eclat { from { scale: 0.2; opacity: 1; } to { scale: 1.8; opacity: 0; } }
+@keyframes scene-scintille { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+@keyframes scene-vagues { from { transform: translateX(0); } to { transform: translateX(40px); } }
+@keyframes scene-derive { from { transform: translateX(-6px); } to { transform: translateX(10px); } }
+@keyframes scene-herbe { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+    .scene-cible,
+    .scene-etoile,
+    .scene-vagues,
+    .scene-nuage-fond,
+    .scene-herbe { animation: none; }
+
+    /* Les sprites restent sur une image : la première, ou la dernière d'une séquence jouée une fois. */
+    .pixel .bande { animation: none !important; }
+    .pixel .bande.une-fois { translate: calc(var(--l) * (var(--n) - 1) * -1) 0; }
+
+    .scene-acteur,
+    [data-acteur] > .pixel { transition: none; }
+    .scene-meteore { animation: none; top: 22%; }
+}

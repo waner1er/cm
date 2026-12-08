@@ -1,0 +1,36 @@
+categories:
+- consigne: 'Range chaque verbe : conjugué ou à l’infinitif ?'
+  categories:
+    Verbe conjugué: [ils jouent, nous finissons, tu prends, elle chantait, vous irez, je mange, on part, il a couru]
+    Verbe à l’infinitif: [jouer, finir, prendre, chanter, aller, manger, partir, courir]
+bulles:
+- consigne: Dans « Les enfants de ma classe préparent un spectacle », touche le sujet du verbe.
+  bonnes: [Les enfants de ma classe]
+  pieges: [préparent, un spectacle]
+  explication: 'Qui est-ce qui prépare ? Les enfants de ma classe : c’est le sujet.'
+- consigne: Dans « Chaque matin, le boulanger ouvre sa boutique », touche le verbe conjugué.
+  bonnes: [ouvre]
+  pieges: [Chaque matin, le boulanger, sa boutique]
+  explication: '« ouvre » change si on dit « nous ouvrons » : c’est le verbe conjugué.'
+- consigne: Dans « Au fond du jardin pousse un vieux pommier », touche le sujet du verbe.
+  bonnes: [un vieux pommier]
+  pieges: [Au fond du jardin, pousse]
+  explication: 'Qu’est-ce qui pousse ? Un vieux pommier : le sujet est placé après le verbe.'
+- consigne: Dans « Mes deux cousines arrivent demain », touche le verbe conjugué.
+  bonnes: [arrivent]
+  pieges: [Mes deux cousines, demain]
+  explication: « arrivent » est conjugué au présent, avec le sujet « Mes deux cousines ».
+- consigne: Dans « Nous rangerons la classe avant la récréation », touche le sujet du verbe.
+  bonnes: [Nous]
+  pieges: [rangerons, la classe, avant la récréation]
+  explication: 'Qui est-ce qui rangera ? Nous : c’est un pronom sujet.'
+ordre:
+- consigne: Remets les mots dans l’ordre pour écrire la phrase.
+  entier: true
+  elements: [Le, chat, de, Lina, dort, sur, mon, lit.]
+- consigne: Remets les mots dans l’ordre pour écrire la phrase.
+  entier: true
+  elements: ['Demain,', nous, visiterons, un, château, fort.]
+- consigne: Remets les mots dans l’ordre pour écrire la phrase.
+  entier: true
+  elements: [Les, oiseaux, construisent, leur, nid, au, printemps.]

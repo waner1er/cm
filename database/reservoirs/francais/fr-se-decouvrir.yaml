@@ -1,0 +1,5 @@
+categories:
+- consigne: 'Range chaque émotion : agréable ou désagréable ?'
+  categories:
+    Agréable: [la joie, la fierté, le soulagement, l’enthousiasme, la tendresse]
+    Désagréable: [la tristesse, la peur, la colère, la jalousie, la honte]

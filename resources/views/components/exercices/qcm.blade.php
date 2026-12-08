@@ -35,6 +35,7 @@
                     @checked($choisie === $index)
                 >
                 <span class="option-lettre" aria-hidden="true">{{ chr(65 + $index) }}</span>
+                {{ \App\Support\Imagier::svg($choix) }}
                 <span class="flex-1">
                     @if ($etat === 'correction')
                         <span class="surligne">{{ $choix }}</span>

@@ -1,0 +1,9 @@
+paires:
+- consigne: Retrouve chaque philosophe des Lumières et son idée.
+  paires: [[Voltaire, la tolérance], [Montesquieu, séparer les pouvoirs], [Rousseau, le peuple est souverain], [Diderot, l’Encyclopédie], [Olympe de Gouges, les droits des femmes]]
+categories:
+- consigne: 'Avant 1789 : clergé, noblesse ou tiers état ?'
+  categories:
+    Clergé: [un évêque, un curé, un moine]
+    Noblesse: [un duc, un comte, un seigneur]
+    Tiers état: [un paysan, un artisan, un marchand, un bourgeois]

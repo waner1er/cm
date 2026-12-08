@@ -971,6 +971,8 @@
   [data-univers="station"] .stat-libelle { color: #B98236; font-family: var(--police-chiffres); font-weight: 400; }
   [data-univers="inventeurs"] .stats { display: inline-grid; grid-auto-flow: column; gap: 2px; background: var(--sur-fond); border: 2px solid var(--sur-fond); }  /* cartouche */
   [data-univers="inventeurs"] .stat { flex-direction: column-reverse; padding: 0.375rem 0.75rem; background: var(--fond); }
+  [data-univers="inventeurs"] .stat .stat-valeur { color: var(--sur-fond) !important; }  /* cartouche bleu : encre claire, même dans une carte */
+  [data-univers="inventeurs"] .stat .stat-libelle { color: var(--sur-fond-doux) !important; }
 
   /* ---------- Éléments d'exercice : option (QCM, vrai/faux, appariement…) ---------- */
   .option {
@@ -1263,6 +1265,27 @@
   .chrono[data-urgent] .chrono-reste { color: var(--moitie); }
   [data-univers="station"] .chrono-piste { background: var(--afficheur-fond); border-radius: 4px; }
   [data-univers="station"] .chrono-reste { color: var(--repere); }
+
+  /* Bandeau des matières de la page Jeux : reste en haut quand on fait défiler. */
+  .bandeau-matieres {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; flex-wrap: wrap; gap: 0.5rem;
+    margin-inline: -0.5rem; padding: 0.625rem 0.5rem;
+    background: var(--fond);
+    border-bottom: 2px solid var(--trait);
+  }
+  .bandeau-matieres-onglet {
+    display: inline-flex; align-items: center; gap: 0.5rem; flex-shrink: 0;
+    min-height: var(--spacing-cible, 3rem); padding: 0.375rem 1rem 0.375rem 0.5rem;
+    font-weight: 700; color: var(--encre);
+    background: var(--surface);
+    border: 2px solid var(--trait); border-radius: var(--rayon-bouton);
+    cursor: pointer;
+  }
+  .bandeau-matieres-onglet:hover { border-color: var(--m, var(--accent)); }
+  .bandeau-matieres-onglet:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .bandeau-matieres-onglet[aria-pressed="true"] { background: var(--m, var(--accent)); color: var(--sur-m, var(--sur-accent)); border-color: var(--encre); }
+  .bandeau-matieres-onglet[aria-pressed="true"] .avatar-matiere { box-shadow: 0 0 0 2px var(--surface); }
 
   .carte-jeu { display: flex; flex-direction: column; gap: 0.75rem; padding: 1.125rem 1.25rem; }
   .carte-jeu-titre { font-family: var(--police-titre); font-weight: 700; font-size: var(--text-xl); line-height: 1.15; }

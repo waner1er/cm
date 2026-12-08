@@ -35,7 +35,7 @@
             @if ($parCategories)
                 <div data-zone data-vide="Tout est rangé !" class="depot flex flex-wrap content-start gap-3 {{ $classesVide }}">
                     @foreach ($melange as $element)
-                        <div data-element="{{ $element }}" class="etiquette-mobile select-none">{{ $payload['elements'][$element] }}</div>
+                        <div data-element="{{ $element }}" class="etiquette-mobile select-none">{{ \App\Support\Imagier::svg($payload['elements'][$element]) }}{{ $payload['elements'][$element] }}</div>
                     @endforeach
                 </div>
 
@@ -61,6 +61,7 @@
                     @foreach ($melange as $element)
                         <li data-element="{{ $element }}" class="etiquette-mobile select-none">
                             <span aria-hidden="true" class="text-encre-douce">⠿</span>
+                            {{ \App\Support\Imagier::svg($payload['elements'][$element]) }}
                             {{ $payload['elements'][$element] }}
                         </li>
                     @endforeach
@@ -93,6 +94,7 @@
                                         $etatElement = $etat($solution === null ? null : (int) $solution['affectation'][$element] === $categorie);
                                     @endphp
                                     <div class="etiquette-mobile cursor-default" @if ($etatElement) data-etat="{{ $etatElement }}" @endif>
+                                        {{ \App\Support\Imagier::svg($payload['elements'][$element]) }}
                                         {{ $payload['elements'][$element] }}
                                         <x-enfant.etat :etat="$etatElement" />
                                     </div>
@@ -118,6 +120,7 @@
                             $etatElement = $etat($solution === null ? null : (int) ($solution['ordre'][$position] ?? -1) === $element);
                         @endphp
                         <li class="etiquette-mobile cursor-default" @if ($etatElement) data-etat="{{ $etatElement }}" @endif>
+                            {{ \App\Support\Imagier::svg($payload['elements'][$element] ?? null) }}
                             <span class="flex-1">{{ $payload['elements'][$element] ?? '?' }}</span>
                             <x-enfant.etat :etat="$etatElement" />
                         </li>

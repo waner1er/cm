@@ -33,3 +33,4 @@ Thumbs.db
 # Maquette Claude Design (référence, déjà intégrée)
 /espace-enfant/
 /espace-enfant-theme.zip*
+outils/**/__pycache__/

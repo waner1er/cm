@@ -1,0 +1,5 @@
+categories:
+- consigne: 'Pendant un débat : règle respectée ou non ?'
+  categories:
+    Règle respectée: [lever la main, écouter jusqu’au bout, donner un argument, respecter un avis différent, parler calmement]
+    Règle non respectée: [couper la parole, se moquer d’une idée, crier plus fort, parler en même temps, insulter]

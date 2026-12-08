@@ -8,10 +8,28 @@ use App\Models\Subject;
 use App\Support\SessionEnfant;
 use Illuminate\Database\Eloquent\Collection;
 use Livewire\Attributes\Computed;
+use Livewire\Attributes\Url;
 use Livewire\Component;
 
 new class extends Component
 {
+    /** Matière affichée (slug) ; la première matière par défaut. Gardée dans l'adresse (`?matiere=`). */
+    #[Url]
+    public ?string $matiere = null;
+
+    public function choisirMatiere(string $slug): void
+    {
+        if ($this->matieres->contains('slug', $slug)) {
+            $this->matiere = $slug;
+        }
+    }
+
+    #[Computed]
+    public function matiereAffichee(): ?Subject
+    {
+        return $this->matieres->firstWhere('slug', $this->matiere) ?? $this->matieres->first();
+    }
+
     /**
      * Lance une partie d'un jeu au niveau choisi (s'il est ouvert pour l'enfant).
      */
@@ -58,20 +76,38 @@ new class extends Component
 
     <x-hamster-bulle humeur="encouragement">Une partie, c'est quelques manches sur une seule chose. Réussis presque toutes les manches d'un niveau pour ouvrir le suivant !</x-hamster-bulle>
 
-    @foreach ($this->matieres as $matiere)
-        <section wire:key="matiere-{{ $matiere->id }}" class="flex flex-col gap-4" @if ($matiere->code()) data-matiere="{{ $matiere->code() }}" @endif aria-labelledby="jeux-{{ $matiere->slug }}">
-            <h2 id="jeux-{{ $matiere->slug }}" class="flex items-center gap-3 text-2xl">
+    @php($affichee = $this->matiereAffichee)
+
+    <nav class="bandeau-matieres" aria-label="Choisir une matière">
+        @foreach ($this->matieres as $matiere)
+            <button
+                type="button"
+                wire:key="onglet-{{ $matiere->id }}"
+                wire:click="choisirMatiere('{{ $matiere->slug }}')"
+                class="bandeau-matieres-onglet"
+                @if ($matiere->code()) data-matiere="{{ $matiere->code() }}" @endif
+                aria-pressed="{{ $affichee?->is($matiere) ? 'true' : 'false' }}"
+            >
                 <x-enfant.avatar-matiere :matiere="$matiere" />
-                {{ $matiere->nom }}
+                <span>{{ $matiere->nom }}</span>
+            </button>
+        @endforeach
+    </nav>
+
+    @if ($affichee)
+        <section wire:key="matiere-{{ $affichee->id }}" class="flex flex-col gap-4" @if ($affichee->code()) data-matiere="{{ $affichee->code() }}" @endif aria-labelledby="jeux-{{ $affichee->slug }}">
+            <h2 id="jeux-{{ $affichee->slug }}" class="flex items-center gap-3 text-2xl">
+                <x-enfant.avatar-matiere :matiere="$affichee" />
+                {{ $affichee->nom }}
             </h2>
 
             <ul class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-                @foreach (app(\App\Jeux\Catalogue::class)->pourMatiere($matiere->slug) as $jeu)
+                @foreach (app(\App\Jeux\Catalogue::class)->pourMatiere($affichee->slug) as $jeu)
                     <li wire:key="jeu-{{ $jeu->slug }}" class="flex">
                         <x-enfant.carte-jeu :jeu="$jeu" :palmares="$this->palmares" class="flex-1" />
                     </li>
                 @endforeach
             </ul>
         </section>
-    @endforeach
+    @endif
 </div>

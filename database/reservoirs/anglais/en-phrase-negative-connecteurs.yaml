@@ -1,0 +1,18 @@
+ordre:
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [I, don’t, like, carrots.]
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [I, like, cats, and, dogs.]
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [Do, you, want, tea, or, 'milk?']
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [He, isn’t, at, school.]
+bulles:
+- consigne: Touche les phrases négatives.
+  bonnes: [I don’t like fish., She isn’t happy., We can’t swim., It isn’t cold.]
+  pieges: [I like fish., She is happy., We can swim., 'Is it cold?']
+  explication: 'En anglais, la négation se fait avec not : don’t, isn’t, can’t.'

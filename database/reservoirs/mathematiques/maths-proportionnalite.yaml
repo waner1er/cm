@@ -1,0 +1,8 @@
+categories:
+- consigne: 'Range chaque situation : proportionnelle ou non ?'
+  categories:
+    Proportionnelle: ['Le prix de 1, 2, 3 baguettes à 1 € l’une.', La farine pour 2 ou 4 gâteaux identiques., 'Les roues de 1, 2 ou 3 vélos.', Le prix de l’essence selon le nombre de litres.]
+    Pas proportionnelle: [L’âge et la taille d’un enfant., La note et le temps passé à réviser., 'Le prix d’un pack « 3 achetés, 1 offert ».', La pointure et l’âge.]
+paires:
+- consigne: Une baguette coûte 2 €. Retrouve chaque nombre de baguettes et son prix.
+  paires: [[1 baguette, 2 €], [3 baguettes, 6 €], [5 baguettes, 10 €], [7 baguettes, 14 €], [10 baguettes, 20 €], [4 baguettes, 8 €]]

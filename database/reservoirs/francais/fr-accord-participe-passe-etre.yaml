@@ -1,0 +1,9 @@
+bulles:
+- consigne: Touche les phrases bien accordées.
+  bonnes: [Elles sont parties., Léa est tombée., Les garçons sont venus., La porte est fermée.]
+  pieges: [Elles sont parti., Léa est tombé., Les garçons sont venu., La porte est fermés.]
+  explication: 'Avec « être », le participe passé s’accorde avec le sujet : Léa est tombée (féminin).'
+- consigne: Touche les participes qui vont avec « Mes cousines sont … ».
+  bonnes: [arrivées, parties, restées, montées]
+  pieges: [arrivé, parti, restés, montée]
+  explication: 'Mes cousines : féminin pluriel, donc -ées ou -ies.'

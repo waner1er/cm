@@ -13,6 +13,7 @@ import { geometrie } from './geometrie';
 import { compteEstBon, horloge, lettres, monnaie, tablette } from './jeux';
 import { memory } from './memory';
 import { programmation } from './programmation';
+import { scene } from './scenes';
 
 /**
  * Glisser-déposer entre des zones `[data-zone]` contenant des éléments `[data-element="{id}"]`.
@@ -430,4 +431,5 @@ document.addEventListener('alpine:init', () => {
     window.Alpine.data('horloge', horloge);
     window.Alpine.data('tablette', tablette);
     window.Alpine.data('compteEstBon', compteEstBon);
+    window.Alpine.data('scene', scene);
 });

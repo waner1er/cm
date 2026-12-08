@@ -1,0 +1,5 @@
+categories:
+- consigne: 'Range chaque élément : merveilleux ou vie réelle ?'
+  categories:
+    Merveilleux: [une fée, un dragon, une baguette magique, un ogre, des bottes de sept lieues, un tapis volant, une licorne]
+    Vie réelle: [un facteur, une boulangerie, un vélo, une école, un médecin, une bibliothèque, un chat]

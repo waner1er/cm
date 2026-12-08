@@ -10,9 +10,11 @@
 
     $cartes = [];
 
+    // Un dessin sur une seule carte de chaque paire : deux dessins identiques donneraient la paire.
     foreach ($payload['paires'] as $paire => [$gauche, $droite]) {
-        $cartes[] = ['texte' => $gauche, 'paire' => $paire];
-        $cartes[] = ['texte' => $droite, 'paire' => $paire];
+        $image = \App\Support\Imagier::svg($gauche);
+        $cartes[] = ['texte' => $gauche, 'paire' => $paire, 'image' => $image?->toHtml()];
+        $cartes[] = ['texte' => $droite, 'paire' => $paire, 'image' => $image === null ? \App\Support\Imagier::svg($droite)?->toHtml() : null];
     }
 
     $cartes = array_map(fn (int $index): array => $cartes[$index], Melangeur::ordre(count($cartes), $payload));
@@ -36,7 +38,7 @@
                         x-bind:aria-label="visible(i) ? carte.texte : 'Carte ' + (i + 1) + ', face cachée'"
                     >
                         <span class="carte-memory-dos" aria-hidden="true">?</span>
-                        <span class="carte-memory-face" x-text="carte.texte"></span>
+                        <span class="carte-memory-face"><template x-if="carte.image"><span class="contents" x-html="carte.image"></span></template><span x-text="carte.texte"></span></span>
                     </button>
                 </template>
             </div>

@@ -1,0 +1,4 @@
+langue: en
+paires:
+- consigne: Retrouve chaque type de texte en anglais.
+  paires: [[a postcard, une carte postale], [a comic, une BD], [a song, une chanson], [a poem, un poème], [a recipe, une recette], [a letter, une lettre], [a menu, un menu]]

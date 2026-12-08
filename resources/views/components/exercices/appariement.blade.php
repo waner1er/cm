@@ -21,7 +21,7 @@
             <div class="flex flex-col gap-3">
                 @foreach ($payload['gauche'] as $gauche => $texte)
                     <div class="grid grid-cols-2 items-center gap-3">
-                        <p class="{{ $classesGauche }}">{{ $texte }}</p>
+                        <p class="{{ $classesGauche }} flex items-center gap-3">{{ \App\Support\Imagier::svg($texte) }}{{ $texte }}</p>
                         <div
                             data-zone
                             data-unique
@@ -55,7 +55,7 @@
                     };
                 @endphp
                 <div class="grid grid-cols-2 items-center gap-3">
-                    <p class="{{ $classesGauche }}">{{ $texte }}</p>
+                    <p class="{{ $classesGauche }} flex items-center gap-3">{{ \App\Support\Imagier::svg($texte) }}{{ $texte }}</p>
                     <div class="flex flex-wrap items-center gap-2">
                         <p class="etiquette-mobile cursor-default" @if ($etat) data-etat="{{ $etat }}" @endif>
                             {{ $choisie === null ? '…' : $payload['droite'][$choisie] ?? '?' }}

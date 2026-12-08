@@ -1,0 +1,7 @@
+ordre:
+- consigne: 'Le Petit Chaperon rouge : remets l’histoire dans l’ordre.'
+  elements: [Sa mère lui donne un panier pour sa grand-mère., Elle rencontre le loup dans la forêt., Le loup court chez la grand-mère., Le loup se déguise en grand-mère., Le chasseur sauve la grand-mère et la fillette.]
+- consigne: 'Les Trois Petits Cochons : remets l’histoire dans l’ordre.'
+  elements: [Les trois frères quittent leur maison., Le premier construit une maison de paille., Le loup souffle sur la maison de paille., Le loup souffle sur la maison de bois., Il n’arrive pas à détruire la maison de briques.]
+- consigne: 'Une journée d’école : remets les moments dans l’ordre.'
+  elements: [Le réveil sonne., Lou prend son petit déjeuner., Elle marche jusqu’à l’école., La cloche annonce la récréation., Elle rentre à la maison le soir.]

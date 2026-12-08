@@ -1,0 +1,11 @@
+categories:
+- consigne: 'Range chaque événement : certain, possible ou impossible ?'
+  categories:
+    Certain: ['Demain, le soleil se lèvera.', Un dé donne un nombre entre 1 et 6., Après lundi vient mardi.]
+    Possible: [Il pleuvra demain., Le dé tombe sur 6., 'Pile, quand je lance une pièce.', Je tire une bille rouge d’un sac de billes rouges et bleues.]
+    Impossible: [Le dé tombe sur 7., Un chat parle français., Je tire une bille verte d’un sac de billes rouges.]
+bulles:
+- consigne: Un sac contient 5 billes rouges et 1 bille bleue. Touche les phrases vraies.
+  bonnes: [Rouge est plus probable., Bleu est possible., Vert est impossible.]
+  pieges: [Bleu est certain., Rouge est impossible., Les deux ont autant de chances.]
+  explication: 'Il y a beaucoup plus de billes rouges : on a plus de chances de tirer une rouge.'

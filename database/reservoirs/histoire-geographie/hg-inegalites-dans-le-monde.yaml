@@ -1,0 +1,30 @@
+paires:
+- consigne: Retrouve le sens de chaque mot.
+  paires:
+  - - l’eau potable
+    - l’eau qu’on peut boire
+  - - l’espérance de vie
+    - les années qu’on peut espérer vivre
+  - - l’alphabétisation
+    - savoir lire et écrire
+  - - un pays développé
+    - un pays riche et bien équipé
+  - - la scolarisation
+    - aller à l’école
+  - - la malnutrition
+    - ne pas manger assez ou mal
+bulles:
+- consigne: Touche ce qui manque souvent dans les pays les plus pauvres.
+  bonnes:
+  - l’eau potable
+  - des écoles pour tous
+  - des médecins
+  - l’électricité
+  - des routes en bon état
+  pieges:
+  - des montagnes
+  - la pluie
+  - des familles
+  - des fêtes
+  - des enfants
+  explication: Les inégalités, ce sont des différences d’accès à l’eau, à l’école, à la santé ou à l’électricité.

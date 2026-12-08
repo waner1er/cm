@@ -1,0 +1,8 @@
+paires:
+- consigne: Retrouve à quoi sert chaque partie d’un document.
+  paires: [[le titre, dit de quoi parle le texte], [le sommaire, liste les chapitres], [la légende, explique une image], [l’index, liste les mots de A à Z], [la source, dit d’où vient le document], [le schéma, montre en dessin simplifié], [le glossaire, explique les mots difficiles]]
+bulles:
+- consigne: Touche les documents qu’on lit pour s’informer.
+  bonnes: [un article de journal, un dictionnaire, un horaire de bus, une carte routière, une notice]
+  pieges: [un conte de fées, une poésie, une bande dessinée d’aventure]
+  explication: Un document d’information donne des renseignements vrais et utiles.

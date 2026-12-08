@@ -11,4 +11,4 @@ bulles:
     pieges: [violon, guitare, tambour, piano, harpe, xylophone, triangle, maracas]
 lettres:
   - consigne: "Remets les lettres dans l’ordre pour écrire le nom de l’instrument : {indice}"
-    mots: [[violon, on le joue avec un archet], [piano, il a des touches noires et blanches], [flûte, on souffle dedans], [harpe, grande, avec des cordes pincées], [tambour, on le frappe avec des baguettes], [guitare, six cordes pincées], [trompette, un cuivre brillant], [triangle, une percussion en métal]]
+    mots: [[violon, on le joue avec un archet], [piano, il a des touches noires et blanches], [flûte, on souffle dedans], [harpe, grande, avec des cordes pincées], [tambour, on le frappe avec des baguettes], [guitare, six cordes pincées], [trompette, un cuivre brillant], [triangle, une percussion en métal], [cor, un cuivre enroulé en cercle], [tuba, le plus grave des cuivres], [orgue, "il a des tuyaux, à l’église"], [banjo, une guitare ronde du far west], [cymbale, un disque de métal qu’on frappe], [xylophone, des lames de bois qu’on frappe], [accordéon, on l’ouvre et on le ferme], [clarinette, un bois avec une anche]]

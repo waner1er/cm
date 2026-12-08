@@ -1,0 +1,7 @@
+paires:
+- consigne: Retrouve chaque mot du musée et sa définition.
+  paires: [[le cartel, l’étiquette près de l’œuvre], [le titre, le nom de l’œuvre], [l’artiste, celui qui a créé l’œuvre], [la technique, comment elle est faite], [une exposition, des œuvres montrées au public], [le guide, présente les œuvres aux visiteurs]]
+ordre:
+- consigne: Pour présenter une œuvre, remets les étapes dans l’ordre.
+  entier: true
+  elements: [Je dis le titre et l’artiste., Je décris ce que je vois., J’explique la technique., Je dis ce que je ressens.]

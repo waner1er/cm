@@ -247,6 +247,18 @@ describe('lecture_comprehension', function () {
     });
 });
 
+it('ne remet jamais les lettres dans l’ordre du mot, même avec des lettres répétées', function () {
+    foreach (['elle', 'arbre', 'ballon', 'été', 'pomme', 'chat'] as $mot) {
+        $lettres = mb_str_split($mot);
+
+        foreach (['a', 'b', 'c', 'd', 'e', 'f'] as $graine) {
+            $affichees = implode('', array_map(fn (int $index): string => $lettres[$index], Melangeur::ordre(count($lettres), [$mot, $graine], $lettres)));
+
+            expect($affichees)->not->toBe($mot);
+        }
+    }
+});
+
 it('mélange de façon stable, sans jamais rendre l’ordre d’origine', function () {
     foreach (range(2, 8) as $nombre) {
         foreach (['a', 'b', 'c', 'd'] as $graine) {

@@ -1,0 +1,8 @@
+paires:
+- consigne: Retrouve chaque mot du Moyen Âge et sa définition.
+  paires: [[un moine, vit et prie dans une abbaye], [une abbaye, le lieu où vivent les moines], [une cathédrale, la grande église d’un évêque], [un évêque, dirige les prêtres d’une région], [un pèlerinage, un voyage vers un lieu saint], [un vitrail, une fenêtre en verre coloré], [un copiste, recopie les livres à la main]]
+categories:
+- consigne: 'Range chaque élément : art roman ou art gothique ?'
+  categories:
+    Roman: [des murs épais, de petites fenêtres, une église sombre, des arcs en plein cintre]
+    Gothique: [de grands vitraux, des arcs brisés, une église lumineuse, des arcs-boutants]

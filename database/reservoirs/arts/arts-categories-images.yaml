@@ -1,0 +1,5 @@
+categories:
+- consigne: 'Range chaque image : fixe ou animée ?'
+  categories:
+    Image fixe: [une photographie, une affiche, un tableau, une bande dessinée, une carte postale]
+    Image animée: [un film, un dessin animé, un jeu vidéo, un clip musical, une vidéo]

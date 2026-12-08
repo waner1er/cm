@@ -1,0 +1,12 @@
+ordre:
+- consigne: Range du plus léger au plus lourd.
+  debut: le plus léger
+  fin: le plus lourd
+  elements: [une plume, une pomme, une bouteille d’un litre d’eau, un cartable plein, un enfant de 9 ans, une moto]
+- consigne: Range du plus léger au plus lourd.
+  debut: le plus léger
+  fin: le plus lourd
+  elements: [une fourmi, une souris, un chat, un chien de berger, un cheval, un éléphant]
+paires:
+- consigne: Retrouve les masses égales.
+  paires: [[1 kg, 1 000 g], [2 kg, 2 000 g], [1 t, 1 000 kg], [500 g, un demi-kilo], [250 g, un quart de kilo], [3 kg, 3 000 g]]

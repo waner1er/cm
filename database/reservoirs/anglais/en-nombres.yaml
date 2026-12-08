@@ -1,3 +1,5 @@
+langue: en
+ecoute_a_droite: true
 paires:
   - consigne: Memory des nombres — retrouve chaque nombre et son nom en anglais.
     question: Comment dit-on {a} en anglais ?

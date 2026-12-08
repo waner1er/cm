@@ -72,6 +72,17 @@ class RegistreTypes
      */
     private array $instances = [];
 
+    /**
+     * Types « questionnaire » : on lit et on répond. Tous les autres se manipulent (bulles, memory, caisse, cartes…) ;
+     * une séance mélange autant des uns que des autres.
+     */
+    public const QUESTIONNAIRES = ['qcm', 'vrai_faux', 'saisie_courte', 'texte_a_trous', 'lecture_comprehension'];
+
+    public static function estUnQuestionnaire(string $type): bool
+    {
+        return in_array($type, self::QUESTIONNAIRES, true);
+    }
+
     public function __construct()
     {
         foreach (self::TYPES as $classe) {

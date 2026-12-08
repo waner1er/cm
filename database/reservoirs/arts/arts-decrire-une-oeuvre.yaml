@@ -1,0 +1,8 @@
+paires:
+- consigne: Retrouve chaque mot pour décrire une œuvre.
+  paires: [[le premier plan, ce qui est devant], [l’arrière-plan, ce qui est au fond], [un portrait, représente une personne], [un paysage, représente la nature], [une nature morte, des objets immobiles], [le cadrage, ce qu’on voit dans l’image]]
+categories:
+- consigne: 'Range chaque couleur : chaude ou froide ?'
+  categories:
+    Couleur chaude: [rouge, orange, jaune, rose vif]
+    Couleur froide: [bleu, vert d’eau, violet, turquoise]

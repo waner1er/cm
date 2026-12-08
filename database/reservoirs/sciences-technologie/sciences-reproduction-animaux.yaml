@@ -1,0 +1,5 @@
+categories:
+- consigne: 'Range chaque animal : il pond des œufs ou le petit naît du ventre de sa mère ?'
+  categories:
+    Ovipare (pond des œufs): [la poule, la tortue, la grenouille, le saumon, le crocodile]
+    Vivipare (naît du ventre): [la vache, le chien, la baleine, le lapin, l’humain]

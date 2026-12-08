@@ -19,3 +19,13 @@ vrai_faux:
   - ["Les paysans payaient des impôts au seigneur.", vrai, "Ils lui devaient aussi des corvées."]
   - ["Les châteaux forts étaient construits en carton.", faux, "Les premiers étaient en bois, puis en pierre."]
   - ["Au Moyen Âge, tout le monde savait lire.", faux, "Peu de gens savaient lire, surtout des moines et des clercs."]
+ordre:
+  - consigne: 'Frise express : range ces événements du plus ancien au plus récent.'
+    debut: le plus ancien
+    fin: le plus récent
+    elements:
+      - 'Clovis devient roi des Francs (481)'
+      - 'Charlemagne est couronné empereur (800)'
+      - 'Hugues Capet devient roi (987)'
+      - 'Le chantier de Notre-Dame de Paris commence (1163)'
+      - 'Jeanne d’Arc délivre Orléans (1429)'

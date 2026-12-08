@@ -1,0 +1,10 @@
+categories:
+- consigne: 'Range chaque objet : fait une ombre ou laisse passer la lumière ?'
+  categories:
+    Fait une ombre: [un arbre, une main, un livre, un mur, un parapluie]
+    Laisse passer la lumière: [une vitre, un verre d’eau claire, un film transparent, l’air]
+ordre:
+- consigne: Au cours d’une journée, range les ombres d’un arbre de la plus longue à la plus courte.
+  debut: la plus longue
+  fin: la plus courte
+  elements: [au lever du soleil, vers 9 h, vers 11 h, 'vers midi, soleil le plus haut']

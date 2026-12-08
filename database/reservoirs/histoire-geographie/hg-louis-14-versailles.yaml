@@ -14,3 +14,23 @@ paires:
       - [Charlemagne, couronné empereur en l’an 800]
       - [Louis XVI, le dernier roi avant la Révolution]
       - [Saint Louis, la croisade et la justice sous un chêne]
+ordre:
+  - consigne: 'Frise express : range ces périodes de la plus ancienne à la plus récente.'
+    debut: la plus ancienne
+    fin: la plus récente
+    elements:
+      - 'la Préhistoire'
+      - 'l’Antiquité'
+      - 'le Moyen Âge'
+      - 'les Temps modernes'
+      - 'l’époque contemporaine'
+  - consigne: 'Frise express : range ces rois du plus ancien au plus récent.'
+    debut: le plus ancien
+    fin: le plus récent
+    elements:
+      - 'Charlemagne'
+      - 'Saint Louis'
+      - 'François Ier'
+      - 'Henri IV'
+      - 'Louis XIV'
+      - 'Louis XVI'

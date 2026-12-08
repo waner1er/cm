@@ -1,0 +1,13 @@
+paires:
+- consigne: Retrouve chaque pronom et son possessif.
+  paires: [[I, my], [you, your], [he, his], [she, her], [we, our], [they, their], [it, its]]
+ordre:
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [My, sister, is, ten.]
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [His, dog, is, very, big.]
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [Their, house, is, blue.]

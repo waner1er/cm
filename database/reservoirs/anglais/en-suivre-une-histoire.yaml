@@ -1,0 +1,38 @@
+langue: en
+ordre:
+- consigne: Remets l’histoire dans l’ordre.
+  debut: début
+  fin: fin
+  elements:
+  - Once upon a time, there was a little cat.
+  - One day, the cat got lost in the forest.
+  - Then it met a friendly owl.
+  - The owl showed the cat the way home.
+  - In the end, the cat was happy.
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements:
+  - The
+  - dragon
+  - is
+  - very
+  - big.
+paires:
+- consigne: Retrouve chaque mot d’histoire en anglais.
+  paires:
+  - - once upon a time
+    - il était une fois
+  - - one day
+    - un jour
+  - - then
+    - ensuite
+  - - suddenly
+    - soudain
+  - - in the end
+    - à la fin
+  - - a king
+    - un roi
+  - - a witch
+    - une sorcière
+  - - a castle
+    - un château

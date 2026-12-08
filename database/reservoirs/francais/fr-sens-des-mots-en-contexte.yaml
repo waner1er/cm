@@ -1,0 +1,5 @@
+paires:
+- consigne: Retrouve le sens de chaque préfixe ou suffixe.
+  paires: [[re-, de nouveau], ['in-, im-', le contraire], [dé-, 'défaire, enlever'], [pré-, avant], [-eur, celui qui fait], [-able, qu’on peut], [-ette, petit], [-ment, de cette manière]]
+- consigne: Retrouve le sens de chaque mot construit.
+  paires: [[relire, lire de nouveau], [impossible, pas possible], [démonter, défaire le montage], [un nageur, celui qui nage], [lavable, qu’on peut laver], [une maisonnette, une petite maison], [lentement, de manière lente]]

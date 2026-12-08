@@ -1,0 +1,17 @@
+ordre:
+  - consigne: Range du plus petit au plus grand.
+    debut: le plus petit
+    fin: le plus grand
+    elements: [5/100, 2/10, 45/100, 6/10, 9/10, '1']
+  - consigne: Range du plus petit au plus grand.
+    debut: le plus petit
+    fin: le plus grand
+    elements: ['0,07', 1/10, '0,25', 4/10, '0,5', 75/100]
+bulles:
+  - consigne: Touche les nombres plus grands que 1/2.
+    bonnes: [6/10, '0,75', 9/10, 55/100, '0,8', 7/10]
+    pieges: [4/10, '0,25', 3/10, 45/100, '0,05', 1/10]
+    explication: 1/2 = 5/10 = 50/100 = 0,5. Les nombres plus grands ont plus de 5 dixièmes.
+paires:
+  - consigne: Retrouve les nombres égaux.
+    paires: [[1/10, '0,1'], [5/10, 1/2], [25/100, 1/4], [7/10, 70/100], [3/100, '0,03'], [75/100, 3/4]]

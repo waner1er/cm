@@ -1,0 +1,25 @@
+categories:
+- consigne: 'Range chaque mot : déterminant, nom ou adjectif ?'
+  categories:
+    Déterminant: [le, une, ces, mon, leurs, cette, trois]
+    Nom: [maison, renard, forêt, cahier, nuage, voisine, chemin]
+    Adjectif: [rapide, joyeux, immense, fragile, gourmande, silencieux, brillant]
+bulles:
+- consigne: Dans « Le petit chien noir de mon voisin aboie », touche le nom noyau du groupe nominal.
+  bonnes: [chien]
+  pieges: [petit, noir, voisin, aboie]
+  explication: 'Le groupe nominal parle d’un chien : « chien » est le nom noyau, les autres mots le précisent.'
+- consigne: Touche les groupes nominaux.
+  bonnes: [une belle journée, ce vieux château, mes amis, la tour Eiffel, un gâteau au chocolat]
+  pieges: [il court, très vite, nous partons, sous la table de]
+  explication: Un groupe nominal est construit autour d’un nom, souvent avec un déterminant.
+ordre:
+- consigne: Remets les mots dans l’ordre pour écrire le groupe nominal.
+  entier: true
+  elements: [un, grand, bateau, à, voiles]
+- consigne: Remets les mots dans l’ordre pour écrire le groupe nominal.
+  entier: true
+  elements: [la, petite, maison, au, toit, rouge]
+- consigne: Remets les mots dans l’ordre pour écrire le groupe nominal.
+  entier: true
+  elements: [ces, deux, chats, très, gourmands]

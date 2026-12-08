@@ -10,6 +10,7 @@ use App\Exercises\Generators\Generateur;
  * - de générateurs (`generateurs`) ;
  * - ou d'une section des réservoirs relus (`section` + `notions`) ;
  * - ou des exercices rédigés et validés d'un type (`type` + `notions`).
+ * `scene` impose sa scène animée aux manches qui s'y prêtent (voir `Scenes`).
  */
 final readonly class Jeu
 {
@@ -30,6 +31,7 @@ final readonly class Jeu
         public ?string $section = null,
         public array $notions = [],
         public ?string $type = null,
+        public ?string $scene = null,
     ) {}
 
     public function chrono(int $niveau): ?int

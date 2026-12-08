@@ -41,6 +41,14 @@ function verifierReponse(ExerciceGenere $exercice): void
         default => null,
     };
 
+    if ($exercice->type === 'vrai_faux' && preg_match('/^(.+) est (le double|la moitié) de (.+)\.$/u', $payload['affirmation'], $morceaux) === 1) {
+        $juste = $morceaux[2] === 'le double' ? 2 * evaluer($morceaux[3]) : evaluer($morceaux[3]) / 2;
+
+        expect($exercice->solution['valeur'])->toBe(abs(evaluer($morceaux[1]) - $juste) < 1e-9);
+
+        return;
+    }
+
     if (! in_array($exercice->type, ['qcm', 'saisie_courte', 'conjugaison_tableau', 'calcul_pose', 'texte_a_trous'], true)) {
         return;
     }
@@ -83,7 +91,11 @@ function verifierReponse(ExerciceGenere $exercice): void
 
     if (preg_match('/^Trouve le nombre manquant : (.+) = (.+)$/u', $question, $morceaux) === 1) {
         expect(evaluer(str_replace('…', $attendue, $morceaux[1])))->toEqualWithDelta(evaluer($morceaux[2]), 1e-9);
-    } elseif (preg_match('/^Sans poser l\'opération, quel nombre est le plus proche de (.+) \?$/u', $question, $morceaux) === 1) {
+    } elseif (preg_match('/^(.+) \+ \? = (.+)$/u', $question, $morceaux) === 1) {
+        expect(evaluer($attendue))->toEqualWithDelta(evaluer($morceaux[2]) - evaluer($morceaux[1]), 1e-9);
+    } elseif (preg_match('/^(.+) = \?$/u', $question, $morceaux) === 1) {
+        expect(evaluer($attendue))->toEqualWithDelta(evaluer($morceaux[1]), 1e-9);
+    } elseif (preg_match('/^(?:Sans poser l\'opération, quel nombre est le plus proche|Le plus proche) de (.+) \?$/u', $question, $morceaux) === 1) {
         $exact = evaluer($morceaux[1]);
         $ecarts = array_map(fn (string $choix): float => abs(evaluer($choix) - $exact), $payload['choix']);
         expect(abs(evaluer($attendue) - $exact))->toBe(min($ecarts));
@@ -122,6 +134,27 @@ it('tire des exercices valides dans chaque réservoir relu', function (string $n
     }
 })->with(fn (): array => array_map(fn (string $fichier): string => basename($fichier, '.yaml'), glob(dirname(__DIR__, 3).'/database/reservoirs/*/*.yaml')));
 
+it('tire des exercices valides dans chaque section de chaque réservoir', function (string $notion) {
+    $reservoir = app(RegistreGenerateurs::class)->reservoir($notion);
+    $types = app(RegistreTypes::class);
+
+    foreach (['bulles', 'paires', 'lettres', 'vrai_faux', 'ordre', 'categories', 'ecoute'] as $section) {
+        $seul = $reservoir->seulement($section);
+
+        foreach ($seul ? [1, 2, 3] : [] as $difficulte) {
+            foreach (range(1, 6) as $tour) {
+                $exercice = $seul->generer($difficulte, new Randomizer(new Mt19937($tour * 10 + $difficulte)));
+
+                expect($types->valider($exercice->type, $exercice->payload, $exercice->solution))->toBe([], "{$notion}, section {$section}");
+
+                if (isset($exercice->solution['ordre'])) {
+                    expect($exercice->solution['ordre'])->toBe(array_keys($exercice->payload['elements']), "{$notion} : la liste est enregistrée dans le bon ordre, l'affichage la mélange");
+                }
+            }
+        }
+    }
+})->with(fn (): array => array_map(fn (string $fichier): string => basename($fichier, '.yaml'), glob(dirname(__DIR__, 3).'/database/reservoirs/*/*.yaml')));
+
 it('n’écrit dans les réservoirs que des notions du référentiel et des cartes sans doublon', function () {
     $slugs = collect(glob(database_path('programme/*.yaml')))
         ->flatMap(fn (string $fichier): array => preg_match_all('/slug:\s*(\S+)/', file_get_contents($fichier), $morceaux) ? $morceaux[1] : []);
@@ -136,6 +169,16 @@ it('n’écrit dans les réservoirs que des notions du référentiel et des cart
 
         foreach ($generateur->reservoir()['bulles'] ?? [] as $liste) {
             expect(array_intersect($liste['bonnes'], $liste['pieges']))->toBeEmpty("Bulle à la fois bonne et piège dans {$generateur->notion()}");
+        }
+
+        foreach ($generateur->reservoir()['ordre'] ?? [] as $liste) {
+            $elements = array_map(strval(...), $liste['elements']);
+            expect($elements)->toBe(array_values(array_unique($elements)), "Élément en double à ranger dans {$generateur->notion()}");
+        }
+
+        foreach ($generateur->reservoir()['categories'] ?? [] as $liste) {
+            $elements = array_map(strval(...), array_merge(...array_values($liste['categories'])));
+            expect($elements)->toBe(array_values(array_unique($elements)), "Élément dans deux catégories dans {$generateur->notion()}");
         }
     }
 });
@@ -160,8 +203,8 @@ it('enregistre les exercices générés comme validés et réutilise un tirage d
 });
 
 it('refuse de tirer pour une notion sans générateur', function () {
-    $this->generateurs->tirer('fr-poesie', 3);
-})->throws(LogicException::class, 'Aucun générateur pour la notion fr-poesie.');
+    $this->generateurs->tirer('arts-musee-patrimoine', 3);
+})->throws(LogicException::class, 'Aucun générateur pour la notion arts-musee-patrimoine.');
 
 it('affiche des exemples d’un générateur sans rien enregistrer', function () {
     $this->artisan('exercices:generer', ['notion' => 'maths-division-euclidienne', '--nombre' => 2])
@@ -179,7 +222,7 @@ it('affiche les exemples d’opérations posées', function () {
 });
 
 it('refuse d’afficher des exemples pour une notion sans générateur', function () {
-    $this->artisan('exercices:generer', ['notion' => 'fr-poesie'])
+    $this->artisan('exercices:generer', ['notion' => 'arts-musee-patrimoine'])
         ->expectsOutputToContain('Aucun générateur')
         ->assertFailed();
 });

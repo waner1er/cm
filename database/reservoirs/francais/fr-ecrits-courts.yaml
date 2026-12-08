@@ -1,0 +1,16 @@
+bulles:
+- consigne: Touche les mots bien écrits.
+  bonnes: [toujours, beaucoup, aujourd’hui, maintenant, parce que]
+  pieges: [toujour, baucoup, aujourdhui, maintenan, parsque]
+  explication: Ces mots invariables sont à connaître par cœur.
+- consigne: Touche les phrases sans erreur.
+  bonnes: [Ils sont allés au cinéma., Elle a mangé une pomme., On a joué dehors., Tu es en retard.]
+  pieges: [Ils sont allé au cinéma., Elle à mangé une pomme., On à joué dehors., Tu est en retard.]
+  explication: « a » sans accent remplace « avait » ; « à » est une préposition.
+ordre:
+- consigne: Remets les mots dans l’ordre pour écrire la phrase.
+  entier: true
+  elements: [Pendant, la, 'nuit,', il, a, beaucoup, neigé.]
+- consigne: Remets les mots dans l’ordre pour écrire la phrase.
+  entier: true
+  elements: [Mon, frère, range, toujours, ses, jouets.]

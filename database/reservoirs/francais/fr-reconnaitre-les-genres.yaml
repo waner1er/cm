@@ -1,0 +1,6 @@
+categories:
+- consigne: 'Range chaque indice : récit, poème ou théâtre ?'
+  categories:
+    Récit: [un narrateur raconte, des chapitres, des paragraphes]
+    Poème: [des vers, des strophes, des rimes]
+    Théâtre: [des répliques, des didascalies, des scènes et des actes]

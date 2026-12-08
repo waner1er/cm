@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Exercises\RegistreGenerateurs;
+use App\Exercises\RegistreTypes;
 use App\Jeux\Catalogue;
 use App\Jeux\Jeu;
 use App\Jeux\Palmares;
@@ -156,39 +157,64 @@ class PracticeSession extends Model
     }
 
     /**
-     * Ids d'exercices validés d'une notion, au hasard, en commençant par ceux de la difficulté visée.
-     * Une notion qui a un générateur procédural prend au plus la moitié de ses exercices rédigés,
-     * et le générateur complète à la difficulté visée.
+     * Ids d'exercices validés d'une notion pour une séance : autant de jeux à manipuler que de questionnaires
+     * (voir `RegistreTypes::QUESTIONNAIRES`), en mêlant exercices rédigés (d'abord ceux de la difficulté visée)
+     * et tirages des générateurs de la notion. Un réservoir relu fournit en plus des bulles, des memory et des
+     * lettres en vrac, des listes à ranger ou à trier, des mots à écouter. Si un côté manque, l'autre complète la séance.
      *
      * @return Collection<int, int>
      */
     public static function tirerExercices(Notion $notion, int $nombre, int $difficulte): Collection
     {
-        $generateurs = app(RegistreGenerateurs::class);
-        $avecGenerateur = $generateurs->pour($notion->slug) !== null;
+        $registre = app(RegistreGenerateurs::class);
 
-        $rediges = fn (int $limite, Collection $exclus): Collection => $notion->exercises()->valides()->rediges()
-            ->whereNotIn('id', $exclus)
+        $rediges = $notion->exercises()->valides()->rediges()
             // Écart sans soustraction : `difficulte` est non signée sous MySQL (difficulte - 2 y déborde).
             ->orderByRaw('case when difficulte >= ? then difficulte - ? else ? - difficulte end', [$difficulte, $difficulte, $difficulte])
             ->inRandomOrder()
-            ->limit($limite)
-            ->pluck('id');
+            ->limit($nombre * 3)
+            ->get(['id', 'type']);
 
-        $exercices = $rediges($avecGenerateur ? intdiv($nombre, 2) : $nombre, collect());
+        $generes = collect();
 
-        if ($avecGenerateur) {
-            $exercices = $exercices->merge(
-                $generateurs->generer($notion, $nombre - $exercices->count(), difficulte: $difficulte)->modelKeys(),
-            );
-
-            // Un petit réservoir peut manquer de tirages différents : les exercices rédigés complètent la séance.
-            if ($exercices->count() < $nombre) {
-                $exercices = $exercices->merge($rediges($nombre - $exercices->count(), $exercices));
-            }
+        if ($registre->generateurs($notion->slug) !== []) {
+            // Le double du nécessaire : une notion peut avoir plusieurs générateurs de questionnaires pour un seul de jeux.
+            $generes = $registre->generer($notion, $nombre * 2, difficulte: $difficulte)->toBase();
+            $jeux = array_values(array_filter(array_map(
+                fn (string $section) => $registre->reservoir($notion->slug)?->seulement($section),
+                ['bulles', 'paires', 'lettres', 'ordre', 'categories', 'ecoute'],
+            )));
+            $generes = $generes->merge($registre->genererAvec($jeux, intdiv($nombre + 1, 2), $difficulte)->all())->unique('id');
         }
 
-        return $exercices->shuffle()->values();
+        [$jeuxRediges, $questionsRedigees] = $rediges->toBase()->partition(fn (Exercise $exercice): bool => ! RegistreTypes::estUnQuestionnaire($exercice->type));
+        [$jeuxGeneres, $questionsGenerees] = $generes->partition(fn (Exercise $exercice): bool => ! RegistreTypes::estUnQuestionnaire($exercice->type));
+
+        $jeux = self::alterner($jeuxGeneres->shuffle(), $jeuxRediges);
+        $questions = self::alterner($questionsGenerees->shuffle(), $questionsRedigees);
+
+        $choisis = $jeux->take(intdiv($nombre + 1, 2));
+        $choisis = $choisis->merge($questions->take($nombre - $choisis->count()));
+        $choisis = $choisis->merge($jeux->concat($questions)->diff($choisis)->take($nombre - $choisis->count()));
+
+        return $choisis->pluck('id')->shuffle()->values();
+    }
+
+    /**
+     * Un exercice de chaque liste à tour de rôle (tirage puis rédigé…), puis le reste de la plus longue.
+     *
+     * @param  Collection<int, Exercise>  $premiers
+     * @param  Collection<int, Exercise>  $seconds
+     * @return Collection<int, Exercise>
+     */
+    private static function alterner(Collection $premiers, Collection $seconds): Collection
+    {
+        $premiers = $premiers->values();
+        $seconds = $seconds->values();
+
+        return collect(range(0, max($premiers->count(), $seconds->count()) - 1))
+            ->flatMap(fn (int $rang): array => array_filter([$premiers->get($rang), $seconds->get($rang)]))
+            ->values();
     }
 
     /**

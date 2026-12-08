@@ -1,0 +1,13 @@
+bulles:
+- consigne: Touche les phrases où « feuille » veut dire une feuille de papier.
+  bonnes: [Écris sur la feuille., Prends une feuille blanche., Plie ta feuille en deux.]
+  pieges: [La feuille tombe de l’arbre., Le chêne perd ses feuilles., Une feuille verte pousse.]
+  explication: 'Un mot peut avoir plusieurs sens : on le comprend grâce à la phrase.'
+- consigne: Touche les phrases où « souris » est un animal.
+  bonnes: [Le chat chasse la souris., La souris grignote le fromage., Une souris court au grenier.]
+  pieges: [Clique avec la souris., Branche la souris., La souris de l’ordinateur.]
+  explication: Ici, c’est le reste de la phrase qui dit de quelle souris on parle.
+- consigne: Touche les phrases où « glace » veut dire un dessert.
+  bonnes: [Je mange une glace., Une glace à la fraise., Sa glace fond au soleil.]
+  pieges: [Il se regarde dans la glace., La glace couvre le lac., On patine sur la glace.]
+  explication: « glace » peut être un dessert, un miroir ou de l’eau gelée.

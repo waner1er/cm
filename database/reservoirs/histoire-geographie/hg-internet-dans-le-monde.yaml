@@ -1,0 +1,10 @@
+categories:
+- consigne: 'Range chaque usage d’Internet : communiquer ou s’informer ?'
+  categories:
+    Communiquer: [envoyer un courriel, faire un appel vidéo, écrire sur un forum, envoyer un message]
+    S’informer: [lire un journal en ligne, chercher la météo, consulter une encyclopédie, regarder un horaire de train]
+bulles:
+- consigne: Touche ce qui permet à Internet de fonctionner dans le monde.
+  bonnes: [des câbles sous les océans, des satellites, des antennes relais, des centres de données]
+  pieges: [des pigeons voyageurs, des lettres postales, des fusées de feu d’artifice]
+  explication: Internet relie des ordinateurs par des câbles (même sous les mers), des antennes et des satellites.

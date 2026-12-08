@@ -1,0 +1,14 @@
+categories:
+- consigne: 'Range chaque mot : conjonction de coordination ou adverbe ?'
+  categories:
+    Conjonction de coordination: [mais, ou, et, donc, or, ni, car]
+    Adverbe: [vite, souvent, demain, très, lentement, hier, toujours, bien]
+bulles:
+- consigne: Touche les conjonctions de coordination (mais, ou, et, donc, or, ni, car).
+  bonnes: [mais, ou, et, donc, car]
+  pieges: [avec, puis, très, dans, quand]
+  explication: 'Pour s’en souvenir : « Mais où est donc Ornicar ? »'
+- consigne: Touche les adverbes.
+  bonnes: [gentiment, souvent, ici, beaucoup, jamais]
+  pieges: [gentil, maison, chanter, le, rouge]
+  explication: Un adverbe est un mot invariable qui précise un verbe, un adjectif ou un autre adverbe.

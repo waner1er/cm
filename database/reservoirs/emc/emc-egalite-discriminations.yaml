@@ -3,3 +3,11 @@ vrai_faux:
   - ["Il existe des métiers interdits aux filles.", faux, "Tous les métiers sont ouverts aux filles comme aux garçons."]
   - ["Refuser quelqu’un à cause de sa couleur de peau est une discrimination.", vrai, "C’est interdit par la loi."]
   - ["Un enfant handicapé a le droit d’aller à l’école.", vrai, "L’école doit l’accueillir et l’aider."]
+bulles:
+- consigne: Touche les situations de discrimination.
+  bonnes: [refuser un enfant à cause de sa couleur, moins payer une femme, se moquer d’un accent, refuser un logement pour un handicap]
+  pieges: [choisir son équipe au hasard, donner la parole à chacun, adapter un jeu pour qu’un ami joue]
+  explication: Discriminer, c’est traiter quelqu’un moins bien à cause de ce qu’il est. La loi l’interdit.
+paires:
+- consigne: Retrouve le sens de chaque mot.
+  paires: [[l’égalité, les mêmes droits pour tous], [une discrimination, traiter injustement], [un préjugé, une idée toute faite], [un stéréotype, une image figée d’un groupe], [la mixité, filles et garçons ensemble]]

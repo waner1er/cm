@@ -1,0 +1,6 @@
+categories:
+- consigne: Range chaque animal selon ce qui couvre son corps.
+  categories:
+    Des plumes: [le merle, le pingouin, la poule, l’autruche]
+    Des poils: [le chat, la chauve-souris, l’ours, le lapin]
+    Des écailles: [la truite, le lézard, la couleuvre, le requin]

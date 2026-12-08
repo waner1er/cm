@@ -1,0 +1,19 @@
+bulles:
+- consigne: Touche vite les vrais mots.
+  bonnes: [maison, jardin, voiture, chocolat, fenêtre, papillon]
+  pieges: [moison, jardan, vouture, chacolat, fenêtte, pabillon]
+  explication: Lire vite, c’est reconnaître les mots d’un coup d’œil, sans se tromper de lettre.
+- consigne: Touche vite les vrais mots.
+  bonnes: [cartable, princesse, montagne, crocodile, trompette, escalier]
+  pieges: [cratable, printesse, montange, crododile, trompète, escalié]
+  explication: 'Regarde bien l’ordre des lettres : une seule lettre change tout.'
+ordre:
+- consigne: Remets les mots dans l’ordre pour lire la phrase.
+  entier: true
+  elements: [Le, petit, prince, regarde, les, étoiles.]
+- consigne: Remets les mots dans l’ordre pour lire la phrase.
+  entier: true
+  elements: [La, sorcière, mélange, une, potion, magique.]
+- consigne: Remets les mots dans l’ordre pour lire la phrase.
+  entier: true
+  elements: [Au, 'zoo,', les, girafes, mangent, des, feuilles.]

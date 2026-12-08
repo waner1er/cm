@@ -48,6 +48,7 @@
                     @disabled(! $saisie)
                     @checked($choisie)
                 >
+                {{ \App\Support\Imagier::svg($payload['bulles'][$index]) }}
                 <span>{{ $payload['bulles'][$index] }}</span>
                 <x-enfant.etat :etat="$etat" />
             </label>

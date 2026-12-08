@@ -1,0 +1,16 @@
+bulles:
+- consigne: Touche les mots qui riment avec « château ».
+  bonnes: [bateau, gâteau, chapeau, oiseau, manteau]
+  pieges: [chaton, maison, bâton, chanter]
+  explication: 'Deux mots riment quand ils finissent par le même son : « -eau ».'
+- consigne: Touche les mots qui riment avec « soleil ».
+  bonnes: [merveille, abeille, oreille, réveil, pareil]
+  pieges: [solide, salade, sorcière, soirée]
+  explication: Ils finissent tous par le son « -eil ».
+- consigne: Touche les mots qui riment avec « nuage ».
+  bonnes: [plage, voyage, page, sage, image]
+  pieges: [neige, nuit, rouge, nageur]
+  explication: Ils finissent tous par le son « -age ».
+paires:
+- consigne: Retrouve le sens de chaque mot de la poésie.
+  paires: [[un vers, une ligne du poème], [une strophe, un paragraphe du poème], [une rime, un même son en fin de vers], [un poète, celui qui écrit des poèmes], [un recueil, un livre de poèmes]]

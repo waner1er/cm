@@ -1,0 +1,12 @@
+ordre:
+- consigne: Remets les étapes d’un récit dans l’ordre.
+  entier: true
+  elements: [La situation initiale, L’élément perturbateur, Les péripéties, Le dénouement, La situation finale]
+- consigne: Remets les étapes du conte dans l’ordre.
+  entier: true
+  elements: [Il était une fois une princesse endormie., Un prince traverse la forêt d’épines., Il trouve le château., Il réveille la princesse., Ils vécurent heureux.]
+categories:
+- consigne: 'Range chaque mot : début ou fin de conte ?'
+  categories:
+    Début de conte: [Il était une fois, Un jour, Autrefois, Dans un pays lointain]
+    Fin de conte: [Ils vécurent heureux, Et depuis ce jour, Ainsi finit l’histoire, Ils eurent beaucoup d’enfants]

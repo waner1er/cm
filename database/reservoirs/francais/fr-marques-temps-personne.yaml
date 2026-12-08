@@ -1,0 +1,11 @@
+categories:
+- consigne: Range chaque verbe selon son temps.
+  categories:
+    Présent: [nous chantons, tu finis, elles jouent, je prends]
+    Imparfait: [nous chantions, tu finissais, elles jouaient, je prenais]
+    Futur: [nous chanterons, tu finiras, elles joueront, je prendrai]
+bulles:
+- consigne: Touche les verbes qui ont la marque de l’imparfait (-ai-, -i-).
+  bonnes: [je jouais, nous lisions, il courait, vous disiez]
+  pieges: [je jouerai, nous lisons, il court, vous dites]
+  explication: À l’imparfait, on entend « ai » ou « i » entre le radical et la terminaison.

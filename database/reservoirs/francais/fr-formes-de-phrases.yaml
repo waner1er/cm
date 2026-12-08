@@ -1,0 +1,14 @@
+categories:
+- consigne: 'Range chaque phrase : affirmative ou négative ?'
+  categories:
+    Affirmative: [Je mange des légumes., Il fait beau., Nous partons tôt., Elle aime lire.]
+    Négative: [Je ne mange pas de légumes., Il ne fait jamais beau., Nous ne partons plus., Elle n’aime rien.]
+bulles:
+- consigne: Touche les phrases exclamatives.
+  bonnes: [Quelle belle surprise !, Comme il est grand !, Bravo !, Que c’est drôle !]
+  pieges: ['Où vas-tu ?', Il pleut., Ferme la porte., 'Viens-tu demain ?']
+  explication: Une phrase exclamative exprime une émotion et se termine par « ! ».
+- consigne: Touche les mots qui servent à écrire une phrase négative.
+  bonnes: [ne… pas, ne… jamais, ne… plus, ne… rien, ne… personne]
+  pieges: [très, souvent, toujours, encore]
+  explication: 'La négation a deux morceaux : « ne » (ou « n’ ») et pas, jamais, plus, rien, personne.'

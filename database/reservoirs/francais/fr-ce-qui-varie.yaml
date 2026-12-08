@@ -1,0 +1,9 @@
+categories:
+- consigne: 'Range chaque groupe nominal : singulier ou pluriel ?'
+  categories:
+    Singulier: [une souris, le hibou, ce cheval, mon genou, la voix, un bijou]
+    Pluriel: [des souris, les hiboux, ces chevaux, mes genoux, les voix, des bijoux]
+- consigne: 'Range chaque nom : masculin ou féminin ?'
+  categories:
+    Masculin: [un arbre, le soleil, un éléphant, le lycée, un orage, le musée]
+    Féminin: [une étoile, la lune, une fourmi, la mer, une idée, la clé]

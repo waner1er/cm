@@ -1,5 +1,6 @@
 <?php
 
+use App\Exercises\RegistreTypes;
 use App\Exercises\SourceExercice;
 use App\Exercises\StatutExercice;
 use App\Models\Child;
@@ -60,7 +61,7 @@ it('propose de s’entraîner sur une notion de calcul qui a un générateur, m�
         ->assertSee('Exercices à volonté');
 });
 
-it('complète par le générateur une séance qui prend au plus la moitié d’exercices rédigés', function () {
+it('mélange dans une séance autant de jeux que de questionnaires, rédigés et générés', function () {
     $calcul = Notion::factory()->for($this->notion->domain)->create(['slug' => 'maths-faits-numeriques']);
     $rediges = Exercise::factory()->for($calcul)->count(8)->create();
 
@@ -71,8 +72,9 @@ it('complète par le générateur une séance qui prend au plus la moitié d’e
     $exercices = Exercise::query()->findMany(PracticeSession::sole()->exercices);
 
     expect($exercices)->toHaveCount(PracticeSession::TAILLE)
-        ->and($exercices->whereIn('id', $rediges->modelKeys()))->toHaveCount(5)
-        ->and($exercices->where('source', SourceExercice::Generateur)->where('statut', StatutExercice::Valide))->toHaveCount(5);
+        ->and($exercices->reject(fn (Exercise $exercice): bool => RegistreTypes::estUnQuestionnaire($exercice->type)))->toHaveCount(5)
+        ->and($exercices->whereIn('id', $rediges->modelKeys())->count())->toBeBetween(1, 5)
+        ->and($exercices->where('source', SourceExercice::Generateur)->where('statut', StatutExercice::Valide)->count())->toBeGreaterThanOrEqual(5);
 });
 
 it('déroule une séance complète jusqu’au bilan', function () {

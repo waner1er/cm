@@ -1,0 +1,4 @@
+langue: en
+paires:
+- consigne: Retrouve chaque mot de position en anglais.
+  paires: [[in, dans], ['on', sur], [under, sous], [behind, derrière], [next to, à côté de], [in front of, devant], [between, entre]]

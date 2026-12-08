@@ -1,0 +1,9 @@
+bulles:
+- consigne: Touche les phrases qui ont une erreur.
+  bonnes: [Les chien aboient., Nous somme en retard., Elle sont parties., Il mange des pomme.]
+  pieges: [Les chiens aboient., Nous sommes en retard., Elles sont parties., Il mange des pommes.]
+  explication: 'En relisant, vérifie les accords : pluriel des noms et accord sujet-verbe.'
+- consigne: Touche les mots qui évitent de répéter « le chat ».
+  bonnes: [il, l’animal, le félin, le matou, ce petit chat]
+  pieges: [elle, les chats, le chien, nous]
+  explication: Pour ne pas répéter un nom, on utilise un pronom ou un autre nom qui désigne la même chose.

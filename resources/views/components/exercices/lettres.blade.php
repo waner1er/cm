@@ -7,7 +7,7 @@
 @php
     use App\Exercises\Melangeur;
 
-    $lettres = array_map(fn (int $i): string => $payload['lettres'][$i], Melangeur::ordre(count($payload['lettres']), $payload));
+    $lettres = array_map(fn (int $i): string => $payload['lettres'][$i], Melangeur::ordre(count($payload['lettres']), $payload, $payload['lettres']));
     $saisie = $modele !== null && $solution === null;
     $ecrit = $modele === null ? ($solution['mot'] ?? '') : (string) ($reponse['mot'] ?? '');
     $juste = $solution !== null && mb_strtolower($ecrit) === mb_strtolower($solution['mot']);

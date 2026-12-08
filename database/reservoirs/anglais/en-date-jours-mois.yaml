@@ -1,3 +1,5 @@
+langue: en
+ecoute_a_droite: true
 paires:
   - consigne: Memory des jours — retrouve chaque jour et sa traduction.
     question: Comment dit-on « {a} » en anglais ?

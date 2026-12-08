@@ -1,0 +1,30 @@
+bulles:
+- consigne: Dans « Léa écrit une lettre à sa grand-mère », touche le COD.
+  bonnes: [une lettre]
+  pieges: [Léa, écrit, à sa grand-mère]
+  explication: 'Léa écrit quoi ? Une lettre : c’est le COD. « à sa grand-mère » est le COI.'
+- consigne: Dans « Le facteur parle à mon père », touche le COI.
+  bonnes: [à mon père]
+  pieges: [Le facteur, parle]
+  explication: 'Le facteur parle à qui ? À mon père : c’est un COI, il commence par « à ».'
+- consigne: Dans « Tom mange une pomme rouge », touche le COD.
+  bonnes: [une pomme rouge]
+  pieges: [Tom, mange]
+  explication: 'Tom mange quoi ? Une pomme rouge : c’est le COD.'
+- consigne: Dans « Les élèves pensent à leurs vacances », touche le COI.
+  bonnes: [à leurs vacances]
+  pieges: [Les élèves, pensent]
+  explication: 'Les élèves pensent à quoi ? À leurs vacances : c’est le COI.'
+- consigne: Dans « Nina prête son vélo à son frère », touche le COD.
+  bonnes: [son vélo]
+  pieges: [Nina, prête, à son frère]
+  explication: 'Nina prête quoi ? Son vélo : COD. À qui ? À son frère : COI.'
+- consigne: Dans « Mon oncle se souvient de son enfance », touche le COI.
+  bonnes: [de son enfance]
+  pieges: [Mon oncle, se souvient]
+  explication: 'Il se souvient de quoi ? De son enfance : c’est un COI, il commence par « de ».'
+categories:
+- consigne: 'Range chaque complément : COD ou COI ?'
+  categories:
+    COD (sans préposition): [regarder un film, lire un livre, ouvrir la porte, chercher ses clés, aimer les fraises]
+    COI (avec à ou de): [parler à son ami, penser à ses vacances, rêver de la mer, obéir à ses parents, se servir d’une règle]

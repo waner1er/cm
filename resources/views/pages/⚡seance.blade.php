@@ -3,6 +3,7 @@
 use App\Exercises\Contracts\ExerciseType;
 use App\Exercises\RegistreTypes;
 use App\Exercises\Types\DessinLibre;
+use App\Jeux\Scenes;
 use App\Models\Drawing;
 use App\Models\Exercise;
 use App\Models\PracticeSession;
@@ -77,6 +78,15 @@ new class extends Component
     public function type(): ExerciseType
     {
         return app(RegistreTypes::class)->get($this->exercice->type);
+    }
+
+    /**
+     * Scène animée de l'exercice (fusée, voilier, paniers, météores…), ou null pour l'affichage ordinaire.
+     */
+    #[Computed]
+    public function scene(): ?string
+    {
+        return Scenes::pour($this->exercice, $this->seance->jeuDuCatalogue(), $this->seance->id);
     }
 
     /**
@@ -200,7 +210,7 @@ new class extends Component
         $this->correction = null;
         $this->indiceAffiche = false;
         $this->debutQuestion = now()->getTimestampMs();
-        unset($this->exercice, $this->type);
+        unset($this->exercice, $this->type, $this->scene);
     }
 
     public function render(): mixed
@@ -251,13 +261,24 @@ new class extends Component
 
     <form wire:submit="{{ $correction ? 'suivant' : 'valider' }}" wire:key="exercice-{{ $position }}" class="flex flex-col gap-6">
         <div class="cadre flex flex-col gap-6 p-5 md:p-8">
-            <x-dynamic-component
-                :component="$this->type->component()"
-                :payload="$this->exercice->payload"
-                modele="reponse"
-                :solution="$correction ? $this->exercice->solution : null"
-                :reponse="$reponse"
-            />
+            @if ($this->scene)
+                <x-dynamic-component
+                    :component="'scenes.'.$this->scene"
+                    :payload="$this->exercice->payload"
+                    modele="reponse"
+                    :solution="$correction ? $this->exercice->solution : null"
+                    :reponse="$reponse"
+                    :chrono="$chrono"
+                />
+            @else
+                <x-dynamic-component
+                    :component="$this->type->component()"
+                    :payload="$this->exercice->payload"
+                    modele="reponse"
+                    :solution="$correction ? $this->exercice->solution : null"
+                    :reponse="$reponse"
+                />
+            @endif
 
             @error('reponse')
                 <p class="font-bold" role="alert">{{ $message }}</p>
@@ -289,7 +310,7 @@ new class extends Component
                             <p class="retour-texte">{{ $this->exercice->explication }}</p>
                         @endif
                     </div>
-                    <button type="submit" class="bouton bouton--principal">
+                    <button type="submit" class="bouton bouton--principal" x-data x-init="$nextTick(() => $el.focus({ preventScroll: true }))">
                         {{ $position + 1 >= $this->total() ? ($estUnJeu ? 'Voir mon score' : 'Voir le bilan') : 'Suivant →' }}
                     </button>
                 </div>

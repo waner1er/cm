@@ -4,27 +4,45 @@ namespace App\Exercises;
 
 use App\Exercises\Generators\AdditionSoustractionPosees;
 use App\Exercises\Generators\AstucesCalculMental;
+use App\Exercises\Generators\BullesComplements;
+use App\Exercises\Generators\BullesDivisionsExactes;
+use App\Exercises\Generators\BullesEcrituresDecimales;
 use App\Exercises\Generators\BullesMultiples;
+use App\Exercises\Generators\BullesSommesFractions;
+use App\Exercises\Generators\BullesSuites;
 use App\Exercises\Generators\Caisse;
 use App\Exercises\Generators\CalculMentalNumeration;
 use App\Exercises\Generators\CarreMagiqueAleatoire;
+use App\Exercises\Generators\ComplementsQcm;
 use App\Exercises\Generators\CompteEstBonAleatoire;
 use App\Exercises\Generators\ConjugaisonFutur;
 use App\Exercises\Generators\ConjugaisonImparfait;
 use App\Exercises\Generators\ConjugaisonPasseCompose;
 use App\Exercises\Generators\ConjugaisonPresent;
 use App\Exercises\Generators\DivisionEuclidienne;
+use App\Exercises\Generators\DoublesMoitiesVraiFaux;
 use App\Exercises\Generators\EgalitesATrous;
 use App\Exercises\Generators\EstimerParentheses;
 use App\Exercises\Generators\ExerciceGenere;
 use App\Exercises\Generators\FaitsNumeriques;
+use App\Exercises\Generators\FunambuleDecimaux;
+use App\Exercises\Generators\FunambuleFractions;
+use App\Exercises\Generators\FunambuleGrandsNombres;
+use App\Exercises\Generators\FunambuleNombres;
 use App\Exercises\Generators\Generateur;
 use App\Exercises\Generators\GenerateurReservoir;
 use App\Exercises\Generators\HorlogeAiguilles;
 use App\Exercises\Generators\MultiplicationPosee;
+use App\Exercises\Generators\OrdreDeGrandeur;
+use App\Exercises\Generators\PairesDecompositions;
 use App\Exercises\Generators\PairesDoublesMoities;
+use App\Exercises\Generators\PairesFractionsDecimales;
 use App\Exercises\Generators\PairesTables;
 use App\Exercises\Generators\PyramideAleatoire;
+use App\Exercises\Generators\RangerDecimaux;
+use App\Exercises\Generators\RangerEntiers;
+use App\Exercises\Generators\RangerFractions;
+use App\Exercises\Generators\TablesQcm;
 use App\Exercises\Generators\TabletteFractions;
 use App\Exercises\Generators\TabletteQuantite;
 use App\Exercises\Generators\VerbesPremierGroupeParticuliers;
@@ -67,6 +85,24 @@ class RegistreGenerateurs
         PyramideAleatoire::class,
         TabletteFractions::class,
         TabletteQuantite::class,
+        RangerEntiers::class,
+        RangerDecimaux::class,
+        RangerFractions::class,
+        FunambuleNombres::class,
+        FunambuleGrandsNombres::class,
+        FunambuleFractions::class,
+        FunambuleDecimaux::class,
+        BullesEcrituresDecimales::class,
+        BullesComplements::class,
+        BullesDivisionsExactes::class,
+        BullesSuites::class,
+        BullesSommesFractions::class,
+        PairesDecompositions::class,
+        PairesFractionsDecimales::class,
+        TablesQcm::class,
+        OrdreDeGrandeur::class,
+        ComplementsQcm::class,
+        DoublesMoitiesVraiFaux::class,
     ];
 
     /**

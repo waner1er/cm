@@ -1,0 +1,18 @@
+ordre:
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [I, can, swim.]
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [She, can’t, ride, a, bike.]
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [Can, you, play, the, 'piano?']
+- consigne: Remets les mots dans l’ordre pour écrire la phrase en anglais.
+  entier: true
+  elements: [Birds, can, fly.]
+categories:
+- consigne: 'Range chaque phrase : vraie ou fausse ?'
+  categories:
+    'True': [Fish can swim., Birds can fly., Dogs can run., Cats can climb.]
+    'False': [Fish can fly., Cats can talk., Dogs can read., Snails can run fast.]

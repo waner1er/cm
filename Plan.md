@@ -20,7 +20,7 @@
 | 7 — Ludification              | 🟡 en cours |
 | 8 — Relectures d'Erwan        | ⬜          |
 | 9 — Design                    | 🟡 en cours |
-| 10 — Jeux et exercices applicatifs | 🟡 en cours (types, réservoirs, démo faits ; partie de jeu à faire) |
+| 10 — Jeux et exercices applicatifs | 🟡 en cours (jeux joués dans Chrome, imagier, scènes animées en pixel art ; publication de la démo à activer par Erwan) |
 
 Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-route).
 
@@ -736,7 +736,9 @@ Demandée le 08/12/2026 : moins de formulaires, plus de manipulation, dans toute
 - [x] Les 7 types : `tests/Feature/Exercises/JeuxTest.php` ; vérifiés dans Chrome le 08/12/2026 (saisie, validation, correction)
 
 **Le jeu**
-- [ ] Catalogue des jeux, partie en mode `jeu` (manches, niveaux, chrono, score, étoiles, record), pages « Jeux »
+- [x] Catalogue des jeux (`App\Jeux\Catalogue`, écrit en PHP), partie en mode `jeu` (colonnes `jeu`, `niveau`) : manches, 3 niveaux (le suivant s'ouvre à 8 sur 10), chrono par manche contrôlé côté serveur (« Temps écoulé ! » = manche ratée), étoiles (½ = 1, 8/10 = 2, sans faute = 3), record (`App\Jeux\Palmares`), bilan de partie avec « Niveau suivant » — `tests/Feature/Enfant/PartiesDeJeuTest.php`
+- [x] **Où sont les jeux (décision du 08/12/2026)** : les parties à niveaux sont sur la page « Jeux » (lien dans l'en-tête), rangées par matière ; la page d'une matière ne montre que ses notions. « S'entraîner » sur une notion tire une séance qui **mélange au hasard autant de jeux (bulles, memory, classement, droite graduée, écoute…) que de questionnaires** (QCM, vrai/faux, saisie, texte à trous, lecture) — `RegistreTypes::QUESTIONNAIRES`, `PracticeSession::tirerExercices`
+- [x] Réservoirs complétés le 08/12/2026 pour tenir cette moitié de jeux : sections `ordre` (remettre dans l'ordre), `categories` (trier dans 2 à 4 boîtes), `ecoute` (déduite des paires d'anglais avec `langue: en`) ; 58 notions de plus (23 en français), frises chronologiques en histoire ; mesuré le 08/12/2026 : 5 jeux sur 10 en moyenne dans chaque matière, aucune notion sous 4 ; 14 générateurs de maths de plus (ranger, funambule, bulles, memory des nombres)
 - [x] Plusieurs générateurs par notion, tirés à tour de rôle (`RegistreGenerateurs::tirer`) : Caisse, HorlogeAiguilles, TabletteFractions, TabletteQuantite, CarreMagiqueAleatoire, PyramideAleatoire, CompteEstBonAleatoire, BullesMultiples, PairesTables, PairesDoublesMoities
 - [x] **Réservoirs relus** `database/reservoirs/{matiere}/{notion}.yaml` (bulles, paires → memory ou QCM, lettres, vrai/faux) chargés par `GenerateurReservoir` : 74 notions dans les 7 matières tirent d'autres exercices à chaque séance (décision du 08/12/2026, pour que l'enfant ne s'ennuie pas). Contrôles : notion du référentiel, pas de carte en double, pas de bulle bonne et piège à la fois
 - [ ] Relecture des réservoirs par Erwan (voir §13 Phase 8)
@@ -751,14 +753,34 @@ Demandée le 08/12/2026 : moins de formulaires, plus de manipulation, dans toute
 - [ ] Publication : à activer par Erwan (GitHub → Settings → Pages → branche `main`, dossier `/docs`) ; relancer `npm run build` puis `php artisan demo:exporter` après chaque changement de contenu
 
 **Jeux par matière** (cases cochées quand le jeu est jouable de bout en bout)
-- [ ] Maths : grille de 100 (tables), bulles de calcul (chrono), caisse (monnaie), horloger, tablette (fractions), carré magique, pyramide, compte est bon, funambule (droite graduée), memory des doubles et moitiés
-- [ ] Français : attrape-mots (natures), memory des synonymes et contraires, lettres en vrac, phrase en vrac, conjugaison éclair
-- [ ] Anglais : memory mot ↔ traduction, écoute et attrape (voix du navigateur), lettres en vrac
-- [ ] Histoire-géo : frise express, carte éclair (chrono), memory date ↔ événement
-- [ ] Sciences et technologie : hamster programmeur, tri express (vivant / non vivant, états de l'eau), memory
-- [ ] EMC : vrai ou faux éclair, memory symboles de la République
-- [ ] Arts : mélange des couleurs, memory des familles d'instruments
-- [ ] Défi chrono de calcul mental (le plus de réponses en une minute, record personnel)
+- [x] Maths : calcul éclair, calcul malin, attrape les multiples (remplace la grille de 100 : les tables par les multiples), bulles de calcul, funambule (droite graduée), range les nombres, memory des tables, des doubles et moitiés, des nombres, des mesures, caisse, horloger, tablette, pyramide, carré magique, compte est bon, vrai ou faux des figures, grand tri des maths
+- [x] Français : attrape-mots, chasse aux temps, conjugaison éclair, lettres en vrac, phrase en vrac, tri des mots, memory des mots
+- [x] Anglais : English memory, listen and catch (voix du navigateur), spelling, catch the words, words in order
+- [x] Histoire-géo : frise express, carte éclair (banque `carte_zones`, chrono), memory de l'histoire et du monde, vrai ou faux, attrape-indices, grand tri
+- [x] Sciences et technologie : hamster programmeur, tri express, grand tri, du plus léger au plus rapide, memory, vrai ou faux
+- [x] EMC : vrai ou faux du citoyen, les bons gestes, tri du citoyen, memory du citoyen
+- [x] Arts : mélange des couleurs, memory des arts, attrape-couleurs et instruments, instruments en vrac, grand tri des arts
+- [x] Défi chrono de calcul mental : 20 calculs à 8, 6 puis 4 secondes, record personnel dans le palmarès (adapté du « plus de réponses en une minute » : même moteur de manches que les autres jeux)
+  - [x] Écrits dans le catalogue ; chaque jeu tire des manches valides aux 3 niveaux (`PartiesDeJeuTest`, suite complète verte : 785 tests)
+  - [x] Joués de bout en bout dans Chrome le 08/12/2026, une partie par matière jusqu'au bilan : phrase en vrac, funambule, défi chrono (temps écoulé, jeu au clavier), listen and catch, frise express, carte éclair, grand tri des sciences, tri du citoyen, mélange des couleurs (sans faute : 3 étoiles, « Niveau 2 → » ouvre le niveau 2)
+  - [x] Corrigé pendant l'essai : listes à ranger et lettres générées enregistrées dans le bon ordre, mélangées seulement à l'affichage (avant, le second mélange pouvait montrer la solution) ; plus de mot répété dans une partie de lettres (mots ajoutés, instruments en 6 manches) ; curseur dans le champ à chaque manche et « Suivant » pris au clavier ; points du bilan lisibles dans l'univers inventeurs ; plus de « .. » dans les explications
+
+- [x] Imagier commun aux quatre univers (demandé le 08/12/2026 : « aucun élément graphique dans les jeux ni les questionnaires ») — décision d'Erwan : illustrer le **contenu** (pas de mascottes en plus), un seul style simple pour tous les univers
+  - Dessins SVG originaux écrits par `outils/imagier/dessiner.py` (`python3 outils/imagier/dessiner.py`) dans `resources/imagier/{nom}.svg`, avec l'index `mots.json` (mot français ou anglais → dessin) : 185 dessins, 971 mots (animaux, aliments, objets de l'école et de la maison, instruments, transports, nature, météo et ses instruments, émotions, formes, personnes de la famille et du Moyen Âge, positions « sur, sous, derrière… », fêtes)
+  - `App\Support\Imagier::svg()` reconnaît le mot avec ou sans article (« le chat », « a cat ») ; les couleurs deviennent des pastilles ; le dessin est décoratif (`aria-hidden`), le mot reste écrit
+  - Affiché sur les bulles, les étiquettes à classer et à ranger, les choix de QCM et d'écoute, la colonne de gauche des appariements, une carte par paire du memory (`ImagierTest`)
+  - Vérifié dans Chrome (grand tri des sciences : chaque étiquette de la mare a son dessin) ; suite complète verte : 813 tests
+  - Ajouter un mot : une entrée dans `IMAGIER` du script, relancer le script, contrôler la planche
+- [x] Jeux plus rigolos, dans l'esprit Calcul@TICE (demandé le 08/12/2026) — décision : des **scènes animées** qui habillent les types existants sans toucher à la correction (`App\Jeux\Scenes`, `resources/views/components/scenes`, `resources/js/scenes.js`)
+  - QCM : la fusée file vers la planète, le voilier vers la bouée, l'oiseau se pose sur le nuage ; vrai ou faux : le ballon va dans le panier « Vrai » ou « Faux » ; bulles : le vaisseau tire sur les astéroïdes, la grenouille gobe les mouches ; réponse courte (un nombre) : le météore éclate quand on tape le résultat
+  - Un jeu peut imposer sa scène (`Jeu::$scene`) ; sinon elle est tirée parmi celles qui vont à l'exercice, aussi dans « S'entraîner ». Au doigt, la réponse part seule à la fin de l'animation ; au clavier, rien ne part avant « Valider »
+  - Nouveaux générateurs et jeux : `TablesQcm` (« L'envol des tables »), `OrdreDeGrandeur` (« Cap sur la bonne planète »), `ComplementsQcm` (« La bonne bouée »), `DoublesMoitiesVraiFaux` (« Paniers des doubles »), « Pluie de météores » ; « Tir aux multiples » et « La grenouille gourmande » rhabillés (`ScenesTest`)
+- [x] Page « Jeux » : bandeau des matières en haut, qui ne montre que les jeux de la matière choisie (`?matiere=`), onglets passant à la ligne sans barre de défilement
+- [x] Sprites des scènes en pixel art animé (demandé le 08/12/2026 : « les sprites doivent être animés… un stop motion plus dynamique ») — décision d'Erwan : **au moins 6 images par séquence**
+  - Générateur `outils/pixels/sprites.py` (`python3 outils/pixels/sprites.py`) → `resources/pixels/{sprite}.svg` : 16 sprites, 23 séquences de 6 à 8 images (grenouille repos/saut/ouverte/avale, mouche, ballon, panier qui bouge, fusée, vaisseau, voilier, oiseau, planètes, bouée, nuage, astéroïde et météore avec explosion)
+  - Chaque séquence est une bande d'images que le CSS fait glisser (`steps`), dans une fenêtre (SVG imbriqué) de la taille d'une image : une seule animation par séquence, rien ne se désynchronise ni ne déborde ; `data-image` choisit la séquence ; figée sur une image si l'enfant réduit les animations
+  - Chorégraphies : le ballon monte en cloche au-dessus de la planche, descend dans le cercle, passe derrière le filet qui bouge et rebondit dessous ; la grenouille s'accroupit, saute, ouvre grand, déroule sa langue, ramène la mouche, retombe et avale ; l'astéroïde touché par le laser explose
+  - Vérifié dans Chrome (ordinateur et téléphone 390 px) sur les sept scènes
 
 ### Plus tard
 
