@@ -1,0 +1,11 @@
+paires:
+  - consigne: Memory de la classe — retrouve chaque objet et sa traduction.
+    question: Que veut dire « {a} » ?
+    paires: [[pen, le stylo], [pencil, le crayon], [ruler, la règle], [rubber, la gomme], [book, le livre], [schoolbag, le cartable], [scissors, les ciseaux], [glue, la colle], [desk, le bureau], [teacher, le maître ou la maîtresse], [board, le tableau], [pencil case, la trousse]]
+lettres:
+  - consigne: "Remets les lettres dans l’ordre pour écrire en anglais : {indice}"
+    mots: [[pen, le stylo], [book, le livre], [glue, la colle], [desk, le bureau], [ruler, la règle], [pencil, le crayon], [rubber, la gomme], [teacher, l’enseignant], [school, l’école], [scissors, les ciseaux]]
+bulles:
+  - consigne: Touche les objets que l’on trouve dans une trousse (pencil case).
+    bonnes: [pen, pencil, rubber, glue, scissors, ruler, felt pen, sharpener]
+    pieges: [desk, board, chair, window, door, teacher, map, bin]

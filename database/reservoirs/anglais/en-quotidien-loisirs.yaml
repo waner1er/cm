@@ -1,0 +1,7 @@
+paires:
+  - consigne: Memory des loisirs — retrouve chaque activité et sa traduction.
+    question: Que veut dire « {a} » ?
+    paires: [[swimming, nager], [reading, lire], [dancing, danser], [singing, chanter], [cooking, cuisiner], [drawing, dessiner], [playing football, jouer au football], [riding a bike, faire du vélo], [watching TV, regarder la télé], [playing the piano, jouer du piano]]
+  - consigne: Memory du quotidien — retrouve chaque action et sa traduction.
+    question: Que veut dire « {a} » ?
+    paires: [[I get up, je me lève], [I have breakfast, je prends mon petit-déjeuner], [I go to school, je vais à l’école], [I brush my teeth, je me brosse les dents], [I go to bed, je vais au lit], [I have lunch, je déjeune], [I wash, je me lave], [I get dressed, je m’habille]]

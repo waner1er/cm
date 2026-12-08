@@ -184,6 +184,42 @@
                 "index": 2
             },
             "explication": "Scared = effrayé ; spiders = araignées."
+        },
+        {
+            "ref": "en-emotions-09",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory des émotions : retrouve chaque mot anglais et sa traduction.",
+                "paires": [
+                    [
+                        "happy",
+                        "content"
+                    ],
+                    [
+                        "sad",
+                        "triste"
+                    ],
+                    [
+                        "angry",
+                        "en colère"
+                    ],
+                    [
+                        "tired",
+                        "fatigué"
+                    ],
+                    [
+                        "scared",
+                        "effrayé"
+                    ],
+                    [
+                        "hungry",
+                        "affamé"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

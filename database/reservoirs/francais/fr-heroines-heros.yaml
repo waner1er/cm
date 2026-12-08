@@ -1,0 +1,12 @@
+paires:
+  - consigne: Memory — retrouve chaque héros et l’histoire où on le rencontre.
+    question: Dans quelle histoire rencontre-t-on {a} ?
+    paires:
+      - [Ulysse, L’Odyssée]
+      - [Pinocchio, Les Aventures de Pinocchio]
+      - [Alice, Alice au pays des merveilles]
+      - [le renard qui veut être apprivoisé, Le Petit Prince]
+      - [Mowgli, Le Livre de la jungle]
+      - [Robin, Robin des bois]
+      - [le capitaine Crochet, Peter Pan]
+      - [Cosette, Les Misérables]

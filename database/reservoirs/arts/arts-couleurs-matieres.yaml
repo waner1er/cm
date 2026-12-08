@@ -1,0 +1,11 @@
+bulles:
+  - consigne: Touche les couleurs chaudes.
+    bonnes: [rouge, orange, jaune, rose, ocre, vermillon]
+    pieges: [bleu, vert, violet, turquoise, gris, outremer]
+  - consigne: Touche les couleurs primaires.
+    bonnes: [rouge magenta, jaune, bleu cyan]
+    pieges: [vert, orange, violet, marron, noir, gris]
+paires:
+  - consigne: Memory des mélanges — retrouve chaque mélange et la couleur obtenue.
+    question: Quelle couleur obtient-on avec {a} ?
+    paires: [[bleu + jaune, vert], [rouge + jaune, orange], [rouge + bleu, violet], [blanc + rouge, rose], [noir + blanc, gris], [rouge + vert, marron]]

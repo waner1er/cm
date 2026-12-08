@@ -14,7 +14,7 @@ class EgalitesATrous extends GenerateurCalcul
 {
     private const TROU = '…';
 
-    public static function notion(): string
+    public function notion(): string
     {
         return 'maths-egalites-a-trous';
     }

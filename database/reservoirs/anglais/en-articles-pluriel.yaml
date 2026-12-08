@@ -1,0 +1,4 @@
+paires:
+  - consigne: Memory des pluriels — retrouve chaque mot et son pluriel.
+    question: Quel est le pluriel de « {a} » ?
+    paires: [[a cat, two cats], [a dog, two dogs], [a box, two boxes], [a bus, two buses], [a child, two children], [a mouse, two mice], [a foot, two feet], [a tooth, two teeth], [a man, two men], [a woman, two women], [a sheep, two sheep]]

@@ -1,0 +1,7 @@
+paires:
+  - consigne: Memory de la famille — retrouve chaque mot anglais et sa traduction.
+    question: Que veut dire « {a} » ?
+    paires: [[mother, la mère], [father, le père], [sister, la sœur], [brother, le frère], [grandmother, la grand-mère], [grandfather, le grand-père], [aunt, la tante], [uncle, l’oncle], [cousin, le cousin], [baby, le bébé], [parents, les parents], [son, le fils], [daughter, la fille (enfant)]]
+lettres:
+  - consigne: "Remets les lettres dans l’ordre pour écrire en anglais : {indice}"
+    mots: [[mum, maman], [dad, papa], [sister, la sœur], [brother, le frère], [uncle, l’oncle], [aunt, la tante], [baby, le bébé], [family, la famille], [mother, la mère], [father, le père]]

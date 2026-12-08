@@ -1,0 +1,5 @@
+bulles:
+  - consigne: Touche tous les déterminants.
+    bonnes: [le, la, les, un, une, des, mes, ces, notre, trois, ton, cette, leur, quelques, chaque]
+    pieges: [chat, joue, avec, il, vite, dans, nous, elle, grand, sur]
+    explication: "Le déterminant se place devant le nom ; « avec », « dans » et « sur » sont des prépositions, « il », « nous » et « elle » des pronoms."

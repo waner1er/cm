@@ -182,6 +182,38 @@
                 "index": 2
             },
             "explication": "Comme dans le carré et le rectangle, les côtés opposés du losange sont parallèles."
+        },
+        {
+            "ref": "maths-triangles-quadrilateres-12",
+            "type": "paires",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve chaque figure et sa propriété.",
+                "paires": [
+                    [
+                        "carré",
+                        "4 côtés égaux, 4 angles droits"
+                    ],
+                    [
+                        "rectangle",
+                        "4 angles droits"
+                    ],
+                    [
+                        "losange",
+                        "4 côtés égaux"
+                    ],
+                    [
+                        "triangle équilatéral",
+                        "3 côtés égaux"
+                    ],
+                    [
+                        "triangle rectangle",
+                        "1 angle droit"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

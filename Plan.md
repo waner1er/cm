@@ -20,6 +20,7 @@
 | 7 — Ludification              | 🟡 en cours |
 | 8 — Relectures d'Erwan        | ⬜          |
 | 9 — Design                    | 🟡 en cours |
+| 10 — Jeux et exercices applicatifs | 🟡 en cours (types, réservoirs, démo faits ; partie de jeu à faire) |
 
 Détail des tâches à cocher : voir [§13 Feuille de route](#13-feuille-de-route).
 
@@ -226,6 +227,18 @@ interface ExerciseType
 | `dessin_libre`          | Schémas en sciences, arts plastiques, croquis             | Parent (grille de critères)                                |
 | `ecoute`                | Anglais, dictée de mots, musique                          | Auto (réponse liée)                                        |
 | `lecture_comprehension` | Texte court + questions                                   | Auto (sous-questions QCM/saisie)                           |
+| `programmation`         | Blocs façon Scratch : guider le hamster sur un quadrillage | Auto (programme exécuté en PHP)                            |
+| `monnaie`               | Payer une somme ou rendre la monnaie avec pièces et billets | Auto (somme, nombre de pièces)                             |
+| `horloge`               | Régler les aiguilles d'une horloge, ou la lire            | Auto                                                       |
+| `tablette`              | Prendre une fraction ou un nombre de carreaux d'une figure | Auto (fractions égales acceptées)                          |
+| `compte_est_bon`        | Combiner des nombres pour atteindre une cible             | Auto (calculs rejoués en PHP)                              |
+| `bulles`                | Toucher la ou les bonnes bulles (souvent avec chrono)     | Auto                                                       |
+| `paires`                | Memory : retrouver les paires                             | Auto (nombre de coups)                                     |
+| `carre_magique`         | Compléter un carré magique                                | Auto                                                       |
+| `pyramide`              | Mur de briques : sommes de deux briques                   | Auto, brique par brique                                    |
+| `lettres`               | Reconstituer un mot à partir de lettres mélangées         | Auto                                                       |
+
+Décision du 08/12/2026 (phase 10, voir §13) : à la demande d'Erwan (« les entraînements ne sont que des formulaires »), des exercices **applicatifs** où l'enfant manipule et voit le résultat de son action : programme exécuté pas à pas, pièces posées sur le comptoir, aiguilles déplacées, parts coloriées, calculs enchaînés. Même contrat `ExerciseType` que les autres types ; l'exécution côté navigateur n'est qu'un aperçu, la correction rejoue tout en PHP.
 
 Les maths de calcul gardent aussi des **générateurs procéduraux** (comme Chiffronautes) en complément des banques rédigées : volume infini et réponses calculées, donc toujours justes.
 
@@ -331,7 +344,7 @@ Environ **30 exercices validés par notion et par difficulté** à terme. On com
 
 ### 7.4 Points de vigilance
 
-- Les erreurs factuelles (histoire, sciences) : rien n'est validé sans relecture d'Erwan, sauf les exercices des générateurs procéduraux (réponses calculées).
+- Les erreurs factuelles (histoire, sciences) : rien n'est validé sans relecture d'Erwan, sauf les exercices des générateurs procéduraux (réponses calculées) et les tirages des réservoirs `database/reservoirs/` (relus en bloc, fichier par fichier). Exception temporaire du 08/12/2026 : `cm:reinitialiser` valide tous les brouillons pour avoir une application complète ; `--brouillons` rétablit la règle.
 - Toujours exporter après une séance de relecture, avant de rédiger ou d'importer un nouveau lot.
 
 ---
@@ -668,6 +681,10 @@ Toutes les relectures de contenu, faites par Erwan avant que Lise utilise vraime
 - [ ] Banque de sciences et technologie : 125 brouillons
 - [ ] Banque de géométrie, cartes et schémas (phase 6) : 105 brouillons ; vérifier les tracés dans l’aperçu de l’admin
 - [ ] Banque d’arts plastiques (phase 6) : 62 brouillons
+- [ ] Énigmes du hamster programmeur (phase 10) : 20 brouillons de type `programmation` ; jouer chacune dans une séance
+- [ ] Bulles et memory (phase 10) : 51 brouillons dans les 7 matières ; vérifier les faits (dates, numéros d'urgence, œuvres)
+- [ ] Réservoirs `database/reservoirs/` (phase 10) : 74 fichiers YAML dans les 7 matières (bulles, memory et QCM tirés de paires, lettres, vrai/faux) ; leurs tirages sont validés d'office, donc à relire en priorité (faits, dates, numéros d'urgence, œuvres) — `php artisan exercices:generer {notion}` pour voir des tirages
+- [ ] Après relecture : relancer `php artisan cm:reinitialiser --brouillons` pour ne plus proposer que les exercices validés
 - [ ] Répliques des personnages (phase 7)
 - [ ] Essai d'une vraie séance avec Lise, sur tablette et sur ordinateur (types interactifs, hamster, dessin)
 
@@ -680,7 +697,68 @@ Maquette faite par Erwan dans Claude Design à partir d'un prompt préparé le 0
 - [x] Écrans enfant repris (profils, accueil, matière, séance et 15 types d'exercices, bilan, progression, dessins) — états juste / à moitié / pas encore / correction partout, sans rouge
 - [x] Panels Filament parent et admin aux couleurs du projet (`#1E5A46`, Atkinson Hyperlegible auto-hébergée) ; aperçu admin des exercices dans l'univers Explorateurs
 - [x] Vérifié dans Chrome à 390, 820 et 1 912 px de large, dans les 4 univers (accueil, séance avec correction, progression, aperçu admin)
+- [x] Décors illustrés par univers (demandés le 08/12/2026), en « cadre de scène » : scènes fixes dans les marges à partir de 90rem (1 440 px), bande au pied de la page en dessous, jamais derrière un exercice — `<x-enfant.decor>`, dessins SVG originaux dans `resources/views/components/enfant/decors/{univers}.blade.php`, styles et animations dans `resources/css/decors.css` (coupées si l'enfant réduit les animations)
+  - Explorateurs : cocotiers, monstera, fougères, perroquet, singe, papillons, petit avion d'aventurier qui traverse le haut de l'écran
+  - Enquêteurs (impression riso) : loupe, chapeau de détective, dossiers, indices punaisés reliés par un fil, lampe torche, traces de pas qui apparaissent, empreinte digitale, clé, chat noir
+  - Station : planète à anneaux, lune, fusée, satellite, astronaute, astéroïdes, étoiles qui scintillent, Terre, sol lunaire, comète
+  - Inventeurs (plan d'atelier) : béchers, erlenmeyer à bulles, pipette qui goutte, ballon chauffé, tubes à essai, engrenages, ampoule, lignes de cote, avion en papier
+  - Démo visiteur : les quatre décors sont dans la page, avec un bouton « Change d'univers » (retenu sur l'appareil)
+  - Vérifié dans Chrome à 1 568 et 1 912 px et en capture à 820 et 390 px, dans les 4 univers ; Figma pas utilisé (option « code d'abord »)
 - [ ] Essai sur un vrai téléphone et une vraie tablette (gestes tactiles : glisser-déposer, droite graduée, géométrie, dessin)
+
+### Phase 10 — Jeux et exercices applicatifs
+
+Demandée le 08/12/2026 : moins de formulaires, plus de manipulation, dans toutes les matières. Inspiration : le principe de Calcul@TICE (parcouru le 08/12/2026), sans reprendre son apparence ni ses noms.
+
+**Ce qu'on reprend du principe**
+- Un **jeu** = une seule compétence, une mécanique de manipulation (toucher la bonne case d'une grille de 100, rendre la monnaie avec des pièces, amener un bateau sur la droite graduée, retourner des cartes de memory, empiler des briques, compléter un carré magique, choisir la graduation où s'arrête le funambule, ranger des canards sous leurs diviseurs, croquer le bon nombre de carreaux d'une tablette, régler une horloge).
+- **Partie courte** de 5 à 10 manches tirées au hasard, **niveaux** 1 à 3 (le suivant s'ouvre à 8 sur 10), **chrono** sur certains jeux (la réponse doit arriver avant la fin du temps), **score** « 7 sur 10 », **étoiles** et **record** personnel, bouton « Rejouer ».
+- Retour immédiat après chaque manche, comme dans les séances.
+
+**Choix pour ce projet**
+- Une partie réutilise la séance (`practice_sessions`, mode `jeu`) : mêmes tentatives, même maîtrise par notion. Le jeu vient d'un **catalogue** en PHP (`App\Jeux\Catalogue` : slug, matière, notion, titre, mécanique, générateur ou banque, manches, chrono par niveau).
+- Les mécaniques sont des **types d'exercices** (contrat `ExerciseType`) : la correction reste en PHP. Un type sert dans plusieurs matières (le memory sert en anglais comme en histoire).
+- Page « Jeux » dans chaque matière, à côté des notions, et accès depuis l'accueil.
+
+**Mécaniques (types)**
+- [x] `programmation` : blocs façon Scratch, le hamster ramasse des graines (construire un programme, ou prédire où il s'arrête) ; exécution animée — `App\Exercises\Programme` (exécution en PHP), `resources/js/programmation.js`, `tests/Feature/Exercises/ProgrammationTest.php` ; vérifié dans Chrome (construire, animation, correction)
+- [x] Banque `programmation` en brouillon : 10 énigmes en maths (`maths-reperage-deplacements-09` à `-18`, flèches absolues) et 10 en sciences (`sciences-programmation-08` à `-17`, avancer et tourner)
+- [x] `bulles` : toucher la ou les bonnes réponses parmi des bulles (calcul éclair, « touche tous les verbes », mot entendu en anglais) — sélection gérée par Alpine (une case à cocher liée par `wire:model` à une réponse vide devient booléenne), score = bonnes − fausses ; vérifié dans Chrome
+- [x] `paires` : memory, retrouver les paires (calcul ↔ résultat, mot ↔ traduction, date ↔ événement) — jeu dans le navigateur (`resources/js/memory.js`), réponse = nombre de coups ; vérifié dans Chrome
+- [x] Première banque bulles + memory dans les 7 matières (51 brouillons, voir le journal du 08/12/2026) ; `tests/Feature/Exercises/BullesPairesTest.php`
+- [x] `monnaie` : payer ou rendre la monnaie en touchant pièces et billets (trop de pièces → 0,5)
+- [x] `horloge` : lire, régler les aiguilles, calculer une heure d'arrivée (accepté à 12 h près)
+- [x] `tablette` : colorier une fraction d'un rectangle, d'un disque ou d'une barre (on compte les parts, où qu'elles soient)
+- [x] `carre_magique` : toute grille magique est acceptée, sinon note partielle sur les cases justes
+- [x] `pyramide` : chaque brique est la somme des deux du dessous, note partielle
+- [x] `compte_est_bon` : tout chemin qui atteint la cible est accepté (résultats entiers et positifs)
+- [x] `lettres` : reconstituer un mot avec des lettres mélangées (orthographe, anglais, instruments)
+- [x] Les 7 types : `tests/Feature/Exercises/JeuxTest.php` ; vérifiés dans Chrome le 08/12/2026 (saisie, validation, correction)
+
+**Le jeu**
+- [ ] Catalogue des jeux, partie en mode `jeu` (manches, niveaux, chrono, score, étoiles, record), pages « Jeux »
+- [x] Plusieurs générateurs par notion, tirés à tour de rôle (`RegistreGenerateurs::tirer`) : Caisse, HorlogeAiguilles, TabletteFractions, TabletteQuantite, CarreMagiqueAleatoire, PyramideAleatoire, CompteEstBonAleatoire, BullesMultiples, PairesTables, PairesDoublesMoities
+- [x] **Réservoirs relus** `database/reservoirs/{matiere}/{notion}.yaml` (bulles, paires → memory ou QCM, lettres, vrai/faux) chargés par `GenerateurReservoir` : 74 notions dans les 7 matières tirent d'autres exercices à chaque séance (décision du 08/12/2026, pour que l'enfant ne s'ennuie pas). Contrôles : notion du référentiel, pas de carte en double, pas de bulle bonne et piège à la fois
+- [ ] Relecture des réservoirs par Erwan (voir §13 Phase 8)
+- [x] Séance : si un petit réservoir manque de tirages, des exercices rédigés complètent la séance
+- [x] `php artisan cm:reinitialiser [--brouillons] [--exemples=N] [--force]` : vide la base et la remplit (référentiel, lots, parent `admin@admin.com` et profil Camille, code 1234) ; valide tous les brouillons sauf `--brouillons` ; lancée le 08/12/2026 (1 934 exercices validés)
+
+**Démo visiteur (GitHub Pages)** — décidée le 08/12/2026 : une version jouable sans compte pour faire découvrir l'application, sans parcours, score ni progression.
+- [x] `php artisan demo:exporter [--dossier=docs] [--rediges=12] [--generes=6]` : site statique (index.html, `donnees/{matiere}.json`, assets compilés, polices, hamster), chemins relatifs pour être servi depuis `https://compte.github.io/depot/`
+- [x] Mêmes composants Blade rendus à l'export (saisie + correction) ; Alpine pris dans le paquet Livewire (aucune dépendance ajoutée), faux `$wire`, `wire:model` exporté en `data-modele`
+- [x] Correction dans le navigateur pour 17 types (`resources/js/demo/correction.js`), parité avec PHP vérifiée par `tests/Feature/Demo/CorrectionDemoTest.php` (Node) ; dessin libre, géométrie, cartes, droite graduée, opérations posées, écoute et lecture restent dans l'application
+- [x] Exportée dans `docs/` (2 596 exercices) et vérifiée dans Chrome, y compris servie depuis un sous-dossier
+- [ ] Publication : à activer par Erwan (GitHub → Settings → Pages → branche `main`, dossier `/docs`) ; relancer `npm run build` puis `php artisan demo:exporter` après chaque changement de contenu
+
+**Jeux par matière** (cases cochées quand le jeu est jouable de bout en bout)
+- [ ] Maths : grille de 100 (tables), bulles de calcul (chrono), caisse (monnaie), horloger, tablette (fractions), carré magique, pyramide, compte est bon, funambule (droite graduée), memory des doubles et moitiés
+- [ ] Français : attrape-mots (natures), memory des synonymes et contraires, lettres en vrac, phrase en vrac, conjugaison éclair
+- [ ] Anglais : memory mot ↔ traduction, écoute et attrape (voix du navigateur), lettres en vrac
+- [ ] Histoire-géo : frise express, carte éclair (chrono), memory date ↔ événement
+- [ ] Sciences et technologie : hamster programmeur, tri express (vivant / non vivant, états de l'eau), memory
+- [ ] EMC : vrai ou faux éclair, memory symboles de la République
+- [ ] Arts : mélange des couleurs, memory des familles d'instruments
+- [ ] Défi chrono de calcul mental (le plus de réponses en une minute, record personnel)
 
 ### Plus tard
 

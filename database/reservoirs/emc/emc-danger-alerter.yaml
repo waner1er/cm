@@ -1,0 +1,8 @@
+paires:
+  - consigne: Memory des numéros d’urgence — retrouve chaque numéro et son service.
+    question: Qui répond au {a} ?
+    paires: [[15, le SAMU], [17, la police], [18, les pompiers], [112, le numéro d’urgence européen], [114, les urgences par SMS], [119, l’enfance en danger]]
+bulles:
+  - consigne: Touche les bons gestes pour donner l’alerte.
+    bonnes: [dire son nom, dire où l’on est, expliquer ce qui s’est passé, répondre aux questions, attendre qu’on raccroche le premier, rester calme]
+    pieges: [raccrocher tout de suite, crier sans parler, appeler pour rire, déplacer le blessé, partir sans prévenir]

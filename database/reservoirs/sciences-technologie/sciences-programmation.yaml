@@ -1,0 +1,5 @@
+vrai_faux:
+  - ["Un programme est une suite d’instructions.", vrai, "L’ordinateur les exécute dans l’ordre."]
+  - ["Un ordinateur comprend les instructions même si elles sont mal écrites.", faux, "Il exécute exactement ce qui est écrit, même une erreur."]
+  - ["Une boucle répète des instructions.", vrai, "Exemple : « répéter 4 fois avancer »."]
+  - ["Un bug est une erreur dans un programme.", vrai, "Le mot vient de l’anglais « insecte »."]

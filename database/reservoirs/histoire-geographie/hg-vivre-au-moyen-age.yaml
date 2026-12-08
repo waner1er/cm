@@ -1,0 +1,21 @@
+bulles:
+  - consigne: Touche ce qui existait au Moyen Âge.
+    bonnes: [château fort, chevalier, moulin, cathédrale, seigneur, paysan, armure, monastère, foire, pont-levis]
+    pieges: [électricité, téléphone, train, avion, ordinateur, voiture, télévision, réfrigérateur]
+paires:
+  - consigne: Memory du château fort — retrouve chaque mot et sa définition.
+    question: Que désigne « {a} » ?
+    paires:
+      - [donjon, "la plus haute tour, où vit le seigneur"]
+      - [douves, "le fossé rempli d’eau autour du château"]
+      - [pont-levis, "le pont que l’on relève pour fermer l’entrée"]
+      - [créneaux, "les ouvertures en haut des murailles"]
+      - [courtine, "la muraille entre deux tours"]
+      - [basse-cour, "l’espace où vivent les artisans et les animaux"]
+      - [meurtrière, "la fente étroite pour tirer à l’arc"]
+vrai_faux:
+  - ["Au Moyen Âge, la plupart des gens étaient des paysans.", vrai, "Plus de 9 personnes sur 10 travaillaient la terre."]
+  - ["Les chevaliers combattaient à cheval avec une armure.", vrai, "Ils étaient formés dès l’enfance comme pages puis écuyers."]
+  - ["Les paysans payaient des impôts au seigneur.", vrai, "Ils lui devaient aussi des corvées."]
+  - ["Les châteaux forts étaient construits en carton.", faux, "Les premiers étaient en bois, puis en pierre."]
+  - ["Au Moyen Âge, tout le monde savait lire.", faux, "Peu de gens savaient lire, surtout des moines et des clercs."]

@@ -1,0 +1,4 @@
+paires:
+  - consigne: Memory des contenances — retrouve les contenances égales.
+    question: Quelle contenance est égale à {a} ?
+    paires: [[1 L, 100 cL], [5 L, 5 000 mL], [1 dL, 10 cL], [2 L, 200 cL], [un demi-litre, 50 cL], [1 cL, 10 mL], [un quart de litre, 25 cL], [3 L, 30 dL]]

@@ -4,18 +4,28 @@ namespace App\Exercises;
 
 use App\Exercises\Contracts\ExerciseType;
 use App\Exercises\Types\Appariement;
+use App\Exercises\Types\Bulles;
 use App\Exercises\Types\CalculPose;
+use App\Exercises\Types\CarreMagique;
 use App\Exercises\Types\CarteZones;
 use App\Exercises\Types\Classement;
+use App\Exercises\Types\CompteEstBon;
 use App\Exercises\Types\ConjugaisonTableau;
 use App\Exercises\Types\DessinLibre;
 use App\Exercises\Types\DroiteGraduee;
 use App\Exercises\Types\Ecoute;
 use App\Exercises\Types\GeometrieGuidee;
+use App\Exercises\Types\Horloge;
 use App\Exercises\Types\LectureComprehension;
+use App\Exercises\Types\Lettres;
+use App\Exercises\Types\Monnaie;
+use App\Exercises\Types\Paires;
+use App\Exercises\Types\Programmation;
+use App\Exercises\Types\Pyramide;
 use App\Exercises\Types\Qcm;
 use App\Exercises\Types\SaisieCourte;
 use App\Exercises\Types\SchemaALegender;
+use App\Exercises\Types\Tablette;
 use App\Exercises\Types\TexteATrous;
 use App\Exercises\Types\VraiFaux;
 use Illuminate\Support\Facades\Validator;
@@ -45,6 +55,16 @@ class RegistreTypes
         CarteZones::class,
         SchemaALegender::class,
         DessinLibre::class,
+        Programmation::class,
+        Bulles::class,
+        Paires::class,
+        Lettres::class,
+        Monnaie::class,
+        Horloge::class,
+        Tablette::class,
+        CarreMagique::class,
+        Pyramide::class,
+        CompteEstBon::class,
     ];
 
     /**

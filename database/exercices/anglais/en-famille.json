@@ -179,6 +179,42 @@
                 ]
             },
             "explication": "Mum est une femme : her name."
+        },
+        {
+            "ref": "en-famille-09",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory de la famille : retrouve chaque mot anglais et sa traduction.",
+                "paires": [
+                    [
+                        "mother",
+                        "mère"
+                    ],
+                    [
+                        "father",
+                        "père"
+                    ],
+                    [
+                        "sister",
+                        "sœur"
+                    ],
+                    [
+                        "brother",
+                        "frère"
+                    ],
+                    [
+                        "grandmother",
+                        "grand-mère"
+                    ],
+                    [
+                        "uncle",
+                        "oncle"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

@@ -1,0 +1,9 @@
+bulles:
+  - consigne: Touche ce qui se dissout dans l’eau.
+    bonnes: [sel, sucre, sirop, café soluble, cacao en poudre soluble, vitamine C effervescente]
+    pieges: [sable, huile, cailloux, riz, poivre en grains, farine, trombone]
+vrai_faux:
+  - ["Le sable se dissout dans l’eau.", faux, "Il tombe au fond : on peut le séparer en filtrant."]
+  - ["On peut séparer l’eau et le sable avec un filtre.", vrai, "Le filtre retient le sable et laisse passer l’eau."]
+  - ["L’huile et l’eau se mélangent parfaitement.", faux, "L’huile reste au-dessus de l’eau."]
+  - ["Quand on chauffe de l’eau salée jusqu’à évaporation, il reste du sel.", vrai, "C’est le principe des marais salants."]

@@ -145,6 +145,35 @@
                 "index": 2
             },
             "explication": "C’est l’une des injustices dénoncées en 1789."
+        },
+        {
+            "ref": "hg-societe-trois-ordres-08",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les membres du clergé.",
+                "bulles": [
+                    "évêque",
+                    "moine",
+                    "abbé",
+                    "curé",
+                    "chevalier",
+                    "paysan",
+                    "artisan",
+                    "seigneur",
+                    "marchand"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "Le clergé, ce sont ceux qui prient."
         }
     ]
 }

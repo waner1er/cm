@@ -1,0 +1,8 @@
+bulles:
+  - consigne: Touche les gestes qui protègent la planète.
+    bonnes: [éteindre la lumière, trier ses déchets, prendre une douche plutôt qu’un bain, venir à l’école à vélo, couper l’eau en se brossant les dents, réutiliser une gourde, composter]
+    pieges: [laisser la télé en veille, jeter un papier par terre, prendre la voiture pour 200 m, laisser couler l’eau, imprimer pour rien, utiliser des gobelets jetables]
+paires:
+  - consigne: Memory du tri — retrouve chaque déchet et sa poubelle.
+    question: Où jette-t-on {a} ?
+    paires: [[la bouteille en verre, le conteneur à verre], [l’épluchure, le composteur], [le carton, la poubelle de tri], [la pile, le point de collecte], [le vieux vêtement, la borne textile], [le téléphone cassé, la déchetterie]]

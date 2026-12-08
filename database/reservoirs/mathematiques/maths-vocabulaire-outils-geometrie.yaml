@@ -1,0 +1,12 @@
+paires:
+  - consigne: Memory de la géométrie — retrouve chaque mot et sa définition.
+    question: Que désigne le mot « {a} » ?
+    paires:
+      - [segment, "une portion de droite limitée par deux points"]
+      - [milieu, "le point qui partage un segment en deux longueurs égales"]
+      - [rayon, "la distance du centre au cercle"]
+      - [diamètre, "un segment qui passe par le centre et joint deux points du cercle"]
+      - [sommet, "le point où se rejoignent deux côtés"]
+      - [équerre, "l’outil qui vérifie les angles droits"]
+      - [compas, "l’outil qui trace les cercles"]
+      - [diagonale, "un segment qui joint deux sommets non consécutifs"]

@@ -168,6 +168,36 @@
                 "valeur": true
             },
             "explication": "Comme un cornet de glace à l'envers."
+        },
+        {
+            "ref": "maths-solides-11",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche uniquement les solides.",
+                "bulles": [
+                    "cube",
+                    "pyramide",
+                    "cylindre",
+                    "pavé droit",
+                    "boule",
+                    "carré",
+                    "cercle",
+                    "triangle",
+                    "rectangle"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Un solide a un volume ; le carré, le cercle, le triangle et le rectangle sont des figures planes."
         }
     ]
 }

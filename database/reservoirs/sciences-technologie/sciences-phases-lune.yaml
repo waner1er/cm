@@ -1,0 +1,17 @@
+vrai_faux:
+  - ["La Lune produit sa propre lumière.", faux, "Elle est éclairée par le Soleil."]
+  - ["La Terre tourne autour du Soleil en un an.", vrai, "Environ 365 jours."]
+  - ["La Terre fait un tour sur elle-même en 24 heures.", vrai, "C’est ce qui crée le jour et la nuit."]
+  - ["La Lune tourne autour de la Terre en environ un mois.", vrai, "Environ 29 jours et demi d’une pleine lune à l’autre."]
+  - ["Le Soleil tourne autour de la Terre.", faux, "C’est la Terre qui tourne autour du Soleil."]
+  - ["Le Soleil est une étoile.", vrai, "C’est l’étoile la plus proche de nous."]
+paires:
+  - consigne: Memory des planètes — retrouve chaque planète et sa particularité.
+    question: Quelle planète correspond à « {a} » ?
+    paires:
+      - ["la plus proche du Soleil", Mercure]
+      - ["la planète rouge", Mars]
+      - ["la plus grande planète", Jupiter]
+      - ["entourée de grands anneaux", Saturne]
+      - ["notre planète", la Terre]
+      - ["la plus chaude", Vénus]

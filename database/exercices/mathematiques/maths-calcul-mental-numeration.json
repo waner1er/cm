@@ -1,0 +1,40 @@
+{
+    "exercices": [
+        {
+            "ref": "maths-calcul-mental-numeration-01",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory des doubles et des moitiés : retrouve chaque calcul et son résultat.",
+                "paires": [
+                    [
+                        "le double de 15",
+                        "30"
+                    ],
+                    [
+                        "la moitié de 50",
+                        "25"
+                    ],
+                    [
+                        "le double de 45",
+                        "90"
+                    ],
+                    [
+                        "la moitié de 120",
+                        "60"
+                    ],
+                    [
+                        "le double de 250",
+                        "500"
+                    ],
+                    [
+                        "la moitié de 36",
+                        "18"
+                    ]
+                ]
+            },
+            "solution": {}
+        }
+    ]
+}

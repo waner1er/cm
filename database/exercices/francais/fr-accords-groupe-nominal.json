@@ -241,6 +241,36 @@
                 ]
             },
             "explication": "Élèves est au pluriel ; nouveau → nouveaux (-eau prend un x)."
+        },
+        {
+            "ref": "fr-accords-groupe-nominal-14",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les noms au pluriel.",
+                "bulles": [
+                    "chevaux",
+                    "bijoux",
+                    "cailloux",
+                    "fleurs",
+                    "journaux",
+                    "cheval",
+                    "jeu",
+                    "fleur",
+                    "journal",
+                    "animal"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
         }
     ]
 }

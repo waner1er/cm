@@ -1,0 +1,16 @@
+paires:
+  - consigne: Memory des expressions — retrouve chaque expression et son sens.
+    question: Que veut dire « {a} » ?
+    paires:
+      - [avoir le cafard, être triste]
+      - [poser un lapin, ne pas venir au rendez-vous]
+      - [avoir un chat dans la gorge, être enroué]
+      - [tomber dans les pommes, s’évanouir]
+      - [donner sa langue au chat, renoncer à deviner]
+      - [coûter les yeux de la tête, coûter très cher]
+      - [avoir la tête dans les nuages, être distrait]
+      - [mettre les pieds dans le plat, faire une gaffe]
+      - [avoir un poil dans la main, être paresseux]
+      - [être haut comme trois pommes, être tout petit]
+      - [casser les pieds, ennuyer quelqu’un]
+      - [avoir le cœur sur la main, être généreux]

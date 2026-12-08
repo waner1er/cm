@@ -1,0 +1,14 @@
+paires:
+  - consigne: Memory de l’orchestre — retrouve chaque instrument et sa famille.
+    question: À quelle famille appartient {a} ?
+    paires: [[le violon, les cordes frottées], [la trompette, les cuivres], [la flûte, les bois], [la timbale, les percussions], [la harpe, les cordes pincées], [le piano, les cordes frappées], [le tuba, les cuivres graves], [le hautbois, les bois à anche double]]
+bulles:
+  - consigne: Touche les instruments à cordes.
+    bonnes: [violon, guitare, harpe, violoncelle, contrebasse, alto, piano, banjo]
+    pieges: [trompette, flûte, tambour, clarinette, saxophone, cymbales, triangle, trombone]
+  - consigne: Touche les instruments à vent.
+    bonnes: [flûte, trompette, clarinette, saxophone, trombone, hautbois, tuba, cor]
+    pieges: [violon, guitare, tambour, piano, harpe, xylophone, triangle, maracas]
+lettres:
+  - consigne: "Remets les lettres dans l’ordre pour écrire le nom de l’instrument : {indice}"
+    mots: [[violon, on le joue avec un archet], [piano, il a des touches noires et blanches], [flûte, on souffle dedans], [harpe, grande, avec des cordes pincées], [tambour, on le frappe avec des baguettes], [guitare, six cordes pincées], [trompette, un cuivre brillant], [triangle, une percussion en métal]]

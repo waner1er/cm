@@ -1,0 +1,4 @@
+paires:
+  - consigne: Memory des compositeurs — retrouve chaque compositeur et une de ses œuvres.
+    question: Quelle œuvre a composé {a} ?
+    paires: [[Antonio Vivaldi, Les Quatre Saisons], [Wolfgang Amadeus Mozart, La Flûte enchantée], [Camille Saint-Saëns, Le Carnaval des animaux], [Sergueï Prokofiev, Pierre et le Loup], [Ludwig van Beethoven, la Neuvième Symphonie], [Maurice Ravel, le Boléro], [Paul Dukas, L’Apprenti sorcier]]

@@ -138,6 +138,38 @@
             "solution": {
                 "zone": "crane"
             }
+        },
+        {
+            "ref": "sciences-cerveau-08",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory des sens : retrouve chaque sens et l’organe qui capte l’information.",
+                "paires": [
+                    [
+                        "la vue",
+                        "l’œil"
+                    ],
+                    [
+                        "l’ouïe",
+                        "l’oreille"
+                    ],
+                    [
+                        "l’odorat",
+                        "le nez"
+                    ],
+                    [
+                        "le goût",
+                        "la langue"
+                    ],
+                    [
+                        "le toucher",
+                        "la peau"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

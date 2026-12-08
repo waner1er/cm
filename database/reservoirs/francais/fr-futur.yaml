@@ -1,0 +1,4 @@
+bulles:
+  - consigne: Touche les verbes conjugués au futur.
+    bonnes: [je chanterai, tu finiras, il jouera, nous irons, vous ferez, elles seront, j’aurai, on mangera, ils prendront, tu verras]
+    pieges: [je chantais, tu finis, il a joué, nous allions, vous faites, elles étaient, j’ai, on mangeait, ils prennent]

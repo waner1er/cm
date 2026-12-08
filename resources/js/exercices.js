@@ -10,6 +10,9 @@
 import Sortable from 'sortablejs';
 import { dessinLibre } from './dessin';
 import { geometrie } from './geometrie';
+import { compteEstBon, horloge, lettres, monnaie, tablette } from './jeux';
+import { memory } from './memory';
+import { programmation } from './programmation';
 
 /**
  * Glisser-déposer entre des zones `[data-zone]` contenant des éléments `[data-element="{id}"]`.
@@ -380,7 +383,38 @@ function hamster({ humeur, attentif = false, dossier }) {
     };
 }
 
+/**
+ * Chrono d'une manche de jeu : compte à rebours de `secondes`, puis émet `chrono-fini` (le serveur vérifie le temps).
+ */
+function chrono(secondes) {
+    return {
+        reste: secondes,
+        part: 1,
+        minuterie: null,
+
+        init() {
+            const fin = Date.now() + secondes * 1000;
+
+            this.minuterie = setInterval(() => {
+                const restant = Math.max(0, fin - Date.now());
+                this.part = restant / (secondes * 1000);
+                this.reste = Math.ceil(restant / 1000);
+
+                if (restant === 0) {
+                    clearInterval(this.minuterie);
+                    this.$dispatch('chrono-fini');
+                }
+            }, 200);
+        },
+
+        destroy() {
+            clearInterval(this.minuterie);
+        },
+    };
+}
+
 document.addEventListener('alpine:init', () => {
+    window.Alpine.data('chrono', chrono);
     window.Alpine.data('glisserDeposer', glisserDeposer);
     window.Alpine.data('droiteGraduee', droiteGraduee);
     window.Alpine.data('lectureAVoixHaute', lectureAVoixHaute);
@@ -389,4 +423,11 @@ document.addEventListener('alpine:init', () => {
     window.Alpine.data('geometrie', geometrie);
     window.Alpine.data('zonesSvg', zonesSvg);
     window.Alpine.data('dessinLibre', dessinLibre);
+    window.Alpine.data('programmation', programmation);
+    window.Alpine.data('memory', memory);
+    window.Alpine.data('lettres', lettres);
+    window.Alpine.data('monnaie', monnaie);
+    window.Alpine.data('horloge', horloge);
+    window.Alpine.data('tablette', tablette);
+    window.Alpine.data('compteEstBon', compteEstBon);
 });

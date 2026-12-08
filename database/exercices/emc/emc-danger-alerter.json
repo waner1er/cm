@@ -180,6 +180,38 @@
                 "index": 0
             },
             "explication": "Le 114 sert aux personnes sourdes ou malentendantes, ou à quelqu’un qui ne peut pas parler."
+        },
+        {
+            "ref": "emc-danger-alerter-10",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory des numéros d’urgence : retrouve chaque numéro et son service.",
+                "paires": [
+                    [
+                        "15",
+                        "SAMU"
+                    ],
+                    [
+                        "17",
+                        "police"
+                    ],
+                    [
+                        "18",
+                        "pompiers"
+                    ],
+                    [
+                        "112",
+                        "urgences en Europe"
+                    ],
+                    [
+                        "119",
+                        "enfance en danger"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

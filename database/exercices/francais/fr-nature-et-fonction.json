@@ -231,6 +231,65 @@
                 "index": 1
             },
             "explication": "« Vite » dit comment il nage et ne change jamais : c'est un adverbe."
+        },
+        {
+            "ref": "fr-nature-et-fonction-14",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche tous les verbes.",
+                "bulles": [
+                    "chanter",
+                    "courir",
+                    "finir",
+                    "prendre",
+                    "sauter",
+                    "maison",
+                    "rouge",
+                    "lentement",
+                    "joli",
+                    "table"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
+        },
+        {
+            "ref": "fr-nature-et-fonction-15",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche tous les adjectifs.",
+                "bulles": [
+                    "grand",
+                    "rapide",
+                    "bleu",
+                    "heureux",
+                    "petite",
+                    "chien",
+                    "mange",
+                    "vite",
+                    "ville"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
         }
     ]
 }

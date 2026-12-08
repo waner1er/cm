@@ -1,0 +1,36 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-situer-une-oeuvre-01",
+            "type": "paires",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve chaque artiste et son œuvre.",
+                "paires": [
+                    [
+                        "Léonard de Vinci",
+                        "La Joconde"
+                    ],
+                    [
+                        "Van Gogh",
+                        "La Nuit étoilée"
+                    ],
+                    [
+                        "Monet",
+                        "Impression, soleil levant"
+                    ],
+                    [
+                        "Picasso",
+                        "Guernica"
+                    ],
+                    [
+                        "Hokusai",
+                        "La Grande Vague de Kanagawa"
+                    ]
+                ]
+            },
+            "solution": {}
+        }
+    ]
+}

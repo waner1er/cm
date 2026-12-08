@@ -1,6 +1,9 @@
 <?php
 
 use App\Exercises\RegistreGenerateurs;
+use App\Jeux\Catalogue;
+use App\Jeux\Jeu;
+use App\Jeux\Palmares;
 use App\Models\Notion;
 use App\Models\NotionMastery;
 use App\Models\PracticeSession;
@@ -35,6 +38,35 @@ new class extends Component
         $seance = PracticeSession::demarrer($enfant, $notion) ?? abort(404);
 
         $this->redirectRoute('enfant.seance', $seance, navigate: true);
+    }
+
+    /**
+     * Lance une partie d'un jeu de cette matière au niveau choisi (s'il est ouvert pour l'enfant).
+     */
+    public function jouer(string $jeu, int $niveau): void
+    {
+        $enfant = SessionEnfant::enfant(request()) ?? abort(403);
+        abort_unless(app(Catalogue::class)->trouver($jeu)?->matiere === $this->subject->slug, 404);
+        $partie = PracticeSession::demarrerJeu($enfant, $jeu, $niveau) ?? abort(404);
+
+        $this->redirectRoute('enfant.seance', $partie, navigate: true);
+    }
+
+    /**
+     * @return list<Jeu>
+     */
+    #[Computed]
+    public function jeux(): array
+    {
+        return app(Catalogue::class)->pourMatiere($this->subject->slug);
+    }
+
+    #[Computed]
+    public function palmares(): Palmares
+    {
+        $enfant = SessionEnfant::enfant(request());
+
+        return $enfant ? Palmares::pour($enfant) : new Palmares;
     }
 
     /**
@@ -105,7 +137,22 @@ new class extends Component
         {{ $subject->nom }}
     </h1>
 
-    <x-hamster-bulle humeur="encouragement">Ouvre une {{ $univers->mot('notion') }}, puis appuie sur « S'entraîner ».</x-hamster-bulle>
+    <x-hamster-bulle humeur="encouragement">Choisis un jeu, ou ouvre une {{ $univers->mot('notion') }} puis appuie sur « S'entraîner ».</x-hamster-bulle>
+
+    @if ($this->jeux !== [])
+        <section class="flex flex-col gap-4" aria-labelledby="jeux">
+            <h2 id="jeux" class="etiquette">Jeux</h2>
+            <ul class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+                @foreach ($this->jeux as $jeu)
+                    <li wire:key="jeu-{{ $jeu->slug }}" class="flex">
+                        <x-enfant.carte-jeu :jeu="$jeu" :palmares="$this->palmares" class="flex-1" />
+                    </li>
+                @endforeach
+            </ul>
+        </section>
+
+        <h2 class="etiquette">S'entraîner sur une {{ $univers->mot('notion') }}</h2>
+    @endif
 
     @forelse ($subject->domains as $domaine)
         <section wire:key="domaine-{{ $domaine->id }}" class="flex flex-col gap-4">

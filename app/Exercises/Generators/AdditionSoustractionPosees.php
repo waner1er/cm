@@ -11,7 +11,7 @@ use Random\Randomizer;
  */
 class AdditionSoustractionPosees extends GenerateurCalcul
 {
-    public static function notion(): string
+    public function notion(): string
     {
         return 'maths-addition-soustraction-posees';
     }

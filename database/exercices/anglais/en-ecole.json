@@ -181,6 +181,35 @@
                 "valeur": true
             },
             "explication": "Haven’t got = n’ai pas."
+        },
+        {
+            "ref": "en-ecole-09",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les fournitures scolaires.",
+                "bulles": [
+                    "pencil",
+                    "ruler",
+                    "rubber",
+                    "glue",
+                    "scissors",
+                    "apple",
+                    "dog",
+                    "banana",
+                    "cat"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
         }
     ]
 }

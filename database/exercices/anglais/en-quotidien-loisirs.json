@@ -170,6 +170,34 @@
                 "index": 1
             },
             "explication": "Every day = tous les jours ; walk = marcher."
+        },
+        {
+            "ref": "en-quotidien-loisirs-08",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les sports.",
+                "bulles": [
+                    "football",
+                    "swimming",
+                    "tennis",
+                    "basketball",
+                    "judo",
+                    "breakfast",
+                    "homework",
+                    "bedroom"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
         }
     ]
 }

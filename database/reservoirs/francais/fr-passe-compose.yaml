@@ -1,0 +1,4 @@
+bulles:
+  - consigne: Touche les verbes conjugués au passé composé.
+    bonnes: [j’ai chanté, tu as fini, il est allé, nous avons fait, vous êtes venus, elles ont pris, on a vu, il a eu, ils ont été]
+    pieges: [je chantais, tu finiras, il va, nous faisions, vous venez, elles prendront, on voit, il aura]

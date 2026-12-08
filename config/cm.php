@@ -29,6 +29,18 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Réservoirs des générateurs
+    |--------------------------------------------------------------------------
+    |
+    | Listes relues (mots, paires, bulles) dans lesquelles les générateurs tirent
+    | au hasard pour que chaque séance soit différente : {matiere}/{notion}.yaml.
+    |
+    */
+
+    'reservoirs' => database_path('reservoirs'),
+
+    /*
+    |--------------------------------------------------------------------------
     | Banques d'exercices
     |--------------------------------------------------------------------------
     |

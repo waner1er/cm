@@ -300,6 +300,37 @@
                     "oceanie"
                 ]
             }
+        },
+        {
+            "ref": "hg-aires-regionales-planisphere-16",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les continents.",
+                "bulles": [
+                    "Afrique",
+                    "Europe",
+                    "Asie",
+                    "Amérique",
+                    "Océanie",
+                    "Antarctique",
+                    "Pacifique",
+                    "Atlantique",
+                    "Méditerranée"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Le Pacifique et l’Atlantique sont des océans, la Méditerranée est une mer."
         }
     ]
 }

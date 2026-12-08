@@ -140,6 +140,33 @@
                 "index": 1
             },
             "explication": "Les animaux grandissent grâce à la matière des êtres vivants qu’ils mangent."
+        },
+        {
+            "ref": "sciences-reseaux-alimentaires-08",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les animaux herbivores.",
+                "bulles": [
+                    "lapin",
+                    "vache",
+                    "chevreuil",
+                    "escargot",
+                    "renard",
+                    "loup",
+                    "aigle",
+                    "chouette"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
         }
     ]
 }

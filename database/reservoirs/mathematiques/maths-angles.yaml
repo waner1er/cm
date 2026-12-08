@@ -1,0 +1,7 @@
+vrai_faux:
+  - ["Un angle droit se vérifie avec l’équerre.", vrai, "L’équerre a un angle droit."]
+  - ["Un angle aigu est plus grand qu’un angle droit.", faux, "Un angle aigu est plus petit qu’un angle droit."]
+  - ["Un angle obtus est plus grand qu’un angle droit.", vrai, "Il est plus ouvert que l’angle droit."]
+  - ["Les aiguilles d’une horloge à 3 h forment un angle droit.", vrai, "Un quart de tour : c’est un angle droit."]
+  - ["Les aiguilles d’une horloge à 1 h forment un angle obtus.", faux, "À 1 h, l’angle est petit : il est aigu."]
+  - ["La longueur des côtés change la mesure d’un angle.", faux, "Seule l’ouverture compte, pas la longueur des côtés."]

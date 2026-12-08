@@ -1,0 +1,4 @@
+paires:
+  - consigne: Memory des fêtes — retrouve chaque mot et sa fête.
+    question: À quelle fête associe-t-on « {a} » ?
+    paires: [[pumpkin, Halloween], [Santa Claus, Christmas], [eggs, Easter], [fireworks, Bonfire Night], [cards and hearts, Valentine’s Day], [shamrock, Saint Patrick’s Day], [turkey, Thanksgiving], [birthday cake, birthday]]

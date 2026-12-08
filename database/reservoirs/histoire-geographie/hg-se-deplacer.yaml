@@ -1,0 +1,8 @@
+bulles:
+  - consigne: Touche les moyens de transport qui ne rejettent pas de fumée en roulant.
+    bonnes: [vélo, trottinette, marche à pied, tramway électrique, métro, voiture électrique]
+    pieges: [avion, voiture à essence, camion, paquebot, moto à essence, car diesel]
+paires:
+  - consigne: Memory des transports — retrouve chaque moyen de transport et son lieu.
+    question: Où circule {a} ?
+    paires: [[le métro, sous la ville], [le paquebot, sur la mer], [l’avion, dans les airs], [le TGV, sur des rails], [la péniche, sur un canal], [le téléphérique, au-dessus de la montagne]]

@@ -1,0 +1,4 @@
+bulles:
+  - consigne: Touche les comportements respectueux.
+    bonnes: [dire bonjour, tenir la porte, attendre son tour, dire merci, écouter celui qui parle, s’excuser, ranger le matériel]
+    pieges: [couper la parole, se moquer, bousculer, crier dans le couloir, écrire sur les tables, jeter son papier par terre]

@@ -1,0 +1,4 @@
+bulles:
+  - consigne: Touche les verbes conjugués à l’imparfait.
+    bonnes: [je chantais, tu finissais, il jouait, nous allions, vous faisiez, elles étaient, j’avais, on mangeait, ils prenaient, tu voyais]
+    pieges: [je chante, tu finiras, il a joué, nous irons, vous faites, elles sont, j’aurai, on mange, ils ont pris]

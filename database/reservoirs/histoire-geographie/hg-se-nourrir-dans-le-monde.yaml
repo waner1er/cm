@@ -1,0 +1,8 @@
+paires:
+  - consigne: Memory des plats — retrouve chaque plat et son pays.
+    question: De quel pays vient {a} ?
+    paires: [[la pizza, l’Italie], [les sushis, le Japon], [la paella, l’Espagne], [le couscous, le Maghreb], [les tacos, le Mexique], [le hamburger, les États-Unis], [la choucroute, l’Alsace], [les nems, le Viêt Nam]]
+vrai_faux:
+  - ["Le riz est l’aliment de base d’une grande partie de l’Asie.", vrai, "Il est cultivé dans des rizières inondées."]
+  - ["Tout le monde sur Terre mange à sa faim.", faux, "Des centaines de millions de personnes souffrent encore de la faim."]
+  - ["Le cacao pousse en France métropolitaine.", faux, "Le cacaoyer pousse dans les pays chauds et humides."]

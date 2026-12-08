@@ -1,0 +1,23 @@
+paires:
+  - consigne: Memory des continents — retrouve chaque pays et son continent.
+    question: Sur quel continent se trouve {a} ?
+    paires:
+      - [la France, l’Europe]
+      - [le Brésil, l’Amérique du Sud]
+      - [la Chine, l’Asie]
+      - [l’Égypte, l’Afrique]
+      - [l’Australie, l’Océanie]
+      - [le Canada, l’Amérique du Nord]
+      - [la Terre Adélie, l’Antarctique]
+  - consigne: Memory des capitales — retrouve chaque pays et sa capitale.
+    question: Quelle est la capitale de {a} ?
+    paires: [[la France, Paris], [l’Espagne, Madrid], [l’Italie, Rome], [l’Allemagne, Berlin], [le Royaume-Uni, Londres], [le Portugal, Lisbonne], [la Belgique, Bruxelles], [la Grèce, Athènes], [le Japon, Tokyo], [l’Égypte, Le Caire]]
+bulles:
+  - consigne: Touche les océans.
+    bonnes: [océan Atlantique, océan Pacifique, océan Indien, océan Arctique, océan Austral]
+    pieges: [mer Méditerranée, Manche, mer du Nord, lac Léman, Amazone, Nil, Seine]
+vrai_faux:
+  - ["Il y a 6 continents habités.", faux, "Il y en a 5 : l’Europe, l’Asie, l’Afrique, l’Amérique et l’Océanie ; l’Antarctique n’est pas habité en permanence."]
+  - ["L’océan Pacifique est le plus grand océan.", vrai, "Il couvre presque un tiers de la planète."]
+  - ["L’équateur partage la Terre en deux hémisphères.", vrai, "L’hémisphère Nord et l’hémisphère Sud."]
+  - ["La France est en Amérique.", faux, "La France métropolitaine est en Europe."]

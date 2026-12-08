@@ -1,0 +1,25 @@
+paires:
+  - consigne: Memory de la République — retrouve chaque symbole et sa description.
+    question: Qu’est-ce que {a} ?
+    paires:
+      - [Marianne, la figure qui représente la République]
+      - [La Marseillaise, l’hymne national]
+      - [le drapeau, bleu blanc rouge]
+      - [la devise, "Liberté, Égalité, Fraternité"]
+      - [le 14 Juillet, la fête nationale]
+      - [le coq, un symbole souvent associé à la France]
+  - consigne: Memory de la démocratie — retrouve chaque mot et sa définition.
+    question: Que veut dire « {a} » ?
+    paires:
+      - [voter, "choisir en donnant sa voix"]
+      - [élire, "choisir quelqu’un par un vote"]
+      - [le maire, "dirige la commune"]
+      - [une loi, "une règle que tout le monde doit respecter"]
+      - [le Parlement, "vote les lois"]
+      - [le président de la République, "élu pour 5 ans par les citoyens"]
+      - [un délégué de classe, "représente les élèves de la classe"]
+vrai_faux:
+  - ["En France, on peut voter à partir de 18 ans.", vrai, "Il faut aussi être inscrit sur les listes électorales."]
+  - ["Le vote est secret.", vrai, "On vote seul dans l’isoloir."]
+  - ["Le maire est nommé par le président.", faux, "Le maire est élu par le conseil municipal, lui-même élu par les habitants."]
+  - ["Dans une démocratie, le peuple choisit ses représentants.", vrai, "« Démocratie » veut dire « pouvoir du peuple »."]

@@ -144,6 +144,32 @@
                 "valeur": true
             },
             "explication": "Se déconnecter permet de se reposer, de jouer, de lire et de mieux dormir."
+        },
+        {
+            "ref": "emc-civisme-numerique-09",
+            "type": "bulles",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche ce qu’on ne partage pas sur Internet.",
+                "bulles": [
+                    "son adresse",
+                    "son mot de passe",
+                    "son numéro de téléphone",
+                    "le nom de son école",
+                    "un dessin de chat",
+                    "une photo de paysage",
+                    "une recette de gâteau"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
         }
     ]
 }

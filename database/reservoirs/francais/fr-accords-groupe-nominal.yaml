@@ -1,0 +1,7 @@
+bulles:
+  - consigne: Touche les noms au pluriel.
+    bonnes: [chevaux, bijoux, cailloux, fleurs, journaux, châteaux, genoux, travaux, jeux, hiboux, animaux, tableaux]
+    pieges: [cheval, jeu, fleur, journal, animal, château, genou, travail, bijou, tableau]
+  - consigne: Touche les groupes nominaux au féminin.
+    bonnes: [une grande maison, la petite fille, une chienne noire, ma voisine gentille, la lionne fière, une amie sportive]
+    pieges: [un grand jardin, le petit garçon, un chien noir, mon voisin gentil, le lion fier, un ami sportif]

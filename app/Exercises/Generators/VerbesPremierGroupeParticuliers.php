@@ -13,7 +13,7 @@ class VerbesPremierGroupeParticuliers extends GenerateurConjugaison
 
     private const AUTRES = ['appeler', 'jeter', 'épeler', 'acheter', 'geler', 'lever', 'mener', 'promener', 'peser', 'espérer', 'préférer', 'répéter', 'nettoyer', 'essuyer', 'employer', 'aboyer', 'envoyer', 'payer', 'essayer'];
 
-    public static function notion(): string
+    public function notion(): string
     {
         return 'fr-verbes-1er-groupe-particuliers';
     }

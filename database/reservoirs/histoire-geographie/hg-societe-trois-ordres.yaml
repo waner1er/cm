@@ -1,0 +1,14 @@
+bulles:
+  - consigne: Touche les personnes qui font partie du clergé (ceux qui prient).
+    bonnes: [moine, évêque, curé, abbé, moniale, pape, prêtre]
+    pieges: [chevalier, seigneur, paysan, artisan, marchand, roi, serf, écuyer]
+paires:
+  - consigne: Memory des trois ordres — retrouve chaque ordre et son rôle.
+    question: Quel est le rôle de « {a} » ?
+    paires:
+      - [le clergé, ceux qui prient]
+      - [la noblesse, ceux qui combattent]
+      - [le tiers état, ceux qui travaillent]
+      - [le seigneur, protège les paysans de sa seigneurie]
+      - [le moine, prie et copie des livres au monastère]
+      - [le serf, cultive la terre du seigneur sans être libre]

@@ -1,0 +1,23 @@
+bulles:
+  - consigne: Touche les fruits.
+    bonnes: [pomme, cerise, fraise, banane, abricot, kiwi, poire, ananas, prune, mangue]
+    pieges: [carotte, poireau, salade, navet, haricot, radis, chou, courgette]
+  - consigne: Touche les meubles.
+    bonnes: [table, chaise, armoire, lit, buffet, commode, canapé, fauteuil]
+    pieges: [assiette, fourchette, lampe, tapis, rideau, verre, casserole]
+  - consigne: Touche les outils.
+    bonnes: [marteau, tournevis, scie, pince, pelle, râteau, clé à molette]
+    pieges: [violon, cerise, chemise, voiture, chaussure, poupée]
+paires:
+  - consigne: Memory — retrouve chaque mot particulier et son mot générique.
+    question: À quelle famille appartient « {a} » ?
+    paires:
+      - [moineau, un oiseau]
+      - [tulipe, une fleur]
+      - [chêne, un arbre]
+      - [saumon, un poisson]
+      - [violon, un instrument]
+      - [tournevis, un outil]
+      - [pantalon, un vêtement]
+      - [carotte, un légume]
+      - [vélo, un véhicule]

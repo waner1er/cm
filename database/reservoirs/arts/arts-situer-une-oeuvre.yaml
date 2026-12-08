@@ -1,0 +1,4 @@
+paires:
+  - consigne: Memory des artistes — retrouve chaque artiste et une de ses œuvres.
+    question: Quelle œuvre est de {a} ?
+    paires: [[Léonard de Vinci, La Joconde], [Vincent van Gogh, La Nuit étoilée], [Claude Monet, "Impression, soleil levant"], [Pablo Picasso, Guernica], [Auguste Rodin, Le Penseur], [Edvard Munch, Le Cri], [Johannes Vermeer, La Jeune Fille à la perle], [Henri Matisse, La Danse]]

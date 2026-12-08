@@ -1,0 +1,4 @@
+paires:
+  - consigne: Memory de la politesse — retrouve chaque expression et sa traduction.
+    question: Que veut dire « {a} » ?
+    paires: [[Hello, bonjour], [Goodbye, au revoir], [Please, s’il te plaît], [Thank you, merci], [Sorry, pardon], [Good morning, bonjour (le matin)], [Good night, bonne nuit], [See you soon, à bientôt], [How are you?, comment vas-tu ?], [You’re welcome, de rien]]

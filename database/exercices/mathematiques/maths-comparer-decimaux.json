@@ -175,6 +175,34 @@
             },
             "explication": "2,3 = 2,30 et 2,4 = 2,40 : 2,31, 2,35, 2,39… conviennent.",
             "indice": "Ajoute un chiffre des centièmes."
+        },
+        {
+            "ref": "maths-comparer-decimaux-11",
+            "type": "bulles",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche tous les nombres plus grands que 3,5.",
+                "bulles": [
+                    "3,6",
+                    "4",
+                    "3,51",
+                    "3,7",
+                    "3,49",
+                    "3,05",
+                    "3,50",
+                    "2,99"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "explication": "3,50 est égal à 3,5 : il n’est pas plus grand."
         }
     ]
 }

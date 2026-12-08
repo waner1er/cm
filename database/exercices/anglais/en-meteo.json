@@ -163,6 +163,42 @@
                 "index": 0
             },
             "explication": "Foggy = il y a du brouillard (fog)."
+        },
+        {
+            "ref": "en-meteo-08",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory de la météo : retrouve chaque mot anglais et sa traduction.",
+                "paires": [
+                    [
+                        "sunny",
+                        "ensoleillé"
+                    ],
+                    [
+                        "rainy",
+                        "pluvieux"
+                    ],
+                    [
+                        "windy",
+                        "venteux"
+                    ],
+                    [
+                        "snowy",
+                        "neigeux"
+                    ],
+                    [
+                        "cloudy",
+                        "nuageux"
+                    ],
+                    [
+                        "foggy",
+                        "brumeux"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

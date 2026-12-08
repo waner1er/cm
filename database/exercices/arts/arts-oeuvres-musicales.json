@@ -1,0 +1,40 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-oeuvres-musicales-01",
+            "type": "paires",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve chaque compositeur et son œuvre.",
+                "paires": [
+                    [
+                        "Vivaldi",
+                        "Les Quatre Saisons"
+                    ],
+                    [
+                        "Prokofiev",
+                        "Pierre et le Loup"
+                    ],
+                    [
+                        "Saint-Saëns",
+                        "Le Carnaval des animaux"
+                    ],
+                    [
+                        "Mozart",
+                        "La Flûte enchantée"
+                    ],
+                    [
+                        "Dukas",
+                        "L’Apprenti sorcier"
+                    ],
+                    [
+                        "Ravel",
+                        "Boléro"
+                    ]
+                ]
+            },
+            "solution": {}
+        }
+    ]
+}

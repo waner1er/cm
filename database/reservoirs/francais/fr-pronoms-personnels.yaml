@@ -1,0 +1,4 @@
+bulles:
+  - consigne: Touche tous les pronoms personnels.
+    bonnes: [je, tu, il, elle, nous, vous, ils, elles, me, te, lui, leur]
+    pieges: [le chat, mon, ce, des, un, notre, maison, sur]

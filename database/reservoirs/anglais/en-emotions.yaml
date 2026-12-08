@@ -1,0 +1,7 @@
+paires:
+  - consigne: Memory des émotions — retrouve chaque mot anglais et sa traduction.
+    question: Que veut dire « {a} » ?
+    paires: [[happy, content], [sad, triste], [angry, en colère], [scared, effrayé], [tired, fatigué], [hungry, affamé], [bored, ennuyé], [surprised, surpris], [sick, malade], [thirsty, assoiffé], [excited, impatient]]
+lettres:
+  - consigne: "Remets les lettres dans l’ordre pour écrire en anglais : {indice}"
+    mots: [[sad, triste], [happy, content], [angry, en colère], [tired, fatigué], [hungry, affamé], [bored, ennuyé], [scared, effrayé], [sick, malade]]

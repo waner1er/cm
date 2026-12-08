@@ -1,0 +1,12 @@
+bulles:
+  - consigne: Touche les quadrilatères (figures à 4 côtés).
+    bonnes: [carré, rectangle, losange, trapèze, parallélogramme, cerf-volant]
+    pieges: [triangle, cercle, pentagone, hexagone, disque, octogone]
+vrai_faux:
+  - ["Un carré a 4 angles droits.", vrai, "Le carré a 4 côtés égaux et 4 angles droits."]
+  - ["Un losange a toujours 4 angles droits.", faux, "Un losange a 4 côtés égaux ; il n’a des angles droits que s’il est un carré."]
+  - ["Un rectangle a ses côtés opposés de même longueur.", vrai, "Et ses 4 angles sont droits."]
+  - ["Un triangle équilatéral a 3 côtés de même longueur.", vrai, "« Équi- » veut dire égal."]
+  - ["Un triangle peut avoir deux angles droits.", faux, "Un triangle a au plus un angle droit."]
+  - ["Un carré est aussi un rectangle.", vrai, "Il a 4 angles droits : c’est un rectangle particulier."]
+  - ["Un triangle isocèle a deux côtés de même longueur.", vrai, "C’est sa définition."]

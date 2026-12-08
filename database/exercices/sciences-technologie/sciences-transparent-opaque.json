@@ -118,6 +118,35 @@
                 "index": 0
             },
             "explication": "La lumière passe un peu, mais on ne voit pas la lampe nettement."
+        },
+        {
+            "ref": "sciences-transparent-opaque-07",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les objets opaques (la lumière ne les traverse pas).",
+                "bulles": [
+                    "carton",
+                    "livre",
+                    "mur",
+                    "planche de bois",
+                    "cuillère en métal",
+                    "vitre",
+                    "papier calque",
+                    "verre de lunettes"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Le papier calque est translucide : il laisse passer un peu de lumière."
         }
     ]
 }

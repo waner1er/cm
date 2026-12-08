@@ -1,0 +1,7 @@
+paires:
+  - consigne: Memory des couleurs — retrouve chaque couleur et sa traduction.
+    question: Que veut dire « {a} » ?
+    paires: [[red, rouge], [blue, bleu], [green, vert], [yellow, jaune], [black, noir], [white, blanc], [pink, rose], [purple, violet], [brown, marron], [grey, gris]]
+lettres:
+  - consigne: "Remets les lettres dans l’ordre pour écrire en anglais : {indice}"
+    mots: [[red, rouge], [blue, bleu], [green, vert], [pink, rose], [black, noir], [white, blanc], [yellow, jaune], [purple, violet], [brown, marron], [grey, gris]]

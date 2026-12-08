@@ -1,0 +1,14 @@
+# Réservoir relu par Erwan avant usage (phase 8). Chaque séance pioche au hasard dans ces listes.
+bulles:
+  - consigne: Touche tous les verbes.
+    bonnes: [chanter, courir, finir, prendre, sauter, manger, dormir, lire, écrire, partir, grandir, jouer, nager, venir, voir]
+    pieges: [maison, rouge, lentement, joli, table, soleil, heureux, toujours, chemin, grand, souvent, jardin]
+  - consigne: Touche tous les noms.
+    bonnes: [maison, cheval, jardin, ami, forêt, école, livre, soleil, montagne, oiseau, pomme, ville]
+    pieges: [courir, beau, vite, chanter, petit, hier, bleu, dormir, très, finir]
+  - consigne: Touche tous les adjectifs.
+    bonnes: [grand, rapide, bleu, heureux, petite, joli, froid, gentille, lourd, calme, brillant, vieux]
+    pieges: [chien, mange, vite, ville, demain, courir, arbre, souvent, table, lire]
+  - consigne: Touche tous les adverbes.
+    bonnes: [lentement, vite, souvent, toujours, hier, demain, ici, très, jamais, bientôt]
+    pieges: [lent, rapide, maison, chanter, petit, soleil, beau, partir]

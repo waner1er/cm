@@ -1,0 +1,12 @@
+paires:
+  - consigne: Memory des régimes — retrouve chaque animal et ce qu’il mange.
+    question: Que mange {a} ?
+    paires: [[la vache, de l’herbe], [le lion, de la viande], [l’écureuil, des noisettes], [la coccinelle, des pucerons], [la chenille, des feuilles], [la grenouille, des insectes], [le hérisson, des vers et des limaces], [le koala, des feuilles d’eucalyptus]]
+bulles:
+  - consigne: Touche les animaux herbivores (qui ne mangent que des végétaux).
+    bonnes: [vache, lapin, cheval, girafe, chèvre, escargot, mouton, chenille]
+    pieges: [lion, loup, requin, aigle, renard, araignée, crocodile, chouette]
+vrai_faux:
+  - ["Dans une chaîne alimentaire, la flèche veut dire « est mangé par ».", vrai, "Exemple : herbe → lapin → renard."]
+  - ["Les végétaux fabriquent leur propre nourriture grâce à la lumière.", vrai, "Ils sont au début de toutes les chaînes alimentaires."]
+  - ["Le loup est herbivore.", faux, "Le loup mange de la viande : il est carnivore."]

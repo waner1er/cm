@@ -1,0 +1,4 @@
+paires:
+  - consigne: Memory des inventions — retrouve chaque objet ancien et l’objet d’aujourd’hui.
+    question: Quel objet d’aujourd’hui a remplacé {a} ?
+    paires: [[la bougie, l’ampoule], [la plume d’oie, le stylo], [la diligence, la voiture], [le lavoir, la machine à laver], [le pigeon voyageur, le téléphone], [la glacière à pain de glace, le réfrigérateur], [la lanterne magique, le vidéoprojecteur]]

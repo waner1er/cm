@@ -235,6 +235,42 @@
                 "valeur": true
             },
             "explication": "Exemple : « Arrête de me casser les pieds avec tes questions ! »"
+        },
+        {
+            "ref": "fr-expressions-14",
+            "type": "paires",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve chaque expression et son sens.",
+                "paires": [
+                    [
+                        "avoir le cafard",
+                        "être triste"
+                    ],
+                    [
+                        "poser un lapin",
+                        "ne pas venir au rendez-vous"
+                    ],
+                    [
+                        "avoir un chat dans la gorge",
+                        "être enroué"
+                    ],
+                    [
+                        "tomber dans les pommes",
+                        "s’évanouir"
+                    ],
+                    [
+                        "donner sa langue au chat",
+                        "renoncer à deviner"
+                    ],
+                    [
+                        "coûter les yeux de la tête",
+                        "coûter très cher"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

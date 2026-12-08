@@ -1,6 +1,6 @@
 {{--
     Haut des écrans de l'espace enfant : navigation principale (vocabulaire de l'univers) et profil.
-    `actif` : accueil | progression | dessins | univers.
+    `actif` : accueil | jeux | progression | dessins | univers.
 --}}
 @props(['actif' => null])
 
@@ -9,6 +9,7 @@
     $univers = \App\Support\Univers::pour($enfant);
     $liens = [
         'accueil' => [route('enfant.accueil'), $univers->mot('accueil')],
+        'jeux' => [route('enfant.jeux'), 'Jeux'],
         'progression' => [route('enfant.progression'), 'Ma progression'],
         'dessins' => [route('enfant.dessins'), 'Mes dessins'],
         'univers' => [route('enfant.univers'), 'Mon univers'],

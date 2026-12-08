@@ -8,7 +8,7 @@ namespace App\Exercises\Generators;
  */
 class ConjugaisonPasseCompose extends GenerateurConjugaison
 {
-    public static function notion(): string
+    public function notion(): string
     {
         return 'fr-passe-compose';
     }

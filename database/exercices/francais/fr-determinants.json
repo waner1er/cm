@@ -272,6 +272,37 @@
                 ]
             },
             "explication": "Les enfants (pluriel) ; un seul ballon pour eux tous : leur ballon, sans s."
+        },
+        {
+            "ref": "fr-determinants-14",
+            "type": "bulles",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche tous les déterminants.",
+                "bulles": [
+                    "le",
+                    "mes",
+                    "une",
+                    "ces",
+                    "notre",
+                    "trois",
+                    "chat",
+                    "joue",
+                    "avec"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "« avec » est une préposition."
         }
     ]
 }

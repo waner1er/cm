@@ -11,7 +11,7 @@ use Random\Randomizer;
  */
 class DivisionEuclidienne extends GenerateurCalcul
 {
-    public static function notion(): string
+    public function notion(): string
     {
         return 'maths-division-euclidienne';
     }

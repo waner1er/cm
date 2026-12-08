@@ -1,0 +1,4 @@
+paires:
+  - consigne: Memory des instruments de météo — retrouve chaque instrument et ce qu’il mesure.
+    question: Que mesure {a} ?
+    paires: [[le thermomètre, la température], [le pluviomètre, la quantité de pluie], [l’anémomètre, la vitesse du vent], [la girouette, la direction du vent], [le baromètre, la pression de l’air], [l’hygromètre, l’humidité de l’air]]

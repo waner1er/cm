@@ -7,7 +7,7 @@ namespace App\Exercises\Generators;
  */
 class ConjugaisonPresent extends GenerateurConjugaison
 {
-    public static function notion(): string
+    public function notion(): string
     {
         return 'fr-present';
     }

@@ -1,0 +1,13 @@
+paires:
+  - consigne: Memory des explorateurs — retrouve chaque explorateur et son voyage.
+    question: Qu’a fait {a} ?
+    paires:
+      - [Christophe Colomb, atteint l’Amérique en 1492]
+      - [Vasco de Gama, ouvre la route des Indes par l’Afrique]
+      - [Magellan, lance le premier tour du monde]
+      - [Jacques Cartier, explore le Canada]
+      - [Marco Polo, voyage jusqu’en Chine]
+bulles:
+  - consigne: Touche ce que les explorateurs ramenaient d’Amérique ou d’Asie.
+    bonnes: [pomme de terre, tomate, maïs, cacao, épices, soie, dinde, haricot]
+    pieges: [blé, vigne, pomme, mouton, vache, chou, olive]

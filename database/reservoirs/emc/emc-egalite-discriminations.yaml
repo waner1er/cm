@@ -1,0 +1,5 @@
+vrai_faux:
+  - ["Les filles et les garçons ont les mêmes droits.", vrai, "L’égalité entre filles et garçons est inscrite dans la loi."]
+  - ["Il existe des métiers interdits aux filles.", faux, "Tous les métiers sont ouverts aux filles comme aux garçons."]
+  - ["Refuser quelqu’un à cause de sa couleur de peau est une discrimination.", vrai, "C’est interdit par la loi."]
+  - ["Un enfant handicapé a le droit d’aller à l’école.", vrai, "L’école doit l’accueillir et l’aider."]

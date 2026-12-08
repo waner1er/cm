@@ -16,10 +16,12 @@
         @livewireStyles
     </head>
     {{-- L'univers est posé sur <body> (et non <html>) : wire:navigate remplace le body, donc l'univers suit un changement de profil. --}}
-    <body class="antialiased" data-univers="{{ $univers->value }}">
+    <body class="antialiased avec-decor" data-univers="{{ $univers->value }}">
         <main class="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 py-6 md:px-10 md:py-10">
             {{ $slot }}
         </main>
+
+        <x-enfant.decor :univers="$univers" />
 
         @livewireScripts
     </body>

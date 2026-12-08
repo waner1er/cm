@@ -36,14 +36,19 @@ it('refuse un univers inconnu', function () {
 it('habille l’espace enfant aux couleurs et au vocabulaire de son univers', function (?string $univers, string $attendu, string $seanceDuJour) {
     $enfant = Child::factory()->create(['theme_slug' => $univers]);
 
-    $this->withCookie(AppareilDeConfiance::COOKIE, (string) $enfant->user_id)
+    $reponse = $this->withCookie(AppareilDeConfiance::COOKIE, (string) $enfant->user_id)
         ->withSession([SessionEnfant::CLE => $enfant->id])
-        ->get(route('enfant.accueil'))
-        ->assertOk()
+        ->get(route('enfant.accueil'));
+
+    $reponse->assertOk()
         ->assertSee("data-univers=\"{$attendu}\"", false)
+        ->assertSee("data-decor=\"{$attendu}\"", false)
         ->assertSee($seanceDuJour);
+
+    expect(substr_count($reponse->getContent(), 'data-decor='))->toBe(1);
 })->with([
     'station spatiale' => ['station', 'station', 'Mission du jour'],
     'enquêteurs' => ['enqueteurs', 'enqueteurs', 'Enquête du jour'],
+    'inventeurs' => ['inventeurs', 'inventeurs', 'Expérience du jour'],
     'pas encore choisi' => [null, 'explorateurs', 'Expédition du jour'],
 ]);

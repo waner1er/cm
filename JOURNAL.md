@@ -4,6 +4,130 @@
 
 ---
 
+## 2026-12-08 (soir) — Décors des quatre univers
+
+**Fait**
+- Chaque univers a son décor illustré, posé en « cadre de scène » (option choisie par Erwan) :
+  - sur grand écran (à partir de 1 440 px), deux scènes fixes dans les marges, de part et d'autre de la colonne de contenu, et un élément qui traverse le haut de l'écran (avion, comète, avion en papier) ;
+  - en dessous, une bande illustrée au pied de la page, après le contenu ;
+  - rien derrière les exercices.
+- Explorateurs : jungle (cocotiers, monstera, perroquet, singe, papillons, petit avion à hélice).
+  Enquêteurs : bureau d'enquête en riso (loupe, chapeau de détective, dossiers, indices punaisés, traces de pas, chat noir).
+  Station : espace (planète à anneaux, lune, fusée, satellite, astronaute, étoiles, Terre).
+  Inventeurs : labo sur plan d'atelier (béchers, pipette, ballon chauffé, tubes à essai, engrenages, ampoule, lignes de cote).
+- `<x-enfant.decor>` rend le décor de l'univers courant dans `layouts/app.blade.php`, et les quatre dans la démo, où le CSS montre celui de `data-univers`.
+- La démo gagne un choix « Change d'univers », retenu sur l'appareil (localStorage).
+- Animations lentes : palmes, ailes, hélice, pas, scintillement, flamme, bulles, goutte, engrenages, clignement du chat. Toutes coupées avec `prefers-reduced-motion`.
+- Tests : le layout ne contient que le décor de l'univers de l'enfant (4 univers), et l'export de la démo contient les quatre. 521 tests au vert. Démo réexportée dans `docs/`.
+
+**Décisions**
+- Dessins SVG originaux, écrits dans le projet, sans Figma pour l'instant (option « code d'abord »). Avion d'aventurier générique, sans emprunt à un film.
+- Pas de sprite `<symbol>`/`<use>` : Chrome n'anime pas l'intérieur d'un `<use>`. Chaque dessin est recopié à sa place, en `<svg>` imbriqué (de 26 à 70 Ko par univers ; un seul est envoyé dans l'application).
+- Les scènes latérales ne s'affichent qu'à partir de 90rem : entre 1 360 et 1 440 px, les marges étaient trop étroites et les dessins devenaient minuscules.
+
+**Pièges**
+- Les captures automatiques redémarrent les animations à chaque fois : pour voir si une animation joue, il faut comparer deux vues de Chrome prises à quelques secondes d'écart.
+- Deux attributs `transform` sur un même élément cassent le SVG : le décalage riso est posé sur un `<g>` qui enveloppe la forme.
+
+**Prochaine étape**
+- Erwan regarde les décors dans les quatre univers et dit ce qu'il faut retoucher (densité, couleurs, éléments à ajouter ou retirer).
+- Phase 8 : relire les réservoirs YAML.
+
+---
+
+## 2026-12-08 (fin) — Sept nouveaux jeux, réservoirs, remise à zéro et démo visiteur
+
+**Fait**
+- Sept types de jeux : `monnaie`, `horloge`, `tablette`, `carre_magique`, `pyramide`, `compte_est_bon` et `lettres`.
+  - Chacun a sa vue, son composant Alpine (`resources/js/jeux.js`) et sa correction en PHP.
+  - Testés dans `JeuxTest.php` et joués dans Chrome jusqu'à la correction.
+- Dix générateurs de jeux en maths : caisse, horloge, tablettes, carré magique (Lo Shu transformé), pyramide (avec un solveur), compte est bon, bulles de multiples, memory des tables et des doubles.
+  - Une notion peut avoir plusieurs générateurs : ils passent à tour de rôle dans la séance.
+- Réservoirs `database/reservoirs/{matiere}/{notion}.yaml` dans 74 notions des 7 matières.
+  - Ce sont des listes de bulles, de paires, de mots et d'affirmations vrai/faux.
+  - `GenerateurReservoir` y pioche à chaque séance : un memory, un QCM, des lettres mélangées ou un vrai/faux, à la difficulté visée (plus de cartes ou de bulles, des mots plus longs).
+- `php artisan cm:reinitialiser` vide la base, puis recharge le référentiel, les lots et les profils de test, et valide les brouillons.
+  - Lancée sur la base locale : 1 934 exercices validés.
+  - Connexion parent : admin@admin.com / password. Profil enfant : Camille, code 1234.
+- Démo visiteur pour GitHub Pages : `php artisan demo:exporter` écrit dans `docs/` 2 596 exercices dans 17 types, sans compte ni score.
+  - Correction en JavaScript (`resources/js/demo/correction.js`), avec un test de parité contre PHP (Node).
+- 520 tests au vert.
+
+**Décisions**
+- Les tirages des réservoirs sont validés d'office, comme ceux des générateurs de calcul. Le contrôle humain se fait en relisant les fichiers YAML ; une case est ajoutée en phase 8, à traiter en priorité.
+- `cm:reinitialiser` valide tous les brouillons par défaut, pour avoir une application complète. Avec `--brouillons`, la règle de relecture s'applique de nouveau.
+- La démo reprend les composants Blade de l'application, rendus à l'export.
+  - Alpine vient du paquet Livewire : aucune dépendance npm ajoutée.
+  - Les jeux qui demandent le serveur ou un adulte restent hors de la démo : dessin, géométrie, cartes, droite graduée, opérations posées, écoute, lecture.
+
+**Pièges**
+- Une carte de memory est limitée à 40 caractères. Les paires plus longues ne servent qu'aux QCM (`cartesCourtes`).
+- `migrate:fresh` ne passe pas dans la transaction de `RefreshDatabase` : SQLite refuse le VACUUM. Le test de `cm:reinitialiser` est donc dans `tests/Unit`, avec `pest()->extend(TestCase::class)`.
+- Le CSS compilé appelle les polices par `/fonts/…` : l'export réécrit ce chemin en `../fonts/` pour que la démo marche dans un sous-dossier de GitHub Pages.
+- Dans cette fenêtre Chrome, les clics simulés de l'outil ne passaient pas (profil, lettres) : les essais ont été faits avec des clics JavaScript.
+
+**Prochaine étape**
+- Erwan active GitHub Pages : branche `main`, dossier `/docs`, après commit.
+- Relire les réservoirs.
+- Puis la partie de jeu (manches, niveaux, chrono, étoiles) et les pages « Jeux ».
+
+---
+
+## 2026-12-08 (suite) — Bulles et memory dans les 7 matières
+
+**Fait**
+- Types `bulles` (toucher toutes les bonnes bulles) et `paires` (memory, retrouver les paires).
+- 51 exercices en brouillon, puis validés en base locale :
+  - maths : table de 7, multiples de 5 et de 3, doubles et moitiés, décimaux > 3,5, fractions décimales, conversions de longueurs et de durées, solides, propriétés des figures ;
+  - français : verbes, adjectifs, déterminants, contraires, synonymes, famille de « terre », pluriels, expressions ;
+  - anglais : nombres, famille, météo, émotions, jours, fournitures, sports ;
+  - histoire-géo : dates de 1789, de François Ier et d'Henri IV, château fort, clergé, explorateurs, continents ;
+  - sciences : vertébrés, herbivores, dissolution, objets opaques, sens, instruments météo ;
+  - EMC : numéros d'urgence, symboles de la République, écogestes, incivilités, données personnelles ;
+  - arts : mélanges de couleurs, couleurs primaires et chaudes, familles d'instruments, instruments à cordes, paramètres du son, compositeurs, artistes.
+- Nouveaux lots : `maths-calcul-mental-numeration`, `arts-instruments-orchestre`, `arts-parametres-du-son`, `arts-oeuvres-musicales`, `arts-situer-une-oeuvre`.
+- Vérifié dans Chrome (univers Station) : memory joué jusqu'au bout (« Les 4 paires en 5 coups »), bulles avec une erreur et un oubli (« Presque », retour nommé). 412 tests au vert.
+
+**Pièges**
+- Une case à cocher liée par `wire:model` à une clé absente de la réponse fonctionne en booléen : toucher une bulle les cochait toutes. La sélection vit donc dans Alpine (`x-model` sur un tableau), envoyée par `$wire.$set` sans requête.
+- Avec Alpine, `x-bind:data-…="false"` retire l'attribut : en CSS, cibler `:not([data-visible])` et non `[data-visible='false']`.
+
+**Prochaine étape** : la partie de jeu (manches, niveaux, chrono, étoiles, record) et la page « Jeux » de chaque matière, puis les types `monnaie`, `horloge`, `tablette`, `carre_magique`, `pyramide`, `compte_est_bon` et `lettres` avec leurs générateurs.
+
+---
+
+## 2026-12-08 — Phase 10 : jeux et exercices applicatifs, le hamster programmeur
+
+**Fait**
+- Erwan trouve les entraînements trop « formulaires » : nouvelle **phase 10** dans le plan, inspirée du principe de Calcul@TICE (parcouru dans Chrome : un jeu par compétence, partie courte, niveaux, chrono, score, record ; manipulations : grille de 100, caisse, bateau sur la droite graduée, memory, briques, carré magique, funambule, canards, tablette de chocolat, horloges). On ne reprend ni l'apparence ni les noms.
+- Premier type applicatif : **`programmation`**, des blocs façon Scratch (avancer, tourner, flèches, répéter). Le hamster ramasse des graines sur un quadrillage. Deux modes : construire un programme ou prédire la case d'arrivée. L'exécution est animée et le bloc en cours est surligné. La correction rejoue le programme en PHP (`App\Exercises\Programme`), et l'import refuse une énigme sans solution ou qui dépasse son nombre de blocs.
+- 20 énigmes en brouillon (10 en maths avec flèches, 10 en sciences avec avancer/tourner), écrites avec un script qui les vérifie, importées puis validées en base locale comme le reste.
+- Vérifié dans Chrome : séance « Programmer un robot », programme avec boucle, animation, « Exact ! », et un programme faux (« Il s'arrête en B2 au lieu de D1 »). 405 tests au vert.
+
+**Décisions**
+- Une boucle ne contient pas d'autre boucle (suffisant en CM1, interface plus simple au doigt). On ajoute les blocs en les touchant, sans glisser-déposer.
+- Blocs aux couleurs fixes dans tous les univers (mouvement bleu, rotation violet, boucle orange) : ce sont des repères d'apprentissage.
+- Les mécaniques de jeu seront des types d'exercices ; une partie de jeu réutilisera la séance (mode `jeu`).
+
+**Pièges**
+- Les tests qui passent par `RegistreTypes::valider` ont besoin de l'application : ils vont dans `tests/Feature` (les tests `Unit` ne la démarrent pas).
+- Dans Chrome piloté par l'extension, les clics physiques fonctionnent de nouveau.
+
+**Prochaine étape** : la couche « jeu » (catalogue, partie en manches avec niveaux, chrono, score, étoiles et record, pages « Jeux »), puis les mécaniques `bulles`, `paires`, `monnaie`, `horloge`, etc.
+
+---
+
+## 2026-12-08 — Tous les exercices validés en base locale
+
+**Fait**
+- À la demande d'Erwan, qui veut voir l'application complète : les 1 409 brouillons passent en `valide` **dans la base locale seulement**. Les fichiers `database/exercices/*.json` restent en `brouillon` : ce sont eux qui servent de référence pour les relectures de la phase 8, et aucune case n'a été cochée.
+- Liste des refs concernées : `storage/app/brouillons-avant-validation.txt` (hors dépôt).
+
+**Pièges**
+- Un `exercices:importer` verra un écart de statut entre la base et les fichiers. Ne pas lancer l'export vers les fichiers, sinon les brouillons seraient marqués validés sans relecture.
+
+---
+
 ## 2026-12-07 (soir) — Intégration de la maquette Claude Design
 
 **Fait**

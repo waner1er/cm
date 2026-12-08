@@ -1,0 +1,11 @@
+vrai_faux:
+  - ["On peut donner son mot de passe à un copain.", faux, "Un mot de passe est secret : on ne le donne qu’à ses parents."]
+  - ["Tout ce qu’on lit sur Internet est vrai.", faux, "Il faut vérifier la source d’une information."]
+  - ["Si un message me fait peur en ligne, j’en parle à un adulte.", vrai, "On peut aussi appeler le 3018."]
+  - ["On peut publier la photo d’un camarade sans lui demander.", faux, "Il faut toujours demander l’accord de la personne."]
+  - ["Une personne rencontrée sur Internet peut mentir sur son âge.", vrai, "On ne donne jamais son adresse ni son téléphone."]
+  - ["Ce qu’on publie sur Internet peut rester très longtemps.", vrai, "Même effacé, cela a pu être copié."]
+bulles:
+  - consigne: Touche les informations qu’on ne partage jamais en ligne.
+    bonnes: [son adresse, son mot de passe, son numéro de téléphone, le nom de son école, une photo de sa maison, son code de carte]
+    pieges: [son jeu préféré, sa couleur préférée, un dessin, le nom de son animal imaginaire, un pseudo]

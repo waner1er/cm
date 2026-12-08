@@ -1,0 +1,33 @@
+paires:
+  - consigne: Memory des contraires — retrouve chaque mot et son contraire.
+    question: Quel est le contraire de « {a} » ?
+    paires:
+      - [grand, petit]
+      - [rapide, lent]
+      - [chaud, froid]
+      - [ouvrir, fermer]
+      - [gagner, perdre]
+      - [monter, descendre]
+      - [jour, nuit]
+      - [plein, vide]
+      - [lourd, léger]
+      - [allumer, éteindre]
+      - [entrer, sortir]
+      - [début, fin]
+      - [propre, sale]
+      - [riche, pauvre]
+  - consigne: Memory des synonymes — retrouve les mots qui ont le même sens.
+    question: Quel mot a le même sens que « {a} » ?
+    paires:
+      - [content, joyeux]
+      - [commencer, débuter]
+      - [beau, joli]
+      - [peur, frayeur]
+      - [bavarder, discuter]
+      - [maison, demeure]
+      - [rapide, véloce]
+      - [finir, terminer]
+      - [triste, malheureux]
+      - [regarder, observer]
+      - [voiture, automobile]
+      - [effrayant, terrifiant]

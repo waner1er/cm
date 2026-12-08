@@ -1,0 +1,15 @@
+bulles:
+  - consigne: Touche les mots de la famille de « terre ».
+    bonnes: [terrain, enterrer, territoire, souterrain, terrestre, terrier, atterrir]
+    pieges: [terrible, termite, tirer, tarte, terminer]
+    explication: "« terrible » vient de « terreur » et « terminer » de « terme » : ils ne sont pas de la famille de « terre »."
+  - consigne: Touche les mots de la famille de « dent ».
+    bonnes: [dentiste, dentifrice, dentier, édenté, dentelé, dentaire]
+    pieges: [danse, dans, dentelle, dimanche, vendeur]
+    explication: "La « dentelle » vient bien de « dent » (ses bords ont de petites dents)… mais on ne l'attend pas ici : prends les mots dont le sens parle de dents."
+  - consigne: Touche les mots de la famille de « fleur ».
+    bonnes: [fleuriste, fleurir, floral, fleuri, refleurir, effleurer]
+    pieges: [flèche, flotter, fleuve, flocon, flûte]
+  - consigne: Touche les mots de la famille de « lait ».
+    bonnes: [laitier, laitage, laiteux, allaiter, laitière]
+    pieges: [laid, laisser, laine, lampe, lac]

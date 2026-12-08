@@ -105,6 +105,74 @@
                 ]
             },
             "explication": "7 × 9 = 63 et 8 × 5 = 40."
+        },
+        {
+            "ref": "maths-faits-numeriques-07",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche tous les nombres de la table de 7.",
+                "bulles": [
+                    "14",
+                    "21",
+                    "28",
+                    "35",
+                    "42",
+                    "49",
+                    "56",
+                    "24",
+                    "36",
+                    "54"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ]
+            }
+        },
+        {
+            "ref": "maths-faits-numeriques-08",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve chaque multiplication et son résultat.",
+                "paires": [
+                    [
+                        "6 × 7",
+                        "42"
+                    ],
+                    [
+                        "8 × 9",
+                        "72"
+                    ],
+                    [
+                        "7 × 8",
+                        "56"
+                    ],
+                    [
+                        "9 × 6",
+                        "54"
+                    ],
+                    [
+                        "4 × 8",
+                        "32"
+                    ],
+                    [
+                        "6 × 6",
+                        "36"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

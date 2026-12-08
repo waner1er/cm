@@ -164,6 +164,38 @@
                 "valeur": false
             },
             "explication": "Henri IV était protestant ; il s’est converti au catholicisme pour devenir roi de tout le royaume."
+        },
+        {
+            "ref": "hg-francois-1er-henri-4-10",
+            "type": "paires",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve chaque date et son événement.",
+                "paires": [
+                    [
+                        "1515",
+                        "victoire de Marignan"
+                    ],
+                    [
+                        "1539",
+                        "ordonnance de Villers-Cotterêts"
+                    ],
+                    [
+                        "1572",
+                        "massacre de la Saint-Barthélemy"
+                    ],
+                    [
+                        "1598",
+                        "édit de Nantes"
+                    ],
+                    [
+                        "1610",
+                        "assassinat d’Henri IV"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

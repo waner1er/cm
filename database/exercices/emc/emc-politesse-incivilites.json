@@ -133,6 +133,32 @@
                 "index": 2
             },
             "explication": "S’excuser, c’est reconnaître sa maladresse ; aider, c’est la réparer."
+        },
+        {
+            "ref": "emc-politesse-incivilites-08",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les incivilités.",
+                "bulles": [
+                    "tagguer un mur",
+                    "jeter un papier par terre",
+                    "bousculer sans s’excuser",
+                    "couper la parole",
+                    "dire bonjour",
+                    "tenir la porte",
+                    "remercier"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
         }
     ]
 }

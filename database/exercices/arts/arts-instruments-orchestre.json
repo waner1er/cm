@@ -1,0 +1,61 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-instruments-orchestre-01",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve chaque instrument et sa famille.",
+                "paires": [
+                    [
+                        "violon",
+                        "les cordes"
+                    ],
+                    [
+                        "trompette",
+                        "les cuivres"
+                    ],
+                    [
+                        "clarinette",
+                        "les bois"
+                    ],
+                    [
+                        "timbales",
+                        "les percussions"
+                    ]
+                ]
+            },
+            "solution": {}
+        },
+        {
+            "ref": "arts-instruments-orchestre-02",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les instruments à cordes.",
+                "bulles": [
+                    "violon",
+                    "guitare",
+                    "harpe",
+                    "violoncelle",
+                    "contrebasse",
+                    "trompette",
+                    "tambour",
+                    "flûte",
+                    "saxophone"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+lettres:
+  - consigne: "Remets les lettres dans l’ordre pour écrire le mot : {indice}"
+    mots:
+      - [maison, on y habite]
+      - [école, on y apprend]
+      - [cahier, on y écrit ses leçons]
+      - [crayon, il sert à dessiner]
+      - [soleil, il brille le jour]
+      - [chemin, on marche dessus]
+      - [oiseau, il vole et fait son nid]
+      - [famille, "parents, frères et sœurs"]
+      - [toujours, le contraire de jamais]
+      - [beaucoup, le contraire de peu]
+      - [maintenant, en ce moment]
+      - [bonheur, une grande joie]
+      - [montagne, "très haute, avec un sommet"]
+      - [jardin, on y fait pousser des fleurs]
+      - [semaine, sept jours]
+      - [souvent, de nombreuses fois]
+      - [hiver, la saison froide]
+      - [fenêtre, on regarde dehors à travers]
+      - [docteur, il soigne les malades]

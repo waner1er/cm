@@ -12,7 +12,7 @@ interface Generateur
     /**
      * Slug de la notion du référentiel couverte par ce générateur.
      */
-    public static function notion(): string;
+    public function notion(): string;
 
     /**
      * Un exercice de la difficulté demandée (1 à 3).

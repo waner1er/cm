@@ -1,0 +1,5 @@
+bulles:
+  - consigne: Touche les objets transparents (on voit nettement à travers).
+    bonnes: [vitre, verre d’eau, film alimentaire, lunettes, bouteille en verre, aquarium, pochette plastique transparente]
+    pieges: [mur, livre, carton, bois, papier calque, main, tissu épais, miroir]
+    explication: "Le papier calque laisse passer la lumière mais on ne voit pas nettement à travers : il est translucide."

@@ -225,6 +225,35 @@
                 "index": 1
             },
             "explication": "La préhistoire, c'est la période avant l'histoire (avant l'écriture). Pré- veut dire avant."
+        },
+        {
+            "ref": "fr-familles-de-mots-14",
+            "type": "bulles",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les mots de la famille de « terre ».",
+                "bulles": [
+                    "terrain",
+                    "enterrer",
+                    "territoire",
+                    "souterrain",
+                    "terrestre",
+                    "terrible",
+                    "termite",
+                    "tirer"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "« terrible » vient de « terreur », pas de « terre »."
         }
     ]
 }

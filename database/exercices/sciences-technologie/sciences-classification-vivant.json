@@ -178,6 +178,35 @@
                     "humerus"
                 ]
             }
+        },
+        {
+            "ref": "sciences-classification-vivant-10",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les vertébrés (animaux qui ont un squelette interne).",
+                "bulles": [
+                    "chat",
+                    "truite",
+                    "grenouille",
+                    "aigle",
+                    "serpent",
+                    "escargot",
+                    "araignée",
+                    "ver de terre",
+                    "papillon"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
         }
     ]
 }

@@ -1,0 +1,11 @@
+paires:
+  - consigne: Memory de la nourriture — retrouve chaque aliment et sa traduction.
+    question: Que veut dire « {a} » ?
+    paires: [[apple, la pomme], [bread, le pain], [cheese, le fromage], [milk, le lait], [chicken, le poulet], [carrot, la carotte], [orange juice, le jus d’orange], [chocolate, le chocolat], [egg, l’œuf], [fish, le poisson], [banana, la banane], [ice cream, la glace]]
+lettres:
+  - consigne: "Remets les lettres dans l’ordre pour écrire en anglais : {indice}"
+    mots: [[apple, la pomme], [bread, le pain], [milk, le lait], [egg, l’œuf], [fish, le poisson], [cheese, le fromage], [banana, la banane], [water, l’eau], [cake, le gâteau], [tea, le thé]]
+bulles:
+  - consigne: Touche les fruits.
+    bonnes: [apple, banana, orange, pear, strawberry, cherry, lemon, grapes]
+    pieges: [bread, cheese, milk, carrot, egg, fish, chicken, potato]

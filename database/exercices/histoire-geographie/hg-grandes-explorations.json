@@ -234,6 +234,34 @@
                 "zone": "amerique-du-nord"
             },
             "explication": "Le Canada est en Amérique du Nord."
+        },
+        {
+            "ref": "hg-grandes-explorations-14",
+            "type": "paires",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve chaque explorateur et son voyage.",
+                "paires": [
+                    [
+                        "Christophe Colomb",
+                        "arrive en Amérique en 1492"
+                    ],
+                    [
+                        "Vasco de Gama",
+                        "route des Indes par l’Afrique"
+                    ],
+                    [
+                        "Magellan",
+                        "premier tour du monde"
+                    ],
+                    [
+                        "Jacques Cartier",
+                        "explore le Canada"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

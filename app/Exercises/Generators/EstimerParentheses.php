@@ -14,7 +14,7 @@ class EstimerParentheses extends GenerateurCalcul
 {
     private const INDICE_PARENTHESES = 'Commence par le calcul entre parenthèses.';
 
-    public static function notion(): string
+    public function notion(): string
     {
         return 'maths-estimer-parentheses';
     }

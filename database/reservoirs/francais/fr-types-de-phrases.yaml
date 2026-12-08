@@ -1,0 +1,7 @@
+bulles:
+  - consigne: Touche les phrases interrogatives.
+    bonnes: [Où vas-tu ?, Quelle heure est-il ?, Est-ce que tu viens ?, As-tu faim ?, Qui a gagné ?, Pourquoi pleures-tu ?]
+    pieges: [Je vais à l’école., Ferme la porte., Quelle belle journée !, Il pleut., Viens ici., Bravo !]
+  - consigne: Touche les phrases injonctives (elles donnent un ordre ou un conseil).
+    bonnes: [Ferme la porte., Viens ici., Range ta chambre., Écoutez bien., Ne cours pas !, Prends ton manteau.]
+    pieges: [Il pleut., Où vas-tu ?, Quelle belle journée !, Nous jouons dehors., As-tu faim ?]

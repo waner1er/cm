@@ -172,6 +172,70 @@
                 "index": 2
             },
             "explication": "7 × 9 = 63."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-12",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche tous les multiples de 5.",
+                "bulles": [
+                    "15",
+                    "40",
+                    "55",
+                    "70",
+                    "85",
+                    "100",
+                    "22",
+                    "63",
+                    "98",
+                    "104"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Un multiple de 5 se termine par 0 ou par 5."
+        },
+        {
+            "ref": "maths-multiples-diviseurs-13",
+            "type": "bulles",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche tous les multiples de 3.",
+                "bulles": [
+                    "12",
+                    "27",
+                    "36",
+                    "51",
+                    "60",
+                    "81",
+                    "25",
+                    "31",
+                    "44",
+                    "73"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            },
+            "explication": "Un nombre est multiple de 3 quand la somme de ses chiffres est dans la table de 3."
         }
     ]
 }

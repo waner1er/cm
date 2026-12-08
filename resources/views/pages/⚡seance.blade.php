@@ -99,7 +99,7 @@ new class extends Component
 
     public function afficherIndice(): void
     {
-        if ($this->correction === null && filled($this->exercice->indice)) {
+        if ($this->correction === null && $this->seance->mode !== 'jeu' && filled($this->exercice->indice)) {
             $this->indiceAffiche = true;
         }
     }
@@ -107,6 +107,15 @@ new class extends Component
     public function valider(): void
     {
         if ($this->correction !== null) {
+            return;
+        }
+
+        // Jeu à chrono : une réponse arrivée bien après la fin du temps ne compte pas (3 s de marge pour le réseau).
+        $chrono = $this->seance->chrono();
+
+        if ($chrono !== null && $this->ecoule() > ($chrono + 3) * 1000) {
+            $this->tempsEcoule();
+
             return;
         }
 
@@ -128,7 +137,7 @@ new class extends Component
             'reponse' => $resultat->needsReview ? Arr::except($reponse, 'image') : $reponse,
             'correct' => $resultat->correct,
             'score' => $resultat->score,
-            'duree_ms' => max(0, now()->getTimestampMs() - $this->debutQuestion),
+            'duree_ms' => $this->ecoule(),
             'indice_utilise' => $this->indiceAffiche,
         ]);
 
@@ -142,6 +151,35 @@ new class extends Component
             'score' => $resultat->score,
             'feedback' => $resultat->feedback,
         ];
+    }
+
+    /**
+     * Fin du chrono d'une manche (appelée par le navigateur) : la manche est ratée.
+     */
+    public function tempsEcoule(): void
+    {
+        $chrono = $this->seance->chrono();
+
+        // 1 s de marge : l'horloge du navigateur peut être un peu en avance.
+        if ($this->correction !== null || $chrono === null || $this->ecoule() < ($chrono - 1) * 1000) {
+            return;
+        }
+
+        $this->resetErrorBag();
+        $this->seance->attempts()->firstOrCreate(['exercise_id' => $this->exercice->id], [
+            'reponse' => [],
+            'correct' => false,
+            'score' => 0,
+            'duree_ms' => $this->ecoule(),
+            'indice_utilise' => false,
+        ]);
+
+        $this->correction = ['correct' => false, 'score' => 0.0, 'feedback' => 'Temps écoulé ! Voici la réponse attendue.'];
+    }
+
+    private function ecoule(): int
+    {
+        return max(0, now()->getTimestampMs() - $this->debutQuestion);
     }
 
     public function suivant(): void
@@ -177,14 +215,16 @@ new class extends Component
     $humeur = $this->humeur();
     $univers = $seance->child?->univers() ?? \App\Support\Univers::defaut();
     $matiere = $seance->subject;
-    $rang = 'Exercice '.($position + 1).' sur '.$this->total();
+    $estUnJeu = $seance->mode === 'jeu';
+    $chrono = $seance->chrono();
+    $rang = ($estUnJeu ? 'Manche ' : 'Exercice ').($position + 1).' sur '.$this->total();
     $etatRetour = match (true) {
         $correction === null, $correction['correct'] === null => null,
         $correction['correct'] => 'juste',
         $correction['score'] > 0 => 'moitie',
         default => 'pasencore',
     };
-    $peutDemanderIndice = ! $correction && ! $indiceAffiche && filled($this->exercice->indice);
+    $peutDemanderIndice = ! $estUnJeu && ! $correction && ! $indiceAffiche && filled($this->exercice->indice);
 @endphp
 
 <div class="flex flex-col gap-6" @if ($matiere?->code()) data-matiere="{{ $matiere->code() }}" @endif>
@@ -193,12 +233,21 @@ new class extends Component
 
         <div class="flex min-w-56 flex-1 flex-col gap-2">
             <p class="etiquette flex flex-wrap justify-between gap-x-4">
-                <span>{{ $seance->mode === 'mission' ? $univers->mot('seance_du_jour') : ($seance->notion?->titre ?? $matiere?->nom) }}</span>
+                <span>{{ $seance->intitule($univers) }}</span>
                 <span>{{ $rang }}</span>
             </p>
             <x-enfant.progression :valeur="$avancement" :max="$this->total()" :libelle="$rang" />
         </div>
     </header>
+
+    @if ($chrono && ! $correction)
+        {{-- Chrono de la manche : à zéro, le navigateur prévient le serveur, qui vérifie le temps écoulé. --}}
+        <div class="chrono" wire:key="chrono-{{ $position }}" x-data="chrono({{ $chrono }})" x-on:chrono-fini="$wire.tempsEcoule()" :data-urgent="reste <= 5">
+            <span class="etiquette">Chrono</span>
+            <span class="chrono-piste" aria-hidden="true"><span class="chrono-barre" :style="{ width: (part * 100) + '%' }"></span></span>
+            <span class="chrono-reste" role="timer" x-text="reste + ' s'">{{ $chrono }} s</span>
+        </div>
+    @endif
 
     <form wire:submit="{{ $correction ? 'suivant' : 'valider' }}" wire:key="exercice-{{ $position }}" class="flex flex-col gap-6">
         <div class="cadre flex flex-col gap-6 p-5 md:p-8">
@@ -241,7 +290,7 @@ new class extends Component
                         @endif
                     </div>
                     <button type="submit" class="bouton bouton--principal">
-                        {{ $position + 1 >= $this->total() ? 'Voir le bilan' : 'Suivant →' }}
+                        {{ $position + 1 >= $this->total() ? ($estUnJeu ? 'Voir mon score' : 'Voir le bilan') : 'Suivant →' }}
                     </button>
                 </div>
             @else

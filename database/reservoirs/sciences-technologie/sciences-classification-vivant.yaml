@@ -1,0 +1,16 @@
+bulles:
+  - consigne: Touche les mammifères.
+    bonnes: [chat, baleine, chauve-souris, dauphin, lapin, éléphant, vache, ours, souris, humain]
+    pieges: [poule, requin, serpent, grenouille, aigle, tortue, saumon, lézard, manchot]
+    explication: "Les mammifères ont des poils et allaitent leurs petits : la baleine, le dauphin et la chauve-souris en sont, même s’ils nagent ou volent."
+  - consigne: Touche les insectes (6 pattes).
+    bonnes: [fourmi, abeille, coccinelle, papillon, sauterelle, mouche, scarabée, moustique]
+    pieges: [araignée, scorpion, mille-pattes, escargot, ver de terre, crabe, cloporte]
+    explication: "Les insectes ont 6 pattes ; l’araignée et le scorpion en ont 8."
+  - consigne: Touche les animaux qui ont des plumes.
+    bonnes: [poule, aigle, manchot, autruche, pigeon, perroquet, canard, hibou]
+    pieges: [chauve-souris, papillon, dauphin, lézard, chat, abeille, grenouille]
+paires:
+  - consigne: Memory du vivant — retrouve chaque animal et son groupe.
+    question: À quel groupe appartient {a} ?
+    paires: [[le dauphin, les mammifères], [l’aigle, les oiseaux], [la vipère, les reptiles], [la grenouille, les amphibiens], [le requin, les poissons], [la fourmi, les insectes], [l’araignée, les arachnides], [l’escargot, les mollusques]]

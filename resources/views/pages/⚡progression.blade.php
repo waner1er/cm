@@ -151,7 +151,7 @@ new #[Title('Ma progression')] class extends Component
                     <li wire:key="seance-{{ $seance->id }}" class="cadre flex items-center justify-between gap-3 p-4">
                         <span>
                             <span class="block text-sm text-encre-douce">{{ $seance->debut->translatedFormat('l j F') }}</span>
-                            <span class="block font-bold">{{ $seance->mode === 'mission' ? $univers->mot('seance_du_jour') : $seance->notion?->titre }}</span>
+                            <span class="block font-bold">{{ $seance->intitule($univers) }}</span>
                         </span>
                         <span class="shrink-0 font-chiffres">{{ $seance->justes_count }} / {{ $seance->attempts_count }}</span>
                     </li>

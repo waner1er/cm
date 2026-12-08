@@ -1,0 +1,14 @@
+paires:
+  - consigne: Memory de 1789 — retrouve chaque date et son événement.
+    question: Que s’est-il passé le {a} ?
+    paires:
+      - [5 mai 1789, l’ouverture des états généraux]
+      - [20 juin 1789, le serment du Jeu de paume]
+      - [14 juillet 1789, la prise de la Bastille]
+      - [4 août 1789, l’abolition des privilèges]
+      - [26 août 1789, la Déclaration des droits de l’homme et du citoyen]
+vrai_faux:
+  - ["La Bastille était une prison.", vrai, "C’était un symbole du pouvoir absolu du roi."]
+  - ["Le 14 juillet est aujourd’hui la fête nationale.", vrai, "On la célèbre en souvenir de 1789 et de la fête de la Fédération de 1790."]
+  - ["La Déclaration des droits de l’homme dit que les hommes naissent libres et égaux en droits.", vrai, "C’est son premier article."]
+  - ["La Révolution a commencé en 1515.", faux, "1515 est la bataille de Marignan ; la Révolution commence en 1789."]

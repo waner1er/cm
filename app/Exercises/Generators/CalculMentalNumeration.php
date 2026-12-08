@@ -22,7 +22,7 @@ class CalculMentalNumeration extends GenerateurCalcul
         2 => [1 => 'centième', 10 => 'dixième', 100 => 'unité'],
     ];
 
-    public static function notion(): string
+    public function notion(): string
     {
         return 'maths-calcul-mental-numeration';
     }

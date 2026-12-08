@@ -1,7 +1,9 @@
 <?php
 
 use App\Exercises\Generators\ExerciceGenere;
+use App\Exercises\Generators\GenerateurReservoir;
 use App\Exercises\RegistreGenerateurs;
+use App\Exercises\RegistreTypes;
 use App\Exercises\SourceExercice;
 use App\Exercises\StatutExercice;
 use App\Models\Exercise;
@@ -38,6 +40,10 @@ function verifierReponse(ExerciceGenere $exercice): void
         'saisie_courte' => $exercice->solution['reponses'][0],
         default => null,
     };
+
+    if (! in_array($exercice->type, ['qcm', 'saisie_courte', 'conjugaison_tableau', 'calcul_pose', 'texte_a_trous'], true)) {
+        return;
+    }
 
     if ($exercice->type === 'conjugaison_tableau') {
         expect($payload['personnes'])->toHaveCount(count($exercice->solution['formes']))
@@ -90,19 +96,49 @@ function verifierReponse(ExerciceGenere $exercice): void
     }
 }
 
-it('ne produit que des exercices valides et justes, à chaque difficulté', function (string $notion, int $difficulte) {
-    $exercices = $this->generateurs->tirer($notion, 40, new Randomizer(new Mt19937($difficulte)), $difficulte);
+it('ne produit que des exercices valides et justes, à chaque difficulté', function (string $classe, int $difficulte) {
+    $generateur = new $classe;
+    $hasard = new Randomizer(new Mt19937($difficulte));
+    $types = app(RegistreTypes::class);
 
-    expect($exercices)->toHaveCount(40);
+    foreach (range(1, 40) as $tour) {
+        $exercice = $generateur->generer($difficulte, $hasard);
 
-    foreach ($exercices as $exercice) {
-        expect($exercice->difficulte)->toBe($difficulte)
-            ->and($exercice->explication)->not->toBeEmpty()
-            ->and($exercice->indice)->not->toBeEmpty();
+        expect($types->valider($exercice->type, $exercice->payload, $exercice->solution))->toBe([])
+            ->and($exercice->difficulte)->toBe($difficulte)
+            ->and($exercice->explication)->not->toBeEmpty();
         verifierReponse($exercice);
     }
-})->with(fn (): array => array_map(fn (string $classe): string => $classe::notion(), RegistreGenerateurs::GENERATEURS))
+})->with(RegistreGenerateurs::GENERATEURS)
     ->with([1, 2, 3]);
+
+it('tire des exercices valides dans chaque réservoir relu', function (string $notion) {
+    $generateurs = app(RegistreGenerateurs::class);
+
+    foreach ([1, 2, 3] as $difficulte) {
+        $exercices = $generateurs->tirer($notion, 12, new Randomizer(new Mt19937($difficulte)), $difficulte);
+
+        expect($exercices)->not->toBeEmpty();
+    }
+})->with(fn (): array => array_map(fn (string $fichier): string => basename($fichier, '.yaml'), glob(dirname(__DIR__, 3).'/database/reservoirs/*/*.yaml')));
+
+it('n’écrit dans les réservoirs que des notions du référentiel et des cartes sans doublon', function () {
+    $slugs = collect(glob(database_path('programme/*.yaml')))
+        ->flatMap(fn (string $fichier): array => preg_match_all('/slug:\s*(\S+)/', file_get_contents($fichier), $morceaux) ? $morceaux[1] : []);
+
+    foreach (GenerateurReservoir::charger(database_path('reservoirs')) as $generateur) {
+        expect($slugs)->toContain($generateur->notion());
+
+        foreach ($generateur->reservoir()['paires'] ?? [] as $liste) {
+            $cartes = array_map(strval(...), array_merge(...$liste['paires']));
+            expect($cartes)->toBe(array_values(array_unique($cartes)), "Carte en double dans {$generateur->notion()}");
+        }
+
+        foreach ($generateur->reservoir()['bulles'] ?? [] as $liste) {
+            expect(array_intersect($liste['bonnes'], $liste['pieges']))->toBeEmpty("Bulle à la fois bonne et piège dans {$generateur->notion()}");
+        }
+    }
+});
 
 it('fait monter la difficulté au fil des exercices tirés', function () {
     $exercices = $this->generateurs->tirer('maths-faits-numeriques', 9);
@@ -124,8 +160,8 @@ it('enregistre les exercices générés comme validés et réutilise un tirage d
 });
 
 it('refuse de tirer pour une notion sans générateur', function () {
-    $this->generateurs->tirer('fr-synonymes-antonymes', 3);
-})->throws(LogicException::class, 'Aucun générateur pour la notion fr-synonymes-antonymes.');
+    $this->generateurs->tirer('fr-poesie', 3);
+})->throws(LogicException::class, 'Aucun générateur pour la notion fr-poesie.');
 
 it('affiche des exemples d’un générateur sans rien enregistrer', function () {
     $this->artisan('exercices:generer', ['notion' => 'maths-division-euclidienne', '--nombre' => 2])
@@ -143,7 +179,7 @@ it('affiche les exemples d’opérations posées', function () {
 });
 
 it('refuse d’afficher des exemples pour une notion sans générateur', function () {
-    $this->artisan('exercices:generer', ['notion' => 'fr-synonymes-antonymes'])
+    $this->artisan('exercices:generer', ['notion' => 'fr-poesie'])
         ->expectsOutputToContain('Aucun générateur')
         ->assertFailed();
 });

@@ -1,0 +1,32 @@
+{
+    "exercices": [
+        {
+            "ref": "arts-parametres-du-son-01",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve les mots contraires qui décrivent un son.",
+                "paires": [
+                    [
+                        "aigu",
+                        "grave"
+                    ],
+                    [
+                        "fort",
+                        "doux"
+                    ],
+                    [
+                        "long",
+                        "court"
+                    ],
+                    [
+                        "rapide",
+                        "lent"
+                    ]
+                ]
+            },
+            "solution": {}
+        }
+    ]
+}

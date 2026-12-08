@@ -1,0 +1,17 @@
+paires:
+  - consigne: Memory du corps humain — retrouve chaque organe et son rôle.
+    question: À quoi sert {a} ?
+    paires:
+      - [le cœur, pomper le sang]
+      - [les poumons, respirer]
+      - [l’estomac, digérer les aliments]
+      - [le cerveau, commander le corps]
+      - [les muscles, faire bouger les os]
+      - [le squelette, soutenir le corps]
+      - [les reins, filtrer le sang]
+      - [la peau, protéger le corps]
+vrai_faux:
+  - ["Le cerveau commande les mouvements du corps.", vrai, "Les nerfs transmettent ses messages aux muscles."]
+  - ["Le sommeil aide le cerveau à mémoriser.", vrai, "Pendant le sommeil, le cerveau range ce qu’on a appris."]
+  - ["On utilise seulement 10 % de son cerveau.", faux, "C’est une légende : tout le cerveau travaille."]
+  - ["Les écrans juste avant de dormir aident à bien s’endormir.", faux, "La lumière des écrans retarde l’endormissement."]

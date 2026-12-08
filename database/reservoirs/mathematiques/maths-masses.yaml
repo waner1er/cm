@@ -1,0 +1,8 @@
+paires:
+  - consigne: Memory des masses — retrouve les masses égales.
+    question: Quelle masse est égale à {a} ?
+    paires: [[1 kg, 1 000 g], [1 t, 1 000 kg], [2 kg, 2 000 g], [1 g, 1 000 mg], [un demi-kilo, 500 g], [3 t, 3 000 kg], [5 kg, 5 000 g], [un quart de kilo, 250 g]]
+bulles:
+  - consigne: Touche les objets qui pèsent environ 1 kg ou plus.
+    bonnes: [un paquet de farine, un chat, un sac de pommes de terre, un dictionnaire, une pastèque, une bouteille d’eau d’1,5 L]
+    pieges: [une plume, une feuille de papier, un crayon, une gomme, une fraise, une cuillère]

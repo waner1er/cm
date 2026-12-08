@@ -156,6 +156,32 @@
                 "valeur": false
             },
             "explication": "Au bout d’un moment, l’eau est saturée : le sucre reste au fond."
+        },
+        {
+            "ref": "sciences-dissolution-10",
+            "type": "bulles",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche ce qui se dissout dans l’eau.",
+                "bulles": [
+                    "sucre",
+                    "sel",
+                    "café soluble",
+                    "sable",
+                    "huile",
+                    "cailloux",
+                    "farine",
+                    "trombone"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2
+                ]
+            }
         }
     ]
 }

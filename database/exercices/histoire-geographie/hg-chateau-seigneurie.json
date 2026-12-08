@@ -243,6 +243,36 @@
                 "valeur": true
             },
             "explication": "On le voit de loin : il rappelle qui commande les terres."
+        },
+        {
+            "ref": "hg-chateau-seigneurie-12",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les parties d’un château fort.",
+                "bulles": [
+                    "donjon",
+                    "pont-levis",
+                    "créneaux",
+                    "douves",
+                    "mâchicoulis",
+                    "chœur",
+                    "nef",
+                    "cloître",
+                    "transept"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            "explication": "Le chœur, la nef, le cloître et le transept sont des parties d’une église ou d’une abbaye."
         }
     ]
 }

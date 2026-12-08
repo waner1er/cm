@@ -244,6 +244,38 @@
                 "zone": "infiltration"
             },
             "explication": "L’eau qui coule à la surface du sol, elle, ruisselle jusqu’aux rivières."
+        },
+        {
+            "ref": "sciences-meteorologie-14",
+            "type": "paires",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve chaque instrument et ce qu’il mesure.",
+                "paires": [
+                    [
+                        "thermomètre",
+                        "température"
+                    ],
+                    [
+                        "baromètre",
+                        "pression de l’air"
+                    ],
+                    [
+                        "anémomètre",
+                        "vitesse du vent"
+                    ],
+                    [
+                        "pluviomètre",
+                        "quantité de pluie"
+                    ],
+                    [
+                        "girouette",
+                        "direction du vent"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

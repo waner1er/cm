@@ -1,0 +1,123 @@
+/* ==========================================================================
+   Décors des univers (<x-enfant.decor>) : jungle, enquête, espace, laboratoire.
+   Grand écran (≥ 90rem) : deux scènes fixes dans les marges, de part et d'autre de la colonne
+   de contenu (72rem), et un élément qui traverse le haut de l'écran. En dessous : une bande
+   illustrée au pied de la page, après le contenu. Rien ne passe derrière un exercice.
+   ========================================================================== */
+
+@layer components {
+  .avec-decor { display: flex; flex-direction: column; }
+  .avec-decor > main { flex: 1 0 auto; position: relative; z-index: 1; }
+
+  .decor { display: none; }
+  [data-univers="explorateurs"] .decor[data-decor="explorateurs"],
+  [data-univers="enqueteurs"] .decor[data-decor="enqueteurs"],
+  [data-univers="station"] .decor[data-decor="station"],
+  [data-univers="inventeurs"] .decor[data-decor="inventeurs"] { display: contents; }
+
+  .decor { --decor-trait: 2px; --decor-largeur: min(23rem, calc((100vw - 72rem) / 2 + 1.5rem)); }
+  [data-univers="enqueteurs"] .decor,
+  [data-univers="station"] .decor { --decor-trait: 2.5px; }
+  [data-univers="inventeurs"] .decor { --decor-trait: 1.5px; }
+
+  .decor svg { pointer-events: none; overflow: visible; stroke-width: var(--decor-trait); }
+  .decor :is(path, circle, ellipse, rect, line, polyline, polygon) { vector-effect: non-scaling-stroke; }
+  .decor .fin { stroke-width: calc(var(--decor-trait) * 0.6); }
+  .decor .pointilles { stroke-width: calc(var(--decor-trait) * 0.9); stroke-dasharray: 1 7; }
+  .decor .tirets { stroke-width: calc(var(--decor-trait) * 0.6); stroke-dasharray: 6 5; }
+
+
+  .decor-cote,
+  .decor-vol { display: none; }
+
+  .decor-cote {
+    position: fixed;
+    bottom: 0;
+    z-index: 0;
+    width: var(--decor-largeur);
+    height: 100dvh;
+  }
+  .decor-cote--gauche { left: 0; }
+  .decor-cote--droite { right: 0; }
+
+  .decor-vol {
+    position: fixed;
+    top: 0.1rem;
+    left: 0;
+    z-index: 0;
+    height: 2.2rem;
+    width: auto;
+    aspect-ratio: 290 / 112;
+    animation: decor-vol 52s linear infinite;
+  }
+
+  .decor-bande {
+    display: block;
+    flex: none;
+    width: 100%;
+    height: clamp(6rem, 17vw, 11rem);
+    margin-top: 1.5rem;
+  }
+
+  @media (min-width: 90rem) {
+    .decor-cote, .decor-vol { display: block; }
+    .decor-bande { display: none; }
+  }
+
+  /* --- Animations : lentes, en boucle, jamais près de la consigne --- */
+  .decor .anim-helice { transform-box: fill-box; transform-origin: center; animation: decor-helice 0.16s linear infinite; }
+  .decor .anim-balance { transform-box: view-box; transform-origin: 176px 152px; animation: decor-balance 7s ease-in-out infinite alternate; }
+  .decor .anim-balance--decale { animation-duration: 8.5s; animation-delay: -3s; }
+  .decor .anim-aile { transform-box: view-box; transform-origin: 30px 26px; animation: decor-aile 0.5s ease-in-out infinite alternate; }
+  .decor .anim-flotte { animation: decor-flotte 5s ease-in-out infinite alternate; }
+  .decor .anim-flotte--lent { animation-duration: 7s; animation-delay: -2s; }
+  .decor .anim-empreinte { animation: decor-empreinte 9s linear infinite both; animation-delay: var(--retard, 0s); }
+  .decor .anim-cligne { transform-box: fill-box; transform-origin: center; animation: decor-cligne 6s ease-in-out infinite; }
+  .decor .anim-scintille { transform-box: fill-box; transform-origin: center; animation: decor-scintille 2.6s ease-in-out infinite alternate; animation-delay: var(--retard, 0s); }
+  .decor .anim-clignote { animation: decor-clignote 2s steps(1) infinite; }
+  .decor .anim-flamme { transform-box: fill-box; transform-origin: 50% 0; animation: decor-flamme 0.3s ease-in-out infinite alternate; }
+  .decor .anim-flamme--montante { transform-origin: 50% 100%; }
+  .decor .anim-bulle { transform-box: fill-box; transform-origin: center; animation: decor-bulle 2.8s ease-in infinite both; animation-delay: var(--retard, 0s); }
+  .decor .anim-goutte { transform-box: fill-box; transform-origin: center; animation: decor-goutte 2.6s ease-in infinite both; }
+  .decor .anim-tourne { transform-box: fill-box; transform-origin: center; animation: decor-tourne var(--duree, 20s) linear infinite; }
+  .decor .anim-tourne--inverse { animation-direction: reverse; }
+  .decor .anim-rayonne { animation: decor-rayonne 2.4s ease-in-out infinite alternate; }
+
+  .decor .riso { mix-blend-mode: multiply; }
+  .decor .decor-texte { font-family: var(--police-etiquette); font-weight: 700; }
+  .decor .decor-texte--titre { font-family: var(--police-titre); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .decor *, .decor-vol { animation: none !important; }
+    .decor-vol { display: none !important; }
+  }
+}
+
+@keyframes decor-helice { 50% { transform: scaleY(0.2); } }
+@keyframes decor-balance { from { transform: rotate(-1.6deg); } to { transform: rotate(1.6deg); } }
+@keyframes decor-aile { to { transform: scaleX(0.3); } }
+@keyframes decor-flotte { to { transform: translateY(-12px); } }
+@keyframes decor-empreinte { 0% { opacity: 0; } 4% { opacity: 1; } 62% { opacity: 1; } 76%, 100% { opacity: 0; } }
+@keyframes decor-cligne { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+@keyframes decor-scintille { to { transform: scale(0.55); opacity: 0.55; } }
+@keyframes decor-clignote { 50% { opacity: 0.15; } }
+@keyframes decor-flamme { to { transform: scale(0.88, 0.76); } }
+@keyframes decor-bulle {
+  0% { transform: translateY(0) scale(0.6); opacity: 0; }
+  15% { opacity: 0.9; }
+  100% { transform: translateY(-44px) scale(1); opacity: 0; }
+}
+@keyframes decor-goutte {
+  0% { transform: translateY(0) scale(0.3); opacity: 0; }
+  30% { transform: translateY(0) scale(1); opacity: 1; }
+  88% { transform: translateY(62px); opacity: 1; }
+  100% { transform: translateY(70px); opacity: 0; }
+}
+@keyframes decor-tourne { to { transform: rotate(360deg); } }
+@keyframes decor-rayonne { to { opacity: 0.35; } }
+@keyframes decor-vol {
+  0% { transform: translateX(-14rem) translateY(0); }
+  35% { transform: translateX(50vw) translateY(0.5rem); }
+  70% { transform: translateX(calc(100vw + 2rem)) translateY(0); }
+  100% { transform: translateX(calc(100vw + 2rem)) translateY(0); }
+}

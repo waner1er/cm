@@ -166,6 +166,42 @@
                 ]
             },
             "explication": "2 × 60 = 120 ; 120 + 15 = 135 min."
+        },
+        {
+            "ref": "maths-heures-durees-11",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve les durées égales.",
+                "paires": [
+                    [
+                        "1 heure",
+                        "60 minutes"
+                    ],
+                    [
+                        "1 minute",
+                        "60 secondes"
+                    ],
+                    [
+                        "1 jour",
+                        "24 heures"
+                    ],
+                    [
+                        "1 semaine",
+                        "7 jours"
+                    ],
+                    [
+                        "1 an",
+                        "12 mois"
+                    ],
+                    [
+                        "1 siècle",
+                        "100 ans"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

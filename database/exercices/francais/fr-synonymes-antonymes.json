@@ -238,6 +238,78 @@
                 ]
             },
             "explication": "Le lion rugit : c'est plus précis que « dit » ou « parle »."
+        },
+        {
+            "ref": "fr-synonymes-antonymes-14",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory des contraires : retrouve chaque mot et son contraire.",
+                "paires": [
+                    [
+                        "grand",
+                        "petit"
+                    ],
+                    [
+                        "rapide",
+                        "lent"
+                    ],
+                    [
+                        "chaud",
+                        "froid"
+                    ],
+                    [
+                        "ouvrir",
+                        "fermer"
+                    ],
+                    [
+                        "gagner",
+                        "perdre"
+                    ],
+                    [
+                        "monter",
+                        "descendre"
+                    ]
+                ]
+            },
+            "solution": {}
+        },
+        {
+            "ref": "fr-synonymes-antonymes-15",
+            "type": "paires",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory des synonymes : retrouve les mots de même sens.",
+                "paires": [
+                    [
+                        "content",
+                        "joyeux"
+                    ],
+                    [
+                        "commencer",
+                        "débuter"
+                    ],
+                    [
+                        "beau",
+                        "joli"
+                    ],
+                    [
+                        "peur",
+                        "frayeur"
+                    ],
+                    [
+                        "bavarder",
+                        "discuter"
+                    ],
+                    [
+                        "maison",
+                        "demeure"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

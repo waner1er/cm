@@ -1,0 +1,16 @@
+vrai_faux:
+  - ["Louis XIV était surnommé le Roi-Soleil.", vrai, "Il avait choisi le soleil comme emblème."]
+  - ["Louis XIV a fait construire le château de Versailles.", vrai, "Il y installe la cour en 1682."]
+  - ["Louis XIV a régné moins de 10 ans.", faux, "Il a régné 72 ans, de 1643 à 1715 : le règne le plus long de l’histoire de France."]
+  - ["Louis XIV était un roi absolu.", vrai, "Il décidait seul de tout."]
+  - ["Versailles se trouve à Marseille.", faux, "Versailles est près de Paris."]
+paires:
+  - consigne: Memory des rois — retrouve chaque roi et ce qu’on retient de lui.
+    question: Qu’est-ce qu’on retient de {a} ?
+    paires:
+      - [Louis XIV, le château de Versailles]
+      - [François Ier, la Renaissance et Léonard de Vinci]
+      - [Henri IV, l’édit de Nantes]
+      - [Charlemagne, couronné empereur en l’an 800]
+      - [Louis XVI, le dernier roi avant la Révolution]
+      - [Saint Louis, la croisade et la justice sous un chêne]

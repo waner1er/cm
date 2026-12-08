@@ -25,7 +25,7 @@ class FaitsNumeriques extends GenerateurCalcul
         [3, 2, 'trois demis', 150, '3/2, c\'est 1 + 1/2.'],
     ];
 
-    public static function notion(): string
+    public function notion(): string
     {
         return 'maths-faits-numeriques';
     }

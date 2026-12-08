@@ -1,0 +1,20 @@
+paires:
+  - consigne: Memory des solides — retrouve chaque solide et sa description.
+    question: Quel solide correspond à « {a} » ?
+    paires:
+      - ["6 faces carrées", le cube]
+      - ["6 faces rectangulaires", le pavé droit]
+      - ["une base en disque et un sommet", le cône]
+      - ["deux disques et une face courbe", le cylindre]
+      - ["aucune face plane", la boule]
+      - ["une base et des faces triangulaires", la pyramide]
+      - ["deux bases triangulaires et trois rectangles", le prisme]
+vrai_faux:
+  - ["Un cube a 8 sommets.", vrai, "Le cube a 8 sommets, 12 arêtes et 6 faces."]
+  - ["Un cube a 6 arêtes.", faux, "Un cube a 12 arêtes et 6 faces."]
+  - ["Un pavé droit a 6 faces.", vrai, "Comme le cube, il a 6 faces, mais elles sont rectangulaires."]
+  - ["Une boule a une face plane.", faux, "La boule n’a aucune face plane."]
+  - ["Un cylindre peut rouler.", vrai, "Sa face courbe lui permet de rouler."]
+  - ["Une pyramide à base carrée a 5 sommets.", vrai, "4 sommets pour la base et 1 au sommet."]
+  - ["Toutes les faces d’un cube sont des carrés.", vrai, "C’est ce qui le distingue du pavé droit."]
+  - ["Un cône a deux sommets.", faux, "Un cône n’a qu’un seul sommet."]

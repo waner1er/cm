@@ -126,6 +126,583 @@
                 "index": 1
             },
             "explication": "Deux quarts de tour = un demi-tour."
+        },
+        {
+            "ref": "sciences-programmation-08",
+            "type": "programmation",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Le robot regarde vers la droite. Programme-le pour qu’il mange la graine.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 3,
+                    "graines": [
+                        [
+                            4,
+                            1
+                        ]
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 1,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "avancer",
+                    "tourner_gauche",
+                    "tourner_droite"
+                ]
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    }
+                ]
+            }
+        },
+        {
+            "ref": "sciences-programmation-09",
+            "type": "programmation",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Le robot regarde vers le haut. Amène-le sur le drapeau.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 4,
+                    "hauteur": 4,
+                    "arrivee": [
+                        3,
+                        0
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 3,
+                    "direction": "haut"
+                },
+                "blocs": [
+                    "avancer",
+                    "tourner_gauche",
+                    "tourner_droite"
+                ]
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "tourner_droite"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    }
+                ]
+            },
+            "indice": "Pour aller à droite, le robot doit d’abord tourner sur lui-même."
+        },
+        {
+            "ref": "sciences-programmation-10",
+            "type": "programmation",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Évite le mur pour manger la graine.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 4,
+                    "murs": [
+                        [
+                            2,
+                            0
+                        ],
+                        [
+                            2,
+                            1
+                        ]
+                    ],
+                    "graines": [
+                        [
+                            4,
+                            0
+                        ]
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 0,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "avancer",
+                    "tourner_gauche",
+                    "tourner_droite",
+                    "repeter"
+                ]
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "tourner_droite"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "tourner_gauche"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "tourner_gauche"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    }
+                ]
+            }
+        },
+        {
+            "ref": "sciences-programmation-11",
+            "type": "programmation",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Fais le tour du jardin pour manger les trois graines, en 6 blocs au plus.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 5,
+                    "graines": [
+                        [
+                            4,
+                            0
+                        ],
+                        [
+                            4,
+                            4
+                        ],
+                        [
+                            0,
+                            4
+                        ]
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 0,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "avancer",
+                    "tourner_gauche",
+                    "tourner_droite",
+                    "repeter"
+                ],
+                "max_blocs": 6
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "repeter",
+                        "fois": 3,
+                        "corps": [
+                            {
+                                "bloc": "avancer"
+                            },
+                            {
+                                "bloc": "avancer"
+                            },
+                            {
+                                "bloc": "avancer"
+                            },
+                            {
+                                "bloc": "avancer"
+                            },
+                            {
+                                "bloc": "tourner_droite"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "explication": "Trois côtés du carré : 4 pas puis un quart de tour, trois fois."
+        },
+        {
+            "ref": "sciences-programmation-12",
+            "type": "programmation",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Le robot regarde vers le haut. Mange la graine puis reviens sur le drapeau.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 5,
+                    "graines": [
+                        [
+                            2,
+                            0
+                        ]
+                    ],
+                    "arrivee": [
+                        2,
+                        4
+                    ]
+                },
+                "depart": {
+                    "x": 2,
+                    "y": 2,
+                    "direction": "haut"
+                },
+                "blocs": [
+                    "avancer",
+                    "tourner_gauche",
+                    "tourner_droite",
+                    "repeter"
+                ]
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "tourner_droite"
+                    },
+                    {
+                        "bloc": "tourner_droite"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    }
+                ]
+            },
+            "indice": "Deux quarts de tour font un demi-tour."
+        },
+        {
+            "ref": "sciences-programmation-13",
+            "type": "programmation",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Monte l’escalier en 5 blocs au plus.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 5,
+                    "graines": [
+                        [
+                            1,
+                            3
+                        ],
+                        [
+                            2,
+                            2
+                        ],
+                        [
+                            3,
+                            1
+                        ]
+                    ],
+                    "arrivee": [
+                        4,
+                        0
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 4,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "avancer",
+                    "tourner_gauche",
+                    "tourner_droite",
+                    "repeter"
+                ],
+                "max_blocs": 5
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "repeter",
+                        "fois": 4,
+                        "corps": [
+                            {
+                                "bloc": "avancer"
+                            },
+                            {
+                                "bloc": "tourner_gauche"
+                            },
+                            {
+                                "bloc": "avancer"
+                            },
+                            {
+                                "bloc": "tourner_droite"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "ref": "sciences-programmation-14",
+            "type": "programmation",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Mange les graines des deux rangées en 8 blocs au plus.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 6,
+                    "hauteur": 3,
+                    "graines": [
+                        [
+                            5,
+                            0
+                        ],
+                        [
+                            5,
+                            2
+                        ],
+                        [
+                            0,
+                            2
+                        ]
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 0,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "avancer",
+                    "tourner_gauche",
+                    "tourner_droite",
+                    "repeter"
+                ],
+                "max_blocs": 8
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "repeter",
+                        "fois": 5,
+                        "corps": [
+                            {
+                                "bloc": "avancer"
+                            }
+                        ]
+                    },
+                    {
+                        "bloc": "tourner_droite"
+                    },
+                    {
+                        "bloc": "repeter",
+                        "fois": 2,
+                        "corps": [
+                            {
+                                "bloc": "avancer"
+                            }
+                        ]
+                    },
+                    {
+                        "bloc": "tourner_droite"
+                    },
+                    {
+                        "bloc": "repeter",
+                        "fois": 5,
+                        "corps": [
+                            {
+                                "bloc": "avancer"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "ref": "sciences-programmation-15",
+            "type": "programmation",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Lis le programme du robot. Sur quelle case s’arrête-t-il ?",
+                "mode": "predire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 5
+                },
+                "depart": {
+                    "x": 2,
+                    "y": 4,
+                    "direction": "haut"
+                },
+                "programme": [
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "avancer"
+                    },
+                    {
+                        "bloc": "tourner_droite"
+                    },
+                    {
+                        "bloc": "avancer"
+                    }
+                ]
+            },
+            "solution": {
+                "case": [
+                    3,
+                    2
+                ]
+            },
+            "explication": "Il s’arrête en D3."
+        },
+        {
+            "ref": "sciences-programmation-16",
+            "type": "programmation",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Lis le programme du robot. Sur quelle case s’arrête-t-il ?",
+                "mode": "predire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 5
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 4,
+                    "direction": "droite"
+                },
+                "programme": [
+                    {
+                        "bloc": "repeter",
+                        "fois": 2,
+                        "corps": [
+                            {
+                                "bloc": "avancer"
+                            },
+                            {
+                                "bloc": "avancer"
+                            },
+                            {
+                                "bloc": "tourner_gauche"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "case": [
+                    2,
+                    2
+                ]
+            },
+            "explication": "Il s’arrête en C3."
+        },
+        {
+            "ref": "sciences-programmation-17",
+            "type": "programmation",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Lis le programme du robot. Sur quelle case s’arrête-t-il ?",
+                "mode": "predire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 5
+                },
+                "depart": {
+                    "x": 1,
+                    "y": 1,
+                    "direction": "droite"
+                },
+                "programme": [
+                    {
+                        "bloc": "repeter",
+                        "fois": 4,
+                        "corps": [
+                            {
+                                "bloc": "avancer"
+                            },
+                            {
+                                "bloc": "avancer"
+                            },
+                            {
+                                "bloc": "tourner_droite"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "case": [
+                    1,
+                    1
+                ]
+            },
+            "explication": "Quatre côtés et quatre quarts de tour : le robot fait un carré et revient à son point de départ. Il s’arrête en B2."
         }
     ]
 }

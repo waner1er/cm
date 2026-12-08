@@ -150,6 +150,34 @@
                 "index": 0
             },
             "explication": "Le tri en classe est un projet collectif simple."
+        },
+        {
+            "ref": "emc-ecogestes-08",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les écogestes.",
+                "bulles": [
+                    "éteindre la lumière",
+                    "trier ses déchets",
+                    "prendre le vélo",
+                    "utiliser une gourde",
+                    "éteindre l’écran",
+                    "laisser couler l’eau",
+                    "jeter par terre",
+                    "imprimer pour rien"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
         }
     ]
 }

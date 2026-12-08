@@ -12,7 +12,7 @@ use Random\Randomizer;
  */
 class AstucesCalculMental extends GenerateurCalcul
 {
-    public static function notion(): string
+    public function notion(): string
     {
         return 'maths-astuces-calcul-mental';
     }

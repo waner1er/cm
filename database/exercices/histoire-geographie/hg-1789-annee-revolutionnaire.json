@@ -178,6 +178,38 @@
                 "valeur": 7
             },
             "explication": "Juillet est le 7e mois de l’année."
+        },
+        {
+            "ref": "hg-1789-annee-revolutionnaire-09",
+            "type": "paires",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory de 1789 : retrouve chaque date et son événement.",
+                "paires": [
+                    [
+                        "5 mai 1789",
+                        "ouverture des états généraux"
+                    ],
+                    [
+                        "20 juin 1789",
+                        "serment du Jeu de paume"
+                    ],
+                    [
+                        "14 juillet 1789",
+                        "prise de la Bastille"
+                    ],
+                    [
+                        "4 août 1789",
+                        "abolition des privilèges"
+                    ],
+                    [
+                        "26 août 1789",
+                        "Déclaration des droits de l’homme"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

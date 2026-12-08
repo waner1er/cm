@@ -10,6 +10,7 @@ use App\Exercises\Types\TexteATrous;
 use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
 use Illuminate\Console\Command;
+use Illuminate\Support\Arr;
 
 #[Signature('exercices:generer
     {notion? : Slug de la notion (sans argument : liste des notions qui ont un générateur)}
@@ -48,7 +49,10 @@ class GenererCommand extends Command
             $this->line("<fg=gray>[{$exemple->difficulte}] {$exemple->type}</> ".$this->enonce($exemple));
             $this->line('    → '.$this->reponse($exemple));
             $this->line("    <fg=gray>{$exemple->explication}</>");
-            $this->line("    <fg=gray>Indice : {$exemple->indice}</>");
+
+            if ($exemple->indice !== null) {
+                $this->line("    <fg=gray>Indice : {$exemple->indice}</>");
+            }
         }
 
         return self::SUCCESS;
@@ -62,7 +66,12 @@ class GenererCommand extends Command
             'calcul_pose' => $exemple->payload['consigne'].' '.implode(' '.CalculPose::OPERATIONS[$exemple->payload['operation']].' ', $exemple->payload['operandes'])
                 .(empty($exemple->payload['virgule_a_placer']) ? '' : ' (virgule à placer)'),
             'conjugaison_tableau' => $exemple->payload['verbe'].' au '.$exemple->payload['temps'],
-            default => $exemple->payload['question'],
+            'saisie_courte' => $exemple->payload['question'],
+            'vrai_faux' => $exemple->payload['affirmation'],
+            'bulles' => $exemple->payload['consigne'].' ['.implode(' | ', $exemple->payload['bulles']).']',
+            'paires' => $exemple->payload['consigne'],
+            'lettres' => $exemple->payload['consigne'].' ['.implode(' ', $exemple->payload['lettres']).']',
+            default => $exemple->payload['consigne'].' '.json_encode(Arr::except($exemple->payload, 'consigne'), JSON_UNESCAPED_UNICODE),
         };
     }
 
@@ -81,7 +90,10 @@ class GenererCommand extends Command
                 $exemple->payload['personnes'],
                 $exemple->solution['formes'],
             )),
-            default => $exemple->solution['reponses'][0],
+            'saisie_courte' => $exemple->solution['reponses'][0],
+            'vrai_faux' => $exemple->solution['valeur'] ? 'vrai' : 'faux',
+            'bulles' => implode(', ', array_map(fn (int $rang): string => $exemple->payload['bulles'][$rang], $exemple->solution['bonnes'])),
+            default => json_encode($exemple->solution, JSON_UNESCAPED_UNICODE) ?: '',
         };
     }
 }

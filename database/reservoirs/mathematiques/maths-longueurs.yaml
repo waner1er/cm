@@ -1,0 +1,4 @@
+paires:
+  - consigne: Memory des longueurs — retrouve les longueurs égales.
+    question: Quelle longueur est égale à {a} ?
+    paires: [[1 km, 1 000 m], [1 m, 100 cm], [1 cm, 10 mm], [4 m, 4 000 mm], [2 km, 2 000 m], [3 m, 300 cm], [5 cm, 50 mm], [1 dm, 10 cm], [1 hm, 100 m], [un demi-kilomètre, 500 m]]

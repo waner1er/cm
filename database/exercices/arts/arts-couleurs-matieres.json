@@ -184,6 +184,88 @@
                 ]
             },
             "solution": {}
+        },
+        {
+            "ref": "arts-couleurs-matieres-11",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory des mélanges : retrouve chaque mélange de peinture et la couleur obtenue.",
+                "paires": [
+                    [
+                        "bleu + jaune",
+                        "vert"
+                    ],
+                    [
+                        "rouge + jaune",
+                        "orange"
+                    ],
+                    [
+                        "rouge + bleu",
+                        "violet"
+                    ],
+                    [
+                        "noir + blanc",
+                        "gris"
+                    ],
+                    [
+                        "rouge + blanc",
+                        "rose"
+                    ]
+                ]
+            },
+            "solution": {}
+        },
+        {
+            "ref": "arts-couleurs-matieres-12",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les couleurs primaires.",
+                "bulles": [
+                    "rouge",
+                    "bleu",
+                    "jaune",
+                    "vert",
+                    "orange",
+                    "violet",
+                    "marron"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2
+                ]
+            },
+            "explication": "Avec les trois couleurs primaires, on obtient toutes les autres en les mélangeant."
+        },
+        {
+            "ref": "arts-couleurs-matieres-13",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les couleurs chaudes.",
+                "bulles": [
+                    "rouge",
+                    "orange",
+                    "jaune",
+                    "bleu",
+                    "vert",
+                    "turquoise"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2
+                ]
+            }
         }
     ]
 }

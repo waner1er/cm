@@ -12,7 +12,7 @@ use Random\Randomizer;
  */
 class MultiplicationPosee extends GenerateurCalcul
 {
-    public static function notion(): string
+    public function notion(): string
     {
         return 'maths-multiplication-posee';
     }

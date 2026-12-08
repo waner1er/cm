@@ -156,6 +156,42 @@
                 "valeur": true
             },
             "explication": "Thirteen, fourteen… nineteen : c’est pour ça qu’on dit les teenagers (de 13 à 19 ans)."
+        },
+        {
+            "ref": "en-nombres-09",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve chaque nombre écrit en anglais.",
+                "paires": [
+                    [
+                        "twelve",
+                        "12"
+                    ],
+                    [
+                        "twenty",
+                        "20"
+                    ],
+                    [
+                        "fifteen",
+                        "15"
+                    ],
+                    [
+                        "thirty",
+                        "30"
+                    ],
+                    [
+                        "eight",
+                        "8"
+                    ],
+                    [
+                        "fifty",
+                        "50"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

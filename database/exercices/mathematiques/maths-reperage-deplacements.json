@@ -244,6 +244,582 @@
                 "index": 0
             },
             "explication": "Les déplacements vers la droite et vers la gauche s’annulent, comme ceux vers le bas et vers le haut : le robot a fait le tour d’un carré."
+        },
+        {
+            "ref": "maths-reperage-deplacements-09",
+            "type": "programmation",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Programme le hamster pour qu’il mange la graine.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 3,
+                    "graines": [
+                        [
+                            3,
+                            1
+                        ]
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 1,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "haut",
+                    "bas",
+                    "gauche",
+                    "droite"
+                ]
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    }
+                ]
+            },
+            "explication": "Trois cases vers la droite."
+        },
+        {
+            "ref": "maths-reperage-deplacements-10",
+            "type": "programmation",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Mange la graine, puis arrête-toi sur le drapeau.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 4,
+                    "graines": [
+                        [
+                            2,
+                            1
+                        ]
+                    ],
+                    "arrivee": [
+                        4,
+                        1
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 3,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "haut",
+                    "bas",
+                    "gauche",
+                    "droite"
+                ]
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "haut"
+                    },
+                    {
+                        "bloc": "haut"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    }
+                ]
+            }
+        },
+        {
+            "ref": "maths-reperage-deplacements-11",
+            "type": "programmation",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Contourne les rochers pour atteindre le drapeau.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 6,
+                    "hauteur": 5,
+                    "murs": [
+                        [
+                            1,
+                            0
+                        ],
+                        [
+                            1,
+                            1
+                        ],
+                        [
+                            1,
+                            2
+                        ],
+                        [
+                            3,
+                            2
+                        ],
+                        [
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            4
+                        ]
+                    ],
+                    "arrivee": [
+                        5,
+                        4
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 0,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "haut",
+                    "bas",
+                    "gauche",
+                    "droite"
+                ]
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "haut"
+                    },
+                    {
+                        "bloc": "haut"
+                    },
+                    {
+                        "bloc": "haut"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "droite"
+                    }
+                ]
+            },
+            "indice": "Descends d’abord tout en bas de la première colonne."
+        },
+        {
+            "ref": "maths-reperage-deplacements-12",
+            "type": "programmation",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Ramasse les deux graines, dans l’ordre que tu veux.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 5,
+                    "murs": [
+                        [
+                            2,
+                            2
+                        ]
+                    ],
+                    "graines": [
+                        [
+                            4,
+                            0
+                        ],
+                        [
+                            0,
+                            4
+                        ]
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 0,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "haut",
+                    "bas",
+                    "gauche",
+                    "droite"
+                ]
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "gauche"
+                    },
+                    {
+                        "bloc": "gauche"
+                    },
+                    {
+                        "bloc": "gauche"
+                    },
+                    {
+                        "bloc": "gauche"
+                    }
+                ]
+            }
+        },
+        {
+            "ref": "maths-reperage-deplacements-13",
+            "type": "programmation",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Monte l’escalier en 3 blocs au plus : utilise « répéter ».",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 6,
+                    "hauteur": 6,
+                    "graines": [
+                        [
+                            1,
+                            4
+                        ],
+                        [
+                            2,
+                            3
+                        ],
+                        [
+                            3,
+                            2
+                        ],
+                        [
+                            4,
+                            1
+                        ]
+                    ],
+                    "arrivee": [
+                        5,
+                        0
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 5,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "haut",
+                    "droite",
+                    "repeter"
+                ],
+                "max_blocs": 3
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "repeter",
+                        "fois": 5,
+                        "corps": [
+                            {
+                                "bloc": "droite"
+                            },
+                            {
+                                "bloc": "haut"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "explication": "À chaque marche : une case à droite, une case en haut. Cinq marches."
+        },
+        {
+            "ref": "maths-reperage-deplacements-14",
+            "type": "programmation",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Mange toutes les graines en 2 blocs au plus.",
+                "mode": "construire",
+                "grille": {
+                    "largeur": 7,
+                    "hauteur": 3,
+                    "graines": [
+                        [
+                            2,
+                            1
+                        ],
+                        [
+                            4,
+                            1
+                        ],
+                        [
+                            6,
+                            1
+                        ]
+                    ]
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 1,
+                    "direction": "droite"
+                },
+                "blocs": [
+                    "droite",
+                    "bas",
+                    "repeter"
+                ],
+                "max_blocs": 2
+            },
+            "solution": {
+                "programme": [
+                    {
+                        "bloc": "repeter",
+                        "fois": 6,
+                        "corps": [
+                            {
+                                "bloc": "droite"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "ref": "maths-reperage-deplacements-15",
+            "type": "programmation",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Lis le programme. Sur quelle case le hamster s’arrête-t-il ?",
+                "mode": "predire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 5
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 4,
+                    "direction": "droite"
+                },
+                "programme": [
+                    {
+                        "bloc": "haut"
+                    },
+                    {
+                        "bloc": "haut"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    }
+                ]
+            },
+            "solution": {
+                "case": [
+                    3,
+                    2
+                ]
+            },
+            "explication": "Il s’arrête en D3."
+        },
+        {
+            "ref": "maths-reperage-deplacements-16",
+            "type": "programmation",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Lis le programme. Sur quelle case le hamster s’arrête-t-il ?",
+                "mode": "predire",
+                "grille": {
+                    "largeur": 6,
+                    "hauteur": 6
+                },
+                "depart": {
+                    "x": 1,
+                    "y": 1,
+                    "direction": "droite"
+                },
+                "programme": [
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "droite"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "bas"
+                    },
+                    {
+                        "bloc": "gauche"
+                    }
+                ]
+            },
+            "solution": {
+                "case": [
+                    3,
+                    3
+                ]
+            },
+            "explication": "Il s’arrête en D4."
+        },
+        {
+            "ref": "maths-reperage-deplacements-17",
+            "type": "programmation",
+            "difficulte": 2,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Lis le programme. Sur quelle case le hamster s’arrête-t-il ?",
+                "mode": "predire",
+                "grille": {
+                    "largeur": 5,
+                    "hauteur": 5
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 0,
+                    "direction": "droite"
+                },
+                "programme": [
+                    {
+                        "bloc": "repeter",
+                        "fois": 3,
+                        "corps": [
+                            {
+                                "bloc": "droite"
+                            },
+                            {
+                                "bloc": "bas"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "case": [
+                    3,
+                    3
+                ]
+            },
+            "explication": "Trois fois : une case à droite, une case en bas. Il s’arrête en D4."
+        },
+        {
+            "ref": "maths-reperage-deplacements-18",
+            "type": "programmation",
+            "difficulte": 3,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Lis le programme. Sur quelle case le hamster s’arrête-t-il ?",
+                "mode": "predire",
+                "grille": {
+                    "largeur": 8,
+                    "hauteur": 8
+                },
+                "depart": {
+                    "x": 0,
+                    "y": 7,
+                    "direction": "droite"
+                },
+                "programme": [
+                    {
+                        "bloc": "repeter",
+                        "fois": 3,
+                        "corps": [
+                            {
+                                "bloc": "haut"
+                            },
+                            {
+                                "bloc": "droite"
+                            },
+                            {
+                                "bloc": "droite"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "solution": {
+                "case": [
+                    6,
+                    4
+                ]
+            },
+            "explication": "Trois fois : 1 case en haut et 2 à droite, donc 3 en haut et 6 à droite en tout. Il s’arrête en G5."
         }
     ]
 }

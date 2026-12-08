@@ -157,6 +157,38 @@
                 "valeur": true
             },
             "explication": "Une personne, une voix : c’est l’égalité des citoyens."
+        },
+        {
+            "ref": "emc-democratie-vote-10",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory des symboles de la République.",
+                "paires": [
+                    [
+                        "La Marseillaise",
+                        "hymne national"
+                    ],
+                    [
+                        "Liberté, Égalité, Fraternité",
+                        "devise de la République"
+                    ],
+                    [
+                        "14 Juillet",
+                        "fête nationale"
+                    ],
+                    [
+                        "Marianne",
+                        "figure de la République"
+                    ],
+                    [
+                        "bleu, blanc, rouge",
+                        "couleurs du drapeau"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

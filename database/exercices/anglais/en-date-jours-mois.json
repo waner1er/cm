@@ -190,6 +190,35 @@
                 "index": 0
             },
             "explication": "Pour la date, on dit the first, the second, the third… of May."
+        },
+        {
+            "ref": "en-date-jours-mois-09",
+            "type": "bulles",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Touche les jours de la semaine.",
+                "bulles": [
+                    "Monday",
+                    "Friday",
+                    "Sunday",
+                    "Tuesday",
+                    "Saturday",
+                    "March",
+                    "May",
+                    "June",
+                    "October"
+                ]
+            },
+            "solution": {
+                "bonnes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
         }
     ]
 }

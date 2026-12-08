@@ -202,6 +202,42 @@
                 ]
             },
             "explication": "1 m = 100 cm = 1 000 mm."
+        },
+        {
+            "ref": "maths-longueurs-13",
+            "type": "paires",
+            "difficulte": 1,
+            "statut": "brouillon",
+            "payload": {
+                "consigne": "Memory : retrouve les longueurs égales.",
+                "paires": [
+                    [
+                        "1 km",
+                        "1 000 m"
+                    ],
+                    [
+                        "1 m",
+                        "100 cm"
+                    ],
+                    [
+                        "1 cm",
+                        "10 mm"
+                    ],
+                    [
+                        "3 km",
+                        "3 000 m"
+                    ],
+                    [
+                        "2 m",
+                        "200 cm"
+                    ],
+                    [
+                        "50 mm",
+                        "5 cm"
+                    ]
+                ]
+            },
+            "solution": {}
         }
     ]
 }

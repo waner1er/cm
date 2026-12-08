@@ -1,0 +1,10 @@
+paires:
+  - consigne: Memory du son — retrouve chaque mot et son contraire.
+    question: Quel est le contraire de « {a} » pour un son ?
+    paires: [[aigu, grave], [fort, doux], [long, bref], [rapide, lent], [crescendo, decrescendo]]
+vrai_faux:
+  - ["Un son aigu est un son fort.", faux, "Aigu parle de la hauteur, fort de l’intensité : ce n’est pas pareil."]
+  - ["La contrebasse joue des sons graves.", vrai, "Plus l’instrument est grand, plus ses sons sont graves."]
+  - ["Le tempo, c’est la vitesse de la musique.", vrai, "Il peut être lent ou rapide."]
+  - ["Le timbre permet de reconnaître un instrument.", vrai, "C’est la « couleur » du son."]
+  - ["Le piccolo joue plus grave que le tuba.", faux, "Le piccolo est petit et joue très aigu."]
